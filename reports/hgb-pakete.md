@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-60 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 389 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 60 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 60 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+61 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 390 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 61 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 61 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 229 Beweisterme und 688 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1614 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 232 Beweisterme und 692 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1627 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 389 der 389 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 390 der 390 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 0 | 150 |
+| 4 · Handelsgeschäfte | 150 | 1 | 149 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -873,6 +873,44 @@ Für 389 der 389 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commercial-register-reference-only` | Das angebotene Verzeichnis enthält einen Hinweis auf das amtliche Handelsregister. Der Hinweis ist als Quellenverweis eingeordnet. | — | 2 | 0 |
 | `hgb-commercial-register-undistributed` | Eine nicht in den Verkehr gebrachte interne Datensammlung trägt die Bezeichnung. | — | 2 | 0 |
 | `hgb-commercial-register-other-collection-record` | Der Nachweis zum Inverkehrbringen betrifft eine andere Sammlung. | — | 1 | 1 |
+
+## Handelsgeschäft und Betriebsbezug nach § 343 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-transaction.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialTransactionCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 343 | 1 | 1 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Ob ein konkreter Vorgang ein Geschäft oder eine geschäftsähnliche Handlung ist und den Betrieb betrifft, wird anhand der festgestellten Umstände beurteilt.
+- Die Vermutungen des § 344 und die Regeln für einseitige Handelsgeschäfte nach § 345 werden gesondert geprüft.
+- Absatz 2 ist in der archivierten Fassung weggefallen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 1 (§ 1 Abs. 1 HGB, Kaufmann kraft Betriebs), § 6 (§ 6 Abs. 1 HGB, Handelsgesellschaft). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- BGH, Urteil vom 5. Mai 2011 – IX ZR 144/10, IX ZR 144/10, Rn. 21, weiter Bezug zum Handelsgewerbe. [Archiv](../sources/originals/bgh-ix-zr-144-10/kvasir.html) · [Gericht](https://kvasir.legal/dec/bund/KORE303532011)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commercial-transaction-ordinary-operation` | Eine Kaufmannsfrau bestellt Ware für den laufenden Geschäftsbetrieb. | Die geprüfte Partei ist im Zeitpunkt des Geschäfts Kaufmann · Das Geschäft ist für die geprüfte Partei ein Handelsgeschäft | 0 | 0 |
+| `hgb-commercial-transaction-supporting-operation` | Der Vertrag eines Kaufmanns dient als Hilfsgeschäft der Ausstattung seines Betriebs. | Die geprüfte Partei ist im Zeitpunkt des Geschäfts Kaufmann · Das Geschäft ist für die geprüfte Partei ein Handelsgeschäft | 0 | 0 |
+| `hgb-commercial-transaction-private-deal` | Das Geschäft eines Kaufmanns ist nachweislich seiner privaten Sphäre zuzuordnen. | Die geprüfte Partei ist im Zeitpunkt des Geschäfts Kaufmann | 1 | 0 |
+| `hgb-commercial-transaction-not-a-merchant` | Die geprüfte Partei ist trotz des Bezugs zu ihrer Tätigkeit kein Kaufmann. | — | 2 | 0 |
+| `hgb-commercial-transaction-separate-merchant` | Auch der andere beteiligte Kaufmann schließt das Geschäft für seinen eigenen Betrieb. | Die geprüfte Partei ist im Zeitpunkt des Geschäfts Kaufmann · Das Geschäft ist für die geprüfte Partei ein Handelsgeschäft | 0 | 0 |
+| `hgb-commercial-transaction-wrong-operator` | Die kaufmännische Tätigkeit einer anderen Person wird dem Handelnden zugerechnet, obwohl er nicht ihr Unternehmensträger ist. | — | 2 | 0 |
+| `hgb-commercial-transaction-comparable-act` | Der Kaufmann nimmt eine geschäftsähnliche Handlung im Betrieb seines Handelsgewerbes vor. | Die geprüfte Partei ist im Zeitpunkt des Geschäfts Kaufmann · Das Geschäft ist für die geprüfte Partei ein Handelsgeschäft | 0 | 0 |
+| `hgb-commercial-transaction-non-transactional-act` | Der Vorgang ist eine unerlaubte Handlung und kein Betriebsgeschäft. | Die geprüfte Partei ist im Zeitpunkt des Geschäfts Kaufmann | 1 | 0 |
+| `hgb-commercial-transaction-not-yet` | Das bezeichnete Geschäft wird erst nach dem Prüfungsstichtag vorgenommen. | — | 2 | 0 |
+| `hgb-commercial-transaction-status-open` | Die Kaufmannseigenschaft im maßgeblichen Zeitpunkt ist ungeklärt. | — | 0 | 2 |
+| `hgb-commercial-transaction-operation-open` | Ob das Geschäft zum Betrieb gehört, lässt sich anhand der Tatsachen noch nicht feststellen. | Die geprüfte Partei ist im Zeitpunkt des Geschäfts Kaufmann | 0 | 1 |
+| `hgb-commercial-transaction-operation-disputed` | Die Parteien streiten über den betrieblichen Bezug des Geschäfts. | Die geprüfte Partei ist im Zeitpunkt des Geschäfts Kaufmann | 0 | 1 |
+| `hgb-commercial-transaction-occurrence-open` | Ob der Vertrag bereits zustande gekommen ist, bleibt offen. | — | 0 | 2 |
 
 ## Beleihung und Verordnungsermächtigungen nach § 9a HGB
 

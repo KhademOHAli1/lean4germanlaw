@@ -328,3 +328,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_one_hundred_four_a_authority_does_not_depend_on_final_merits' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_hundred_forty_three_status_is_party_specific' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_hundred_forty_three_known_business_status_does_not_settle_scope' depends on axioms: [propext,
+ Quot.sound]

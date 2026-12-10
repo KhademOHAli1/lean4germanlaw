@@ -135,6 +135,10 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 104a verwendet die Übermittlungspflicht nach § 8b Abs. 3 Satz 1 Nr. 2 HGB. Das Paket prüft Zuwiderhandlung und persönliche Vorwerfbarkeit, den Regelrahmen der Geldbuße einschließlich § 17 OWiG und die sachliche Zuständigkeit der BaFin. [Quellenakte](../sources/hgb-packages/company-register-fine.json) · [BT-Drs. 16/2498, S. 54](../sources/originals/bt-drs-16-2498/1602498.pdf#page=54)
 
+## Handelsgeschäfte · Allgemeine Vorschriften
+
+§ 343 bestimmt, wann ein Rechtsgeschäft oder geschäftsähnlicher Vorgang für die einzelne Partei zum Handelsgewerbe gehört. Die Fälle prüfen Kaufmannseigenschaft und Betriebsbezug gesondert und unterscheiden feststehende von offenen Tatsachen. [Quellenakte](../sources/hgb-packages/commercial-transaction.json) · [BGH, IX ZR 144/10, Rn. 21](https://kvasir.legal/dec/bund/KORE303532011#rd_21)
+
 ## Aufrufe
 
 ```bash
