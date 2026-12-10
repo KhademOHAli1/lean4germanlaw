@@ -2,16 +2,16 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-60 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 389 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 60 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 60 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+61 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 391 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 61 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 61 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 229 Beweisterme und 688 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1614 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 232 Beweisterme und 692 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1633 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 389 der 389 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 391 der 391 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
-| 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
+| 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 1 | 73 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
 | 5 · Seehandel | 144 | 0 | 144 |
@@ -3171,6 +3171,51 @@ Für 389 der 389 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-shop-authority-cashier-notice` | Ein deutliches Schild verlangt Zahlung an der Kasse. Der Kunde musste das erkennen. | — | 3 | 0 |
 | `hgb-shop-authority-known-lack-of-authority` | Der Käufer weiß, dass der Mitarbeiter für den Verkauf keine Vollmacht hat. | — | 3 | 0 |
 | `hgb-shop-authority-knowledge-open` | Ob der Kunde die interne Einschränkung tatsächlich kannte, bleibt offen. | — | 1 | 2 |
+
+## Vermögenseinlage und Außenwirkung der stillen Gesellschaft nach § 230 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/silent-partnership.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/SilentPartnershipCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 230 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Erfasst sind die unmittelbaren Rechtsfolgen des § 230 für die stille Beteiligung am Handelsgewerbe. Andere Innengesellschaften und Beteiligungsformen werden gesondert beurteilt.
+- Eine Einlageart kann nach ihrem wirtschaftlichen Gehalt erfasst werden; Übereignung, Abtretung und andere Erfüllungsformen sind nach den für sie geltenden Vorschriften festzustellen.
+- Eigenständige Verpflichtungen des stillen Gesellschafters aus einem weiteren Rechtsgrund, etwa aus einer Bürgschaft, werden gesondert beurteilt.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 1 (§ 1 Abs. 1 und 2 HGB, Betreiber eines Handelsgewerbes), § 2 (§ 2 Satz 1 HGB, Handelsgewerbe kraft Eintragung), § 6 (§ 6 Abs. 1 HGB, Handelsgesellschaften). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 705 (§ 705 Abs. 1 BGB, Gesellschaftsvertrag), § 740 (§ 740 Abs. 1 BGB, kein eigenes Vermögen der Innengesellschaft), § 164 (§ 164 Abs. 1 BGB, Wirkung der wirksamen Vertretung). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- BFH, Urteil vom 23. November 2021 – VIII R 17/19, VIII R 17/19, Rn. 15, Begriff des Handelsgewerbes bei zivilrechtlicher Innengesellschaft. [Archiv](../sources/originals/bfh-viii-r-17-19/entscheidung.pdf) · [Gericht](https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/pdf/STRE202210026?type=1646225765)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-silent-partnership-regular` | Die vereinbarte Einlage ist dem Geschäftsinhaber wirksam zugeflossen. | Die Vermögenseinlage ist in das Vermögen des Geschäftsinhabers zu leisten · Die geschuldete Einlage ist auf den Geschäftsinhaber übergegangen · Aus dem Betriebsgeschäft wird aufgrund der stillen Beteiligung allein der Inhaber berechtigt und verpflichtet | 0 | 0 |
+| `hgb-silent-partnership-own-business` | Die Person soll sich als stiller Gesellschafter am eigenen Handelsgeschäft beteiligen. | — | 3 | 0 |
+| `hgb-silent-partnership-no-agreement` | Es besteht kein Gesellschaftsvertrag über eine stille Beteiligung. | — | 3 | 0 |
+| `hgb-silent-partnership-no-promised-contribution` | Eine Vermögenseinlage wurde nicht vereinbart. | — | 3 | 0 |
+| `hgb-silent-partnership-no-commercial-business` | Der Inhaber übt einen freien Beruf außerhalb eines Handelsgewerbes aus. | — | 3 | 0 |
+| `hgb-silent-partnership-trade-status-open` | Die Einordnung als Handelsgewerbe steht noch nicht fest. | — | 0 | 3 |
+| `hgb-silent-partnership-unpaid` | Die Einlage wurde versprochen, aber noch nicht geleistet. | Die Vermögenseinlage ist in das Vermögen des Geschäftsinhabers zu leisten · Aus dem Betriebsgeschäft wird aufgrund der stillen Beteiligung allein der Inhaber berechtigt und verpflichtet | 1 | 0 |
+| `hgb-silent-partnership-pooled-assets` | Die Einlage soll in gemeinschaftliches Gesellschaftsvermögen gelangt sein. | Die Vermögenseinlage ist in das Vermögen des Geschäftsinhabers zu leisten · Aus dem Betriebsgeschäft wird aufgrund der stillen Beteiligung allein der Inhaber berechtigt und verpflichtet | 1 | 0 |
+| `hgb-silent-partnership-different-proprietor` | Die Leistung ist in das Vermögen eines anderen Geschäftsinhabers gelangt. | Die Vermögenseinlage ist in das Vermögen des Geschäftsinhabers zu leisten · Aus dem Betriebsgeschäft wird aufgrund der stillen Beteiligung allein der Inhaber berechtigt und verpflichtet | 1 | 0 |
+| `hgb-silent-partnership-other-business` | Die Leistung betrifft die Einlage in einen anderen Betrieb. | Die Vermögenseinlage ist in das Vermögen des Geschäftsinhabers zu leisten · Aus dem Betriebsgeschäft wird aufgrund der stillen Beteiligung allein der Inhaber berechtigt und verpflichtet | 1 | 0 |
+| `hgb-silent-partnership-nonmatching-performance` | Die Leistung erfüllt den konkreten Einlageanspruch nicht. | Die Vermögenseinlage ist in das Vermögen des Geschäftsinhabers zu leisten · Aus dem Betriebsgeschäft wird aufgrund der stillen Beteiligung allein der Inhaber berechtigt und verpflichtet | 1 | 0 |
+| `hgb-silent-partnership-transfer-open` | Ob die Leistung wirksam in das Vermögen des Inhabers übergegangen ist, bleibt ungeklärt. | Die Vermögenseinlage ist in das Vermögen des Geschäftsinhabers zu leisten · Aus dem Betriebsgeschäft wird aufgrund der stillen Beteiligung allein der Inhaber berechtigt und verpflichtet | 0 | 1 |
+| `hgb-silent-partnership-asset-in-kind` | Die geschuldete Maschine wurde dem Geschäftsinhaber wirksam übereignet. | Die Vermögenseinlage ist in das Vermögen des Geschäftsinhabers zu leisten · Die geschuldete Einlage ist auf den Geschäftsinhaber übergegangen · Aus dem Betriebsgeschäft wird aufgrund der stillen Beteiligung allein der Inhaber berechtigt und verpflichtet | 0 | 0 |
+| `hgb-silent-partnership-representation` | Der stille Gesellschafter schließt mit Vertretungsmacht im Namen des Inhabers ab. | Die Vermögenseinlage ist in das Vermögen des Geschäftsinhabers zu leisten · Die geschuldete Einlage ist auf den Geschäftsinhaber übergegangen · Aus dem Betriebsgeschäft wird aufgrund der stillen Beteiligung allein der Inhaber berechtigt und verpflichtet | 0 | 0 |
+| `hgb-silent-partnership-representation-open` | Die Vertretungsmacht des Handelnden ist noch nicht festgestellt. | Die Vermögenseinlage ist in das Vermögen des Geschäftsinhabers zu leisten · Die geschuldete Einlage ist auf den Geschäftsinhaber übergegangen | 0 | 1 |
+| `hgb-silent-partnership-outside-trade` | Das Geschäft ist ein Privatgeschäft und gehört nicht zu diesem Handelsgewerbe. | Die Vermögenseinlage ist in das Vermögen des Geschäftsinhabers zu leisten · Die geschuldete Einlage ist auf den Geschäftsinhaber übergegangen | 1 | 0 |
+| `hgb-silent-partnership-own-account` | Die handelnde Person schließt das Geschäft auf eigene Rechnung ab. | Die Vermögenseinlage ist in das Vermögen des Geschäftsinhabers zu leisten · Die geschuldete Einlage ist auf den Geschäftsinhaber übergegangen | 1 | 0 |
+| `hgb-silent-partnership-unrelated-operation` | Der Vertrag ist einem anderen Betrieb zuzuordnen. | Die Vermögenseinlage ist in das Vermögen des Geschäftsinhabers zu leisten · Die geschuldete Einlage ist auf den Geschäftsinhaber übergegangen | 1 | 0 |
+| `hgb-silent-partnership-not-concluded` | Das bezeichnete Geschäft wurde noch nicht abgeschlossen. | Die Vermögenseinlage ist in das Vermögen des Geschäftsinhabers zu leisten · Die geschuldete Einlage ist auf den Geschäftsinhaber übergegangen | 1 | 0 |
 
 ## Registerverfahren und privatrechtliche Ansprüche bei unbefugtem Firmengebrauch nach § 37 HGB
 

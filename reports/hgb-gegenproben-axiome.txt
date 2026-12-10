@@ -328,3 +328,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_one_hundred_four_a_authority_does_not_depend_on_final_merits' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_two_hundred_thirty_promised_contribution_differs_from_paid_contribution' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_two_hundred_thirty_contribution_has_no_separate_partnership_destination' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_two_hundred_thirty_representative_binds_proprietor_only_in_business_scope' depends on axioms: [propext,
+ Quot.sound]

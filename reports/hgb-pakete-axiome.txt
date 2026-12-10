@@ -2324,6 +2324,10 @@ gllRule GermanLegalLean.HGB.ShopAuthority.Review.apparentReceiptAuthority : Unit
 gllRule GermanLegalLean.HGB.ShopAuthority.Review.apparentSaleAuthority : Unit
 gllRule GermanLegalLean.HGB.ShopAuthority.Review.relianceAllowed : Unit
 gllRule GermanLegalLean.HGB.ShopAuthority.Review.scope : Unit
+gllRule GermanLegalLean.HGB.SilentPartnership.Participation.inScope : Unit
+gllRule GermanLegalLean.HGB.SilentPartnership.Participation.mustContributeToProprietor : Unit
+gllRule GermanLegalLean.HGB.SilentPartnership.Performance.transfersToProprietor : Unit
+gllRule GermanLegalLean.HGB.SilentPartnership.Transaction.proprietorAloneThroughBusiness : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PenaltyReview.mayImpose : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.cessation : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.damagesPreserved : Unit
@@ -2347,6 +2351,12 @@ gllProof
   GermanLegalLean.HGB.ShopAuthority.Examples.customary_receipts_cover_payments_goods_and_related_declarations : Unit
 gllProof GermanLegalLean.HGB.ShopAuthority.Examples.customary_sales_require_qualifying_premises_and_owner_assent : Unit
 gllProof GermanLegalLean.HGB.ShopAuthority.Examples.knowledge_or_chargeable_ignorance_defeats_apparent_authority : Unit
+gllProof
+  GermanLegalLean.HGB.SilentPartnership.Examples.business_transactions_bind_only_proprietor_under_silent_participation : Unit
+gllProof
+  GermanLegalLean.HGB.SilentPartnership.Examples.performance_transfers_the_promised_asset_into_the_right_proprietors_assets : Unit
+gllProof
+  GermanLegalLean.HGB.SilentPartnership.Examples.undertaking_requires_distinct_investor_and_qualifying_business : Unit
 gllProof
   GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.civil_claim_needs_direct_impact_and_is_independent_of_register_enforcement : Unit
 gllProof
@@ -2408,6 +2418,18 @@ gllProof
 'GermanLegalLean.HGB.ShopAuthority.Review.apparentSaleAuthority' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.ShopAuthority.Review.relianceAllowed' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.ShopAuthority.Review.scope' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SilentPartnership.Examples.business_transactions_bind_only_proprietor_under_silent_participation' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnership.Examples.performance_transfers_the_promised_asset_into_the_right_proprietors_assets' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnership.Examples.undertaking_requires_distinct_investor_and_qualifying_business' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnership.Participation.inScope' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SilentPartnership.Participation.mustContributeToProprietor' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnership.Performance.transfersToProprietor' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SilentPartnership.Transaction.proprietorAloneThroughBusiness' depends on axioms: [propext,
+ Quot.sound]
 'GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.civil_claim_needs_direct_impact_and_is_independent_of_register_enforcement' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.independent_damages_can_remain_without_a_cessation_claim' depends on axioms: [propext,

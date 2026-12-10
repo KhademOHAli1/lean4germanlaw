@@ -44,6 +44,7 @@ COURT_DECISION_PDF = (
     r"(?:&tx_dnotionlineplusapi_download%5Bpreview%5D=1)?"
     r"|https://www\.bverwg\.de/entscheidungen/pdf/[0-9]{6}B[A-Z0-9.]+\.pdf"
     r"|https://www\.bundesarbeitsgericht\.de/wp-content/uploads/[0-9]{4}/[0-9]{2}/[0-9]+-[A-Z]+-[0-9]+-[0-9]+\.pdf"
+    r"|https://www\.bundesfinanzhof\.de/de/entscheidung/entscheidungen-online/detail/pdf/STRE[0-9]{9}\?type=1646225765"
     r"|https://nrwe\.justiz\.nrw\.de/pdfdownload/downloadEntscheidung\.php"
     r"\?entscheidung=%2Fnrwe%2F(?:arbgs%2F[a-z_]+%2F[a-z_]+|olgs%2F[a-z_]+)%2Fj[0-9]{4}%2F[A-Za-z0-9_]+\.html"
     r"|https://www\.gesetze-bayern\.de/Content/Pdf/Y-300-Z-BECKRS-B-[0-9]{4}-N-[0-9]+\?all=False)"
