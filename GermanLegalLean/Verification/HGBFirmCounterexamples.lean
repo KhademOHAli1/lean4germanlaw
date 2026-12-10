@@ -1,6 +1,7 @@
 import GermanLegalLean.Statutes.HGB.CommercialFirmCases
 import GermanLegalLean.Statutes.HGB.FirmNameCriteriaCases
 import GermanLegalLean.Statutes.HGB.FirmLegalForm
+import GermanLegalLean.Statutes.HGB.FirmContinuationOnNameChange
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -69,5 +70,19 @@ theorem section_nineteen_an_unrelated_labels_general_intelligibility_does_not_co
 #print axioms section_nineteen_a_broken_path_cannot_establish_indirect_personal_liability
 #print axioms section_nineteen_a_valid_form_label_does_not_replace_the_liability_warning
 #print axioms section_nineteen_an_unrelated_labels_general_intelligibility_does_not_correct_the_form
+
+open FirmContinuationOnNameChange
+open FirmContinuationOnNameChange.Examples
+
+theorem section_twenty_one_a_simultaneous_first_use_is_not_a_previous_firm :
+    let firstUsedAtChange := { newCivilName with priorFirmUse := .occurred changeEffective }
+    newCivilName.continuationAllowed.established ∧ firstUsedAtChange.continuationAllowed.established false := by decide
+
+theorem section_twenty_one_a_match_in_names_does_not_replace_continuity_of_the_person :
+    let changedOperator := { renamedPartner with personAfter := "Andere Person" }
+    renamedPartner.continuationAllowed.established ∧ changedOperator.continuationAllowed.established false := by decide
+
+#print axioms section_twenty_one_a_simultaneous_first_use_is_not_a_previous_firm
+#print axioms section_twenty_one_a_match_in_names_does_not_replace_continuity_of_the_person
 
 end GermanLegalLean.HGB.Verification

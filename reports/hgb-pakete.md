@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-32 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 283 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 32 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 32 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+33 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 284 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 33 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 33 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 126 Beweisterme und 442 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 962 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 127 Beweisterme und 446 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 973 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 283 der 283 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 284 der 284 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 32 | 82 |
+| 1 · Handelsstand | 114 | 33 | 81 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -1266,6 +1266,41 @@ Für 283 der 283 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-european-register-received-amendment` | Die Änderung der Rechnungslegung einer EU-Gesellschaft mit Inlandsniederlassung geht über BRIS ein. | Unternehmensregister bestätigt den Eingang über BRIS | 2 | 0 |
 | `hgb-european-register-not-received-through-bris` | Die ausländische Rechnungslegungsänderung ist nicht über BRIS eingegangen. | — | 3 | 0 |
 | `hgb-european-register-company-law-unresolved` | Das Recht der ausländischen Gesellschaft ist streitig oder unbekannt. | — | 2 | 1 |
+
+## Firmenfortführung bei Namensänderung nach § 21 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/firm-continuation-on-name-change.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/FirmContinuationOnNameChange.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 21 | 1 | 1 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Geprüft wird der gesetzliche Fortführungstatbestand für die bisherige Firma. Ob eine Namensänderung nach bürgerlichem Recht wirksam geworden ist, wird als selbständige Prämisse festgestellt.
+- Die Fortführung bei Wechsel des Inhabers oder des Gesellschafterbestands und die Anforderungen an Rechtsform- oder Haftungszusätze beurteilen sich nach ihren eigenen Vorschriften.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 17 (§ 17 Abs. 1 HGB, Geschäfts- und Unterschriftsname), § 19 (§ 19 Abs. 1 Eingangssatz und Abs. 2 HGB, fortgeltende Firmenzusätze). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 13/8444, Entwurf des Handelsrechtsreformgesetzes, S. 55. [Archiv](../sources/originals/bt-drs-13-8444/1308444.pdf) · [Bundestag](https://dserver.bundestag.de/btd/13/084/1308444.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-firm-rename-same-owner-changes-name` | Die Einzelkauffrau führt nach Änderung ihres Familiennamens die bestehende Firma weiter. | Die bisherige Firma darf nach der Namensänderung fortgeführt werden | 0 | 0 |
+| `hgb-firm-rename-same-partner-changes-name` | Der in der OHG-Firma benannte Gesellschafter führt einen geänderten Familiennamen. | Die bisherige Firma darf nach der Namensänderung fortgeführt werden | 0 | 0 |
+| `hgb-firm-rename-new-owner` | Der Name wechselt, weil eine andere Person Inhaberin des Geschäfts wird. | — | 1 | 0 |
+| `hgb-firm-rename-third-person-changes-name` | Die Namensänderung betrifft eine Person außerhalb des Unternehmens und seines Gesellschafterkreises. | — | 1 | 0 |
+| `hgb-firm-rename-old-name-not-in-firm` | Der frühere Familienname ist in der bisherigen Firma nicht enthalten. | — | 1 | 0 |
+| `hgb-firm-rename-no-change` | Der behauptete neue Name stimmt mit dem früheren Namen überein. | — | 1 | 0 |
+| `hgb-firm-rename-change-in-future` | Die Änderung wird erst nach dem Stichtag wirksam. | — | 1 | 0 |
+| `hgb-firm-rename-firm-first-used-after-change` | Die Bezeichnung wurde erstmals nach der Namensänderung als Firma geführt. | — | 1 | 0 |
+| `hgb-firm-rename-firm-age-open` | Ob die Firma vor der Namensänderung bereits geführt wurde, bleibt offen. | — | 0 | 1 |
+| `hgb-firm-rename-different-trading-name` | Unter Berufung auf § 21 soll eine gänzlich andere Firma angenommen werden. | — | 1 | 0 |
+| `hgb-firm-rename-different-business` | Die Nutzung der bisherigen Firma ist für einen anderen Betrieb vorgesehen. | — | 1 | 0 |
 
 ## Rechtsformzusatz und Haftungshinweis nach § 19 HGB
 

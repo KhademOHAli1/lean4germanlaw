@@ -75,6 +75,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 19 prüft die Rechtsformzusätze der Einzelkaufleute, offenen Handelsgesellschaften und Kommanditgesellschaften auch bei Firmenfortführung. Der gesonderte Haftungshinweis hängt von der persönlichen gesellschaftsrechtlichen Haftung natürlicher Personen ab. Die Prüfung umfasst mehrstufige Haftungsketten, die Abgrenzung zu beschränkt haftenden Beteiligten und offene Haftungsverhältnisse. [Quellenakte](../sources/hgb-packages/firm-legal-form.json) · [BT-Drs. 13/8444, S. 55–56](../sources/originals/bt-drs-13-8444/1308444.pdf) · [OLG Hamm, 30 U 142/06](https://nrwe.justiz.nrw.de/olgs/hamm/j2007/30_U_142_06urteil20070330.html)
 
+§ 21 prüft die Fortführung der bisherigen Firma nach einer wirksamen Änderung des Namens desselben Inhabers oder Gesellschafters. Die Fälle unterscheiden bereits belegte Firmenführung, die spätere Neubildung einer Firma und den Wechsel des Unternehmensträgers. [Quellenakte](../sources/hgb-packages/firm-continuation-on-name-change.json) · [BGBl. I 1998 S. 1474](../sources/originals/bgbl-1998-i-38-s1474/bgbl1_1998_38.pdf)
+
 ## Aufrufe
 
 ```bash

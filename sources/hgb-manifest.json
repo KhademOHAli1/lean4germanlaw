@@ -1101,6 +1101,16 @@
             "insbesondere „e.K.“, „e.Kfm.“ oder „e.Kfr.“",
             "keine natürliche Person persönlich haftet"
           ]
+        },
+        {
+          "pdfPage": 3,
+          "pinpoint": "Art. 3 Nr. 13 HRefG, BGBl. I 1998 S. 1475",
+          "usedBy": [
+            "hgb.21.1.continuation-after-name-change-of-same-person"
+          ],
+          "excerpts": [
+            "der in der Firma enthaltene Name des Geschäftsinhabers oder eines Gesellschafters"
+          ]
         }
       ]
     }
