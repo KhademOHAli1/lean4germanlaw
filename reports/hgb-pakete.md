@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-19 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 167 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 19 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 19 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+20 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 175 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 20 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 20 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 73 Beweisterme und 227 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 497 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 76 Beweisterme und 238 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 528 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 167 der 167 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 175 der 175 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 19 | 95 |
+| 1 · Handelsstand | 114 | 20 | 94 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -805,6 +805,68 @@ Für 167 der 167 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-esap-metadata` | Regelung der anzugebenden Metadaten | Die Verordnungsregelung zu Art, Zeitpunkt oder Form der Übermittlung ist in dieser Form ermächtigt · Die Ermächtigung erfasst diese technische Anforderung | 0 | 0 |
 | `hgb-esap-identification` | Regelung der Identifizierung | Die Verordnungsregelung zu Art, Zeitpunkt oder Form der Übermittlung ist in dieser Form ermächtigt · Die Ermächtigung erfasst diese technische Anforderung | 0 | 0 |
 | `hgb-esap-authentication` | Regelung der Authentifizierung | Die Verordnungsregelung zu Art, Zeitpunkt oder Form der Übermittlung ist in dieser Form ermächtigt · Die Ermächtigung erfasst diese technische Anforderung | 0 | 0 |
+
+## BRIS-Mitteilungen über europäische Zweigniederlassungen nach § 13a HGB
+
+[Quellenzuordnung](../sources/hgb-packages/european-branch-registration.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/EuropeanBranchRegistrationCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 13a | 8 | 8 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die durch das DiRUG neu gefasste Vorschrift ist für BRIS-Eingänge seit 1. August 2022 abgebildet. Die Errichtung der Zweigniederlassung im Ausland kann vor diesem Datum liegen, wenn die Daten danach wirksam übermittelt werden.
+- Die ausländische Gründung, Eintragung und Aufhebung richten sich nach dem Recht des jeweiligen Staates. Das deutsche Gericht erfasst die im BRIS übermittelten Angaben im Blatt der inländischen Kapitalgesellschaft.
+- Die formelle Prüfung bezieht sich auf Nachricht, Herkunft, Zuordnung und Vollständigkeit des konkreten Datums. Die Eintragung setzt kein zusätzliches Anmeldeverfahren der Gesellschaft voraus.
+- Die geprüften Inhaltsfelder geben die übermittelte Information wieder. Bleibt ein Namensfeld gemäß BRIS-Format leer, weil die Firma mit derjenigen der Gesellschaft übereinstimmt, muss die konkrete Zuordnung zur vorhandenen Firmeninformation festgestellt werden.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 9b (§ 9b Abs. 2 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Quellen des Europäischen Unionsrechts
+
+- Richtlinie (EU) 2019/1151, ABl. L 186 vom 11.7.2019, S. 80, Art. 1 Nr. 10, Art. 19 Abs. 2 Buchstabe h der Richtlinie (EU) 2017/1132, Art. 1 Nr. 15, Art. 28a Abs. 7 und Art. 28c der Richtlinie (EU) 2017/1132. Die Änderungsrichtlinie belegt den Umfang der Offenlegung und die BRIS-Übernahme von Errichtungen und Aufhebungen nach der Gesellschaftsrechtsrichtlinie. [Archiv](../sources/originals/eu-32019l1151/32019L1151.pdf) · [Amt für Veröffentlichungen](https://publications.europa.eu/resource/celex/32019L1151.DEU)
+- Durchführungsverordnung (EU) 2021/1042, ABl. L 225 vom 25.6.2021, S. 7, Anhang Nr. 4.2 und 4.3 der Durchführungsverordnung (EU) 2021/1042, Anhang Nr. 5.2 der Durchführungsverordnung (EU) 2021/1042. Die Anlagen bestimmen Ablauf und Datenfelder der tatsächlich übermittelten BRIS-Nachrichten einschließlich Eingangsbestätigungen. [Archiv](../sources/originals/eu-32021r1042/32021R1042.pdf) · [Amt für Veröffentlichungen](https://publications.europa.eu/resource/celex/32021R1042.DEU)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 19/28177, Entwurf eines Gesetzes zur Umsetzung der Digitalisierungsrichtlinie, S. 97–98. [Archiv](../sources/originals/bt-drs-19-28177/1928177.pdf) · [Bundestag](https://dserver.bundestag.de/btd/19/281/1928177.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-european-branch-eu-branch` | Die Kapitalgesellschaft mit Sitz im Inland errichtet eine Zweigniederlassung in Frankreich. | Die ausländische Zweigniederlassung fällt unter § 13a HGB | 0 | 0 |
+| `hgb-european-branch-eea-branch` | Die Zweigniederlassung einer inländischen Kapitalgesellschaft unterliegt norwegischem Recht. | Die ausländische Zweigniederlassung fällt unter § 13a HGB | 0 | 0 |
+| `hgb-european-branch-third-state` | Die Zweigniederlassung unterliegt schweizerischem Recht. | — | 1 | 0 |
+| `hgb-european-branch-foreign-seat` | Die Stammgesellschaft hat ihren Sitz außerhalb Deutschlands. | — | 1 | 0 |
+| `hgb-european-branch-capital-form-open` | Die Gesellschaftsform der Stammgesellschaft ist ungeklärt. | — | 0 | 1 |
+| `hgb-european-branch-corresponding-court` | Die Landesjustizverwaltung leitet die BRIS-Nachricht an das zuständige Gericht weiter. | Die Landesjustizverwaltung muss diese BRIS-Nachricht weiterleiten · Dieselbe Nachricht ist beim zuständigen Gericht der Gesellschaft eingegangen | 0 | 0 |
+| `hgb-european-branch-unrelated-court` | Die Nachricht wird an ein anderes Gericht weitergegeben. Die Weiterleitungspflicht besteht fort. | Die Landesjustizverwaltung muss diese BRIS-Nachricht weiterleiten | 1 | 0 |
+| `hgb-european-branch-unrelated-state` | Eine unzuständige Landesjustizverwaltung wird als übermittelnde Stelle angegeben. | — | 2 | 0 |
+| `hgb-european-branch-private-delivery` | Der Absender hat die Information privat außerhalb des BRIS übermittelt. | — | 2 | 0 |
+| `hgb-european-branch-unknown-channel` | Ob der Eingang über BRIS erfolgte, steht offen. | — | 0 | 2 |
+| `hgb-european-branch-different-company` | Die Nachricht nennt dieselbe Registernummer in einem anderen Register. | — | 2 | 0 |
+| `hgb-european-branch-forward-before-receipt` | Der angegebene Weiterleitungszeitpunkt liegt vor dem behördlichen Eingang. | Die Landesjustizverwaltung muss diese BRIS-Nachricht weiterleiten | 1 | 0 |
+| `hgb-european-branch-confirmed-receipt` | Das zuständige Registergericht bestätigt den konkreten Nachrichteneingang über BRIS. | Das Registergericht hat den Eingang derselben BRIS-Nachricht über BRIS bestätigt | 0 | 0 |
+| `hgb-european-branch-unrelated-reply` | Das Registergericht bestätigt den Eingang einer anderen Nachricht. | — | 1 | 0 |
+| `hgb-european-branch-premature-reply` | Die Rückmeldung geht dem Eingang beim zuständigen Registergericht voraus. | — | 1 | 0 |
+| `hgb-european-branch-late-reply` | Das zuständige Registergericht bestätigt die Errichtungsmeldung schuldhaft verspätet. | — | 1 | 0 |
+| `hgb-european-branch-reply-outside-bris` | Das Gericht sendet die Rückmeldung außerhalb von BRIS. | — | 1 | 0 |
+| `hgb-european-branch-established` | Die eingegangene Errichtung wird unverzüglich in das Blatt der Stammgesellschaft übernommen. | Diese empfangene Zweigniederlassungsangabe wird von Amts wegen übernommen · Das zuständige Registergericht trägt die empfangene Angabe unverzüglich von Amts wegen ein | 0 | 0 |
+| `hgb-european-branch-closed` | Die ausländische Registermitteilung über die Aufhebung wird übernommen. | Diese empfangene Zweigniederlassungsangabe wird von Amts wegen übernommen · Das zuständige Registergericht trägt die empfangene Angabe unverzüglich von Amts wegen ein | 0 | 0 |
+| `hgb-european-branch-deleted` | Die ausländische Registermitteilung über die Löschung wird übernommen. | Diese empfangene Zweigniederlassungsangabe wird von Amts wegen übernommen · Das zuständige Registergericht trägt die empfangene Angabe unverzüglich von Amts wegen ein | 0 | 0 |
+| `hgb-european-branch-wrong-event-kind` | Eine Datenänderung wird als Errichtung, Aufhebung oder Löschung angeboten. | — | 2 | 0 |
+| `hgb-european-branch-registered-name` | Die ausländische Nachricht nennt die einzutragende Firma. | Diese empfangene Zweigniederlassungsangabe wird von Amts wegen übernommen · Das zuständige Registergericht trägt die empfangene Angabe unverzüglich von Amts wegen ein | 0 | 0 |
+| `hgb-european-branch-replacement-name` | Der beantragte Ersatzname ist nicht in den empfangenen Daten enthalten. | — | 2 | 0 |
+| `hgb-european-branch-received-address` | Die ausländische Geschäftsanschrift bezeichnet auch den richtigen Staat. | Diese empfangene Zweigniederlassungsangabe wird von Amts wegen übernommen · Das zuständige Registergericht trägt die empfangene Angabe unverzüglich von Amts wegen ein | 0 | 0 |
+| `hgb-european-branch-wrong-country` | Die übermittelte Geschäftsanschrift benennt einen anderen Staat. | — | 2 | 0 |
+| `hgb-european-branch-paired-euid` | Die Eintragungsnummer ist Bestandteil der EUID derselben Zweigniederlassung. | Diese empfangene Zweigniederlassungsangabe wird von Amts wegen übernommen · Das zuständige Registergericht trägt die empfangene Angabe unverzüglich von Amts wegen ein | 0 | 0 |
+| `hgb-european-branch-mismatched-euid` | Eintragungsnummer und EUID weisen verschiedene Eintragungsnummern aus. | — | 2 | 0 |
+| `hgb-european-branch-culpable-delay` | Das richtige Gericht hat den Datensatz schuldhaft verspätet übernommen. | Diese empfangene Zweigniederlassungsangabe wird von Amts wegen übernommen | 1 | 0 |
+| `hgb-european-branch-wrong-register-sheet` | Das Gericht will die Daten auf einem ausländischen statt auf dem inländischen Blatt eintragen. | — | 2 | 0 |
+| `hgb-european-branch-extra-application` | Die Eintragung ist von der Anmeldung eines Beteiligten abhängig gemacht worden. | — | 2 | 0 |
+| `hgb-european-branch-formally-incomplete` | Die formelle Vollständigkeit des empfangenen Feldes bleibt offen. | — | 0 | 2 |
 
 ## Zugang und Austausch über das Europäische System der Registervernetzung
 

@@ -47,6 +47,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 13 prüft die Anmeldung einer inländischen Zweigniederlassung, die Zuständigkeit nach Rechtsform, die Angabe der inländischen Geschäftsanschrift und eines verwendeten Firmenzusatzes sowie Änderung und Aufhebung. Die Gegenproben betreffen ein abweichendes Sitzgericht, ein anderes Registerblatt und die Trennung von offensichtlicher Nichterrichtung und anderen Eintragungshindernissen. Das EHUG belegt die ausschließliche Zuständigkeit des Hauptniederlassungs- oder Sitzgerichts. Das MoMiG belegt die Ergänzung um die Geschäftsanschrift. [Quellenakte](../sources/hgb-packages/domestic-branch-registration.json) · [OLG Düsseldorf, 3 W 124/25](../sources/originals/olg-duesseldorf-3-w-124-25/3_W_124_25_Beschluss_20251007.html) · [BGBl. I 2008 S. 2026](../sources/originals/bgbl-2008-i-48-s2026/bgbl1_2008_48.pdf)
 
+§ 13a prüft die Weiterleitung der BRIS-Daten durch die Landesjustizverwaltung, die Bestätigung durch das Registergericht und die unverzügliche Eintragung der konkret empfangenen Angaben von Amts wegen. Die Fälle unterscheiden Errichtung, Aufhebung, Löschung sowie Änderungen von Firma, Anschrift oder Kennung. Die Gegenproben betreffen unvollständige Eintragungsdaten trotz bestätigten Eingangs, vorzeitige Weiterleitung und eine gleichlautende Angabe zu einer anderen Zweigniederlassung. [Quellenakte](../sources/hgb-packages/european-branch-registration.json) · [BT-Drs. 19/28177, S. 97–98](../sources/originals/bt-drs-19-28177/1928177.pdf) · [Durchführungsverordnung (EU) 2021/1042](../sources/originals/eu-32021r1042/32021R1042.pdf)
+
 ## Aufrufe
 
 ```bash

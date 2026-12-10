@@ -387,32 +387,17 @@ gllRule GermanLegalLean.HGB.EuropeanAccessPoint.coveredMAR : Unit
 gllRule GermanLegalLean.HGB.EuropeanAccessPoint.coveredWpHG : Unit
 gllRule GermanLegalLean.HGB.EuropeanAccessPoint.originalPhase : Unit
 gllRule GermanLegalLean.HGB.EuropeanAccessPoint.phaseGuard : Unit
-gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.AccountingAmendment.acknowledgeReceipt : Unit
-gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.AccountingAmendment.scope : Unit
-gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.AccountingAmendment.sendPromptly : Unit
-gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.AccountingAmendment.sentInCompliance : Unit
-gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.ChangeField.subitem : Unit
-gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.CourtFile.participates : Unit
-gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.Dispatch.required : Unit
-gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.Dispatch.viaEUProcedure : Unit
-gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.Entity.inScope : Unit
-gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.IdentifierAssignment.required : Unit
-gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.IdentifierAssignment.valid : Unit
-gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.Jurisdiction.otherContractingState : Unit
-gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.NetworkAdministration.manageTraffic : Unit
-gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.NetworkAdministration.selectSystem : Unit
-gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.OriginalDataSupply.commercialRegister : Unit
-gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.OriginalDataSupply.companyRegister : Unit
-gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.OriginalDataSupply.required : Unit
-gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.Platform.central : Unit
-gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.PortalItem.access : Unit
-gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.PortalItem.accessViaEUProcedure : Unit
-gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.PublicMaterial.item : Unit
-gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.RegisterMessage.classified : Unit
-gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.RegisterMessage.item : Unit
-gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.StateArrangement.corresponds : Unit
-gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.Supplier.operatorAt : Unit
-gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.Transformation.certificateBasis : Unit
+gllRule GermanLegalLean.HGB.EuropeanBranchRegistration.Acknowledgment.complies : Unit
+gllRule GermanLegalLean.HGB.EuropeanBranchRegistration.Acknowledgment.required : Unit
+gllRule GermanLegalLean.HGB.EuropeanBranchRegistration.BranchRecord.entryRoute : Unit
+gllRule GermanLegalLean.HGB.EuropeanBranchRegistration.FieldEntry.enteredPromptly : Unit
+gllRule GermanLegalLean.HGB.EuropeanBranchRegistration.FieldEntry.required : Unit
+gllRule GermanLegalLean.HGB.EuropeanBranchRegistration.ForeignBranch.identified : Unit
+gllRule GermanLegalLean.HGB.EuropeanBranchRegistration.ForeignBranch.inScope : Unit
+gllRule GermanLegalLean.HGB.EuropeanBranchRegistration.Forwarding.atCourt : Unit
+gllRule GermanLegalLean.HGB.EuropeanBranchRegistration.Forwarding.required : Unit
+gllRule GermanLegalLean.HGB.EuropeanBranchRegistration.NetworkNotice.qualified : Unit
+gllRule GermanLegalLean.HGB.EuropeanBranchRegistration.ReceivedField.legible : Unit
 gllProof
   GermanLegalLean.HGB.CommercialRegister.Examples.the_designation_prohibition_requires_distribution_of_the_other_collection : Unit
 gllProof
@@ -470,16 +455,11 @@ gllProof
 gllProof
   GermanLegalLean.HGB.EuropeanAccessPoint.Examples.transmission_regulation_requires_agreement_and_a_covered_matter : Unit
 gllProof
-  GermanLegalLean.HGB.EuropeanRegisterNetwork.Examples.accounting_update_and_receipt_follow_different_cross_border_conditions : Unit
+  GermanLegalLean.HGB.EuropeanBranchRegistration.Examples.forwarding_and_acknowledgment_refer_to_the_same_registered_company_and_notice : Unit
 gllProof
-  GermanLegalLean.HGB.EuropeanRegisterNetwork.Examples.data_traffic_uses_the_state_system_subject_to_company_register_competence : Unit
-gllProof GermanLegalLean.HGB.EuropeanRegisterNetwork.Examples.euid_identifies_the_actual_register_subject : Unit
+  GermanLegalLean.HGB.EuropeanBranchRegistration.Examples.official_recording_uses_the_received_fields_and_the_company_sheet : Unit
 gllProof
-  GermanLegalLean.HGB.EuropeanRegisterNetwork.Examples.listed_events_are_transmitted_with_subject_and_protocol_checks : Unit
-gllProof
-  GermanLegalLean.HGB.EuropeanRegisterNetwork.Examples.portal_access_depends_on_entity_material_and_eu_procedure : Unit
-gllProof
-  GermanLegalLean.HGB.EuropeanRegisterNetwork.Examples.source_records_are_supplied_only_when_needed_and_by_the_correct_authority : Unit
+  GermanLegalLean.HGB.EuropeanBranchRegistration.Examples.provision_covers_a_branch_in_another_eu_or_eea_state_of_a_domestic_capital_company : Unit
 'GermanLegalLean.HGB.CommercialRegister.Assessment.designationProhibited' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.CommercialRegister.Assessment.officialElectronicRegister' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.CommercialRegister.Assessment.scope' depends on axioms: [propext, Quot.sound]
@@ -669,6 +649,86 @@ gllProof
 'GermanLegalLean.HGB.EuropeanAccessPoint.coveredWpHG' does not depend on any axioms
 'GermanLegalLean.HGB.EuropeanAccessPoint.originalPhase' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.EuropeanAccessPoint.phaseGuard' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EuropeanBranchRegistration.Acknowledgment.complies' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EuropeanBranchRegistration.Acknowledgment.required' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EuropeanBranchRegistration.BranchRecord.entryRoute' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EuropeanBranchRegistration.Examples.forwarding_and_acknowledgment_refer_to_the_same_registered_company_and_notice' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.EuropeanBranchRegistration.Examples.official_recording_uses_the_received_fields_and_the_company_sheet' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.EuropeanBranchRegistration.Examples.provision_covers_a_branch_in_another_eu_or_eea_state_of_a_domestic_capital_company' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.EuropeanBranchRegistration.FieldEntry.enteredPromptly' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EuropeanBranchRegistration.FieldEntry.required' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EuropeanBranchRegistration.ForeignBranch.identified' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EuropeanBranchRegistration.ForeignBranch.inScope' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EuropeanBranchRegistration.Forwarding.atCourt' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EuropeanBranchRegistration.Forwarding.required' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EuropeanBranchRegistration.NetworkNotice.qualified' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EuropeanBranchRegistration.ReceivedField.legible' does not depend on any axioms
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.AccountingAmendment.acknowledgeReceipt : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.AccountingAmendment.scope : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.AccountingAmendment.sendPromptly : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.AccountingAmendment.sentInCompliance : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.ChangeField.subitem : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.CourtFile.participates : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.Dispatch.required : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.Dispatch.viaEUProcedure : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.Entity.inScope : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.IdentifierAssignment.required : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.IdentifierAssignment.valid : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.Jurisdiction.otherContractingState : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.NetworkAdministration.manageTraffic : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.NetworkAdministration.selectSystem : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.OriginalDataSupply.commercialRegister : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.OriginalDataSupply.companyRegister : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.OriginalDataSupply.required : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.Platform.central : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.PortalItem.access : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.PortalItem.accessViaEUProcedure : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.PublicMaterial.item : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.RegisterMessage.classified : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.RegisterMessage.item : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.StateArrangement.corresponds : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.Supplier.operatorAt : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.Transformation.certificateBasis : Unit
+gllRule GermanLegalLean.HGB.PublicTradeRestrictions.Assessment.merchantRulesRemainApplicable : Unit
+gllRule GermanLegalLean.HGB.PublicTradeRestrictions.MerchantBasis.support : Unit
+gllRule GermanLegalLean.HGB.PublicTradeRestrictions.Restriction.established : Unit
+gllRule GermanLegalLean.HGB.RegisteredFirmReliance.Assessment.denialPrecluded : Unit
+gllRule GermanLegalLean.HGB.RegisteredFirmReliance.Reliance.matches : Unit
+gllRule GermanLegalLean.HGB.RegisteredMerchant.Assessment.commercialBusiness : Unit
+gllRule GermanLegalLean.HGB.RegisteredMerchant.Assessment.deletionAvailable : Unit
+gllRule GermanLegalLean.HGB.RegisteredMerchant.Assessment.merchant : Unit
+gllRule GermanLegalLean.HGB.RegisteredMerchant.Assessment.optionalRegistration : Unit
+gllRule GermanLegalLean.HGB.RegisteredMerchant.DeletionApplication.qualifies : Unit
+gllRule GermanLegalLean.HGB.RegisteredMerchant.Entry.active : Unit
+gllRule GermanLegalLean.HGB.RegisteredMerchant.RegisterFile.active : Unit
+gllProof
+  GermanLegalLean.HGB.EuropeanRegisterNetwork.Examples.accounting_update_and_receipt_follow_different_cross_border_conditions : Unit
+gllProof
+  GermanLegalLean.HGB.EuropeanRegisterNetwork.Examples.data_traffic_uses_the_state_system_subject_to_company_register_competence : Unit
+gllProof GermanLegalLean.HGB.EuropeanRegisterNetwork.Examples.euid_identifies_the_actual_register_subject : Unit
+gllProof
+  GermanLegalLean.HGB.EuropeanRegisterNetwork.Examples.listed_events_are_transmitted_with_subject_and_protocol_checks : Unit
+gllProof
+  GermanLegalLean.HGB.EuropeanRegisterNetwork.Examples.portal_access_depends_on_entity_material_and_eu_procedure : Unit
+gllProof
+  GermanLegalLean.HGB.EuropeanRegisterNetwork.Examples.source_records_are_supplied_only_when_needed_and_by_the_correct_authority : Unit
+gllProof
+  GermanLegalLean.HGB.PublicTradeRestrictions.Examples.prohibition_and_authorisation_conditions_leave_the_merchant_routes_applicable : Unit
+gllProof
+  GermanLegalLean.HGB.PublicTradeRestrictions.Examples.the_public_restriction_does_not_establish_the_antecedent : Unit
+gllProof
+  GermanLegalLean.HGB.RegisteredFirmReliance.Examples.reliance_is_specific_to_the_firm_entry_and_concrete_person : Unit
+gllProof
+  GermanLegalLean.HGB.RegisteredFirmReliance.Examples.the_objection_is_precluded_even_though_commercial_organisation_is_unnecessary : Unit
+gllProof
+  GermanLegalLean.HGB.RegisteredMerchant.Examples.deletion_requires_the_matching_application_and_continued_small_trade : Unit
+gllProof
+  GermanLegalLean.HGB.RegisteredMerchant.Examples.only_the_active_entry_of_the_identified_firm_supports_section_two : Unit
+gllProof
+  GermanLegalLean.HGB.RegisteredMerchant.Examples.optional_registration_does_not_depend_on_an_existing_entry : Unit
 'GermanLegalLean.HGB.EuropeanRegisterNetwork.AccountingAmendment.acknowledgeReceipt' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.EuropeanRegisterNetwork.AccountingAmendment.scope' depends on axioms: [propext, Quot.sound]
@@ -713,32 +773,6 @@ gllProof
 'GermanLegalLean.HGB.EuropeanRegisterNetwork.StateArrangement.corresponds' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.EuropeanRegisterNetwork.Supplier.operatorAt' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.EuropeanRegisterNetwork.Transformation.certificateBasis' does not depend on any axioms
-gllRule GermanLegalLean.HGB.PublicTradeRestrictions.Assessment.merchantRulesRemainApplicable : Unit
-gllRule GermanLegalLean.HGB.PublicTradeRestrictions.MerchantBasis.support : Unit
-gllRule GermanLegalLean.HGB.PublicTradeRestrictions.Restriction.established : Unit
-gllRule GermanLegalLean.HGB.RegisteredFirmReliance.Assessment.denialPrecluded : Unit
-gllRule GermanLegalLean.HGB.RegisteredFirmReliance.Reliance.matches : Unit
-gllRule GermanLegalLean.HGB.RegisteredMerchant.Assessment.commercialBusiness : Unit
-gllRule GermanLegalLean.HGB.RegisteredMerchant.Assessment.deletionAvailable : Unit
-gllRule GermanLegalLean.HGB.RegisteredMerchant.Assessment.merchant : Unit
-gllRule GermanLegalLean.HGB.RegisteredMerchant.Assessment.optionalRegistration : Unit
-gllRule GermanLegalLean.HGB.RegisteredMerchant.DeletionApplication.qualifies : Unit
-gllRule GermanLegalLean.HGB.RegisteredMerchant.Entry.active : Unit
-gllRule GermanLegalLean.HGB.RegisteredMerchant.RegisterFile.active : Unit
-gllProof
-  GermanLegalLean.HGB.PublicTradeRestrictions.Examples.prohibition_and_authorisation_conditions_leave_the_merchant_routes_applicable : Unit
-gllProof
-  GermanLegalLean.HGB.PublicTradeRestrictions.Examples.the_public_restriction_does_not_establish_the_antecedent : Unit
-gllProof
-  GermanLegalLean.HGB.RegisteredFirmReliance.Examples.reliance_is_specific_to_the_firm_entry_and_concrete_person : Unit
-gllProof
-  GermanLegalLean.HGB.RegisteredFirmReliance.Examples.the_objection_is_precluded_even_though_commercial_organisation_is_unnecessary : Unit
-gllProof
-  GermanLegalLean.HGB.RegisteredMerchant.Examples.deletion_requires_the_matching_application_and_continued_small_trade : Unit
-gllProof
-  GermanLegalLean.HGB.RegisteredMerchant.Examples.only_the_active_entry_of_the_identified_firm_supports_section_two : Unit
-gllProof
-  GermanLegalLean.HGB.RegisteredMerchant.Examples.optional_registration_does_not_depend_on_an_existing_entry : Unit
 'GermanLegalLean.HGB.PublicTradeRestrictions.Assessment.merchantRulesRemainApplicable' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.PublicTradeRestrictions.Examples.prohibition_and_authorisation_conditions_leave_the_merchant_routes_applicable' depends on axioms: [propext,

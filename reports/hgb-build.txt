@@ -60,3 +60,7 @@ Für alle zehn inventarisierten Aussagen des § 12 sind gestützte und widerlegt
 Inländische Zweigniederlassungen
 Prüfdatum 2026-12-10. § 13 HGB. Der saubere Neuaufbau mit python3 scripts/verify_hgb.py --clean bestätigt 19 Normpakete, 73 Lean-Nachweise, 497 ausgeführte Fälle und 49 gesonderte Gegenproben. Acht erzeugte Berichte stimmen mit dem vorangegangenen Lauf bytegleich überein.
 Für alle sieben inventarisierten Aussagen des § 13 sind gestützte und widerlegte Folgenbefunde dokumentiert. Die Prüfung umfasst 22 neue Fälle und drei neue Gegenproben. Der Auszug aus dem Bundesgesetzblatt lässt sich bytegleich aus dem archivierten PDF erzeugen. Das verifizierte Archiv des OLG-Beschlusses bindet die einschlägigen Randnummern an die Formalisierung. Der Fassungsvergleich weist weiterhin keine Änderung der Einzelparagraphen aus.
+
+Europäische Zweigniederlassungen inländischer Kapitalgesellschaften
+Prüfdatum 2026-12-10. § 13a HGB. Der saubere Neuaufbau mit python3 scripts/verify_hgb.py --clean bestätigt 20 Normpakete, 76 Lean-Nachweise, 528 ausgeführte Fälle und 52 gesonderte Gegenproben. Acht erzeugte Berichte stimmen mit dem vorangegangenen Lauf bytegleich überein.
+Für alle acht inventarisierten Aussagen des § 13a sind gestützte und widerlegte Folgenbefunde dokumentiert. Die Prüfung umfasst 31 neue Fälle und drei neue Gegenproben. Die für die Fundstellen ausgewerteten Textauszüge aus Bundesgesetzblatt und EU-Amtsblatt lassen sich bytegleich aus den archivierten PDFs erzeugen. Der Fassungsvergleich weist weiterhin keine Änderung der Einzelparagraphen aus.

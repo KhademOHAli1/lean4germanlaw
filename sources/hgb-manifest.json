@@ -332,7 +332,15 @@
             "hgb.10a.2.1.rectification-through-register-procedures",
             "hgb.10a.3.1.no-article-twenty-one-objection",
             "hgb.12.1.2.video-authentication",
-            "hgb.12.2.1.machine-readable-and-searchable-format"
+            "hgb.12.2.1.machine-readable-and-searchable-format",
+            "hgb.13a.1.1.eu-eea-branch-of-domestic-capital-company",
+            "hgb.13a.2.1.state-forwards-to-company-register-court",
+            "hgb.13a.3.1.bris-acknowledgment",
+            "hgb.13a.3.1.prompt-official-entry",
+            "hgb.13a.3.1.1.branch-establishment-closure-or-deletion",
+            "hgb.13a.3.1.2.branch-firm",
+            "hgb.13a.3.1.3.branch-address-and-state",
+            "hgb.13a.3.1.4.branch-register-number-and-euid"
           ],
           "excerpts": [
             "Dieses Gesetz tritt vorbehaltlich des Absatzes 2 am 1. August 2022 in Kraft"
@@ -361,6 +369,35 @@
           ],
           "excerpts": [
             "in einem maschinenlesbaren und durchsuchbaren Datenformat"
+          ]
+        },
+        {
+          "pdfPage": 5,
+          "pinpoint": "Art. 1 Nr. 9 DiRUG, § 13a Abs. 1 und 2 HGB",
+          "usedBy": [
+            "hgb.13a.1.1.eu-eea-branch-of-domestic-capital-company",
+            "hgb.13a.2.1.state-forwards-to-company-register-court"
+          ],
+          "excerpts": [
+            "§ 13a wird wie folgt gefasst",
+            "Die Landesjustizverwaltungen stellen sicher"
+          ]
+        },
+        {
+          "pdfPage": 6,
+          "pinpoint": "Art. 1 Nr. 9 DiRUG, § 13a Abs. 3 HGB",
+          "usedBy": [
+            "hgb.13a.3.1.bris-acknowledgment",
+            "hgb.13a.3.1.prompt-official-entry",
+            "hgb.13a.3.1.1.branch-establishment-closure-or-deletion",
+            "hgb.13a.3.1.2.branch-firm",
+            "hgb.13a.3.1.3.branch-address-and-state",
+            "hgb.13a.3.1.4.branch-register-number-and-euid"
+          ],
+          "excerpts": [
+            "Das zuständige Registergericht bestätigt den Eingang der Daten",
+            "trägt unverzüglich von Amts wegen",
+            "Eintragungsnummer und einheitliche europäische Kennung der Zweigniederlassung"
           ]
         }
       ]

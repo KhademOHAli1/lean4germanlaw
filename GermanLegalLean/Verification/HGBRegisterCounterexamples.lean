@@ -11,6 +11,7 @@ import GermanLegalLean.Statutes.HGB.CommercialRegisterPrivacyCases
 import GermanLegalLean.Statutes.HGB.CommercialRegisterTranslationCases
 import GermanLegalLean.Statutes.HGB.CommercialRegisterFilingCases
 import GermanLegalLean.Statutes.HGB.DomesticBranchRegistrationCases
+import GermanLegalLean.Statutes.HGB.EuropeanBranchRegistrationCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -410,5 +411,35 @@ theorem section_thirteen_closure_keeps_the_primary_sheet_and_requires_effective_
 #print axioms section_thirteen_closure_keeps_the_primary_sheet_and_requires_effective_cessation
 
 end DomesticBranchRegistration
+
+section EuropeanBranchRegistration
+
+open EuropeanBranchRegistration
+open EuropeanBranchRegistration.Examples
+
+theorem section_thirteen_a_confirmed_receipt_does_not_authorise_recording_incomplete_data :
+    let incomplete := { addressEntry with record := recordOpen }
+    let badNumber := messageWithField (.registration "1234 B 12" ⟨"FR","","1234 B 12",none⟩)
+    reply.complies.established ∧ !(incomplete.required.established || incomplete.required.established false) ∧
+    badNumber.required.established false := by decide
+
+theorem section_thirteen_a_earlier_delivery_cannot_perform_the_later_forwarding_duty :
+    let earlier := { forwarding with notice := { incoming with received := .occurred registeredAt } }
+    let erroneousReply := { reply with forwarding := earlier }
+    earlier.required.established ∧ (earlier.atCourt forwardingSource).established false ∧
+    erroneousReply.complies.established false := by decide
+
+theorem section_thirteen_a_matching_field_must_still_belong_to_the_correct_branch_message :
+    let replacementNotice := { incoming with namedBranch := "Zweigniederlassung B" }
+    let fieldForAnotherBranch := { nameEntry with record := { record with forwarding := { forwarding with notice := replacementNotice } } }
+    let beforeDirug := BGB.AvoidanceGrounds.Moment.mk date("2022-07-31") 86399
+    let old := { forwarding with notice := { incoming with received := .occurred beforeDirug } }
+    nameEntry.required.established ∧ fieldForAnotherBranch.required.established false ∧ old.required.established false := by decide
+
+#print axioms section_thirteen_a_confirmed_receipt_does_not_authorise_recording_incomplete_data
+#print axioms section_thirteen_a_earlier_delivery_cannot_perform_the_later_forwarding_duty
+#print axioms section_thirteen_a_matching_field_must_still_belong_to_the_correct_branch_message
+
+end EuropeanBranchRegistration
 
 end GermanLegalLean.HGB.Verification

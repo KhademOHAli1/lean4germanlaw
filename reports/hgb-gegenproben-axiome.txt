@@ -96,3 +96,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_thirteen_closure_keeps_the_primary_sheet_and_requires_effective_cessation' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirteen_a_confirmed_receipt_does_not_authorise_recording_incomplete_data' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirteen_a_earlier_delivery_cannot_perform_the_later_forwarding_duty' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirteen_a_matching_field_must_still_belong_to_the_correct_branch_message' depends on axioms: [propext,
+ Quot.sound]
