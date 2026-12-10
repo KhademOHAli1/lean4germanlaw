@@ -338,3 +338,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.Employee61.unresolved_calendar_does_not_establish_prescription' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.Employee62.religion_duty_is_mandatory_without_being_an_injury_duty' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.Employee62.unsettled_household_leaves_consequential_rules_open' depends on axioms: [propext,
+ Quot.sound]

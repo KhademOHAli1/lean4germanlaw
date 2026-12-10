@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-63 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 403 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 63 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 63 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+64 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 408 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 64 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 64 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 237 Beweisterme und 699 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1632 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 241 Beweisterme und 705 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1647 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 403 der 403 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 408 der 408 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 63 | 50 |
+| 1 · Handelsstand | 113 | 64 | 49 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -1390,6 +1390,41 @@ Für 403 der 403 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-employee-noncompete-second-year-short` | Eine überhöhte Zahlung im ersten Jahr gleicht die Unterdeckung des zweiten rechnerisch aus. | Das nachvertragliche Wettbewerbsverbot ist schriftlich vereinbart · Die Urkunde wurde dem Gehilfen vollständig und unterschrieben ausgehändigt · Für die gesamte Dauer ist eine Entschädigung zugesagt · Der Gehilfe kann die ansonsten wirksame Abrede durch Wettbewerbsenthaltung erfüllen | 2 | 0 |
 | `hgb-employee-noncompete-delivery-open` | Die Aushändigung ist ungeklärt. | Das nachvertragliche Wettbewerbsverbot ist schriftlich vereinbart · Für die gesamte Dauer ist eine Entschädigung zugesagt · Die Entschädigung erreicht in jedem Vergleichszeitraum die gesetzliche Hälfte | 1 | 2 |
 | `hgb-employee-noncompete-during-service-only` | Die Abrede betrifft nur den bestehenden Dienstvertrag. | — | 6 | 0 |
+
+## Fürsorgepflichten des Prinzipals nach § 62 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/employee-protection.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/EmployeeProtectionCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 62 | 5 | 5 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Erforderlichkeit, betriebliche Möglichkeit, Kausalität und Haftung dem Grunde nach einschließlich §§ 104 ff. SGB VII sind festzustellende Eingaben. Das Paket entscheidet die entsprechende Heranziehung der Personenschadensregeln und berechnet weder Renten noch Haftungsquoten.
+- Ein nachträglicher Vergleich wird nur auf seine zeitliche Einordnung unter Absatz 4 geprüft. Andere Unwirksamkeitsgründe und die allgemeinen Arbeitsschutzvorschriften sind gesondert zu prüfen.
+
+### Gelesene Quellen für externe Prämissen
+
+- BGB § 842 (§ 842), § 843 (§ 843 Abs. 1), § 844 (§ 844 Abs. 1), § 845 (§ 845), § 846 (§ 846). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-employee-protection-installation` | Eine gesundheitlich erforderliche Wartung an Betriebsvorrichtungen unterblieb. | Die betriebliche Gesundheitsschutzmaßnahme ist geschuldet · Die besonderen Regeln über Personenschäden sind entsprechend anzuwenden · Die vertragliche Vorabbeschränkung ist unwirksam | 2 | 0 |
+| `hgb-employee-protection-decency` | Die Arbeitszeit bedarf zur Wahrung des Anstands betrieblicher Regelung. | Die Maßnahme zur Sicherung der guten Sitten und des Anstandes ist geschuldet · Die vertragliche Vorabbeschränkung ist unwirksam | 3 | 0 |
+| `hgb-employee-protection-infeasible` | Die konkret verlangte Gesundheitsmaßnahme lässt die Natur des Betriebs nicht zu. | — | 5 | 0 |
+| `hgb-employee-protection-bedroom` | Der in den Haushalt aufgenommene Gehilfe hat einen gesundheitsgefährdenden Schlafplatz. | Der Prinzipal schuldet Schutz im gemeinsamen Haushalt · Die besonderen Regeln über Personenschäden sind entsprechend anzuwenden · Die vertragliche Vorabbeschränkung ist unwirksam | 2 | 0 |
+| `hgb-employee-protection-religion` | Eine Verpflegungsanordnung ist zur Rücksicht auf die Religion im Haushalt erforderlich. | Der Prinzipal schuldet Schutz im gemeinsamen Haushalt · Die vertragliche Vorabbeschränkung ist unwirksam | 3 | 0 |
+| `hgb-employee-protection-not-in-household` | Es besteht keine Zugehörigkeit zur häuslichen Gemeinschaft. | — | 5 | 0 |
+| `hgb-employee-protection-private-spending` | Es geht um die privaten Einkäufe des Gehilfen. | — | 5 | 0 |
+| `hgb-employee-protection-fulfilled` | Die gebotene Maßnahme wurde getroffen. | Die betriebliche Gesundheitsschutzmaßnahme ist geschuldet · Die vertragliche Vorabbeschränkung ist unwirksam | 3 | 0 |
+| `hgb-employee-protection-third-party-loss` | Der Gehilfe wirkte schuldhaft an einem aus seiner Tötung entstandenen Drittschaden mit. | Der Prinzipal schuldet Schutz im gemeinsamen Haushalt · Die besonderen Regeln über Personenschäden sind entsprechend anzuwenden · Die vertragliche Vorabbeschränkung ist unwirksam | 2 | 0 |
+| `hgb-employee-protection-privilege` | Ein festgestelltes Haftungsprivileg schließt die Ersatzpflicht aus. | Der Prinzipal schuldet Schutz im gemeinsamen Haushalt · Die vertragliche Vorabbeschränkung ist unwirksam | 3 | 0 |
+| `hgb-employee-protection-property` | Die fragliche Position ist ein reiner Sachschaden. | Die betriebliche Gesundheitsschutzmaßnahme ist geschuldet · Die vertragliche Vorabbeschränkung ist unwirksam | 3 | 0 |
+| `hgb-employee-protection-later-settlement` | Die Parteien einigen sich erst nach dem Schadensereignis. | Die betriebliche Gesundheitsschutzmaßnahme ist geschuldet · Die besonderen Regeln über Personenschäden sind entsprechend anzuwenden | 3 | 0 |
+| `hgb-employee-protection-disputed-household` | Die Haushaltsaufnahme ist streitig. | — | 2 | 3 |
+| `hgb-employee-protection-unknown-danger` | Die Eignung der Maßnahme für den Gesundheitsschutz ist ungeklärt. | — | 2 | 3 |
+| `hgb-employee-protection-unknown-decency` | Der Bezug zur Sicherung des Anstands ist ungeklärt. | — | 3 | 2 |
 
 ## Sammelstelle und Übermittlung für ESAP nach § 9d HGB
 

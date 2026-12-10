@@ -141,6 +141,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 61 HGB knüpft an den nach § 60 ermittelten Wettbewerbsverstoß an. Das Paket trennt Schadensersatz, Eintritt ins Eigengeschäft, Herausgabe und Abtretung. Für Einzelgeschäfte berechnet es die beiden regulären Verjährungsfristen nach Kalender einschließlich Monatsverkürzung und örtlichem Werktag. [Quellenakte](../sources/hgb-packages/employee-competition-remedies.json)
 
+§ 62 HGB unterscheidet den Schutz im Betrieb von den zusätzlichen Pflichten bei Aufnahme in den Haushalt. Die Prüfung ordnet gesundheitliche und immaterielle Schutzinteressen der konkreten Maßnahme zu, prüft den Verweis auf §§ 842–846 BGB und berücksichtigt die Unwirksamkeit vertraglicher Vorabbeschränkungen. [Quellenakte](../sources/hgb-packages/employee-protection.json)
+
 ## Aufrufe
 
 ```bash
