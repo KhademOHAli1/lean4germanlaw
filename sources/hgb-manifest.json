@@ -340,6 +340,16 @@
           "excerpts": [
             "eines Unternehmens mit Sitz oder Hauptniederlassung im Ausland"
           ]
+        },
+        {
+          "pdfPage": 4,
+          "pinpoint": "Art. 1 Nr. 13 EHUG, § 37a Abs. 1 HGB, BGBl. I 2006 S. 2556",
+          "usedBy": [
+            "hgb.37a.1.1.mandatory-details-on-addressed-business-letters"
+          ],
+          "excerpts": [
+            "gleichviel welcher Form"
+          ]
         }
       ]
     },
@@ -1201,6 +1211,34 @@
           "excerpts": [
             "In § 34 Abs. 1 und 2",
             "§ 33 Abs. 2 Satz 2 und 3"
+          ]
+        },
+        {
+          "pdfPage": 3,
+          "pinpoint": "Art. 3 Nr. 19 HRefG, § 37a Abs. 1 HGB, BGBl. I 1998 S. 1475",
+          "usedBy": [
+            "hgb.37a.1.1.mandatory-details-on-addressed-business-letters"
+          ],
+          "excerpts": [
+            "Nach § 37 wird folgender § 37a eingefügt",
+            "der Ort seiner Handelsniederlassung"
+          ]
+        },
+        {
+          "pdfPage": 4,
+          "pinpoint": "Art. 3 Nr. 19 HRefG, § 37a Abs. 2 bis 4 HGB, BGBl. I 1998 S. 1476",
+          "usedBy": [
+            "hgb.37a.2.1.exempt-routine-forms-in-existing-relationship",
+            "hgb.37a.3.1.order-forms-are-business-letters",
+            "hgb.37a.3.2.order-forms-never-get-the-form-exception",
+            "hgb.37a.4.1.register-court-enforces-letter-duty",
+            "hgb.37a.4.2.apply-individual-coercive-payment-cap"
+          ],
+          "excerpts": [
+            "bestehenden Geschäftsverbindung",
+            "Bestellscheine gelten als Geschäftsbriefe",
+            "Festsetzung von Zwangsgeld",
+            "Satz 2 gilt entsprechend."
           ]
         }
       ]

@@ -258,3 +258,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_thirty_seven_damages_survive_absence_of_further_misuse' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirty_seven_a_order_form_does_not_inherit_the_report_exemption' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirty_seven_a_electronic_letters_and_paper_letters_require_same_disclosures' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirty_seven_a_individual_penalty_cannot_exceed_five_thousand_euros' depends on axioms: [propext,
+ Quot.sound]

@@ -16,6 +16,7 @@ import GermanLegalLean.Statutes.HGB.InsolvencyRegisterCases
 import GermanLegalLean.Statutes.HGB.LegalEntityRegistrationCases
 import GermanLegalLean.Statutes.HGB.LegalEntityRegisterChangesCases
 import GermanLegalLean.Statutes.HGB.UnauthorisedFirmUseCases
+import GermanLegalLean.Statutes.HGB.BusinessLettersCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -392,5 +393,28 @@ theorem section_thirty_seven_damages_survive_absence_of_further_misuse :
 #print axioms section_thirty_seven_damages_survive_absence_of_further_misuse
 
 end UnauthorisedFirmUse
+
+section BusinessLetters
+
+open BusinessLetters
+open BusinessLetters.Examples
+
+theorem section_thirty_seven_a_order_form_does_not_inherit_the_report_exemption :
+    routine.formExemption.established ∧ orderForm.formExemption.established false ∧ orderForm.detailsRequired.established := by decide
+
+theorem section_thirty_seven_a_electronic_letters_and_paper_letters_require_same_disclosures :
+    (email.compliant BusinessLetters.Examples.official).established ∧
+    (paper.compliant BusinessLetters.Examples.official).established ∧
+    (wrongNumber.violatesDuty BusinessLetters.Examples.official).established := by decide
+
+theorem section_thirty_seven_a_individual_penalty_cannot_exceed_five_thousand_euros :
+    (penalty.mayImpose missingFirm BusinessLetters.Examples.official).established ∧
+    (excessive.mayImpose missingFirm BusinessLetters.Examples.official).established false := by decide
+
+#print axioms section_thirty_seven_a_order_form_does_not_inherit_the_report_exemption
+#print axioms section_thirty_seven_a_electronic_letters_and_paper_letters_require_same_disclosures
+#print axioms section_thirty_seven_a_individual_penalty_cannot_exceed_five_thousand_euros
+
+end BusinessLetters
 
 end GermanLegalLean.HGB.Verification

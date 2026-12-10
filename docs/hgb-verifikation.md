@@ -105,6 +105,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 37 prüft den unbefugten Gebrauch als Firma und die Voraussetzungen der Ordnungsgeldfestsetzung nach Bekanntmachung, Einspruchsverfahren und späterer Zuwiderhandlung. Der privatrechtliche Unterlassungsanspruch setzt eine unmittelbare Beeinträchtigung voraus. Ein nach anderer Vorschrift begründeter Schadensersatzanspruch wird gesondert beurteilt. [Quellenakte](../sources/hgb-packages/unauthorised-firm-use.json) · [BGBl. I 2008 S. 2586](../sources/originals/bgbl-2008-i-61-s2586/hgb-famfg-2008-bgbl.pdf) · [BGH, II ZB 13/23](https://kvasir.legal/dec/bund/KORE300502024)
 
+§ 37a prüft die Pflichtangaben in adressierten Geschäftsbriefen auf Papier und in elektronischen Textformen. Die Fallprüfung unterscheidet den Vordruck im laufenden Geschäft, den Bestellschein und die entsprechende Anwendung auf juristische Personen nach § 33. Bei Pflichtverletzungen prüft sie die Voraussetzungen der Zwangsgeldfestsetzung und die Höchstgrenze von 5.000 Euro. [Quellenakte](../sources/hgb-packages/business-letters.json) · [BGBl. I 1998 S. 1474](../sources/originals/bgbl-1998-i-38-s1474/bgbl1_1998_38.pdf) · [BGBl. I 2006 S. 2553](../sources/originals/bgbl-2006-i-52-s2553/bgbl106s2553nd.pdf)
+
 ## Aufrufe
 
 ```bash

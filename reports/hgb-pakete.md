@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-47 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 350 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 47 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 47 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+48 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 356 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 48 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 48 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 183 Beweisterme und 589 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1333 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 187 Beweisterme und 601 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1363 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 350 der 350 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 356 der 356 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 47 | 67 |
+| 1 · Handelsstand | 114 | 48 | 66 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -108,6 +108,58 @@ Für 350 der 350 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-agricultural-scale-open` | Art und Umfang des Forstbetriebs sind noch nicht hinreichend beurteilt. | § 1 ist auf den Betrieb nicht anzuwenden · Der Betrieb erlangt die Kaufmannseigenschaft durch die einschlägige Eintragung · Die Löschung der eingetragenen Firma richtet sich nach den allgemeinen Vorschriften für kaufmännische Firmen | 1 | 1 |
 | `hgb-agricultural-ancillary` | Der eingetragene Laden ist nur ein Nebengewerbe des betriebenen Forstbetriebs. | § 1 ist auf den Betrieb nicht anzuwenden · Die Eintragung nach §§ 2 und 3 steht dem Betrieb offen · Der Betrieb erlangt die Kaufmannseigenschaft durch die einschlägige Eintragung · Die Löschung der eingetragenen Firma richtet sich nach den allgemeinen Vorschriften für kaufmännische Firmen · Absätze 1 und 2 gelten für das verbundene Nebengewerbe entsprechend | 0 | 0 |
 | `hgb-agricultural-unrelated` | Die rechtlich maßgebliche Verbindung des Ladens mit dem Forstbetrieb ist ausdrücklich widerlegt. | — | 5 | 0 |
+
+## Pflichtangaben, Bestellscheine und Zwangsgeld nach § 37a HGB
+
+[Quellenzuordnung](../sources/hgb-packages/business-letters.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/BusinessLettersCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 37a | 6 | 6 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Das Paket prüft adressierte externe Geschäftstexte von Einzelkaufleuten und die entsprechende Anwendung auf juristische Personen im Sinne des § 33 HGB.
+- Die richtigen Registerdaten, die Anerkennung der konkreten Rechtsformbezeichnung und die verfahrensrechtlich verpflichtete Person sind festzustellende Beweistatsachen.
+- Besondere Geschäftsbriefpflichten anderer Rechtsformen und zusätzliche Pflichtangaben etwa auf Rechnungen richten sich nach den einschlägigen Spezialvorschriften.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 14 (§ 14 Satz 2 HGB, Höchstbetrag des einzelnen Zwangsgelds), § 19 (§ 19 Abs. 1 Nr. 1 HGB, Rechtsformbezeichnung des Einzelkaufmanns), § 33 (§ 33 Abs. 4 HGB, entsprechende Anwendung auf juristische Personen). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- FamFG § 388 (§ 388 Abs. 1 FamFG, Zwangsgeldandrohung mit Frist und Einspruch), § 389 (§ 389 Abs. 1 FamFG, Festsetzung nach Androhung ohne Einspruch). [Archiv](../sources/originals/famfg-gii-xml-20261207-215506/famfg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/famfg/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-business-letters-email` | Die geschäftliche E-Mail an einen bestimmten Empfänger enthält alle fünf Angaben. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Der Geschäftsbrief enthält alle vorgeschriebenen Angaben · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 4 | 0 |
+| `hgb-business-letters-paper` | Der adressierte Geschäftsbrief auf Papier enthält die Pflichtangaben. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Der Geschäftsbrief enthält alle vorgeschriebenen Angaben · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 4 | 0 |
+| `hgb-business-letters-fax` | Der Geschäftsbrief wird als Fax verschickt. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Der Geschäftsbrief enthält alle vorgeschriebenen Angaben · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 4 | 0 |
+| `hgb-business-letters-electronic-message` | Der Absender sendet eine andere geschäftliche Textnachricht an einen bestimmten Empfänger. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Der Geschäftsbrief enthält alle vorgeschriebenen Angaben · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 4 | 0 |
+| `hgb-business-letters-oral` | Die Mitteilung wird ausschließlich mündlich weitergegeben. | Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 6 | 0 |
+| `hgb-business-letters-internal` | Die Nachricht betrifft den internen Schriftverkehr des Unternehmens. | Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 6 | 0 |
+| `hgb-business-letters-untargeted` | Die Mitteilung richtet sich an die Allgemeinheit. | Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 6 | 0 |
+| `hgb-business-letters-sender-not-a-merchant` | Der Absender ist kein Kaufmann und keine juristische Person im Sinne des § 33 HGB. | Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 6 | 0 |
+| `hgb-business-letters-legal-entity` | Die Geschäftsbriefpflicht gilt entsprechend für die juristische Person im Sinne des § 33 HGB. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Der Geschäftsbrief enthält alle vorgeschriebenen Angaben · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 4 | 0 |
+| `hgb-business-letters-firm-missing` | Die Firma fehlt im adressierten Schreiben, das Gericht setzt nach Fristablauf 5.000 Euro Zwangsgeld fest. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Das Registergericht darf das Zwangsgeld festsetzen · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 4 | 0 |
+| `hgb-business-letters-designation-wrong` | Das Schreiben enthält eine unzutreffende Rechtsformbezeichnung. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Das Registergericht darf das Zwangsgeld festsetzen · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 4 | 0 |
+| `hgb-business-letters-designation-valid-alternative` | Der Einzelkaufmann verwendet eine gesetzlich anerkannte alternative Bezeichnung. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Der Geschäftsbrief enthält alle vorgeschriebenen Angaben · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 4 | 0 |
+| `hgb-business-letters-place-missing` | Der Ort der Handelsniederlassung fehlt. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Das Registergericht darf das Zwangsgeld festsetzen · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 4 | 0 |
+| `hgb-business-letters-court-wrong` | Die E-Mail nennt ein falsches Registergericht. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Das Registergericht darf das Zwangsgeld festsetzen · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 4 | 0 |
+| `hgb-business-letters-number-wrong` | Der Geschäftsbrief nennt eine nicht zum Absender gehörende Registernummer. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Das Registergericht darf das Zwangsgeld festsetzen · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 4 | 0 |
+| `hgb-business-letters-other-sender-record` | Der vorgelegte Registerdatensatz betrifft einen anderen Absender. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 5 | 0 |
+| `hgb-business-letters-routine-form` | Ein standardisierter Bericht in einer bestehenden Geschäftsverbindung wird nur um Einzelfallangaben ergänzt. | Die Mitteilung ist als Vordruck in einer bestehenden Geschäftsverbindung ausgenommen · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 5 | 0 |
+| `hgb-business-letters-new-relationship` | Der Bericht wird mit Standardvordruck vor Beginn einer Geschäftsverbindung verschickt. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Das Registergericht darf das Zwangsgeld festsetzen · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 4 | 0 |
+| `hgb-business-letters-no-customary-form` | Der Bericht geht zwar an einen Bestandskunden, üblicherweise wird dafür kein Vordruck verwendet. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Das Registergericht darf das Zwangsgeld festsetzen · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 4 | 0 |
+| `hgb-business-letters-beyond-individual-fields` | Der Vordruck wird über den Einzelfall hinaus inhaltlich ergänzt. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Das Registergericht darf das Zwangsgeld festsetzen · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 4 | 0 |
+| `hgb-business-letters-relationship-unknown` | Eine bestehende Geschäftsverbindung ist ungeklärt. | Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 3 | 3 |
+| `hgb-business-letters-routine-order-form` | Ein vorgefertigter Bestellschein an einen Bestandskunden enthält keine Firma. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Der Bestellschein gilt als Geschäftsbrief · Für den Bestellschein greift die Vordruckausnahme trotz der einschlägigen Umstände nicht · Das Registergericht darf das Zwangsgeld festsetzen · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 2 | 0 |
+| `hgb-business-letters-complete-order-form` | Der vorgefertigte Bestellschein enthält alle Pflichtangaben. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Der Geschäftsbrief enthält alle vorgeschriebenen Angaben · Der Bestellschein gilt als Geschäftsbrief · Für den Bestellschein greift die Vordruckausnahme trotz der einschlägigen Umstände nicht · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 2 | 0 |
+| `hgb-business-letters-amount-too-high` | Das Gericht setzt ein einzelnes Zwangsgeld von 5.000,01 Euro fest. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe | 6 | 0 |
+| `hgb-business-letters-amount-zero` | Der Beschluss enthält keinen positiven Zwangsgeldbetrag. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe | 6 | 0 |
+| `hgb-business-letters-corrected` | Nach dem Hinweis erfüllt der Kaufmann die Pflicht vor der Festsetzung. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 5 | 0 |
+| `hgb-business-letters-pending-objection` | Ein wirksamer Einspruch gegen die Festsetzungsvoraussetzungen ist noch anhängig. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 5 | 0 |
+| `hgb-business-letters-no-threat` | Der Festsetzung ging keine wirksame Androhung voraus. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 5 | 0 |
+| `hgb-business-letters-wrong-coercive-court` | Das Zwangsgeld soll von einem anderen Gericht als dem Registergericht festgesetzt werden. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 5 | 0 |
+| `hgb-business-letters-coercion-premature` | Die Festsetzung ergeht vor Ablauf der in der Androhung bestimmten Frist. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 5 | 0 |
 
 ## Istkaufmann und Handelsgewerbe nach § 1 HGB
 
