@@ -1503,6 +1503,16 @@ gllRule GermanLegalLean.HGB.InsolvencyRegister.DebtorReview.recordExOfficio : Un
 gllRule GermanLegalLean.HGB.InsolvencyRegister.DebtorReview.scope : Unit
 gllRule GermanLegalLean.HGB.InsolvencyRegister.DisposalRestriction.qualifies : Unit
 gllRule GermanLegalLean.HGB.InsolvencyRegister.Event.covered : Unit
+gllRule GermanLegalLean.HGB.LegalEntityRegistration.Application.allBoardMembersFile : Unit
+gllRule GermanLegalLean.HGB.LegalEntityRegistration.Application.attachmentsCorrect : Unit
+gllRule GermanLegalLean.HGB.LegalEntityRegistration.Application.authorityDeclared : Unit
+gllRule GermanLegalLean.HGB.LegalEntityRegistration.AttachedDocument.accepts : Unit
+gllRule GermanLegalLean.HGB.LegalEntityRegistration.BranchApplication.byBoard : Unit
+gllRule GermanLegalLean.HGB.LegalEntityRegistration.Entity.boardProved : Unit
+gllRule GermanLegalLean.HGB.LegalEntityRegistration.Entity.lettersApply : Unit
+gllRule GermanLegalLean.HGB.LegalEntityRegistration.Entity.scope : Unit
+gllRule GermanLegalLean.HGB.LegalEntityRegistration.RegisterEntry.particulars : Unit
+gllRule GermanLegalLean.HGB.LegalEntityRegistration.RegisterEntry.recordsSpecialDuration : Unit
 gllRule GermanLegalLean.HGB.LocalFirmDistinction.Comparison.branchAdditionSuffices : Unit
 gllRule GermanLegalLean.HGB.LocalFirmDistinction.Comparison.distinguishes : Unit
 gllRule GermanLegalLean.HGB.LocalFirmDistinction.Comparison.hasAddition : Unit
@@ -1527,20 +1537,6 @@ gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.PartnershipRegistratio
 gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.TermsEvidence.opposable : Unit
 gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.deemedTransferredToPartnership : Unit
 gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.liableFor : Unit
-gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.Address.delivery : Unit
-gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.AlternativeAddress.delivery : Unit
-gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.GeneralServiceAlternative.independentBailiffReceipt : Unit
-gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.GeneralServiceAlternative.independentPublicRoute : Unit
-gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.NoticeMethod.valid : Unit
-gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceApplication.addressesUnavailable : Unit
-gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceApplication.eligible : Unit
-gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceApplication.scope : Unit
-gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceApplication.venue : Unit
-gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceNotice.correctlyPublished : Unit
-gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceNotice.deemedReceipt : Unit
-gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceNotice.effectiveBoundary : Unit
-gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceNotice.ordinaryBoundary : Unit
-gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceNotice.periodValid : Unit
 gllProof
   GermanLegalLean.HGB.ForeignStockCompanyBranch.Examples.closure_and_partnership_require_their_specific_corresponding_application : Unit
 gllProof
@@ -1588,6 +1584,14 @@ gllProof
 gllProof
   GermanLegalLean.HGB.InsolvencyRegister.Examples.self_administration_termination_and_supervision_are_covered_by_the_catalogue : Unit
 gllProof
+  GermanLegalLean.HGB.LegalEntityRegistration.Examples.all_directors_apply_even_where_one_can_represent_the_entity_alone : Unit
+gllProof
+  GermanLegalLean.HGB.LegalEntityRegistration.Examples.branch_registration_uses_valid_board_representation_and_letter_scope_is_corresponding : Unit
+gllProof
+  GermanLegalLean.HGB.LegalEntityRegistration.Examples.correctly_linked_charter_and_publicly_certified_appointments_are_required : Unit
+gllProof
+  GermanLegalLean.HGB.LegalEntityRegistration.Examples.representation_is_disclosed_separately_from_complete_register_content : Unit
+gllProof
   GermanLegalLean.HGB.LocalFirmDistinction.Examples.branch_with_identical_prior_firm_requires_a_distinguishing_addition : Unit
 gllProof
   GermanLegalLean.HGB.LocalFirmDistinction.Examples.checks_every_prior_local_entry_and_preserves_an_open_search : Unit
@@ -1607,14 +1611,6 @@ gllProof
   GermanLegalLean.HGB.PartnershipAdmissionLiability.Examples.the_partnership_assumes_eligible_business_debts_independently_of_the_name : Unit
 gllProof
   GermanLegalLean.HGB.PartnershipAdmissionLiability.Examples.the_receivable_fiction_benefits_the_partnership_against_the_right_debtor : Unit
-gllProof
-  GermanLegalLean.HGB.PublicServiceOnCompanies.Examples.civil_service_routes_remain_available_for_the_same_declaration : Unit
-gllProof
-  GermanLegalLean.HGB.PublicServiceOnCompanies.Examples.court_approval_public_notice_and_the_month_boundary_form_one_procedure : Unit
-gllProof
-  GermanLegalLean.HGB.PublicServiceOnCompanies.Examples.public_service_requires_the_legal_persons_full_domestic_address_check : Unit
-gllProof
-  GermanLegalLean.HGB.PublicServiceOnCompanies.Examples.the_district_of_the_registered_business_address_controls_the_court : Unit
 'GermanLegalLean.HGB.ForeignStockCompanyBranch.ArticlesAmendment.boardFiling' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.ForeignStockCompanyBranch.ArticlesAmendment.completeTextCertified' depends on axioms: [propext,
  Quot.sound]
@@ -1769,6 +1765,25 @@ gllProof
  Quot.sound]
 'GermanLegalLean.HGB.InsolvencyRegister.Examples.self_administration_termination_and_supervision_are_covered_by_the_catalogue' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.LegalEntityRegistration.Application.allBoardMembersFile' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.LegalEntityRegistration.Application.attachmentsCorrect' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.LegalEntityRegistration.Application.authorityDeclared' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.LegalEntityRegistration.AttachedDocument.accepts' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.LegalEntityRegistration.BranchApplication.byBoard' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.LegalEntityRegistration.Entity.boardProved' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.LegalEntityRegistration.Entity.lettersApply' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.LegalEntityRegistration.Entity.scope' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.LegalEntityRegistration.Examples.all_directors_apply_even_where_one_can_represent_the_entity_alone' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.LegalEntityRegistration.Examples.branch_registration_uses_valid_board_representation_and_letter_scope_is_corresponding' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.LegalEntityRegistration.Examples.correctly_linked_charter_and_publicly_certified_appointments_are_required' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.LegalEntityRegistration.Examples.representation_is_disclosed_separately_from_complete_register_content' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.LegalEntityRegistration.RegisterEntry.particulars' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.LegalEntityRegistration.RegisterEntry.recordsSpecialDuration' depends on axioms: [propext,
+ Quot.sound]
 'GermanLegalLean.HGB.LocalFirmDistinction.Comparison.branchAdditionSuffices' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.LocalFirmDistinction.Comparison.distinguishes' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.LocalFirmDistinction.Comparison.hasAddition' depends on axioms: [propext, Quot.sound]
@@ -1817,31 +1832,20 @@ gllProof
 'GermanLegalLean.HGB.PartnershipAdmissionLiability.deemedTransferredToPartnership' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.PartnershipAdmissionLiability.liableFor' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.PublicServiceOnCompanies.Address.delivery' does not depend on any axioms
-'GermanLegalLean.HGB.PublicServiceOnCompanies.AlternativeAddress.delivery' does not depend on any axioms
-'GermanLegalLean.HGB.PublicServiceOnCompanies.Examples.civil_service_routes_remain_available_for_the_same_declaration' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.PublicServiceOnCompanies.Examples.court_approval_public_notice_and_the_month_boundary_form_one_procedure' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.PublicServiceOnCompanies.Examples.public_service_requires_the_legal_persons_full_domestic_address_check' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.PublicServiceOnCompanies.Examples.the_district_of_the_registered_business_address_controls_the_court' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.PublicServiceOnCompanies.GeneralServiceAlternative.independentBailiffReceipt' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.PublicServiceOnCompanies.GeneralServiceAlternative.independentPublicRoute' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.PublicServiceOnCompanies.NoticeMethod.valid' does not depend on any axioms
-'GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceApplication.addressesUnavailable' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceApplication.eligible' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceApplication.scope' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceApplication.venue' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceNotice.correctlyPublished' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceNotice.deemedReceipt' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceNotice.effectiveBoundary' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceNotice.ordinaryBoundary' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceNotice.periodValid' depends on axioms: [propext, Quot.sound]
+gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.Address.delivery : Unit
+gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.AlternativeAddress.delivery : Unit
+gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.GeneralServiceAlternative.independentBailiffReceipt : Unit
+gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.GeneralServiceAlternative.independentPublicRoute : Unit
+gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.NoticeMethod.valid : Unit
+gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceApplication.addressesUnavailable : Unit
+gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceApplication.eligible : Unit
+gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceApplication.scope : Unit
+gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceApplication.venue : Unit
+gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceNotice.correctlyPublished : Unit
+gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceNotice.deemedReceipt : Unit
+gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceNotice.effectiveBoundary : Unit
+gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceNotice.ordinaryBoundary : Unit
+gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceNotice.periodValid : Unit
 gllRule GermanLegalLean.HGB.PublicTradeRestrictions.Assessment.merchantRulesRemainApplicable : Unit
 gllRule GermanLegalLean.HGB.PublicTradeRestrictions.MerchantBasis.support : Unit
 gllRule GermanLegalLean.HGB.PublicTradeRestrictions.Restriction.established : Unit
@@ -1868,6 +1872,14 @@ gllRule GermanLegalLean.HGB.RegistrationByJudgment.ProhibitionObjection.prohibit
 gllRule GermanLegalLean.HGB.RegistrationByJudgment.RevocationApplication.correctlyRecorded : Unit
 gllRule GermanLegalLean.HGB.RegistrationByJudgment.RevocationApplication.recordRequired : Unit
 gllProof
+  GermanLegalLean.HGB.PublicServiceOnCompanies.Examples.civil_service_routes_remain_available_for_the_same_declaration : Unit
+gllProof
+  GermanLegalLean.HGB.PublicServiceOnCompanies.Examples.court_approval_public_notice_and_the_month_boundary_form_one_procedure : Unit
+gllProof
+  GermanLegalLean.HGB.PublicServiceOnCompanies.Examples.public_service_requires_the_legal_persons_full_domestic_address_check : Unit
+gllProof
+  GermanLegalLean.HGB.PublicServiceOnCompanies.Examples.the_district_of_the_registered_business_address_controls_the_court : Unit
+gllProof
   GermanLegalLean.HGB.PublicTradeRestrictions.Examples.prohibition_and_authorisation_conditions_leave_the_merchant_routes_applicable : Unit
 gllProof
   GermanLegalLean.HGB.PublicTradeRestrictions.Examples.the_public_restriction_does_not_establish_the_antecedent : Unit
@@ -1889,6 +1901,31 @@ gllProof
   GermanLegalLean.HGB.RegistrationByJudgment.Examples.later_reversal_is_noted_on_request_for_the_existing_entry : Unit
 gllProof
   GermanLegalLean.HGB.RegistrationByJudgment.Examples.only_a_qualifying_ruling_on_the_same_matter_substitutes_for_the_missing_party : Unit
+'GermanLegalLean.HGB.PublicServiceOnCompanies.Address.delivery' does not depend on any axioms
+'GermanLegalLean.HGB.PublicServiceOnCompanies.AlternativeAddress.delivery' does not depend on any axioms
+'GermanLegalLean.HGB.PublicServiceOnCompanies.Examples.civil_service_routes_remain_available_for_the_same_declaration' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.PublicServiceOnCompanies.Examples.court_approval_public_notice_and_the_month_boundary_form_one_procedure' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.PublicServiceOnCompanies.Examples.public_service_requires_the_legal_persons_full_domestic_address_check' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.PublicServiceOnCompanies.Examples.the_district_of_the_registered_business_address_controls_the_court' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.PublicServiceOnCompanies.GeneralServiceAlternative.independentBailiffReceipt' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.PublicServiceOnCompanies.GeneralServiceAlternative.independentPublicRoute' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.PublicServiceOnCompanies.NoticeMethod.valid' does not depend on any axioms
+'GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceApplication.addressesUnavailable' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceApplication.eligible' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceApplication.scope' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceApplication.venue' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceNotice.correctlyPublished' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceNotice.deemedReceipt' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceNotice.effectiveBoundary' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceNotice.ordinaryBoundary' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceNotice.periodValid' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.PublicTradeRestrictions.Assessment.merchantRulesRemainApplicable' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.PublicTradeRestrictions.Examples.prohibition_and_authorisation_conditions_leave_the_merchant_routes_applicable' depends on axioms: [propext,

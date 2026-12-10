@@ -1321,6 +1321,34 @@
           ]
         }
       ]
+    },
+    {
+      "id": "bgbl-2001-i-66-s3422",
+      "url": "https://media.offenegesetze.de/bgbl1/2001/bgbl1_2001_66.pdf",
+      "path": "sources/originals/bgbl-2001-i-66-s3422/bgbl1_2001_66.pdf",
+      "citation": "BGBl. I 2001 S. 3422 (Faksimile im Archiv OffeneGesetze.de)",
+      "retrievedAt": "2026-12-10T13:24:30.994867+00:00",
+      "sha256": "905aa6b3e0dc90f5cb4f95c74db0cdfdb48cefc4afd151b67235e77efd32bebc",
+      "extraction": "pdftotext -raw",
+      "textPath": "sources/extracts/bgbl-2001-i-66-s3422.txt",
+      "textSha256": "6ff7e463833dd0bdf0c6f4a64fc9d357c08663d4f27e9f9fccfc4917b8402e09",
+      "locations": [
+        {
+          "pdfPage": 10,
+          "pinpoint": "Art. 1 Nr. 3 ERJuKoG, § 33 HGB, BGBl. I 2001 S. 3422",
+          "usedBy": [
+            "hgb.33.2.1.declare-board-authority",
+            "hgb.33.2.2.record-firm-seat-purpose-board-and-authority",
+            "hgb.33.2.3.record-special-duration",
+            "hgb.33.4.1.business-letter-rules-apply-correspondingly"
+          ],
+          "excerpts": [
+            "Vertretungsmacht die Vorstandsmitglieder haben",
+            "die Mitglieder des Vorstandes und ihre Vertretungsmacht",
+            "gilt die Bestimmung des § 37a entsprechend"
+          ]
+        }
+      ]
     }
   ]
 }

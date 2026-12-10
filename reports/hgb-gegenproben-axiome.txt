@@ -242,3 +242,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_thirty_two_preliminary_appointment_requires_a_qualifying_restriction' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirty_three_single_representation_does_not_replace_joint_initial_filing' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirty_three_an_appointment_for_another_filing_does_not_complete_this_filing' depends on axioms: [propext,
+ Quot.sound]

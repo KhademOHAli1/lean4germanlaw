@@ -99,6 +99,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 32 prüft die Eintragung von Amts wegen für die bezeichneten Insolvenzentscheidungen. Die Fälle unterscheiden Bestellung und Aufhebung qualifizierter Sicherungsmaßnahmen, Eigenverwaltung, Verfahrensbeendigung und Planüberwachung. Die Prüfung nach § 15 berücksichtigt den Ausschluss auch bei fehlender oder fehlerhafter Insolvenzregisterangabe. [Quellenakte](../sources/hgb-packages/insolvency-register.json) · [BGBl. I 1994 S. 2911](../sources/originals/bgbl-1994-i-70-s2911/bgbl194s2911.pdf) · [BGBl. I 1998 S. 3836](../sources/originals/bgbl-1998-i-85-s3836/bgbl1_1998_85.pdf) · [BGBl. I 2021 S. 3338](../sources/originals/bgbl-2021-i-52-s3338/bgbl1_2021_52.pdf)
 
+§ 33 prüft die Anmeldung durch sämtliche Vorstandsmitglieder, die Satzung und Bestellungsurkunden, die Vertretungsmacht und die vollständigen Registerangaben. Für die Zweigniederlassung verwendet die Prüfung § 13 und prüft das Handeln durch den vertretungsbefugten Vorstand. Die entsprechende Geltung von § 37a wird aus der Eintragungspflicht kraft Gewerbebetriebs hergeleitet. [Quellenakte](../sources/hgb-packages/legal-entity-registration.json) · [BGBl. I 2001 S. 3422](../sources/originals/bgbl-2001-i-66-s3422/bgbl1_2001_66.pdf) · [BT-Drs. 14/6855](../sources/originals/bt-drs-14-6855/1406855.pdf)
+
 ## Aufrufe
 
 ```bash

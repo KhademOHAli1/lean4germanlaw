@@ -13,6 +13,7 @@ import GermanLegalLean.Statutes.HGB.InitialFirmRegistrationCases
 import GermanLegalLean.Statutes.HGB.LocalFirmDistinctionCases
 import GermanLegalLean.Statutes.HGB.FirmRegisterChangesCases
 import GermanLegalLean.Statutes.HGB.InsolvencyRegisterCases
+import GermanLegalLean.Statutes.HGB.LegalEntityRegistrationCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -329,5 +330,22 @@ theorem section_thirty_two_preliminary_appointment_requires_a_qualifying_restric
 #print axioms section_thirty_two_preliminary_appointment_requires_a_qualifying_restriction
 
 end InsolvencyRegister
+
+section LegalEntityRegistration
+
+open LegalEntityRegistration
+open LegalEntityRegistration.Examples
+
+theorem section_thirty_three_single_representation_does_not_replace_joint_initial_filing :
+    (complete.allBoardMembersFile entity).established ∧ (oneSigner.allBoardMembersFile entity).established false ∧
+    (branch.byBoard entity).established := by decide
+
+theorem section_thirty_three_an_appointment_for_another_filing_does_not_complete_this_filing :
+    (complete.attachmentsCorrect entity).established ∧ (otherApplication.attachmentsCorrect entity).established false := by decide
+
+#print axioms section_thirty_three_single_representation_does_not_replace_joint_initial_filing
+#print axioms section_thirty_three_an_appointment_for_another_filing_does_not_complete_this_filing
+
+end LegalEntityRegistration
 
 end GermanLegalLean.HGB.Verification
