@@ -360,3 +360,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_two_hundred_thirty_five_nonbusiness_deal_supports_no_annual_claim' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_two_hundred_thirty_six_one_cent_changes_the_direction_of_the_balance' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_two_hundred_thirty_six_opening_same_day_requires_the_court_order_to_have_occurred' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_two_hundred_thirty_six_loss_cap_can_remove_the_due_date_dispute' depends on axioms: [propext,
+ Quot.sound]

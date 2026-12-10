@@ -64,6 +64,7 @@ import GermanLegalLean.Statutes.HGB.SilentPartnershipAnnualCases
 import GermanLegalLean.Statutes.HGB.SilentPartnershipInformationCases
 import GermanLegalLean.Statutes.HGB.SilentPartnershipTerminationCases
 import GermanLegalLean.Statutes.HGB.SilentPartnershipSettlementCases
+import GermanLegalLean.Statutes.HGB.SilentPartnershipInsolvencyCases
 
 namespace GermanLegalLean.HGB
 
@@ -83,6 +84,6 @@ def packages : List BGB.Package :=
    PublicServiceOnCompanies.package, RegistrationByJudgment.package, CommercialFirm.package, FirmNameCriteria.package, FirmLegalForm.package,
    FirmContinuationOnNameChange.package, FirmContinuationOnAcquisition.package, FirmTransferWithBusiness.package,
    FirmContinuationOnPartnerChange.package, AcquirerLiabilityOnFirmContinuation.package,
-   FormerHolderAfterLiability.package, HeirBusinessLiability.package, PartnershipAdmissionLiability.package, InitialFirmRegistration.package, LocalFirmDistinction.package, FirmRegisterChanges.package, InsolvencyRegister.package, LegalEntityRegistration.package, LegalEntityRegisterChanges.package, UnauthorisedFirmUse.package, BusinessLetters.package, ProcurationGrant.package, ProcurationScope.package, ProcurationLimits.package, ProcuristSigning.package, ProcurationLifecycle.package, ProcurationRegistration.package, CommercialAuthority.package, FieldCommercialAuthority.package, ShopAuthority.package, CommercialAgentSigning.package, CommercialAuthorityTransfer.package, CompanyRegisterFine.package, SilentPartnership.package, SilentPartnershipSharing.package, SilentPartnershipAnnual.package, SilentPartnershipInformation.package, SilentPartnershipTermination.package, SilentPartnershipSettlement.package]
+   FormerHolderAfterLiability.package, HeirBusinessLiability.package, PartnershipAdmissionLiability.package, InitialFirmRegistration.package, LocalFirmDistinction.package, FirmRegisterChanges.package, InsolvencyRegister.package, LegalEntityRegistration.package, LegalEntityRegisterChanges.package, UnauthorisedFirmUse.package, BusinessLetters.package, ProcurationGrant.package, ProcurationScope.package, ProcurationLimits.package, ProcuristSigning.package, ProcurationLifecycle.package, ProcurationRegistration.package, CommercialAuthority.package, FieldCommercialAuthority.package, ShopAuthority.package, CommercialAgentSigning.package, CommercialAuthorityTransfer.package, CompanyRegisterFine.package, SilentPartnership.package, SilentPartnershipSharing.package, SilentPartnershipAnnual.package, SilentPartnershipInformation.package, SilentPartnershipTermination.package, SilentPartnershipSettlement.package, SilentPartnershipInsolvency.package]
 
 end GermanLegalLean.HGB

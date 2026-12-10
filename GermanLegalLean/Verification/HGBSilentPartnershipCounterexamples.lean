@@ -1,3 +1,4 @@
+import GermanLegalLean.Statutes.HGB.SilentPartnershipInsolvencyCases
 import GermanLegalLean.Statutes.HGB.SilentPartnershipSettlementCases
 import GermanLegalLean.Statutes.HGB.SilentPartnershipTerminationCases
 import GermanLegalLean.Statutes.HGB.SilentPartnershipInformationCases
@@ -149,5 +150,35 @@ theorem section_two_hundred_thirty_five_nonbusiness_deal_supports_no_annual_clai
 #print axioms section_two_hundred_thirty_five_nonbusiness_deal_supports_no_annual_claim
 
 end SilentPartnershipSettlement
+
+section SilentPartnershipInsolvency
+
+open SilentPartnershipInsolvency.Examples
+
+theorem section_two_hundred_thirty_six_one_cent_changes_the_direction_of_the_balance :
+    let oneBelow := { surplus with paidContributionCents := some 5_999 }
+    let oneAbove := { surplus with paidContributionCents := some 6_001 }
+    let arrears := some (⟨1,1,.dueAtOpening⟩ : SilentPartnershipInsolvency.Arrears)
+    oneBelow.insolvencyClaimCents = some 0 ∧ oneBelow.arrearsPaymentCents arrears = some 1 ∧
+    oneAbove.insolvencyClaimCents = some 1 ∧ oneAbove.arrearsPaymentCents arrears = some 0 := by decide
+
+theorem section_two_hundred_thirty_six_opening_same_day_requires_the_court_order_to_have_occurred :
+    let followingSecond := { atOpening with second := 1 }
+    let postponed := { opened with courtOpening := .occurred followingSecond }
+    let beforeOpening := { surplus with asOf := atOpening, opening := postponed }
+    beforeOpening.mayAssertContributionClaim.established false ∧
+    (beforeOpening.mustPayArrearsToEstate (some largeArrears)).established false := by decide
+
+theorem section_two_hundred_thirty_six_loss_cap_can_remove_the_due_date_dispute :
+    let lossAtOneCent := { partlyPaid with allocatedLossCents := some 2_001 }
+    let arrears := some (⟨1,2,.unresolved⟩ : SilentPartnershipInsolvency.Arrears)
+    (lossAtOneCent.mustPayArrearsToEstate arrears).established ∧
+    lossAtOneCent.arrearsPaymentCents arrears = some 1 := by decide
+
+#print axioms section_two_hundred_thirty_six_one_cent_changes_the_direction_of_the_balance
+#print axioms section_two_hundred_thirty_six_opening_same_day_requires_the_court_order_to_have_occurred
+#print axioms section_two_hundred_thirty_six_loss_cap_can_remove_the_due_date_dispute
+
+end SilentPartnershipInsolvency
 
 end GermanLegalLean.HGB.Verification

@@ -16,7 +16,7 @@ Geprüfter Normenstand `hgb-gii-xml-20261204-215503` mit 814 XML-Datensätzen un
 | `010090` | Bußgeldvorschriften | 1 | 1 | 0 | 0 |
 | `020010` | Offene Handelsgesellschaft | 48 | 0 | 0 | 48 |
 | `020020` | Kommanditgesellschaft | 19 | 0 | 0 | 19 |
-| `020030` | Stille Gesellschaft | 7 | 6 | 0 | 1 |
+| `020030` | Stille Gesellschaft | 7 | 7 | 0 | 0 |
 | `030010` | Vorschriften für alle Kaufleute | 27 | 0 | 0 | 27 |
 | `030020` | Ergänzende Vorschriften für Kapitalgesellschaften (Aktiengesellschaften, Kommanditgesellschaften auf Aktien und Gesellschaften mit beschränkter Haftung) sowie bestimmte Personenhandelsgesellschaften | 90 | 0 | 0 | 90 |
 | `030030` | Ergänzende Vorschriften für eingetragene Genossenschaften | 4 | 0 | 0 | 4 |

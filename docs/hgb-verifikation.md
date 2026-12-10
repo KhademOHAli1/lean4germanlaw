@@ -149,12 +149,15 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 235 prüft die Auseinandersetzung nach Auflösung, die Zahlung eines fälligen Guthabens in Geld, die Abwicklung schwebender Betriebsgeschäfte und die daraus folgenden Rechte zum Geschäftsjahresschluss. [Quellenakte](../sources/hgb-packages/silent-partnership-settlement.json) · [BGH, II ZR 140/15](../sources/originals/bgh-ii-zr-140-15/entscheidung.html#rd_16) · [OLG Köln, 18 U 204/13](../sources/originals/olg-koeln-18-u-204-13/entscheidung.html)
 
+§ 236 prüft den Anspruch aus der geleisteten Einlage nach Verlustanrechnung und die Einzahlung rückständiger Einlage zur Insolvenzmasse. Bei erst nach Eröffnung fälligen Raten bleibt eine ergebnisrelevante offene Auslegung sichtbar. [Quellenakte](../sources/hgb-packages/silent-partnership-insolvency.json) · [BGH, IX ZR 191/11](../sources/originals/bgh-ix-zr-191-11/entscheidung.html#rd_24) · [BGH, II ZR 284/15](../sources/originals/bgh-ii-zr-284-15/entscheidung.html#rd_20)
+
 ## Aufrufe
 
 ```bash
 lake exe hgb-demo --json
 python3 scripts/verify_hgb.py --clean --section 010010
 python3 scripts/verify_hgb.py --clean --section 010020
+python3 scripts/verify_hgb.py --clean --section 020030
 python3 scripts/verify_hgb.py --inventory
 python3 scripts/verify_hgb.py --compare PFAD-ZUR-HGB-XML
 ```

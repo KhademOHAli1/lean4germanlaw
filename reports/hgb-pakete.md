@@ -2,16 +2,16 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-66 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 414 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 66 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 66 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+67 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 416 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 67 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 67 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 257 Beweisterme und 736 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1742 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 260 Beweisterme und 742 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1765 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 414 der 414 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 416 der 416 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
-| 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 6 | 68 |
+| 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 7 | 67 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
 | 5 · Seehandel | 144 | 0 | 144 |
@@ -3260,6 +3260,57 @@ Für 414 der 414 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-silent-partnership-information-exclusion` | Der Gesellschaftsvertrag schließt das Recht auf Abschrift des Jahresabschlusses aus. | Der stille Gesellschafter kann vom Inhaber eine Abschrift des Jahresabschlusses verlangen · Der stille Gesellschafter darf zur Abschlussprüfung in die zugehörigen Unterlagen einsehen · Der stille Gesellschafter kann die erforderliche Auskunft verlangen · Die ausschließende oder gesetzeswidrig beschränkende Vertragsklausel ist unwirksam | 0 | 0 |
 | `hgb-silent-partnership-information-impermissible-limitation` | Eine Vertragsklausel beschränkt das erforderliche Auskunftsrecht entgegen dem Gesetz. | Der stille Gesellschafter kann vom Inhaber eine Abschrift des Jahresabschlusses verlangen · Der stille Gesellschafter darf zur Abschlussprüfung in die zugehörigen Unterlagen einsehen · Der stille Gesellschafter kann die erforderliche Auskunft verlangen · Die ausschließende oder gesetzeswidrig beschränkende Vertragsklausel ist unwirksam | 0 | 0 |
 | `hgb-silent-partnership-information-limitation-disputed` | Die Parteien streiten über den beschränkenden Inhalt einer Klausel. | Der stille Gesellschafter kann vom Inhaber eine Abschrift des Jahresabschlusses verlangen · Der stille Gesellschafter darf zur Abschlussprüfung in die zugehörigen Unterlagen einsehen · Der stille Gesellschafter kann die erforderliche Auskunft verlangen | 0 | 1 |
+
+## Einlage bei Insolvenz des Geschäftsinhabers nach § 236 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/silent-partnership-insolvency.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/SilentPartnershipInsolvencyCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 236 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Prüfung setzt ein gerichtliches Eröffnungsereignis, das Vermögen des richtigen Inhabers und eine für dieses Verfahren maßgebliche Beteiligungsrechnung voraus. Ein bloßer Eröffnungsantrag genügt nicht.
+- Die Verlustzuweisung und die rechtlich anzurechnende geleistete Einlage werden aus der Beteiligungsrechnung übernommen. Die Prüfung umfasst keine Unternehmensbewertung oder Vertragsauslegung.
+- Die Eröffnung dient als Stichtag im Fall der insolvenzbedingten Beendigung. Für am Prüfzeitpunkt noch offene Raten prüft das Modell den engen Ansatz mit den bei Eröffnung fälligen Raten und den weiteren Ansatz mit den bis zur Prüfung fälligen Raten. Bei ergebnisrelevanter und ungeklärter Auslegung bleibt der entsprechende Befund offen.
+- Vertragliche Eigenkapitalpflichten, Rang, Forderungsanmeldung, Insolvenzquote und Insolvenzanfechtung werden gesondert geprüft.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 230 (§ 230 Abs. 1 HGB, stiller Gesellschafter und Vermögenseinlage), § 231 (§ 231 Abs. 2 HGB, Möglichkeit des vertraglichen Verlustausschlusses), § 232 (§ 232 Abs. 2 HGB, gesetzliche Reichweite der Verlustbeteiligung). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- InsO § 38 (§ 38 InsO, Anspruch eines Insolvenzgläubigers), § 39 (§ 39 Abs. 1 und 2 InsO, möglicher Nachrang), § 136 (§ 136 Abs. 1 InsO, mögliche Anfechtung einer Einlagenrückgewähr oder eines Verlusterlasses), § 174 (§ 174 Abs. 1 InsO, Forderungsanmeldung). [Archiv](../sources/originals/inso-gii-xml-20261204-215518/inso.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/inso/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- BGH, Urteil vom 28. Juni 2012 – IX ZR 191/11, IX ZR 191/11, Rn. 21, eine wirksam getilgte Einlage ist insoweit nicht rückständig, Rn. 24, Nachrang bei entsprechender atypischer Ausgestaltung, Rn. 27, Forderungsbemessung durch Anrechnung des Verlustanteils. [Archiv](../sources/originals/bgh-ix-zr-191-11/entscheidung.html) · [Gericht](https://kvasir.legal/dec/bund/KORE306092012)
+- BGH, Urteil vom 16. Mai 2017 – II ZR 284/15, II ZR 284/15, Rn. 10, grundsätzliche Verlustgrenze für die geschuldete rückständige Einlage, Rn. 20, Streit über bei Auflösung noch nicht fällige Einlageraten, Rn. 21, eigenständige vertragliche Einzahlungspflicht bei Eigenkapitalcharakter. [Archiv](../sources/originals/bgh-ii-zr-284-15/entscheidung.html) · [Gericht](https://kvasir.legal/dec/bund/KORE313442017)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-silent-partnership-insolvency-positive-contribution-credit` | Von 10.000 Cent geleisteter Einlage bleiben nach Verlustanrechnung 4.000 Cent als Forderung. | Der stille Gesellschafter kann wegen des nach Verlustanrechnung verbleibenden Teils seiner Einlage eine Forderung als Insolvenzgläubiger geltend machen | 1 | 0 |
+| `hgb-silent-partnership-insolvency-loss-equals-paid` | Der Verlustanteil entspricht der geleisteten Einlage. | — | 2 | 0 |
+| `hgb-silent-partnership-insolvency-no-allocated-loss` | Dem stillen Gesellschafter ist kein Verlustanteil zugewiesen. | Der stille Gesellschafter kann wegen des nach Verlustanrechnung verbleibenden Teils seiner Einlage eine Forderung als Insolvenzgläubiger geltend machen | 1 | 0 |
+| `hgb-silent-partnership-insolvency-uncovered-loss-caps-payment` | Von 6.000 Cent Verlust sind 2.000 Cent durch die Einlage gedeckt. Der Zahlungsbetrag ist auf 4.000 Cent begrenzt. | Der stille Gesellschafter hat rückständige Einlage zur Deckung seines ungedeckten Verlustanteils in die Insolvenzmasse einzuzahlen | 1 | 0 |
+| `hgb-silent-partnership-insolvency-smaller-arrears-cap-payment` | 4.000 Cent Verlust sind ungedeckt. Die rückständige Einlage beträgt 1.500 Cent. | Der stille Gesellschafter hat rückständige Einlage zur Deckung seines ungedeckten Verlustanteils in die Insolvenzmasse einzuzahlen | 1 | 0 |
+| `hgb-silent-partnership-insolvency-fully-unpaid` | Die geschuldete Einlage wurde überhaupt nicht geleistet. | Der stille Gesellschafter hat rückständige Einlage zur Deckung seines ungedeckten Verlustanteils in die Insolvenzmasse einzuzahlen | 1 | 0 |
+| `hgb-silent-partnership-insolvency-no-arrears` | Ein Verlust bleibt ungedeckt. Rückständige Einlagebeträge bestehen nicht. | — | 2 | 0 |
+| `hgb-silent-partnership-insolvency-mere-application` | Ein Insolvenzantrag ist eingegangen. Das Gericht hat das Verfahren noch nicht eröffnet. | — | 2 | 0 |
+| `hgb-silent-partnership-insolvency-later-opening` | Die Verfahrenseröffnung liegt nach dem Prüfzeitpunkt. | — | 2 | 0 |
+| `hgb-silent-partnership-insolvency-opening-disputed` | Die Verfahrenseröffnung über das Vermögen des Inhabers ist streitig. | — | 1 | 1 |
+| `hgb-silent-partnership-insolvency-investor-estate` | Eröffnet wurde ein Verfahren über das Vermögen des stillen Gesellschafters. | — | 2 | 0 |
+| `hgb-silent-partnership-insolvency-loss-open` | Der auf den stillen Gesellschafter fallende Verlustanteil steht noch nicht fest. | — | 0 | 2 |
+| `hgb-silent-partnership-insolvency-paid-open` | Die Höhe der wirksam geleisteten Einlage steht nicht fest. | — | 0 | 2 |
+| `hgb-silent-partnership-insolvency-account-attribution-open` | Die Maßgeblichkeit der Beteiligungsrechnung für das Verfahren steht noch nicht fest. | — | 1 | 1 |
+| `hgb-silent-partnership-insolvency-other-claim-basis` | Für die geprüfte Forderung steht ein eigenständiger Rechtsgrund fest. | — | 2 | 0 |
+| `hgb-silent-partnership-insolvency-contractual-equity-open` | Es ist ungeklärt, ob die Einlageraten vertraglich als haftendes Eigenkapital zu behandeln sind. | — | 1 | 1 |
+| `hgb-silent-partnership-insolvency-different-contractual-duty` | Für die geprüfte Einzahlungspflicht gilt vertraglich ein anderer Maßstab. | — | 2 | 0 |
+| `hgb-silent-partnership-insolvency-later-due-open` | Erst nach Eröffnung werden weitere Raten fällig. Die maßgebliche rechtliche Behandlung steht offen. | — | 1 | 1 |
+| `hgb-silent-partnership-insolvency-only-opening-arrears` | Maßgeblich sind allein die bei Eröffnung bereits fälligen Raten. | — | 2 | 0 |
+| `hgb-silent-partnership-insolvency-later-due-covered` | Der maßgebliche rechtliche Maßstab erfasst auch die bis zum Prüfzeitpunkt fällig gewordenen Raten. | Der stille Gesellschafter hat rückständige Einlage zur Deckung seines ungedeckten Verlustanteils in die Insolvenzmasse einzuzahlen | 1 | 0 |
+| `hgb-silent-partnership-insolvency-duty-known-amount-open` | Schon zur Eröffnung ist ein Teil fällig. Ob die später fälligen Raten ebenfalls erfasst werden, bleibt offen. | Der stille Gesellschafter hat rückständige Einlage zur Deckung seines ungedeckten Verlustanteils in die Insolvenzmasse einzuzahlen | 1 | 0 |
+| `hgb-silent-partnership-insolvency-contribution-arrears-open` | Welche noch unbezahlten Einlageraten fällig geworden sind, ist ungeklärt. | — | 1 | 1 |
+| `hgb-silent-partnership-insolvency-conflicting-arrears` | Die angesetzten unbeglichenen Raten ergeben widersprüchliche Fälligkeitsbeträge. | — | 1 | 1 |
 
 ## Auseinandersetzung und schwebende Geschäfte nach § 235 HGB
 
