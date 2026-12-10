@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-38 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 301 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 38 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 38 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+39 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 305 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 39 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 39 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 145 Beweisterme und 508 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1106 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 149 Beweisterme und 524 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1134 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 301 der 301 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 305 der 305 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 38 | 76 |
+| 1 · Handelsstand | 114 | 39 | 75 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -1966,6 +1966,56 @@ Für 301 der 301 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-former-holder-withdrawn-enforcement-application` | Der Antrag wurde vor der Vollstreckung zurückgenommen. | — | 1 | 0 |
 | `hgb-former-holder-quashed-enforcement-act` | Eine Vollstreckungsmaßnahme wurde wegen fehlender Voraussetzungen aufgehoben. | — | 1 | 0 |
 | `hgb-former-holder-enforcement-cancellation-open` | Die mögliche Aufhebung der Vollstreckung ist nicht abschließend geklärt. | — | 0 | 1 |
+
+## Haftung des Erben bei Fortführung eines Handelsgeschäfts nach § 27 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/heir-business-liability.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/HeirBusinessLiabilityCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 27 | 4 | 4 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Feststellungen betreffen die handelsrechtliche Haftung des konkreten Erben für frühere Geschäftsverbindlichkeiten. Erbrechtliche Nachlasshaftung und eigene Neuverbindlichkeiten haben eigenständige Voraussetzungen.
+- Die Voraussetzungen der Ausschlagungsfrist werden nach §§ 1943 und 1944 BGB für den konkreten Fall festgestellt. Die Dreimonatsfrist und die entsprechende Ablaufhemmung nach § 210 BGB werden berechnet.
+- Die Rechtsfrage des einseitigen Haftungsausschlusses wird als Auslegungsprämisse ausgewiesen. Die vorherige und die tatsächlich fortgeführte Firma sowie die Zurechnung der Betriebsführung werden als Sachverhaltsbefunde geprüft.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 25 (§ 25 Abs. 1 Satz 1, Abs. 2 und 3 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 188 (§ 188 Abs. 2 und 3 BGB, Kalenderablauf), § 210 (§ 210 Abs. 1 und 2 BGB, Vertretungsmangel und Prozessfähigkeit), § 1922 (§ 1922 Abs. 1 BGB, Gesamtrechtsnachfolge), § 1943 (§ 1943 BGB, Annahme oder Ablauf der Frist), § 1944 (§ 1944 Abs. 1 bis 3 BGB, Ausschlagungsfrist), § 1967 (§ 1967 Abs. 1 BGB, selbständige erbrechtliche Haftung), § 2038 (§ 2038 Abs. 1 BGB, gemeinschaftliche Nachlassverwaltung). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-heir-business-heir-continues-estate-business` | Die Erbin betreibt das zum Nachlass gehörende Handelsgeschäft unter der bisherigen Firma weiter. | Die Fortführung begründet die im Fall geprüfte Erwerberhaftung des Erben | 0 | 0 |
+| `hgb-heir-business-authorised-coheir` | Ein Miterbe führt das Geschäft mit Vollmacht für die betroffene Erbin fort. | Die Fortführung begründet die im Fall geprüfte Erwerberhaftung des Erben | 0 | 0 |
+| `hgb-heir-business-coheir-on-own-account` | Der Miterbe führt das Geschäft für sich selbst und ohne Vollmacht der betroffenen Erbin fort. | — | 1 | 0 |
+| `hgb-heir-business-unrelated-operator` | Die den Betrieb fortführende Person ist nicht Erbe des Nachlasses. | — | 1 | 0 |
+| `hgb-heir-business-not-in-estate` | Das betreffende Handelsgeschäft gehört nicht zum Nachlass. | — | 1 | 0 |
+| `hgb-heir-business-new-trading-name` | Die Erbin führt das Geschäft unter einem nicht fortgeführten Namen. | — | 1 | 0 |
+| `hgb-heir-business-new-obligation` | Die geprüfte Schuld ist nach dem Erbanfall entstanden. | — | 1 | 0 |
+| `hgb-heir-business-announced-undertaking` | Unter neuer Firma gibt die Erbin die Übernahme dieser Altverbindlichkeit handelsüblich bekannt. | Die Fortführung begründet die im Fall geprüfte Erwerberhaftung des Erben | 0 | 0 |
+| `hgb-heir-business-unrestricted-after-deadline` | Der Betrieb wird über die Einstellungsfrist fortgeführt. | Die Fortführung begründet die im Fall geprüfte Erwerberhaftung des Erben | 0 | 0 |
+| `hgb-heir-business-unilateral-exclusion-opposable` | Nach der die einseitige Erklärung zulassenden Auslegung ging dem Gläubiger der Ausschluss rechtzeitig zu. | — | 1 | 0 |
+| `hgb-heir-business-wrong-creditor-notified` | Die einseitige Ausschlusserklärung erreicht nur einen anderen Gläubiger. | Die Fortführung begründet die im Fall geprüfte Erwerberhaftung des Erben | 0 | 0 |
+| `hgb-heir-business-testamentary-authority-required` | Nach der vorausgesetzten Auslegung scheitert der Ausschluss mangels Ermächtigung. | Die Fortführung begründet die im Fall geprüfte Erwerberhaftung des Erben | 0 | 0 |
+| `hgb-heir-business-contested-exclusion` | Die Anwendbarkeit eines einseitigen Ausschlusses ist im konkreten Fall streitig. | — | 0 | 1 |
+| `hgb-heir-business-last-second-of-three-month-term` | Die Erbin stellt den Betrieb am kalendarischen letzten Tag der Dreimonatsfrist ein. | Die Fortführung wurde vor Ablauf der Einstellungsfrist endgültig beendet | 0 | 0 |
+| `hgb-heir-business-first-second-after-expiry` | Der Verkauf und die Einstellung erfolgen erst an der exklusiven Endgrenze. | — | 1 | 0 |
+| `hgb-heir-business-temporary-interruption` | Der Betrieb pausiert vorläufig, ohne endgültig eingestellt zu sein. | — | 1 | 0 |
+| `hgb-heir-business-operation-continues-other-capacity` | Die Erbin beendet nur ihre nominelle Stellung und führt den Betrieb anderweitig weiter. | — | 1 | 0 |
+| `hgb-heir-business-date-of-knowledge-unknown` | Der Zeitpunkt der Kenntnis vom Erbanfall ist offen. | — | 0 | 1 |
+| `hgb-heir-business-before-devolution-cannot-trigger` | Der behauptete Kenntniszeitpunkt liegt vor dem Erbanfall. | — | 0 | 1 |
+| `hgb-heir-business-early-closure-with-open-extension` | Die Einstellung liegt vor dem gewöhnlichen Fristende, die mögliche Verlängerung ist offen. | Die Fortführung wurde vor Ablauf der Einstellungsfrist endgültig beendet | 0 | 0 |
+| `hgb-heir-business-within-disclaimer-extension` | Die Einstellung liegt am letzten Tag der längeren Ausschlagungsfrist. | Die Fortführung wurde vor Ablauf der Einstellungsfrist endgültig beendet | 0 | 0 |
+| `hgb-heir-business-disclaimer-boundary-passed` | Die Einstellung erfolgt erst nach dem Ende der längeren Ausschlagungsfrist. | — | 1 | 0 |
+| `hgb-heir-business-missing-representative` | Die beschränkt geschäftsfähige Erbin erhält später eine gesetzliche Vertretung. | Der Vertretungsmangel verlängert die Einstellungsfrist | 0 | 0 |
+| `hgb-heir-business-procedural-capacity` | Die beschränkt geschäftsfähige Person ist insoweit prozessfähig. | — | 1 | 0 |
+| `hgb-heir-business-capacity-open` | Vertretungs- oder Geschäftsfähigkeitsfragen sind ungeklärt. | — | 0 | 1 |
+| `hgb-heir-business-longer-disclaimer-period` | Das Ausschlagungsrecht ist bei Ablauf der Dreimonatsfrist noch nicht verloren. | Das fortbestehende Ausschlagungsrecht verlängert die Einstellungsfrist | 0 | 0 |
+| `hgb-heir-business-already-no-disclaimer-right` | Das Ausschlagungsrecht besteht bei Ablauf der Dreimonatsfrist nicht mehr. | — | 1 | 0 |
+| `hgb-heir-business-statutory-end-unproved` | Die zeitliche Grenze der fortbestehenden Ausschlagungsmöglichkeit ist ungeklärt. | — | 0 | 1 |
 
 ## Öffentliche Zustellung an juristische Personen nach § 15a HGB
 

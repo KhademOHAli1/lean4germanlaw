@@ -1180,6 +1180,17 @@
           "excerpts": [
             "Gesetz am 1. Januar 2002 in Kraft."
           ]
+        },
+        {
+          "pdfPage": 46,
+          "pinpoint": "Art. 5 Abs. 16 Nr. 3, § 27 Abs. 2 Satz 2 HGB, BGBl. I 2001 S. 3183",
+          "usedBy": [
+            "hgb.27.2.2.capacity-and-representation-minimum"
+          ],
+          "excerpts": [
+            "In § 27 Abs. 2 Satz 2 und in § 139 Abs. 3 Satz 2 wird",
+            "durch die Angabe „§ 210“"
+          ]
         }
       ]
     }

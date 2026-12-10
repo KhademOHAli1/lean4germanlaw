@@ -87,6 +87,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 26 prüft Fälligkeit und wirksame Titulierung oder Vollstreckung innerhalb der Fünfjahresfrist für den früheren Inhaber. Je nach Grundlage der Erwerberhaftung beginnt die Frist nach Eintragung beim Gericht der Hauptniederlassung oder nach handelsüblicher Kundmachung. Die Fälle erfassen den Verwaltungsakt für öffentliche Forderungen, das schriftliche Anerkenntnis, die Hemmung durch Rechtsverfolgung oder höhere Gewalt, die Ablaufhemmung und die Folgen einer aufgehobenen Vollstreckung. [Quellenakte](../sources/hgb-packages/former-holder-after-liability.json) · [BGBl. I 2001 S. 3138](../sources/originals/bgbl-2001-i-61-s3138/bgbl101s3138.pdf) · [BT-Drs. 14/6040, S. 280](../sources/originals/bt-drs-14-6040/1406040.pdf)
 
+§ 27 prüft die tatsächliche Fortführung eines Nachlassgeschäfts durch den Erben oder eine für ihn wirksam bevollmächtigte Person. Ausgehend von der Kenntnis des Erbanfalls berechnet die Prüfung die Dreimonatsfrist, die mögliche Ablaufhemmung nach § 210 BGB und eine längere Ausschlagungsfrist. Die Fälle unterscheiden endgültige Einstellung, vorübergehende Unterbrechung und weitere Betriebsführung in anderer Eigenschaft. Beim einseitigen Haftungsausschluss ist die gewählte Rechtsauffassung ausgewiesen. [Quellenakte](../sources/hgb-packages/heir-business-liability.json) · [BGBl. I 2001 S. 3138](../sources/originals/bgbl-2001-i-61-s3138/bgbl101s3138.pdf) · [BGH, II ZR 46/59](https://learn.jura.uni-passau.de/files/BGHZ%2030%2C%20391.pdf)
+
 ## Aufrufe
 
 ```bash

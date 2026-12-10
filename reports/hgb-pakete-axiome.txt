@@ -1515,6 +1515,22 @@ gllRule GermanLegalLean.HGB.FormerHolderAfterLiability.Suspension.episodes : Uni
 gllRule GermanLegalLean.HGB.FormerHolderAfterLiability.applyMinimum : Unit
 gllRule GermanLegalLean.HGB.FormerHolderAfterLiability.firstRunningDay : Unit
 gllRule GermanLegalLean.HGB.FormerHolderAfterLiability.unmodifiedBoundary : Unit
+gllRule GermanLegalLean.HGB.HeirBusinessLiability.CapacityReview.adjusted : Unit
+gllRule GermanLegalLean.HGB.HeirBusinessLiability.CessationWindow.capacityBoundary : Unit
+gllRule GermanLegalLean.HGB.HeirBusinessLiability.CessationWindow.capacityExtends : Unit
+gllRule GermanLegalLean.HGB.HeirBusinessLiability.CessationWindow.closed : Unit
+gllRule GermanLegalLean.HGB.HeirBusinessLiability.CessationWindow.disclaimerExtends : Unit
+gllRule GermanLegalLean.HGB.HeirBusinessLiability.CessationWindow.finalBoundary : Unit
+gllRule GermanLegalLean.HGB.HeirBusinessLiability.CessationWindow.ordinaryBoundary : Unit
+gllRule GermanLegalLean.HGB.HeirBusinessLiability.CessationWindow.timely : Unit
+gllRule GermanLegalLean.HGB.HeirBusinessLiability.DisclaimerRight.adjusted : Unit
+gllRule GermanLegalLean.HGB.HeirBusinessLiability.EstateContinuation.operates : Unit
+gllRule GermanLegalLean.HGB.HeirBusinessLiability.ExclusionView.permits : Unit
+gllRule GermanLegalLean.HGB.HeirBusinessLiability.HeirExclusion.opposable : Unit
+gllRule GermanLegalLean.HGB.HeirBusinessLiability.Operator.attributable : Unit
+gllRule GermanLegalLean.HGB.HeirBusinessLiability.basicDebtLiability : Unit
+gllRule GermanLegalLean.HGB.HeirBusinessLiability.liableOnSpecialGround : Unit
+gllRule GermanLegalLean.HGB.HeirBusinessLiability.liableUnrestricted : Unit
 gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.Address.delivery : Unit
 gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.AlternativeAddress.delivery : Unit
 gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.GeneralServiceAlternative.independentBailiffReceipt : Unit
@@ -1568,6 +1584,14 @@ gllProof
   GermanLegalLean.HGB.FormerHolderAfterLiability.Examples.the_registered_successor_at_the_main_office_starts_the_continuation_period : Unit
 gllProof
   GermanLegalLean.HGB.FormerHolderAfterLiability.Examples.written_acknowledgment_replaces_title_but_does_not_replace_maturity : Unit
+gllProof
+  GermanLegalLean.HGB.HeirBusinessLiability.Examples.an_open_disclaimer_period_can_extend_but_does_not_replace_the_cessation_requirement : Unit
+gllProof
+  GermanLegalLean.HGB.HeirBusinessLiability.Examples.effective_cessation_before_expiry_prevents_the_unrestricted_liability : Unit
+gllProof
+  GermanLegalLean.HGB.HeirBusinessLiability.Examples.lacking_representation_moves_the_end_unless_procedural_capacity_applies : Unit
+gllProof
+  GermanLegalLean.HGB.HeirBusinessLiability.Examples.section_twenty_seven_requires_actual_continuation_of_the_estate_business_for_that_heir : Unit
 gllProof
   GermanLegalLean.HGB.PublicServiceOnCompanies.Examples.civil_service_routes_remain_available_for_the_same_declaration : Unit
 gllProof
@@ -1645,6 +1669,30 @@ gllProof
 'GermanLegalLean.HGB.FormerHolderAfterLiability.applyMinimum' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.FormerHolderAfterLiability.firstRunningDay' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.FormerHolderAfterLiability.unmodifiedBoundary' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.HeirBusinessLiability.CapacityReview.adjusted' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.HeirBusinessLiability.CessationWindow.capacityBoundary' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.HeirBusinessLiability.CessationWindow.capacityExtends' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.HeirBusinessLiability.CessationWindow.closed' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.HeirBusinessLiability.CessationWindow.disclaimerExtends' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.HeirBusinessLiability.CessationWindow.finalBoundary' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.HeirBusinessLiability.CessationWindow.ordinaryBoundary' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.HeirBusinessLiability.CessationWindow.timely' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.HeirBusinessLiability.DisclaimerRight.adjusted' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.HeirBusinessLiability.EstateContinuation.operates' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.HeirBusinessLiability.Examples.an_open_disclaimer_period_can_extend_but_does_not_replace_the_cessation_requirement' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.HeirBusinessLiability.Examples.effective_cessation_before_expiry_prevents_the_unrestricted_liability' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.HeirBusinessLiability.Examples.lacking_representation_moves_the_end_unless_procedural_capacity_applies' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.HeirBusinessLiability.Examples.section_twenty_seven_requires_actual_continuation_of_the_estate_business_for_that_heir' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.HeirBusinessLiability.ExclusionView.permits' does not depend on any axioms
+'GermanLegalLean.HGB.HeirBusinessLiability.HeirExclusion.opposable' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.HeirBusinessLiability.Operator.attributable' does not depend on any axioms
+'GermanLegalLean.HGB.HeirBusinessLiability.basicDebtLiability' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.HeirBusinessLiability.liableOnSpecialGround' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.HeirBusinessLiability.liableUnrestricted' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.PublicServiceOnCompanies.Address.delivery' does not depend on any axioms
 'GermanLegalLean.HGB.PublicServiceOnCompanies.AlternativeAddress.delivery' does not depend on any axioms
 'GermanLegalLean.HGB.PublicServiceOnCompanies.Examples.civil_service_routes_remain_available_for_the_same_declaration' depends on axioms: [propext,

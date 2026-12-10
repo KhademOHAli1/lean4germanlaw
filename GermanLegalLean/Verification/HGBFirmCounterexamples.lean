@@ -7,6 +7,7 @@ import GermanLegalLean.Statutes.HGB.FirmTransferWithBusiness
 import GermanLegalLean.Statutes.HGB.FirmContinuationOnPartnerChange
 import GermanLegalLean.Statutes.HGB.AcquirerLiabilityOnFirmContinuationCases
 import GermanLegalLean.Statutes.HGB.FormerHolderAfterLiabilityCases
+import GermanLegalLean.Statutes.HGB.HeirBusinessLiabilityCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -189,5 +190,29 @@ theorem section_twenty_six_a_withdrawn_enforcement_application_does_not_preserve
 #print axioms section_twenty_six_a_withdrawn_enforcement_application_does_not_preserve_liability
 
 end FormerHolderAfterLiability
+
+section HeirBusinessLiability
+
+open HeirBusinessLiability
+open HeirBusinessLiability.Examples
+
+theorem section_twenty_seven_coheir_title_is_not_attribution_of_business_operation :
+    byAuthorisedCoheir.operates.established ∧ otherHeirOnOwnAccount.operates.established false := by decide
+
+theorem section_twenty_seven_a_timely_cessation_does_not_depend_on_an_open_extension_question :
+    (timelyDespiteUnresolvedDisclaimer.timely continued).established ∧
+    !((unresolvedDisclaimer.timely continued).established ||
+      (unresolvedDisclaimer.timely continued).established false) := by decide
+
+theorem section_twenty_seven_the_disclaimer_deadline_only_delays_the_ordinary_cutoff :
+    lateClosed.finalBoundary continued == some (date("2026-07-01")) ∧
+    lastForDisclaimer.finalBoundary continued == some (date("2026-10-01")) ∧
+    (afterDisclaimer.timely continued).established false := by decide
+
+#print axioms section_twenty_seven_coheir_title_is_not_attribution_of_business_operation
+#print axioms section_twenty_seven_a_timely_cessation_does_not_depend_on_an_open_extension_question
+#print axioms section_twenty_seven_the_disclaimer_deadline_only_delays_the_ordinary_cutoff
+
+end HeirBusinessLiability
 
 end GermanLegalLean.HGB.Verification

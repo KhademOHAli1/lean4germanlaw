@@ -100,6 +100,23 @@ structure RegisteredAgreement where
   withinAppropriatePeriod : Evidence := .unknown
   deriving Repr
 
+def RegisteredAgreement.discloses (p : RegisteredAgreement) (id holder : String) (asOf : Moment)
+    (source : String) : Guard := .all [
+  .check "Veröffentlichung und Eintragung betreffen genau die Erklärung des richtigen Inhabers"
+    (p.register.facts.factId == id && p.register.facts.partyInWhoseAffairs == holder &&
+      p.register.facts.transactionTime.noLaterThan asOf),
+  p.register.correctlyDisclosed source,
+  .fact "Eintragung und Bekanntmachung stehen im angemessenen zeitlichen Zusammenhang"
+    p.withinAppropriatePeriod [source]]
+
+def PartyNotification.deliveredFor (n : PartyNotification) (id recipient : String) (asOf : Moment)
+    (source : String) : Guard := .all [
+  .check "Die Mitteilung betrifft genau die Erklärung und den betroffenen Dritten"
+    (n.agreementId == id && n.recipient == recipient),
+  .fact "Die Mitteilung gibt den einschlägigen Inhalt zutreffend wieder" n.contentsMatch [source],
+  n.received.seen asOf "Der Dritte hat die Mitteilung erhalten" [source],
+  .fact "Die Mitteilung erfolgte im maßgeblichen zeitlichen Zusammenhang" n.communicatedInTime [source]]
+
 structure ContraryAgreement where
   id : String
   business : String
@@ -114,26 +131,16 @@ structure ContraryAgreement where
 def ContraryAgreement.registeredAndPublished (c : ContraryAgreement) (a : BusinessTakeover) : Guard :=
   match c.registerEntry with
   | none => .bottom
-  | some proof => .all [
-    .check "Veröffentlichung und Eintragung betreffen genau die abweichende Vereinbarung"
-      (proof.register.facts.factId == c.id && proof.register.facts.partyInWhoseAffairs == a.newHolder &&
-        proof.register.facts.transactionTime.noLaterThan a.assessment.asOf),
-    proof.register.correctlyDisclosed agreementSource,
-    .fact "Eintragung und Bekanntmachung sind zeitnah zum Geschäftsübergang erfolgt"
-      proof.withinAppropriatePeriod [agreementSource]]
+  | some proof => proof.discloses c.id a.newHolder a.assessment.asOf agreementSource
 
 def ContraryAgreement.individuallyCommunicated (c : ContraryAgreement)
     (a : BusinessTakeover) (o : BusinessObligation) : Guard :=
   match c.directNotice with
   | none => .bottom
   | some notice => .all [
-    .check "Ein Veräußerer oder Erwerber teilt dem konkret betroffenen Dritten diese Vereinbarung mit"
-      (notice.agreementId == c.id && notice.recipient == o.counterparty &&
-        (notice.sender == a.oldHolder || notice.sender == a.newHolder)),
-    .fact "Die Mitteilung gibt den einschlägigen Inhalt der Vereinbarung wieder" notice.contentsMatch [agreementSource],
-    notice.received.seen a.assessment.asOf "Der Dritte hat die Mitteilung erhalten" [agreementSource],
-    .fact "Die Mitteilung erfolgte im für diesen Dritten maßgeblichen zeitlichen Zusammenhang"
-      notice.communicatedInTime [agreementSource]]
+    .check "Die Mitteilung stammt vom Veräußerer oder Erwerber"
+      (notice.sender == a.oldHolder || notice.sender == a.newHolder),
+    notice.deliveredFor c.id o.counterparty a.assessment.asOf agreementSource]
 
 def ContraryAgreement.effectiveAgainst (c : ContraryAgreement)
     (a : BusinessTakeover) (o : BusinessObligation) : Guard := .all [
