@@ -1,3 +1,4 @@
+import GermanLegalLean.Statutes.HGB.SilentPartnershipSharingCases
 import GermanLegalLean.Statutes.HGB.SilentPartnershipCases
 namespace GermanLegalLean.HGB.Verification
 
@@ -26,5 +27,23 @@ theorem section_two_hundred_thirty_representative_binds_proprietor_only_in_busin
 #print axioms section_two_hundred_thirty_representative_binds_proprietor_only_in_business_scope
 
 end SilentPartnership
+
+section SilentPartnershipSharing
+
+open SilentPartnershipSharing.Examples
+
+theorem section_two_hundred_thirty_one_gap_differs_from_unknown_terms :
+    (noAgreement.appropriateShareControls .profit).established ∧
+    !(termsUnknown.appropriateShareControls .profit).established ∧
+    !(termsUnknown.appropriateShareControls .profit).established false := by decide
+
+theorem section_two_hundred_thirty_one_mandatory_profit_differs_from_waivable_loss :
+    lossExcluded.mayExcludeLoss.established ∧ lossExcluded.profitExclusionIneffective.established false ∧
+    bothExcluded.profitExclusionIneffective.established ∧ bothExcluded.effectiveFraction .profit = none := by decide
+
+#print axioms section_two_hundred_thirty_one_gap_differs_from_unknown_terms
+#print axioms section_two_hundred_thirty_one_mandatory_profit_differs_from_waivable_loss
+
+end SilentPartnershipSharing
 
 end GermanLegalLean.HGB.Verification

@@ -139,6 +139,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 230 prüft die vereinbarte Vermögenseinlage in das Handelsgewerbe eines anderen, ihren Übergang auf den Geschäftsinhaber und die Zuordnung der Betriebsgeschäfte im Außenverhältnis. [Quellenakte](../sources/hgb-packages/silent-partnership.json) · [BFH, VIII R 17/19](../sources/originals/bfh-viii-r-17-19/entscheidung.pdf#page=3)
 
+§ 231 prüft den angemessenen Gewinn- und Verlustanteil bei Vertragslücken, den zulässigen Ausschluss der Verlustbeteiligung und das Verbot des vollständigen Gewinnausschlusses. [Quellenakte](../sources/hgb-packages/silent-partnership-sharing.json) · [BFH, I R 4/14](../sources/originals/bfh-i-r-4-14/entscheidung.pdf#page=2)
+
 ## Aufrufe
 
 ```bash

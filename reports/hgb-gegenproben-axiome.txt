@@ -334,3 +334,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_two_hundred_thirty_representative_binds_proprietor_only_in_business_scope' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_two_hundred_thirty_one_gap_differs_from_unknown_terms' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_two_hundred_thirty_one_mandatory_profit_differs_from_waivable_loss' depends on axioms: [propext,
+ Quot.sound]

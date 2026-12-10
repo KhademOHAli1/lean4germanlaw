@@ -2,16 +2,16 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-61 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 391 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 61 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 61 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+62 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 394 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 62 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 62 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 232 Beweisterme und 692 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1633 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 235 Beweisterme und 696 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1647 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 391 der 391 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 394 der 394 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
-| 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 1 | 73 |
+| 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 2 | 72 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
 | 5 · Seehandel | 144 | 0 | 144 |
@@ -3171,6 +3171,44 @@ Für 391 der 391 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-shop-authority-cashier-notice` | Ein deutliches Schild verlangt Zahlung an der Kasse. Der Kunde musste das erkennen. | — | 3 | 0 |
 | `hgb-shop-authority-known-lack-of-authority` | Der Käufer weiß, dass der Mitarbeiter für den Verkauf keine Vollmacht hat. | — | 3 | 0 |
 | `hgb-shop-authority-knowledge-open` | Ob der Kunde die interne Einschränkung tatsächlich kannte, bleibt offen. | — | 1 | 2 |
+
+## Gewinn- und Verlustbeteiligung der stillen Gesellschafter nach § 231 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/silent-partnership-sharing.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/SilentPartnershipSharingCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 231 | 3 | 3 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die konkrete Vertragsauslegung einschließlich einer etwaigen gemeinsamen Festlegung für Gewinn und Verlust liegt der Prüfung zugrunde.
+- Die Angemessenheit einer Quote und ihre Höhe werden im Einzelfall festgestellt. Der Befund zum Gewinnverzicht beziffert keinen Ersatzanspruch und entscheidet nicht über den restlichen Vertrag.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 230 (§ 230 Abs. 1 HGB, vertragliche stille Beteiligung), § 232 (§ 232 Abs. 1 HGB, Jahresabrechnung und Auszahlung). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- BFH, Urteil vom 1. Oktober 2015 – I R 4/14, I R 4/14, Rn. 13, dispositive Verlustbeteiligung. [Archiv](../sources/originals/bfh-i-r-4-14/entscheidung.pdf) · [Gericht](https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/pdf/STRE201510286?type=1646225765)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-silent-partnership-sharing-agreed-profit` | Der Gesellschaftsvertrag beziffert die Gewinnquote auf ein Viertel. | — | 3 | 0 |
+| `hgb-silent-partnership-sharing-agreed-loss` | Der Gesellschaftsvertrag beziffert die Verlustquote auf ein Fünftel. | — | 3 | 0 |
+| `hgb-silent-partnership-sharing-appropriate-profit` | Die Gewinnquote ist unbestimmt. Ein Viertel ist nach den konkreten Umständen angemessen. | Für den Gewinnanteil gilt die den Umständen nach angemessene Quote. Der Gewinnanteil beträgt 1/4. | 2 | 0 |
+| `hgb-silent-partnership-sharing-appropriate-loss` | Die Verlustquote ist unbestimmt. Ein Sechstel ist nach den konkreten Umständen angemessen. | Für den Verlustanteil gilt die den Umständen nach angemessene Quote. Der Verlustanteil beträgt 1/6. | 2 | 0 |
+| `hgb-silent-partnership-sharing-missing-loss-only` | Die Gewinnquote ist vereinbart. Auch durch Vertragsauslegung bleibt der Verlustanteil unbestimmt. | Für den Verlustanteil gilt die den Umständen nach angemessene Quote. Der Verlustanteil beträgt 1/6. | 2 | 0 |
+| `hgb-silent-partnership-sharing-common-share-by-interpretation` | Nach Auslegung des Gesellschaftsvertrags gilt die bezifferte Gewinnquote auch für Verluste. | — | 3 | 0 |
+| `hgb-silent-partnership-sharing-appropriate-amount-open` | Der Vertrag bestimmt keine Quote. Die angemessene Quote wurde noch nicht ermittelt. | Für den Gewinnanteil gilt die den Umständen nach angemessene Quote. Eine bestimmte Quote für den Gewinnanteil ist nicht ausgewiesen. | 2 | 0 |
+| `hgb-silent-partnership-sharing-loss-excluded` | Der Vertrag schließt den stillen Gesellschafter nur vom Verlust aus. | Der Gesellschaftsvertrag schließt die Verlustbeteiligung zulässig aus | 2 | 0 |
+| `hgb-silent-partnership-sharing-profit-excluded` | Der Vertrag will den stillen Gesellschafter vollständig vom Gewinn ausschließen. | Der vollständige Gewinnausschluss ist mit einer stillen Beteiligung nach § 231 Abs. 2 HGB unvereinbar | 2 | 0 |
+| `hgb-silent-partnership-sharing-both-excluded` | Der Vertrag sieht weder Gewinn- noch Verlustbeteiligung vor. Die Gewinnklausel ist zu prüfen. | Der Gesellschaftsvertrag schließt die Verlustbeteiligung zulässig aus · Der vollständige Gewinnausschluss ist mit einer stillen Beteiligung nach § 231 Abs. 2 HGB unvereinbar | 1 | 0 |
+| `hgb-silent-partnership-sharing-exclusion-disputed` | Die Parteien streiten über die Auslegung der Ausschlussklauseln. | — | 0 | 3 |
+| `hgb-silent-partnership-sharing-terms-open` | Der Inhalt des Gesellschaftsvertrags ist ungeklärt. | — | 0 | 3 |
+| `hgb-silent-partnership-sharing-partnership-open` | Ob überhaupt ein stilles Gesellschaftsverhältnis besteht, ist ungeklärt. | — | 1 | 2 |
+| `hgb-silent-partnership-sharing-same-person` | Der Inhaber ist zugleich als einziger stiller Gesellschafter bezeichnet. | — | 3 | 0 |
 
 ## Vermögenseinlage und Außenwirkung der stillen Gesellschaft nach § 230 HGB
 

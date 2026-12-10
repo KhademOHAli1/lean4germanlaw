@@ -2328,6 +2328,10 @@ gllRule GermanLegalLean.HGB.SilentPartnership.Participation.inScope : Unit
 gllRule GermanLegalLean.HGB.SilentPartnership.Participation.mustContributeToProprietor : Unit
 gllRule GermanLegalLean.HGB.SilentPartnership.Performance.transfersToProprietor : Unit
 gllRule GermanLegalLean.HGB.SilentPartnership.Transaction.proprietorAloneThroughBusiness : Unit
+gllRule GermanLegalLean.HGB.SilentPartnershipSharing.Terms.appropriateShareControls : Unit
+gllRule GermanLegalLean.HGB.SilentPartnershipSharing.Terms.effectiveFraction : Unit
+gllRule GermanLegalLean.HGB.SilentPartnershipSharing.Terms.mayExcludeLoss : Unit
+gllRule GermanLegalLean.HGB.SilentPartnershipSharing.Terms.profitExclusionIneffective : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PenaltyReview.mayImpose : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.cessation : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.damagesPreserved : Unit
@@ -2357,6 +2361,12 @@ gllProof
   GermanLegalLean.HGB.SilentPartnership.Examples.performance_transfers_the_promised_asset_into_the_right_proprietors_assets : Unit
 gllProof
   GermanLegalLean.HGB.SilentPartnership.Examples.undertaking_requires_distinct_investor_and_qualifying_business : Unit
+gllProof
+  GermanLegalLean.HGB.SilentPartnershipSharing.Examples.agreed_loss_exclusion_can_yield_zero_without_excluding_profit : Unit
+gllProof
+  GermanLegalLean.HGB.SilentPartnershipSharing.Examples.profit_exclusion_is_not_enforceable_and_no_replacement_fraction_is_presumed : Unit
+gllProof
+  GermanLegalLean.HGB.SilentPartnershipSharing.Examples.undetermined_shares_use_the_appropriate_fraction_for_each_side : Unit
 gllProof
   GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.civil_claim_needs_direct_impact_and_is_independent_of_register_enforcement : Unit
 gllProof
@@ -2430,6 +2440,16 @@ gllProof
 'GermanLegalLean.HGB.SilentPartnership.Performance.transfersToProprietor' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.SilentPartnership.Transaction.proprietorAloneThroughBusiness' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipSharing.Examples.agreed_loss_exclusion_can_yield_zero_without_excluding_profit' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipSharing.Examples.profit_exclusion_is_not_enforceable_and_no_replacement_fraction_is_presumed' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipSharing.Examples.undetermined_shares_use_the_appropriate_fraction_for_each_side' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipSharing.Terms.appropriateShareControls' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipSharing.Terms.effectiveFraction' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipSharing.Terms.mayExcludeLoss' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipSharing.Terms.profitExclusionIneffective' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.civil_claim_needs_direct_impact_and_is_independent_of_register_enforcement' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.independent_damages_can_remain_without_a_cessation_claim' depends on axioms: [propext,
