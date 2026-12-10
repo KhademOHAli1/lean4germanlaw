@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-61 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 393 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 61 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 61 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+62 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 397 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 62 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 62 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 231 Beweisterme und 694 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1618 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 235 Beweisterme und 704 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1637 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 393 der 393 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 397 der 397 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 61 | 52 |
+| 1 · Handelsstand | 113 | 62 | 51 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -151,6 +151,46 @@ Für 393 der 393 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-broker-closing-note-wrong-recipient` | Die Nachricht über die Verweigerung geht an die verweigernde Partei zurück. | Der Handelsmakler schuldet die Zustellung der Schlußnote · Beide Parteien haben rechtzeitig eine unterzeichnete Schlußnote erhalten · Die für die Parteien bestimmten Ausfertigungen geben die vorgeschriebenen Angaben wieder · Die vorgesehenen Ausfertigungen wurden beiden Parteien zur Unterschrift zugestellt · Jeder Partei wurde die von der anderen unterzeichnete Schlußnote übersandt · Der Makler muss der anderen Partei die Verweigerung anzeigen | 1 | 0 |
 | `hgb-broker-closing-note-delayed-notice` | Der Makler verzögert die Nachricht über die Verweigerung schuldhaft. | Der Handelsmakler schuldet die Zustellung der Schlußnote · Beide Parteien haben rechtzeitig eine unterzeichnete Schlußnote erhalten · Die für die Parteien bestimmten Ausfertigungen geben die vorgeschriebenen Angaben wieder · Die vorgesehenen Ausfertigungen wurden beiden Parteien zur Unterschrift zugestellt · Jeder Partei wurde die von der anderen unterzeichnete Schlußnote übersandt · Der Makler muss der anderen Partei die Verweigerung anzeigen | 1 | 0 |
 | `hgb-broker-closing-note-unrelated-refusal` | Die erklärte Ablehnung bezieht sich auf ein anderes Schriftstück. | Der Handelsmakler schuldet die Zustellung der Schlußnote · Beide Parteien haben rechtzeitig eine unterzeichnete Schlußnote erhalten · Die für die Parteien bestimmten Ausfertigungen geben die vorgeschriebenen Angaben wieder · Die vorgesehenen Ausfertigungen wurden beiden Parteien zur Unterschrift zugestellt · Jeder Partei wurde die von der anderen unterzeichnete Schlußnote übersandt | 2 | 0 |
+
+## Vorbehaltene Bezeichnung der Gegenpartei und Erfüllung durch den Makler nach § 95 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/broker-reserved-party.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/BrokerReservedPartyCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 95 | 4 | 4 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Fristende, Berechtigung von Einwendungen und letzter Zeitpunkt für eine im Einzelfall noch unverzügliche Antwort sind Tatsachen- und Wertungseingaben. Im Modell gilt keine feste Zahl an Kalendertagen.
+- Eine nach Fristablauf einvernehmlich angenommene Gegenpartei oder Vertragsänderung bleibt einem gesonderten Rechtsgrund vorbehalten. Leistungsinhalt, Gegenrechte und Abwicklung werden gesondert beurteilt.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 93 (§ 93 Abs. 1 HGB, Handelsmakler), § 94 (§ 94 Abs. 1 HGB, Schlußnote des vermittelten Geschäfts), § 104 (§ 104 Satz 1 HGB, Ausnahme im Warenkleinverkehr). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 121 (§ 121 Abs. 1 Satz 1 BGB, Begriff der Unverzüglichkeit). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-broker-reserved-party-timely` | Die Partei nimmt die Note mit Vorbehalt an und erfährt fristgerecht den Namen der unbedenklichen Gegenpartei. | Die Partei ist an das Geschäft mit der nachträglich bezeichneten Gegenpartei gebunden · Die Bezeichnung entspricht der maßgeblichen Frist | 3 | 0 |
+| `hgb-broker-reserved-party-no-reservation` | Die angenommene Note enthält keinen Bezeichnungsvorbehalt. | — | 5 | 0 |
+| `hgb-broker-reserved-party-not-accepted` | Die Partei nimmt die Schlußnote nicht an. | — | 5 | 0 |
+| `hgb-broker-reserved-party-wrong-recipient` | Die Bezeichnung der Gegenpartei wird nur einem Dritten mitgeteilt. | Ein gesetzlicher Grund für die Inanspruchnahme des Handelsmaklers liegt vor · Die Partei kann den Makler auf Erfüllung in Anspruch nehmen | 3 | 0 |
+| `hgb-broker-reserved-party-justified-objection` | Gegen die bezeichnete Firma bestehen begründete Einwendungen. | Die Bezeichnung entspricht der maßgeblichen Frist · Ein gesetzlicher Grund für die Inanspruchnahme des Handelsmaklers liegt vor · Die Partei kann den Makler auf Erfüllung in Anspruch nehmen | 2 | 0 |
+| `hgb-broker-reserved-party-open-objection` | Die Berechtigung der Einwendungen gegen die Gegenpartei ist ungeklärt. | Die Bezeichnung entspricht der maßgeblichen Frist | 1 | 3 |
+| `hgb-broker-reserved-party-late-under-local-period` | Die Bezeichnung geht nach dem Ende der ortsüblichen Frist zu. | Ein gesetzlicher Grund für die Inanspruchnahme des Handelsmaklers liegt vor · Die Partei kann den Makler auf Erfüllung in Anspruch nehmen | 3 | 0 |
+| `hgb-broker-reserved-party-reasonable-period` | Es besteht keine ortsübliche Frist. Die Bezeichnung geht am Ende der angemessenen Frist zu. | Die Partei ist an das Geschäft mit der nachträglich bezeichneten Gegenpartei gebunden · Die Bezeichnung entspricht der maßgeblichen Frist | 3 | 0 |
+| `hgb-broker-reserved-party-period-open` | Die maßgebliche Bezeichnungsfrist ist noch nicht festgestellt. | — | 1 | 4 |
+| `hgb-broker-reserved-party-omitted` | Der Makler benennt bis zum Ablauf der Frist keine Gegenpartei. | Ein gesetzlicher Grund für die Inanspruchnahme des Handelsmaklers liegt vor · Die Partei kann den Makler auf Erfüllung in Anspruch nehmen | 3 | 0 |
+| `hgb-broker-reserved-party-still-time` | Die Bezeichnungsfrist läuft noch. | — | 5 | 0 |
+| `hgb-broker-reserved-party-prompt-demand` | Die Partei erklärt auf Aufforderung unverzüglich, dass sie Erfüllung verlangt. | Ein gesetzlicher Grund für die Inanspruchnahme des Handelsmaklers liegt vor · Die Partei kann den Makler auf Erfüllung in Anspruch nehmen | 3 | 0 |
+| `hgb-broker-reserved-party-no-answer` | Die Partei schweigt nach der Aufforderung über den Zeitraum für eine unverzügliche Antwort hinaus. | Ein gesetzlicher Grund für die Inanspruchnahme des Handelsmaklers liegt vor · Der Erfüllungsanspruch ist wegen fehlender unverzüglicher Erklärung ausgeschlossen | 3 | 0 |
+| `hgb-broker-reserved-party-response-window-open` | Die Aufforderung ist erst soeben zugegangen. | Ein gesetzlicher Grund für die Inanspruchnahme des Handelsmaklers liegt vor · Die Partei kann den Makler auf Erfüllung in Anspruch nehmen | 3 | 0 |
+| `hgb-broker-reserved-party-equivocal` | Die Antwort lässt offen, ob die Partei Erfüllung verlangt. | Ein gesetzlicher Grund für die Inanspruchnahme des Handelsmaklers liegt vor · Der Erfüllungsanspruch ist wegen fehlender unverzüglicher Erklärung ausgeschlossen | 3 | 0 |
+| `hgb-broker-reserved-party-declines` | Die Partei lehnt auf die Aufforderung hin unverzüglich die Erfüllung ab. | Ein gesetzlicher Grund für die Inanspruchnahme des Handelsmaklers liegt vor | 4 | 0 |
+| `hgb-broker-reserved-party-late-answer` | Eine eindeutige Antwort geht schuldhaft verspätet zu. | Ein gesetzlicher Grund für die Inanspruchnahme des Handelsmaklers liegt vor · Der Erfüllungsanspruch ist wegen fehlender unverzüglicher Erklärung ausgeschlossen | 3 | 0 |
+| `hgb-broker-reserved-party-premature-request` | Der Makler fordert die Entscheidung, bevor ein gesetzlicher Erfüllungsgrund vorliegt. | Ein gesetzlicher Grund für die Inanspruchnahme des Handelsmaklers liegt vor · Die Partei kann den Makler auf Erfüllung in Anspruch nehmen | 3 | 0 |
+| `hgb-broker-reserved-party-request-for-another-deal` | Die unbeantwortete Aufforderung betrifft ein anderes Geschäft. | Ein gesetzlicher Grund für die Inanspruchnahme des Handelsmaklers liegt vor · Die Partei kann den Makler auf Erfüllung in Anspruch nehmen | 3 | 0 |
 
 ## Begriff und sachlicher Anwendungsbereich des Handelsmaklers nach § 93 HGB
 

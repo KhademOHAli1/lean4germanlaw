@@ -170,3 +170,5 @@ Prüfdatum 2026-12-10. § 58 HGB und Abschluss des Abschnitts Prokura und Handlu
 Prüfdatum 2026-12-10. § 93 HGB. Der Prüflauf bestätigt 60 Normpakete, 227 Lean-Nachweise, 1597 ausgeführte Fälle und 164 gesonderte Gegenproben. Das Paket umfasst 3 Aussagen und 16 Fälle. Für jede inventarisierte Aussage liegen gestützte und widerlegte Fallbefunde vor.
 
 Prüfdatum 2026-12-10. § 94 HGB. Der Prüflauf bestätigt 61 Normpakete, 231 Lean-Nachweise, 1618 ausgeführte Fälle und 166 gesonderte Gegenproben. Das Paket umfasst 4 Aussagen und 21 Fälle. Für jede inventarisierte Aussage liegen gestützte und widerlegte Fallbefunde vor.
+
+Prüfdatum 2026-12-10. § 95 HGB. Der Prüflauf bestätigt 62 Normpakete, 235 Lean-Nachweise, 1637 ausgeführte Fälle und 168 gesonderte Gegenproben. Das Paket umfasst 4 Aussagen und 19 Fälle. Für jede inventarisierte Aussage liegen gestützte und widerlegte Fallbefunde vor.

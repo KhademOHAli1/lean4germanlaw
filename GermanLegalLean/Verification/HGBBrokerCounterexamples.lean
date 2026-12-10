@@ -1,5 +1,6 @@
 import GermanLegalLean.Statutes.HGB.BrokerStatusCases
 import GermanLegalLean.Statutes.HGB.BrokerClosingNoteCases
+import GermanLegalLean.Statutes.HGB.BrokerReservedPartyCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -38,5 +39,22 @@ theorem section_94_wrong_recipient_does_not_complete_exchange_or_notice :
 #print axioms section_94_wrong_recipient_does_not_complete_exchange_or_notice
 
 end BrokerClosingNote
+
+section BrokerReservedParty
+
+open BrokerReservedParty
+open BrokerReservedParty.Examples
+
+theorem section_95_nomination_deadline_tracks_applicable_standard :
+    late.inTime.established false ∧ reasonable.boundToNominee.established ∧ stillTime.groundForPerformance.established false := by decide
+
+#print axioms section_95_nomination_deadline_tracks_applicable_standard
+
+theorem section_95_broker_request_and_response_matter :
+    prematureRequest.excludedAfterRequest.established false ∧ silence.excludedAfterRequest.established ∧ answered.maySeekBrokerPerformance.established := by decide
+
+#print axioms section_95_broker_request_and_response_matter
+
+end BrokerReservedParty
 
 end GermanLegalLean.HGB.Verification

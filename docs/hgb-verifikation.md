@@ -137,6 +137,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 94 erfasst Inhalt und Zustellung der Schlußnote, den Austausch der unterschriebenen Exemplare und die Benachrichtigung bei Verweigerung. [Quellenakte](../sources/hgb-packages/broker-closing-note.json)
 
+§ 95 regelt den Vorbehalt der späteren Benennung, die Frist nach Ortsgebrauch oder Angemessenheit und die Folgen einer unterbliebenen oder beanstandeten Benennung. Die Fälle prüfen auch das Erfüllungsverlangen und den Ausschluss nach Aufforderung. [Quellenakte](../sources/hgb-packages/broker-reserved-party.json)
+
 ## Aufrufe
 
 ```bash

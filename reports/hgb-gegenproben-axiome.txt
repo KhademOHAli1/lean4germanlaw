@@ -330,3 +330,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_94_wrong_recipient_does_not_complete_exchange_or_notice' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_95_nomination_deadline_tracks_applicable_standard' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_95_broker_request_and_response_matter' depends on axioms: [propext,
+ Quot.sound]
