@@ -460,3 +460,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_371_branch_location_is_irrelevant_to_an_action_on_a_different_subject' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_372_knowledge_at_satisfaction_does_not_change_its_absence_at_lis_pendens' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_372_finality_before_judgment_cannot_bind_an_acquirer' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_372_original_possession_cannot_be_substituted_by_evidence_of_a_later_sale' depends on axioms: [propext,
+ Quot.sound]

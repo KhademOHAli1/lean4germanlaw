@@ -195,6 +195,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 371 HGB behandelt das Befriedigungsrecht aus dem zurückbehaltenen Gegenstand und den Vorrang gegenüber einem gebundenen Drittrecht. Das Paket prüft die Wartewoche beim Pfandverkauf, den rechtzeitig erlangten vollstreckbaren Titel gegen den maßgeblichen Eigentümer oder Schuldner sowie die örtlichen Gerichtsstände für die Gestattungsklage. [Quellenakte](../sources/hgb-packages/commercial-retention-satisfaction.json)
 
+§ 372 HGB bestimmt für die Befriedigung, wann der Schuldner weiterhin als Eigentümer gilt und wann ein späterer Erwerber ein rechtskräftiges Gestattungsurteil gegen sich gelten lassen muss. Für die Kenntnis des Gläubigers gelten zwei Zeitpunkte, die Befriedigung und der Eintritt der Rechtshängigkeit. [Quellenakte](../sources/hgb-packages/commercial-retention-ownership.json)
+
 ## Aufrufe
 
 ```bash

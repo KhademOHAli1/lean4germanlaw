@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-89 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 480 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 89 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 89 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+90 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 482 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 90 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 90 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 321 Beweisterme und 850 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 2059 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 324 Beweisterme und 854 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 2079 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 480 der 480 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 482 der 482 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 29 | 121 |
+| 4 · Handelsgeschäfte | 150 | 30 | 120 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -1371,6 +1371,47 @@ Für 480 der 480 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commercial-remuneration-later-outlay` | Eine Auslage wird erst nach dem Prüfzeitpunkt geleistet. | Für die Leistung kann ortsübliche Provision gefordert werden | 2 | 0 |
 | `hgb-commercial-remuneration-unrelated-outlay` | Die erfasste Überweisung ist keine vermögenswerte Leistung im Sinne des § 354 Abs. 2 HGB. | Für die Leistung kann ortsübliche Provision gefordert werden | 2 | 0 |
 | `hgb-commercial-remuneration-outlay-open` | Die Art der behaupteten vermögenswerten Leistung ist ungeklärt. | Für die Leistung kann ortsübliche Provision gefordert werden | 1 | 1 |
+
+## Eigentumsvermutung und Urteilswirkung nach § 372 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-retention-ownership.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialRetentionOwnershipCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 372 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Das Paket entscheidet über die Wirkung der Eigentümerstellung allein für die Befriedigung aus dem zurückbehaltenen Gegenstand und die gesetzliche Erstreckung des konkret rechtskräftigen Gestattungsurteils.
+- Besitz- und Eigentumserwerb, tatsächliche Kenntnis, Eintritt der Rechtshängigkeit und Rechtskraft sind Eingaben. Andere Voraussetzungen der Rechtsnachfolge, Titelerteilung, Vollstreckung und gutgläubigen Verfügung werden nicht geprüft.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 369 (§ 369 Abs. 1 HGB), § 371 (§ 371 Abs. 3 und 4 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- ZPO § 261 (§ 261 Abs. 1 ZPO), § 322 (§ 322 Abs. 1 ZPO), § 325 (§ 325 Abs. 1 ZPO), § 705 (§ 705 ZPO). [Archiv](../sources/originals/zpo-gii-xml-20261130-215505/zpo.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/zpo/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commercial-retention-ownership-later-acquisition` | Der Schuldner war beim Besitzerwerb Eigentümer. Er überträgt das Eigentum später, ohne dass der Gläubiger davon weiß. | Für die Befriedigung gilt der Schuldner weiterhin als Eigentümer · Der Dritte muss das rechtskräftige Urteil über die Gestattung gegen sich gelten lassen | 0 | 0 |
+| `hgb-commercial-retention-ownership-ownership-was-missing` | Der Schuldner war beim Besitzerwerb des Gläubigers kein Eigentümer. | Der Dritte muss das rechtskräftige Urteil über die Gestattung gegen sich gelten lassen | 1 | 0 |
+| `hgb-commercial-retention-ownership-original-ownership-open` | Das Eigentum des Schuldners beim Besitzerwerb ist ungeklärt. | Der Dritte muss das rechtskräftige Urteil über die Gestattung gegen sich gelten lassen | 0 | 1 |
+| `hgb-commercial-retention-ownership-knowledge-at-satisfaction` | Erst nach Eintritt der Rechtshängigkeit erfährt der Gläubiger vom Verlust des Schuldnereigentums. | Der Dritte muss das rechtskräftige Urteil über die Gestattung gegen sich gelten lassen | 1 | 0 |
+| `hgb-commercial-retention-ownership-knowledge-at-satisfaction-open` | Die Kenntnis des Gläubigers vom Eigentumsverlust bei Befriedigung ist streitig. | Der Dritte muss das rechtskräftige Urteil über die Gestattung gegen sich gelten lassen | 0 | 1 |
+| `hgb-commercial-retention-ownership-exercise-averted` | Der Schuldner hat eine taugliche Sicherheit geleistet. Das Retentionsrecht ist nicht ausübbar. | Der Dritte muss das rechtskräftige Urteil über die Gestattung gegen sich gelten lassen | 1 | 0 |
+| `hgb-commercial-retention-ownership-acquisition-after-lis-pendens` | Der Dritte erwirbt das Eigentum nach Eintritt der Rechtshängigkeit. | Für die Befriedigung gilt der Schuldner weiterhin als Eigentümer · Der Dritte muss das rechtskräftige Urteil über die Gestattung gegen sich gelten lassen | 0 | 0 |
+| `hgb-commercial-retention-ownership-acquisition-before-possession` | Der Dritte erwirbt das Eigentum vor Besitzerwerb des Gläubigers. | Für die Befriedigung gilt der Schuldner weiterhin als Eigentümer | 1 | 0 |
+| `hgb-commercial-retention-ownership-acquisition-at-possession` | Der Dritte erwirbt das Eigentum gleichzeitig mit dem Besitzerwerb des Gläubigers. | Für die Befriedigung gilt der Schuldner weiterhin als Eigentümer | 1 | 0 |
+| `hgb-commercial-retention-ownership-purchase-from-another` | Der Dritte erwirbt das Eigentum von einer anderen Person als dem Schuldner. | Für die Befriedigung gilt der Schuldner weiterhin als Eigentümer | 1 | 0 |
+| `hgb-commercial-retention-ownership-purchase-other-asset` | Der Kauf des Dritten betrifft eine andere Sache. | Für die Befriedigung gilt der Schuldner weiterhin als Eigentümer | 1 | 0 |
+| `hgb-commercial-retention-ownership-no-acquisition-of-title` | Das Geschäft des Dritten bewirkt keinen Eigentumsübergang. | Für die Befriedigung gilt der Schuldner weiterhin als Eigentümer | 1 | 0 |
+| `hgb-commercial-retention-ownership-acquisition-time-open` | Der Zeitpunkt des Eigentumserwerbs durch den Dritten ist nicht festgestellt. | Für die Befriedigung gilt der Schuldner weiterhin als Eigentümer | 0 | 1 |
+| `hgb-commercial-retention-ownership-knowledge-at-lis-pendens` | Bei Eintritt der Rechtshängigkeit kennt der Gläubiger den Eigentumsverlust. | — | 2 | 0 |
+| `hgb-commercial-retention-ownership-knowledge-at-lis-pendens-open` | Ob der Gläubiger bei Eintritt der Rechtshängigkeit vom Verlust des Eigentums wusste, bleibt offen. | Für die Befriedigung gilt der Schuldner weiterhin als Eigentümer | 0 | 1 |
+| `hgb-commercial-retention-ownership-judgment-not-final` | Das Urteil ist noch nicht rechtskräftig. | Für die Befriedigung gilt der Schuldner weiterhin als Eigentümer | 1 | 0 |
+| `hgb-commercial-retention-ownership-finality-open` | Der Eintritt der Rechtskraft ist ungeklärt. | Für die Befriedigung gilt der Schuldner weiterhin als Eigentümer | 0 | 1 |
+| `hgb-commercial-retention-ownership-different-proceeding` | Das Urteil erging in einer anderen Angelegenheit als der Gestattung der Befriedigung. | Für die Befriedigung gilt der Schuldner weiterhin als Eigentümer | 1 | 0 |
+| `hgb-commercial-retention-ownership-different-defendant` | Das Urteil erging zwischen dem Gläubiger und einer anderen Person als dem Schuldner. | Für die Befriedigung gilt der Schuldner weiterhin als Eigentümer | 1 | 0 |
+| `hgb-commercial-retention-ownership-different-claim` | Das Urteil gestattet die Befriedigung einer anderen Forderung. | Für die Befriedigung gilt der Schuldner weiterhin als Eigentümer | 1 | 0 |
 
 ## Befriedigung aus zurückbehaltenen Gegenständen nach § 371 HGB
 
