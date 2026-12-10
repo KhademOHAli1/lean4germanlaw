@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-60 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 389 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 60 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 60 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+61 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 393 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 61 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 61 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 227 Beweisterme und 683 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1597 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 231 Beweisterme und 694 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1618 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 389 der 389 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 393 der 393 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 60 | 53 |
+| 1 · Handelsstand | 113 | 61 | 52 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -108,6 +108,49 @@ Für 389 der 389 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-agricultural-scale-open` | Art und Umfang des Forstbetriebs sind noch nicht hinreichend beurteilt. | § 1 ist auf den Betrieb nicht anzuwenden · Der Betrieb erlangt die Kaufmannseigenschaft durch die einschlägige Eintragung · Die Löschung der eingetragenen Firma richtet sich nach den allgemeinen Vorschriften für kaufmännische Firmen | 1 | 1 |
 | `hgb-agricultural-ancillary` | Der eingetragene Laden ist nur ein Nebengewerbe des betriebenen Forstbetriebs. | § 1 ist auf den Betrieb nicht anzuwenden · Die Eintragung nach §§ 2 und 3 steht dem Betrieb offen · Der Betrieb erlangt die Kaufmannseigenschaft durch die einschlägige Eintragung · Die Löschung der eingetragenen Firma richtet sich nach den allgemeinen Vorschriften für kaufmännische Firmen · Absätze 1 und 2 gelten für das verbundene Nebengewerbe entsprechend | 0 | 0 |
 | `hgb-agricultural-unrelated` | Die rechtlich maßgebliche Verbindung des Ladens mit dem Forstbetrieb ist ausdrücklich widerlegt. | — | 5 | 0 |
+
+## Zustellung, Inhalt und Austausch der Schlußnote nach § 94 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/broker-closing-note.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/BrokerClosingNoteCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 94 | 4 | 4 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die reguläre Schlußnote wird für ein bestimmtes Geschäft zwischen zwei Parteien geprüft. Der Sonderfall der vorbehaltenen Gegenpartei wird in § 95 HGB behandelt.
+- Vertragsdaten sind inhaltlich normalisierte Tatsachen. Der Eingabefall bezeichnet mit den Verkaufsdaten einen Waren- oder Wertpapierverkauf. Auslegung von Urkunden, Echtheit von Unterschriften und schuldhaftes Zögern bedürfen der Feststellung.
+- Das Modell prüft die Maklerpflichten. Beweiswirkung, Einwendungen gegen den Hauptvertrag und Schadensersatzansprüche sind gesondert zu beurteilen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 93 (§ 93 Abs. 1 HGB, persönlicher und sachlicher Anwendungsbereich), § 104 (§ 104 Satz 1 HGB, Warengeschäfte im Kleinverkehr). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 121 (§ 121 Abs. 1 Satz 1 BGB, Begriff der Unverzüglichkeit). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-broker-closing-note-ordinary-sale` | Beim Warenverkauf mit späterer Erfüllung werden vollständige Schlußnoten zugestellt, unterzeichnet und ausgetauscht. | Der Handelsmakler schuldet die Zustellung der Schlußnote · Beide Parteien haben rechtzeitig eine unterzeichnete Schlußnote erhalten · Die für die Parteien bestimmten Ausfertigungen geben die vorgeschriebenen Angaben wieder · Die vorgesehenen Ausfertigungen wurden beiden Parteien zur Unterschrift zugestellt · Jeder Partei wurde die von der anderen unterzeichnete Schlußnote übersandt | 2 | 0 |
+| `hgb-broker-closing-note-single-waiver` | Nur eine Partei hat einen Erlass der Schlußnoten für beide Parteien erklärt. | Der Handelsmakler schuldet die Zustellung der Schlußnote · Beide Parteien haben rechtzeitig eine unterzeichnete Schlußnote erhalten · Die für die Parteien bestimmten Ausfertigungen geben die vorgeschriebenen Angaben wieder · Die vorgesehenen Ausfertigungen wurden beiden Parteien zur Unterschrift zugestellt · Jeder Partei wurde die von der anderen unterzeichnete Schlußnote übersandt | 2 | 0 |
+| `hgb-broker-closing-note-joint-waiver` | Beide Parteien erlassen dem Makler die Schlußnotenpflicht. | — | 7 | 0 |
+| `hgb-broker-closing-note-trade-usage` | Für diese Warengattung entbindet der einschlägige Ortsgebrauch von der Schlußnote. | — | 7 | 0 |
+| `hgb-broker-closing-note-retail` | Der Makler vermittelt ein Warengeschäft im Kleinverkehr. | — | 7 | 0 |
+| `hgb-broker-closing-note-not-concluded` | Die Verhandlungen haben noch zu keinem Geschäftsabschluss geführt. | — | 7 | 0 |
+| `hgb-broker-closing-note-one-copy` | Es gibt nur eine an den Auftraggeber zugestellte Ausfertigung. | Der Handelsmakler schuldet die Zustellung der Schlußnote · Jeder Partei wurde die von der anderen unterzeichnete Schlußnote übersandt | 5 | 0 |
+| `hgb-broker-closing-note-wrong-signature` | Die an eine Partei geschickte Ausfertigung trägt statt der Maklerunterschrift deren eigenen Namen. | Der Handelsmakler schuldet die Zustellung der Schlußnote · Die für die Parteien bestimmten Ausfertigungen geben die vorgeschriebenen Angaben wieder · Jeder Partei wurde die von der anderen unterzeichnete Schlußnote übersandt | 4 | 0 |
+| `hgb-broker-closing-note-delay-unknown` | Ob eine Partei ihre Ausfertigung ohne schuldhaftes Zögern erhielt, ist offen. | Der Handelsmakler schuldet die Zustellung der Schlußnote · Die für die Parteien bestimmten Ausfertigungen geben die vorgeschriebenen Angaben wieder · Jeder Partei wurde die von der anderen unterzeichnete Schlußnote übersandt | 2 | 2 |
+| `hgb-broker-closing-note-late-service` | Eine der Ausfertigungen wurde schuldhaft verzögert zugestellt. | Der Handelsmakler schuldet die Zustellung der Schlußnote · Die für die Parteien bestimmten Ausfertigungen geben die vorgeschriebenen Angaben wieder · Jeder Partei wurde die von der anderen unterzeichnete Schlußnote übersandt | 4 | 0 |
+| `hgb-broker-closing-note-wrong-conditions` | Die Ausfertigung enthält eine andere Lieferbedingung als vereinbart. | Der Handelsmakler schuldet die Zustellung der Schlußnote · Jeder Partei wurde die von der anderen unterzeichnete Schlußnote übersandt | 5 | 0 |
+| `hgb-broker-closing-note-wrong-price` | In der Schlußnote steht ein abweichender Kaufpreis. | Der Handelsmakler schuldet die Zustellung der Schlußnote · Jeder Partei wurde die von der anderen unterzeichnete Schlußnote übersandt | 5 | 0 |
+| `hgb-broker-closing-note-missing-quantity` | Die Schlußnote lässt beim Warenkauf die Menge aus. | Der Handelsmakler schuldet die Zustellung der Schlußnote · Jeder Partei wurde die von der anderen unterzeichnete Schlußnote übersandt | 5 | 0 |
+| `hgb-broker-closing-note-immediate` | Die Parteien sollen das Geschäft sofort erfüllen. | Der Handelsmakler schuldet die Zustellung der Schlußnote · Beide Parteien haben rechtzeitig eine unterzeichnete Schlußnote erhalten · Die für die Parteien bestimmten Ausfertigungen geben die vorgeschriebenen Angaben wieder | 4 | 0 |
+| `hgb-broker-closing-note-informational-copy` | Eine der Ausfertigungen wird lediglich zur Information versandt. | Der Handelsmakler schuldet die Zustellung der Schlußnote · Beide Parteien haben rechtzeitig eine unterzeichnete Schlußnote erhalten · Die für die Parteien bestimmten Ausfertigungen geben die vorgeschriebenen Angaben wieder · Jeder Partei wurde die von der anderen unterzeichnete Schlußnote übersandt | 3 | 0 |
+| `hgb-broker-closing-note-wrong-countersignature` | Die unterschriebene Note geht an ihren eigenen Unterzeichner zurück. | Der Handelsmakler schuldet die Zustellung der Schlußnote · Beide Parteien haben rechtzeitig eine unterzeichnete Schlußnote erhalten · Die für die Parteien bestimmten Ausfertigungen geben die vorgeschriebenen Angaben wieder · Die vorgesehenen Ausfertigungen wurden beiden Parteien zur Unterschrift zugestellt | 3 | 0 |
+| `hgb-broker-closing-note-acceptance-refused` | Eine Partei verweigert die Annahme der Schlußnote. Der Makler unterrichtet unverzüglich die andere Partei. | Der Handelsmakler schuldet die Zustellung der Schlußnote · Beide Parteien haben rechtzeitig eine unterzeichnete Schlußnote erhalten · Die für die Parteien bestimmten Ausfertigungen geben die vorgeschriebenen Angaben wieder · Die vorgesehenen Ausfertigungen wurden beiden Parteien zur Unterschrift zugestellt · Jeder Partei wurde die von der anderen unterzeichnete Schlußnote übersandt · Der Makler muss der anderen Partei die Verweigerung anzeigen · Die andere Partei wurde unverzüglich von der Verweigerung unterrichtet | 0 | 0 |
+| `hgb-broker-closing-note-signature-refused` | Eine Partei verweigert die Unterschrift. Der Makler unterrichtet unverzüglich die andere Partei. | Der Handelsmakler schuldet die Zustellung der Schlußnote · Beide Parteien haben rechtzeitig eine unterzeichnete Schlußnote erhalten · Die für die Parteien bestimmten Ausfertigungen geben die vorgeschriebenen Angaben wieder · Die vorgesehenen Ausfertigungen wurden beiden Parteien zur Unterschrift zugestellt · Jeder Partei wurde die von der anderen unterzeichnete Schlußnote übersandt · Der Makler muss der anderen Partei die Verweigerung anzeigen · Die andere Partei wurde unverzüglich von der Verweigerung unterrichtet | 0 | 0 |
+| `hgb-broker-closing-note-wrong-recipient` | Die Nachricht über die Verweigerung geht an die verweigernde Partei zurück. | Der Handelsmakler schuldet die Zustellung der Schlußnote · Beide Parteien haben rechtzeitig eine unterzeichnete Schlußnote erhalten · Die für die Parteien bestimmten Ausfertigungen geben die vorgeschriebenen Angaben wieder · Die vorgesehenen Ausfertigungen wurden beiden Parteien zur Unterschrift zugestellt · Jeder Partei wurde die von der anderen unterzeichnete Schlußnote übersandt · Der Makler muss der anderen Partei die Verweigerung anzeigen | 1 | 0 |
+| `hgb-broker-closing-note-delayed-notice` | Der Makler verzögert die Nachricht über die Verweigerung schuldhaft. | Der Handelsmakler schuldet die Zustellung der Schlußnote · Beide Parteien haben rechtzeitig eine unterzeichnete Schlußnote erhalten · Die für die Parteien bestimmten Ausfertigungen geben die vorgeschriebenen Angaben wieder · Die vorgesehenen Ausfertigungen wurden beiden Parteien zur Unterschrift zugestellt · Jeder Partei wurde die von der anderen unterzeichnete Schlußnote übersandt · Der Makler muss der anderen Partei die Verweigerung anzeigen | 1 | 0 |
+| `hgb-broker-closing-note-unrelated-refusal` | Die erklärte Ablehnung bezieht sich auf ein anderes Schriftstück. | Der Handelsmakler schuldet die Zustellung der Schlußnote · Beide Parteien haben rechtzeitig eine unterzeichnete Schlußnote erhalten · Die für die Parteien bestimmten Ausfertigungen geben die vorgeschriebenen Angaben wieder · Die vorgesehenen Ausfertigungen wurden beiden Parteien zur Unterschrift zugestellt · Jeder Partei wurde die von der anderen unterzeichnete Schlußnote übersandt | 2 | 0 |
 
 ## Begriff und sachlicher Anwendungsbereich des Handelsmaklers nach § 93 HGB
 

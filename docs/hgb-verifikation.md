@@ -135,6 +135,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 93 bestimmt den Status des Handelsmaklers nach Auftrag, Tätigkeit und Geschäftsgegenstand. Die Fallproben betreffen auch Grundstücksvermittlung, dauernde Betrauung und kleingewerbliche Tätigkeit. [Quellenakte](../sources/hgb-packages/broker-status.json)
 
+§ 94 erfasst Inhalt und Zustellung der Schlußnote, den Austausch der unterschriebenen Exemplare und die Benachrichtigung bei Verweigerung. [Quellenakte](../sources/hgb-packages/broker-closing-note.json)
+
 ## Aufrufe
 
 ```bash

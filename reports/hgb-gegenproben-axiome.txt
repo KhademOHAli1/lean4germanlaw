@@ -326,3 +326,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_93_land_is_excluded_independently_of_business_size' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_94_dispensation_requires_both_parties' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_94_wrong_recipient_does_not_complete_exchange_or_notice' depends on axioms: [propext,
+ Quot.sound]

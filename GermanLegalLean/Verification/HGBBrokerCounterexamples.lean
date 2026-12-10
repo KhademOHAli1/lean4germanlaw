@@ -1,4 +1,5 @@
 import GermanLegalLean.Statutes.HGB.BrokerStatusCases
+import GermanLegalLean.Statutes.HGB.BrokerClosingNoteCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -20,5 +21,22 @@ theorem section_93_land_is_excluded_independently_of_business_size :
 #print axioms section_93_land_is_excluded_independently_of_business_size
 
 end BrokerStatus
+
+section BrokerClosingNote
+
+open BrokerClosingNote
+open BrokerClosingNote.Examples
+
+theorem section_94_dispensation_requires_both_parties :
+    oneWaiver.noteDue.established ∧ waived.noteDue.established false ∧ retail.noteDue.established false := by decide
+
+#print axioms section_94_dispensation_requires_both_parties
+
+theorem section_94_wrong_recipient_does_not_complete_exchange_or_notice :
+    wrongExchange.submittedForSignatures.established ∧ wrongExchange.exchangedSignedNotes.established false ∧ wrongAddressee.notifiedOtherParty.established false := by decide
+
+#print axioms section_94_wrong_recipient_does_not_complete_exchange_or_notice
+
+end BrokerClosingNote
 
 end GermanLegalLean.HGB.Verification
