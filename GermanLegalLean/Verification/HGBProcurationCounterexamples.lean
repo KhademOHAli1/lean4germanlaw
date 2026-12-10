@@ -6,6 +6,7 @@ import GermanLegalLean.Statutes.HGB.ProcurationLifecycleCases
 import GermanLegalLean.Statutes.HGB.ProcurationRegistrationCases
 import GermanLegalLean.Statutes.HGB.CommercialAuthorityCases
 import GermanLegalLean.Statutes.HGB.FieldCommercialAuthorityCases
+import GermanLegalLean.Statutes.HGB.ShopAuthorityCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -175,5 +176,21 @@ theorem section_fifty_five_evidence_right_belongs_to_principal :
 #print axioms section_fifty_five_evidence_right_belongs_to_principal
 
 end FieldCommercialAuthority
+
+section ShopAuthority
+
+open ShopAuthority.Examples
+
+theorem section_fifty_six_shop_appearance_requires_owner_assent_and_usual_transaction :
+    shop.apparentSaleAuthority.established ∧ withoutOwnerKnowledge.apparentSaleAuthority.established false ∧
+    atypicalSale.apparentSaleAuthority.established false := by decide
+
+theorem section_fifty_six_hidden_cash_limit_differs_from_visible_cashier_notice :
+    hiddenLimit.apparentReceiptAuthority.established ∧ obviousCashierNotice.apparentReceiptAuthority.established false := by decide
+
+#print axioms section_fifty_six_shop_appearance_requires_owner_assent_and_usual_transaction
+#print axioms section_fifty_six_hidden_cash_limit_differs_from_visible_cashier_notice
+
+end ShopAuthority
 
 end GermanLegalLean.HGB.Verification

@@ -310,3 +310,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_fifty_five_evidence_right_belongs_to_principal' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_fifty_six_shop_appearance_requires_owner_assent_and_usual_transaction' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_fifty_six_hidden_cash_limit_differs_from_visible_cashier_notice' depends on axioms: [propext,
+ Quot.sound]

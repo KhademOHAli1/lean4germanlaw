@@ -2158,11 +2158,12 @@ gllRule GermanLegalLean.HGB.RegistrationByJudgment.ProhibitionObjection.barsRegi
 gllRule GermanLegalLean.HGB.RegistrationByJudgment.ProhibitionObjection.prohibitingTitle : Unit
 gllRule GermanLegalLean.HGB.RegistrationByJudgment.RevocationApplication.correctlyRecorded : Unit
 gllRule GermanLegalLean.HGB.RegistrationByJudgment.RevocationApplication.recordRequired : Unit
-gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PenaltyReview.mayImpose : Unit
-gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.cessation : Unit
-gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.damagesPreserved : Unit
-gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.ProhibitionOrder.mayProceed : Unit
-gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.Use.unlawful : Unit
+gllRule GermanLegalLean.HGB.ShopAuthority.Act.isReceipt : Unit
+gllRule GermanLegalLean.HGB.ShopAuthority.Premises.qualifies : Unit
+gllRule GermanLegalLean.HGB.ShopAuthority.Review.apparentReceiptAuthority : Unit
+gllRule GermanLegalLean.HGB.ShopAuthority.Review.apparentSaleAuthority : Unit
+gllRule GermanLegalLean.HGB.ShopAuthority.Review.relianceAllowed : Unit
+gllRule GermanLegalLean.HGB.ShopAuthority.Review.scope : Unit
 gllProof
   GermanLegalLean.HGB.ProcurationScope.Examples.general_scope_covers_both_legal_contexts_while_procuration_is_effective : Unit
 gllProof
@@ -2203,13 +2204,9 @@ gllProof
 gllProof
   GermanLegalLean.HGB.RegistrationByJudgment.Examples.only_a_qualifying_ruling_on_the_same_matter_substitutes_for_the_missing_party : Unit
 gllProof
-  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.civil_claim_needs_direct_impact_and_is_independent_of_register_enforcement : Unit
-gllProof
-  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.independent_damages_can_remain_without_a_cessation_claim : Unit
-gllProof
-  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.penalty_requires_effective_notice_resolution_of_objection_and_later_misuse : Unit
-gllProof
-  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.register_court_may_proceed_against_firm_use_without_entitlement : Unit
+  GermanLegalLean.HGB.ShopAuthority.Examples.customary_receipts_cover_payments_goods_and_related_declarations : Unit
+gllProof GermanLegalLean.HGB.ShopAuthority.Examples.customary_sales_require_qualifying_premises_and_owner_assent : Unit
+gllProof GermanLegalLean.HGB.ShopAuthority.Examples.knowledge_or_chargeable_ignorance_defeats_apparent_authority : Unit
 'GermanLegalLean.HGB.ProcurationScope.Examples.general_scope_covers_both_legal_contexts_while_procuration_is_effective' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.ProcurationScope.Examples.third_party_land_requires_explicit_choice_of_interpretation_if_no_special_grant_exists' depends on axioms: [propext,
@@ -2310,6 +2307,31 @@ gllProof
  Quot.sound]
 'GermanLegalLean.HGB.RegistrationByJudgment.RevocationApplication.recordRequired' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.ShopAuthority.Act.isReceipt' does not depend on any axioms
+'GermanLegalLean.HGB.ShopAuthority.Examples.customary_receipts_cover_payments_goods_and_related_declarations' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ShopAuthority.Examples.customary_sales_require_qualifying_premises_and_owner_assent' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ShopAuthority.Examples.knowledge_or_chargeable_ignorance_defeats_apparent_authority' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ShopAuthority.Premises.qualifies' does not depend on any axioms
+'GermanLegalLean.HGB.ShopAuthority.Review.apparentReceiptAuthority' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ShopAuthority.Review.apparentSaleAuthority' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ShopAuthority.Review.relianceAllowed' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ShopAuthority.Review.scope' depends on axioms: [propext, Quot.sound]
+gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PenaltyReview.mayImpose : Unit
+gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.cessation : Unit
+gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.damagesPreserved : Unit
+gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.ProhibitionOrder.mayProceed : Unit
+gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.Use.unlawful : Unit
+gllProof
+  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.civil_claim_needs_direct_impact_and_is_independent_of_register_enforcement : Unit
+gllProof
+  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.independent_damages_can_remain_without_a_cessation_claim : Unit
+gllProof
+  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.penalty_requires_effective_notice_resolution_of_objection_and_later_misuse : Unit
+gllProof
+  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.register_court_may_proceed_against_firm_use_without_entitlement : Unit
 'GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.civil_claim_needs_direct_impact_and_is_independent_of_register_enforcement' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.independent_damages_can_remain_without_a_cessation_claim' depends on axioms: [propext,

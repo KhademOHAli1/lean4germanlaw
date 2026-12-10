@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-56 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 381 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 56 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 56 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+57 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 383 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 57 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 57 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 215 Beweisterme und 665 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1542 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 218 Beweisterme und 671 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1560 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 381 der 381 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 383 der 383 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 56 | 57 |
+| 1 · Handelsstand | 113 | 57 | 56 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -3000,6 +3000,50 @@ Für 381 der 381 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-judgment-entry-objection-unconfirmed` | Ob überhaupt ein Widerspruch einging, ist offen. | — | 0 | 1 |
 | `hgb-judgment-entry-prohibition-not-yet-enforceable` | Das Unzulässigkeitsurteil ist noch nicht rechtskräftig oder vollstreckbar. | — | 1 | 0 |
 | `hgb-judgment-entry-prohibition-already-reversed` | Das herangezogene Unzulässigkeitsurteil ist vor der Eintragung aufgehoben worden. | — | 1 | 0 |
+
+## Übliche Verkäufe und Empfangnahmen im Laden oder offenen Warenlager nach § 56 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/shop-authority.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/ShopAuthorityCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 56 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Art der Verkaufsstätte, Kundenzugang, dort vorgenommene Tätigkeiten, Üblichkeit und Kenntnislage werden anhand der festgestellten Tatsachen geprüft.
+- Eine tatsächlich erteilte, weiter reichende Vollmacht und eine nachträgliche Genehmigung werden gesondert beurteilt.
+- Die entsprechende Anwendung auf Kleingewerbe, Online-Auftritte oder andere atypische Vertriebsformen ist von der unmittelbaren Anwendung zu unterscheiden.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 54 (§ 54 Abs. 3 HGB entsprechend, Kenntnis oder Kennenmüssen einer Beschränkung). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- OLG Hamm, Urteil vom 20. Juli 2010 – I-28 U 2/10, I-28 U 2/10, Rn. 64, Tätigkeit mit Wissen und Willen des Ladeninhabers. [Archiv](../sources/originals/olg-hamm-28-u-2-10/I-28-U-2-10.pdf) · [Gericht](https://nrwe.justiz.nrw.de/pdfdownload/downloadEntscheidung.php?entscheidung=%2Fnrwe%2Folgs%2Fhamm%2Fj2010%2FI_28_U_2_10urteil20100720.html)
+- OLG Düsseldorf, Urteil vom 28. April 2008 – I-1 U 239/07, I-1 U 239/07, Rn. 38–39, Rechtsschein bei fehlender oder beschränkter Inkassovollmacht. [Archiv](../sources/originals/olg-duesseldorf-1-u-239-07/I-1-U-239-07.pdf) · [Gericht](https://nrwe.justiz.nrw.de/pdfdownload/downloadEntscheidung.php?entscheidung=%2Fnrwe%2Folgs%2Fduesseldorf%2Fj2008%2FI_1_U_239_07urteil20080428.html)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-shop-authority-shop-sale` | Die sichtbar im Ladengeschäft eingesetzte Verkäuferin verkauft Ware im üblichen Rahmen. | Die Person gilt für den üblichen Verkauf als bevollmächtigt · Eine fehlende oder eingeschränkte Vollmacht ist dem Dritten aufgrund seiner Kenntnislage nicht entgegenzuhalten | 1 | 0 |
+| `hgb-shop-authority-warehouse-sale` | Der mit Wissen und Willen des Inhabers eingesetzte Mitarbeiter verkauft Ware im offenen Lager. | Die Person gilt für den üblichen Verkauf als bevollmächtigt · Eine fehlende oder eingeschränkte Vollmacht ist dem Dritten aufgrund seiner Kenntnislage nicht entgegenzuhalten | 1 | 0 |
+| `hgb-shop-authority-closed-warehouse` | Das Lager ist für Kundschaft nicht geöffnet. | Eine fehlende oder eingeschränkte Vollmacht ist dem Dritten aufgrund seiner Kenntnislage nicht entgegenzuhalten | 2 | 0 |
+| `hgb-shop-authority-other-premises` | Der Ort ist weder Laden noch offenes Warenlager. | Eine fehlende oder eingeschränkte Vollmacht ist dem Dritten aufgrund seiner Kenntnislage nicht entgegenzuhalten | 2 | 0 |
+| `hgb-shop-authority-no-owner-assent` | Die Person tritt ohne Wissen oder Willen des Ladeninhabers als Ladenmitarbeiter auf. | Eine fehlende oder eingeschränkte Vollmacht ist dem Dritten aufgrund seiner Kenntnislage nicht entgegenzuhalten | 2 | 0 |
+| `hgb-shop-authority-no-customer-facing-activity` | Die Person ist intern tätig und nicht mit den einschlägigen Verrichtungen im Kundenverkehr betraut. | Eine fehlende oder eingeschränkte Vollmacht ist dem Dritten aufgrund seiner Kenntnislage nicht entgegenzuhalten | 2 | 0 |
+| `hgb-shop-authority-wrong-principal` | Der Handelnde gibt an, für einen anderen als den Inhaber der Verkaufsstätte tätig zu sein. | Eine fehlende oder eingeschränkte Vollmacht ist dem Dritten aufgrund seiner Kenntnislage nicht entgegenzuhalten | 2 | 0 |
+| `hgb-shop-authority-purchase` | Der Mitarbeiter kauft Ware für den Inhaber an. | Eine fehlende oder eingeschränkte Vollmacht ist dem Dritten aufgrund seiner Kenntnislage nicht entgegenzuhalten | 2 | 0 |
+| `hgb-shop-authority-atypical-sale` | Die Veräußerung der Ladeneinrichtung ist für dieses Geschäft nicht gewöhnlich. | Eine fehlende oder eingeschränkte Vollmacht ist dem Dritten aufgrund seiner Kenntnislage nicht entgegenzuhalten | 2 | 0 |
+| `hgb-shop-authority-custom-open` | Die Verkehrsüblichkeit des Verkaufs ist ungeklärt. | Eine fehlende oder eingeschränkte Vollmacht ist dem Dritten aufgrund seiner Kenntnislage nicht entgegenzuhalten | 1 | 1 |
+| `hgb-shop-authority-payment` | Die Mitarbeiterin nimmt im Laden gewöhnlich Kaufpreiszahlungen entgegen. | Die Person gilt für die gewöhnliche Empfangnahme als bevollmächtigt · Eine fehlende oder eingeschränkte Vollmacht ist dem Dritten aufgrund seiner Kenntnislage nicht entgegenzuhalten | 1 | 0 |
+| `hgb-shop-authority-goods` | Die Mitarbeiterin nimmt im offenen Warenlager Ware entgegen, wie es dort üblich ist. | Die Person gilt für die gewöhnliche Empfangnahme als bevollmächtigt · Eine fehlende oder eingeschränkte Vollmacht ist dem Dritten aufgrund seiner Kenntnislage nicht entgegenzuhalten | 1 | 0 |
+| `hgb-shop-authority-declaration` | Die Mitarbeiterin nimmt eine geschäftsübliche Erklärung zu einem Ladenverkauf entgegen. | Die Person gilt für die gewöhnliche Empfangnahme als bevollmächtigt · Eine fehlende oder eingeschränkte Vollmacht ist dem Dritten aufgrund seiner Kenntnislage nicht entgegenzuhalten | 1 | 0 |
+| `hgb-shop-authority-atypical-receipt` | Die Zahlung außerhalb der üblichen Abläufe ist für dieses Geschäft atypisch. | Eine fehlende oder eingeschränkte Vollmacht ist dem Dritten aufgrund seiner Kenntnislage nicht entgegenzuhalten | 2 | 0 |
+| `hgb-shop-authority-hidden-limit` | Der Kunde kannte eine tatsächliche interne Beschränkung ohne Fahrlässigkeit nicht. | Die Person gilt für die gewöhnliche Empfangnahme als bevollmächtigt · Eine fehlende oder eingeschränkte Vollmacht ist dem Dritten aufgrund seiner Kenntnislage nicht entgegenzuhalten | 1 | 0 |
+| `hgb-shop-authority-cashier-notice` | Ein deutliches Schild verlangt Zahlung an der Kasse. Der Kunde musste das erkennen. | — | 3 | 0 |
+| `hgb-shop-authority-known-lack-of-authority` | Der Käufer weiß, dass der Mitarbeiter für den Verkauf keine Vollmacht hat. | — | 3 | 0 |
+| `hgb-shop-authority-knowledge-open` | Ob der Kunde die interne Einschränkung tatsächlich kannte, bleibt offen. | — | 1 | 2 |
 
 ## Registerverfahren und privatrechtliche Ansprüche bei unbefugtem Firmengebrauch nach § 37 HGB
 

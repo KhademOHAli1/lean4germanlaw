@@ -125,6 +125,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 55 prüft Abschlussvollmacht für Handelsvertreter und auswärts tätige Handlungsgehilfen, Vollmachten zur Vertragsänderung und zum Inkasso sowie den gesetzlichen Empfang von Mängelerklärungen und die Befugnis zur Beweissicherung. [Quellenakte](../sources/hgb-packages/field-commercial-authority.json) · [BT-Drs. 1/3856, S. 43–44](../sources/originals/bt-drs-1-3856/0103856.pdf#page=43)
 
+§ 56 prüft gewöhnliche Verkäufe und Empfangnahmen im Laden oder offenen Warenlager. Die Fälle unterscheiden Tätigkeiten mit Wissen und Willen des Inhabers und Kenntnis oder Kennenmüssen einer fehlenden Vollmacht. [Quellenakte](../sources/hgb-packages/shop-authority.json) · [OLG Düsseldorf, I-1 U 239/07](../sources/originals/olg-duesseldorf-1-u-239-07/I-1-U-239-07.pdf)
+
 ## Aufrufe
 
 ```bash
