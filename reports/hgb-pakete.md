@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-86 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 462 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 86 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 86 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+87 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 465 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 87 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 87 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 308 Beweisterme und 817 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1985 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 311 Beweisterme und 823 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 2004 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 462 der 462 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 465 der 465 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 26 | 124 |
+| 4 · Handelsgeschäfte | 150 | 27 | 123 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -803,6 +803,46 @@ Für 462 der 462 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commercial-performance-period-seven-days` | Die Parteien haben nur sieben Tage vereinbart. | — | 3 | 0 |
 | `hgb-commercial-performance-period-definite-day-count` | Die Bedeutung der Acht-Tage-Frist ergibt sich eindeutig aus dem Vertrag. | — | 3 | 0 |
 | `hgb-commercial-performance-period-term-open` | Der Wortlaut der Leistungsfrist ist ungeklärt. | — | 2 | 1 |
+
+## Wartefrist beim kaufmännischen Pfandverkauf nach § 368 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-pledge-sale-period.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialPledgeSalePeriodCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 368 | 3 | 3 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Das Paket prüft Anwendbarkeit und Ablauf der handelsspezifischen gesetzlichen Wartefrist nach der gewöhnlichen Kalenderberechnung. Andere rechtlich maßgebliche Fristberechnungen und abweichende Vereinbarungen werden nicht eigenständig rekonstruiert.
+- Eintritt der Verkaufsberechtigung, Wirksamkeit oder Untunlichkeit der Androhung und die Anwendbarkeit des gesetzlichen Verkaufsverfahrens sind Eingaben. Andere Voraussetzungen und Folgen des Pfandverkaufs werden nicht entschieden.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 343 (§ 343 Abs. 1 HGB), § 397 (§ 397 HGB), § 440 (§ 440 Abs. 1 HGB), § 464 (§ 464 HGB), § 475b (§ 475b Abs. 1 HGB), § 495 (§ 495 Abs. 1 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 1234 (§ 1234 Abs. 1 und 2 BGB), § 187 (§ 187 Abs. 1 BGB), § 188 (§ 188 Abs. 2 BGB), § 1245 (§ 1245 Abs. 1 BGB). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commercial-pledge-sale-period-bilateral-pledge` | Die Verpfändung ist für beide Parteien Handelsgeschäft. Der Verkauf findet am ersten Tag nach Ablauf der Wartewoche statt. | Für das vertragliche Pfandrecht gilt die einwöchige Wartefrist · Die verkürzte Wartefrist ist für den geprüften Verkauf abgelaufen | 2 | 0 |
+| `hgb-commercial-pledge-sale-period-one-sided-pledge` | Nur für den Pfandgläubiger ist die Verpfändung ein Handelsgeschäft. | — | 4 | 0 |
+| `hgb-commercial-pledge-sale-period-other-side-only` | Nur für den Verpfänder ist die Verpfändung ein Handelsgeschäft. | — | 4 | 0 |
+| `hgb-commercial-pledge-sale-period-commercial-status-open` | Ob die Verpfändung für den Verpfänder ein Handelsgeschäft war, ist ungeklärt. | — | 2 | 2 |
+| `hgb-commercial-pledge-sale-period-bilateral-commission` | Das Kommissionsgeschäft ist beiderseits Handelsgeschäft und begründet ein gesetzliches Pfandrecht. | Für das bezeichnete gesetzliche Pfandrecht gilt die Wartewoche bei beiderseitigem Handelsgeschäft · Die verkürzte Wartefrist ist für den geprüften Verkauf abgelaufen | 2 | 0 |
+| `hgb-commercial-pledge-sale-period-bilateral-warehouse` | Der Lagervertrag ist beiderseits Handelsgeschäft und begründet ein gesetzliches Pfandrecht. | Für das bezeichnete gesetzliche Pfandrecht gilt die Wartewoche bei beiderseitigem Handelsgeschäft · Die verkürzte Wartefrist ist für den geprüften Verkauf abgelaufen | 2 | 0 |
+| `hgb-commercial-pledge-sale-period-one-sided-commission` | Das Kommissionsgeschäft ist nur für den Kommissionär ein Handelsgeschäft. | — | 4 | 0 |
+| `hgb-commercial-pledge-sale-period-one-sided-warehouse` | Der Lagervertrag ist nur für den Lagerhalter ein Handelsgeschäft. | — | 4 | 0 |
+| `hgb-commercial-pledge-sale-period-one-sided-carrier` | Nur für den Frachtführer ist der Frachtvertrag ein Handelsgeschäft. | Die Wartewoche gilt für den Frachtführer, Verfrachter oder Spediteur bereits bei eigenem Handelsgeschäft · Die verkürzte Wartefrist ist für den geprüften Verkauf abgelaufen | 2 | 0 |
+| `hgb-commercial-pledge-sale-period-one-sided-maritime-carrier` | Nur für den Verfrachter ist der Seefrachtvertrag ein Handelsgeschäft. | Die Wartewoche gilt für den Frachtführer, Verfrachter oder Spediteur bereits bei eigenem Handelsgeschäft · Die verkürzte Wartefrist ist für den geprüften Verkauf abgelaufen | 2 | 0 |
+| `hgb-commercial-pledge-sale-period-one-sided-forwarder` | Nur für den Spediteur ist der Speditionsvertrag ein Handelsgeschäft. | Die Wartewoche gilt für den Frachtführer, Verfrachter oder Spediteur bereits bei eigenem Handelsgeschäft · Die verkürzte Wartefrist ist für den geprüften Verkauf abgelaufen | 2 | 0 |
+| `hgb-commercial-pledge-sale-period-role-open` | Aus welchem gesetzlich geregelten Vertrag das Pfandrecht stammt, bleibt offen. | — | 1 | 3 |
+| `hgb-commercial-pledge-sale-period-unlisted-pledge` | Das gesetzliche Pfandrecht gehört keiner der genannten Gruppen an. | — | 4 | 0 |
+| `hgb-commercial-pledge-sale-period-last-second-of-week` | Der Verkauf findet in der letzten Sekunde des letzten Tages der Wartewoche statt. | Für das vertragliche Pfandrecht gilt die einwöchige Wartefrist | 3 | 0 |
+| `hgb-commercial-pledge-sale-period-warning-impracticable` | Die Androhung ist untunlich. Der Verkauf erfolgt nach Ablauf der ab Verkaufsberechtigung berechneten Woche. | Für das vertragliche Pfandrecht gilt die einwöchige Wartefrist · Die verkürzte Wartefrist ist für den geprüften Verkauf abgelaufen | 2 | 0 |
+| `hgb-commercial-pledge-sale-period-early-without-warning` | Bei untunlicher Androhung wird noch vor Ablauf der Wartewoche verkauft. | Für das vertragliche Pfandrecht gilt die einwöchige Wartefrist | 3 | 0 |
+| `hgb-commercial-pledge-sale-period-warning-before-authority` | Der Gläubiger droht den Verkauf schon vor Eintritt der Verkaufsberechtigung an. | Für das vertragliche Pfandrecht gilt die einwöchige Wartefrist | 3 | 0 |
+| `hgb-commercial-pledge-sale-period-warning-time-open` | Der Zeitpunkt der Androhung ist noch ungeklärt. | Für das vertragliche Pfandrecht gilt die einwöchige Wartefrist | 2 | 1 |
+| `hgb-commercial-pledge-sale-period-agreed-alternative` | Eine gesetzlich zugelassene abweichende Vereinbarung verdrängt die deutsche gesetzliche Wartefrist. | — | 4 | 0 |
 
 ## Einsicht, Abschrift und Bescheinigung nach § 9 HGB
 

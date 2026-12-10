@@ -189,6 +189,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 367 HGB prüft den Ausschluss guten Glaubens beim Erwerb oder der Verpfändung abhandengekommener Papiere an Bankiers und Geldwechsler. Erfasst sind die Bekanntmachungsfrist bis zum Ende des Folgejahres, der historische Papier-Bundesanzeiger, Gleichstellung durch Blankoindossament, entschuldbare Unkenntnis und die ausgenommenen Papierarten. [Quellenakte](../sources/hgb-packages/lost-bearer-instruments.json)
 
+§ 368 HGB verkürzt die gesetzliche Wartefrist beim Pfandverkauf auf eine Woche. Das Paket unterscheidet beiderseitige Handelsgeschäfte und die Ausnahmen für Frachtführer, Verfrachter und Spediteur. Die Frist wird ab wirksamer Androhung oder bei Untunlichkeit ab Eintritt der Verkaufsberechtigung berechnet. [Quellenakte](../sources/hgb-packages/commercial-pledge-sale-period.json)
+
 ## Aufrufe
 
 ```bash

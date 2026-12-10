@@ -442,3 +442,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_367_a_sale_on_the_publication_day_before_publication_is_too_early' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_368_the_counterpartys_commercial_status_does_not_replace_the_carriers_status' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_368_the_warning_route_does_not_run_from_an_earlier_separate_event' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_368_equal_time_marks_need_independent_proof_of_event_order' depends on axioms: [propext,
+ Quot.sound]
