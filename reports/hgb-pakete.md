@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-68 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 418 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 68 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 68 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+69 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 424 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 69 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 69 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 253 Beweisterme und 728 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1710 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 256 Beweisterme und 736 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1726 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 418 der 418 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 424 der 424 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 8 | 142 |
+| 4 · Handelsgeschäfte | 150 | 9 | 141 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -1149,6 +1149,42 @@ Für 418 der 418 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commission-390-ordered-insurance-omitted` | Eine für das Gut ausdrücklich angewiesene Versicherung wurde unterlassen. | Der Kommissionär ist für Verlust oder Beschädigung des verwahrten Gutes verantwortlich · Der Kommissionär ist wegen Unterlassung einer angewiesenen Versicherung verantwortlich | 0 | 0 |
 | `hgb-commission-390-ordered-insurance-taken` | Die angewiesene Versicherung wurde wirksam abgeschlossen. | Der Kommissionär ist für Verlust oder Beschädigung des verwahrten Gutes verantwortlich | 1 | 0 |
 | `hgb-commission-390-insurance-order-disputed` | Eine Weisung zum Versicherungsschutz ist zwischen den Parteien streitig. | Der Kommissionär ist für Verlust oder Beschädigung des verwahrten Gutes verantwortlich | 0 | 1 |
+
+## Mängelrüge, Aufbewahrung, Verkauf und Abtretung bei der Einkaufskommission nach § 391 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commission-391.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/Commission391Cases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 391 | 6 | 6 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Rügefristen des ordnungsmäßigen Geschäftsganges, der Nachweis rechtzeitiger Absendung und die Beachtung der einschlägigen Verfahrensregeln des § 373 HGB sind konkrete Fallprämissen.
+- § 378 HGB ist im gepinnten Gesetz weggefallen. Die Rüge im Ausführungsgeschäft ist gesondert zu beurteilen. Der erhaltene Abtretungsanspruch setzt fortbestehende abtretbare Drittrechte voraus.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 343 (Begriff des Handelsgeschäfts), § 377 (Tunliche Untersuchung und unverzügliche Anzeige), § 379 (Einstweilige Aufbewahrung), § 373 (Verwertung und vorherige Androhung), § 384 (Herausgabe des aus der Geschäftsbesorgung Erlangten), § 392 (Geltendmachung durch den Kommittenten). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commission-391-bilateral-trade` | Das Gut wurde abgeliefert und ein erkennbarer Mangel rechtzeitig beim Kommissionär gerügt. | Die einkaufende Kommission ist für beide Parteien Handelsgeschäft · Der Kommittent muss das abgelieferte Gut im ordnungsmäßigen Geschäftsgang untersuchen · Der Kommittent hat den Mangel rechtzeitig gegenüber dem Kommissionär gerügt · Der Kommittent muss das beanstandete Gut einstweilen aufbewahren · Ein Selbsthilfeverkauf des beanstandeten Gutes ist bei drohendem Verderb zulässig · Der Anspruch auf Abtretung der bestehenden Drittrechte bleibt von einer verspäteten Rüge unberührt | 1 | 0 |
+| `hgb-commission-391-private-principal` | Der Kommittent erteilt den Auftrag außerhalb eines Handelsgeschäfts. | — | 7 | 0 |
+| `hgb-commission-391-sale-commission` | Der Kommissionär verkauft Ware für Rechnung des Kommittenten. | — | 7 | 0 |
+| `hgb-commission-391-trade-status-open` | Die handelsgeschäftliche Zuordnung auf einer Seite ist streitig. | — | 0 | 7 |
+| `hgb-commission-391-awaiting-delivery` | Die Ware ist beim Kommittenten noch nicht abgeliefert. | Die einkaufende Kommission ist für beide Parteien Handelsgeschäft · Der Anspruch auf Abtretung der bestehenden Drittrechte bleibt von einer verspäteten Rüge unberührt | 5 | 0 |
+| `hgb-commission-391-late-notice` | Die Rüge über einen erkennbaren Mangel wird erst nach Fristablauf abgesandt. | Die einkaufende Kommission ist für beide Parteien Handelsgeschäft · Der Kommittent muss das abgelieferte Gut im ordnungsmäßigen Geschäftsgang untersuchen · Der Mangel gilt im Kommissionsverhältnis als genehmigt · Der Kommittent muss das beanstandete Gut einstweilen aufbewahren · Ein Selbsthilfeverkauf des beanstandeten Gutes ist bei drohendem Verderb zulässig · Der Anspruch auf Abtretung der bestehenden Drittrechte bleibt von einer verspäteten Rüge unberührt | 1 | 0 |
+| `hgb-commission-391-period-still-open` | Eine Rüge fehlt, die maßgebliche Rügefrist läuft noch. | Die einkaufende Kommission ist für beide Parteien Handelsgeschäft · Der Kommittent muss das abgelieferte Gut im ordnungsmäßigen Geschäftsgang untersuchen · Der Kommittent muss das beanstandete Gut einstweilen aufbewahren · Ein Selbsthilfeverkauf des beanstandeten Gutes ist bei drohendem Verderb zulässig · Der Anspruch auf Abtretung der bestehenden Drittrechte bleibt von einer verspäteten Rüge unberührt | 2 | 0 |
+| `hgb-commission-391-wrong-recipient` | Die rechtzeitig abgesandte Rüge geht an den Lieferanten des Kommissionärs. | Die einkaufende Kommission ist für beide Parteien Handelsgeschäft · Der Kommittent muss das abgelieferte Gut im ordnungsmäßigen Geschäftsgang untersuchen · Der Mangel gilt im Kommissionsverhältnis als genehmigt · Der Kommittent muss das beanstandete Gut einstweilen aufbewahren · Ein Selbsthilfeverkauf des beanstandeten Gutes ist bei drohendem Verderb zulässig · Der Anspruch auf Abtretung der bestehenden Drittrechte bleibt von einer verspäteten Rüge unberührt | 1 | 0 |
+| `hgb-commission-391-latent-defect-not-found` | Der Untersuchung war der verdeckte Mangel nicht zugänglich, entdeckt wurde er noch nicht. | Die einkaufende Kommission ist für beide Parteien Handelsgeschäft · Der Kommittent muss das abgelieferte Gut im ordnungsmäßigen Geschäftsgang untersuchen · Der Kommittent muss das beanstandete Gut einstweilen aufbewahren · Ein Selbsthilfeverkauf des beanstandeten Gutes ist bei drohendem Verderb zulässig · Der Anspruch auf Abtretung der bestehenden Drittrechte bleibt von einer verspäteten Rüge unberührt | 2 | 0 |
+| `hgb-commission-391-notice-after-discovery` | Ein verdeckter Mangel wird nach seiner späteren Entdeckung unverzüglich gerügt. | Die einkaufende Kommission ist für beide Parteien Handelsgeschäft · Der Kommittent muss das abgelieferte Gut im ordnungsmäßigen Geschäftsgang untersuchen · Der Kommittent hat den Mangel rechtzeitig gegenüber dem Kommissionär gerügt · Der Kommittent muss das beanstandete Gut einstweilen aufbewahren · Ein Selbsthilfeverkauf des beanstandeten Gutes ist bei drohendem Verderb zulässig · Der Anspruch auf Abtretung der bestehenden Drittrechte bleibt von einer verspäteten Rüge unberührt | 1 | 0 |
+| `hgb-commission-391-late-after-discovery` | Ein verdeckter Mangel wird verspätet nach seiner Entdeckung gerügt. | Die einkaufende Kommission ist für beide Parteien Handelsgeschäft · Der Kommittent muss das abgelieferte Gut im ordnungsmäßigen Geschäftsgang untersuchen · Der Mangel gilt im Kommissionsverhältnis als genehmigt · Der Kommittent muss das beanstandete Gut einstweilen aufbewahren · Ein Selbsthilfeverkauf des beanstandeten Gutes ist bei drohendem Verderb zulässig · Der Anspruch auf Abtretung der bestehenden Drittrechte bleibt von einer verspäteten Rüge unberührt | 1 | 0 |
+| `hgb-commission-391-fraudulent-concealment` | Der Kommissionär hat den gerügten Mangel arglistig verschwiegen. | Die einkaufende Kommission ist für beide Parteien Handelsgeschäft · Der Kommittent muss das abgelieferte Gut im ordnungsmäßigen Geschäftsgang untersuchen · Der Kommittent muss das beanstandete Gut einstweilen aufbewahren · Ein Selbsthilfeverkauf des beanstandeten Gutes ist bei drohendem Verderb zulässig · Der Anspruch auf Abtretung der bestehenden Drittrechte bleibt von einer verspäteten Rüge unberührt | 2 | 0 |
+| `hgb-commission-391-goods-from-same-place` | Das beanstandete Gut wurde nicht von einem anderen Ort übersandt. | Die einkaufende Kommission ist für beide Parteien Handelsgeschäft · Der Kommittent muss das abgelieferte Gut im ordnungsmäßigen Geschäftsgang untersuchen · Der Kommittent hat den Mangel rechtzeitig gegenüber dem Kommissionär gerügt · Der Anspruch auf Abtretung der bestehenden Drittrechte bleibt von einer verspäteten Rüge unberührt | 3 | 0 |
+| `hgb-commission-391-no-imminent-danger` | Die Ware ist verderblich, Gefahr im Verzug wurde widerlegt. | Die einkaufende Kommission ist für beide Parteien Handelsgeschäft · Der Kommittent muss das abgelieferte Gut im ordnungsmäßigen Geschäftsgang untersuchen · Der Kommittent hat den Mangel rechtzeitig gegenüber dem Kommissionär gerügt · Der Kommittent muss das beanstandete Gut einstweilen aufbewahren · Der Anspruch auf Abtretung der bestehenden Drittrechte bleibt von einer verspäteten Rüge unberührt | 2 | 0 |
+| `hgb-commission-391-noncompliant-sale` | Die Durchführung des vorgesehenen Verkaufs missachtet § 373 HGB. | Die einkaufende Kommission ist für beide Parteien Handelsgeschäft · Der Kommittent muss das abgelieferte Gut im ordnungsmäßigen Geschäftsgang untersuchen · Der Kommittent hat den Mangel rechtzeitig gegenüber dem Kommissionär gerügt · Der Kommittent muss das beanstandete Gut einstweilen aufbewahren · Der Anspruch auf Abtretung der bestehenden Drittrechte bleibt von einer verspäteten Rüge unberührt | 2 | 0 |
+| `hgb-commission-391-no-supplier-rights` | Dem Kommissionär stehen gegen seinen Lieferanten keine abtretbaren Rechte mehr zu. | Die einkaufende Kommission ist für beide Parteien Handelsgeschäft · Der Kommittent muss das abgelieferte Gut im ordnungsmäßigen Geschäftsgang untersuchen · Der Kommittent hat den Mangel rechtzeitig gegenüber dem Kommissionär gerügt · Der Kommittent muss das beanstandete Gut einstweilen aufbewahren · Ein Selbsthilfeverkauf des beanstandeten Gutes ist bei drohendem Verderb zulässig | 2 | 0 |
 
 ## Beleihung und Verordnungsermächtigungen nach § 9a HGB
 

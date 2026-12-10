@@ -360,3 +360,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.commission_390_insurance_instruction_does_not_transfer_to_another_lot' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.commission_391_late_notice_leaves_actual_supplier_rights_intact' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.commission_391_concealment_blocks_fiction_not_the_need_for_custody' depends on axioms: [propext,
+ Quot.sound]

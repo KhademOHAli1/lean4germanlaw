@@ -153,6 +153,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 390 trennt Verwahrungsschäden und die Entlastung bei kaufmännischer Sorgfalt von der Haftung bei unterlassener angewiesener Versicherung. [Quellenakte](../sources/hgb-packages/commission-390.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission390Counterexamples.lean)
 
+§ 391 prüft beim beiderseitigen Handelsgeschäft Untersuchung, Rüge, Genehmigungsfiktion, Aufbewahrung, Notverkauf und den fortbestehenden Anspruch auf Abtretung. [Quellenakte](../sources/hgb-packages/commission-391.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission391Counterexamples.lean)
+
 ## Aufrufe
 
 ```bash
