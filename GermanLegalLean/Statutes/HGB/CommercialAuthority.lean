@@ -28,9 +28,10 @@ structure Grant where
   inForce : Evidence
   deriving Repr
 
-def Grant.effectiveAt (g : Grant) (atTime : Moment) : Guard := .all [
+/-- A special statutory reference may supply its own basis for applying § 54. -/
+def Grant.effectiveAt (g : Grant) (atTime : Moment) (businessBasis : Option Guard := none) : Guard := .all [
   g.operation.identityScope ordinarySource,
-  g.merchantBasis.establishes g.operation ordinarySource,
+  businessBasis.getD (g.merchantBasis.establishes g.operation ordinarySource),
   .check "Die bestellte Vertretungsperson ist bestimmt und vom Inhaber verschieden"
     (!g.agent.isEmpty && g.agent != g.operation.business.operator),
   BGB.Representation.permissibleRecipient ordinarySource g.recipient,
@@ -107,8 +108,8 @@ structure Review where
   restrictions : List Restriction
   deriving Repr
 
-def Review.scope (r : Review) : Guard := .all [
-  r.grant.effectiveAt r.atTime,
+def Review.scope (r : Review) (businessBasis : Option Guard := none) : Guard := .all [
+  r.grant.effectiveAt r.atTime businessBasis,
   .check "Vertretener, Bevollmächtigter, Geschäftsgegner und konkret geprüftes Geschäft sind bezeichnet"
     (r.actingFor == r.grant.operation.business.operator && r.agent == r.grant.agent &&
       !r.thirdParty.isEmpty && r.thirdParty != r.actingFor && !r.transaction.id.isEmpty)]
@@ -129,18 +130,18 @@ def Review.specialGrantCovers (r : Review) : Guard :=
       special.grantedForAct [specialSource],
     .fact "Die besondere Ermächtigung besteht beim Geschäft fort" special.inForce [specialSource]]
 
-def Review.authorityBeforeOtherRestrictions (r : Review) : Guard := .all [
-  r.scope,
+def Review.authorityBeforeOtherRestrictions (r : Review) (businessBasis : Option Guard := none) : Guard := .all [
+  r.scope businessBasis,
   .any [
     .all [r.grant.mandate.covers r.transaction, .deny r.transaction.kind.requiresSpecialGrant],
     r.specialGrantCovers]]
 
-def Review.otherRestrictionOpposable (r : Review) : Guard := .all [
-  r.authorityBeforeOtherRestrictions,
+def Review.otherRestrictionOpposable (r : Review) (businessBasis : Option Guard := none) : Guard := .all [
+  r.authorityBeforeOtherRestrictions businessBasis,
   .any (r.restrictions.map Restriction.opposable)]
 
-def Review.authorisedTowardsThirdParty (r : Review) : Guard := .all [
-  r.authorityBeforeOtherRestrictions,
-  .deny (r.otherRestrictionOpposable)]
+def Review.authorisedTowardsThirdParty (r : Review) (businessBasis : Option Guard := none) : Guard := .all [
+  r.authorityBeforeOtherRestrictions businessBasis,
+  .deny (r.otherRestrictionOpposable businessBasis)]
 
 end GermanLegalLean.HGB.CommercialAuthority

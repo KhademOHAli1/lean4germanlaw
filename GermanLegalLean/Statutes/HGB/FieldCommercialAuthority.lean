@@ -60,18 +60,18 @@ structure Review where
   extraPowers : List ExtraPower
   deriving Repr
 
-def Review.appliesSection54 (r : Review) : Guard := .all [
-  r.authority.scope,
+def Review.appliesSection54 (r : Review) (businessBasis : Option Guard := none) : Guard := .all [
+  r.authority.scope businessBasis,
   r.role.inScope,
   .fact "Die Person ist zum Geschäftsabschluss im Namen des Prinzipals bevollmächtigt" r.entrustedToClose [scopeSource]]
 
-def Review.mayClose (r : Review) : Guard :=
+def Review.mayClose (r : Review) (businessBasis : Option Guard := none) : Guard :=
   match r.act with
-  | .closeContract => .all [r.appliesSection54,r.authority.authorisedTowardsThirdParty]
+  | .closeContract => .all [r.appliesSection54 businessBasis,r.authority.authorisedTowardsThirdParty businessBasis]
   | _ => .bottom
 
-def Review.existingContract (r : Review) (source : String) : Guard := .all [
-  r.appliesSection54,
+def Review.existingContract (r : Review) (source : String) (businessBasis : Option Guard := none) : Guard := .all [
+  r.appliesSection54 businessBasis,
   .check "Der Vertrag ist bestimmt" (!r.contract.isEmpty),
   .fact "Der Vertrag ist bereits für den betreffenden Prinzipal abgeschlossen" r.concludedForPrincipal [source]]
 
@@ -87,32 +87,34 @@ def Act.amendmentKind : Act → Option ExtraPowerKind
   | .extendPaymentPeriod => some .extendPaymentPeriod
   | _ => none
 
-def Review.closingPowerInsufficient (r : Review) : Guard := .all [
-  r.existingContract amendmentSource,
+def Review.closingPowerInsufficient (r : Review) (businessBasis : Option Guard := none) : Guard := .all [
+  r.existingContract amendmentSource businessBasis,
   .check "Die beabsichtigte Änderung betrifft einen bereits abgeschlossenen Vertrag, etwa durch eine nachträgliche Zahlungsfrist"
     r.act.amendmentKind.isSome]
 
-def Review.mayAmend (r : Review) : Guard :=
+def Review.mayAmend (r : Review) (businessBasis : Option Guard := none) : Guard :=
   match r.act.amendmentKind with
   | none => .bottom
   | some kind => .all [
-    r.closingPowerInsufficient,
+    r.closingPowerInsufficient businessBasis,
     .any (r.extraPowers.map (fun p => p.covers r kind amendmentSource))]
 
-def Review.mayCollect (r : Review) : Guard :=
+def Review.mayCollect (r : Review) (businessBasis : Option Guard := none) : Guard :=
   match r.act with
   | .collectPayment => .all [
-    r.existingContract paymentSource,
+    r.existingContract paymentSource businessBasis,
     .any (r.extraPowers.map (fun p => p.covers r .collectPayment paymentSource))]
   | _ => .bottom
 
-def Review.mayReceiveNotice (r : Review) : Guard := .all [
-  r.existingContract noticeSource,
-  match r.act with
+def Act.qualifiesForDefectReception (act : Act) (source : String := noticeSource) : Guard :=
+  match act with
   | .receiveDefectNotice | .receiveGoodsAtDisposalNotice => .top
   | .receiveOtherNotice asserts => .fact "Die ähnliche Erklärung macht Mängelrechte geltend oder behält sie vor"
-      asserts [noticeSource]
-  | _ => .bottom]
+      asserts [source]
+  | _ => .bottom
+
+def Review.mayReceiveNotice (r : Review) : Guard := .all [
+  r.existingContract noticeSource, r.act.qualifiesForDefectReception]
 
 def Review.mayPreserveEvidence (r : Review) : Guard := .all [
   r.existingContract evidenceSource,

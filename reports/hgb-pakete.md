@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-75 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 494 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 75 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 75 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+76 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 501 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 76 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 76 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 321 Beweisterme und 787 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1904 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 329 Beweisterme und 798 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1936 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 494 der 494 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 501 der 501 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 75 | 38 |
+| 1 · Handelsstand | 113 | 76 | 37 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -648,6 +648,62 @@ Für 494 der 494 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-agent-secrets-permitted` | Eine autorisierte Weiterverwendung entspricht nach allen Umständen der Berufsauffassung. | Die Information gehört zum geschützten Geheimnisbestand | 4 | 0 |
 | `hgb-agent-secrets-ongoing` | Die unbefugte Verwertung erfolgt im fortbestehenden Vertragsverhältnis. | Die Information gehört zum geschützten Geheimnisbestand · Die konkrete Verwertung ist untersagt · Die Handlung an einem geschützten Geheimnis widerspricht der Berufsauffassung | 2 | 0 |
 | `hgb-agent-secrets-unresolved` | Der Widerspruch zur Berufsauffassung ist streitig. | Die Information gehört zum geschützten Geheimnisbestand | 1 | 3 |
+
+## Abschluss-, Empfangs- und Beweissicherungsbefugnisse nach § 91 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/agent-statutory-authority.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/AgentStatutoryAuthorityCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 91 | 7 | 7 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Handelsvertretereigenschaft wird anhand von § 84 geprüft. Die fehlende Kaufmannseigenschaft des Unternehmers setzt eine gesonderte Würdigung aller in Betracht kommenden Erwerbsgründe voraus.
+- Das Modell beurteilt eine bestimmte Handlung zum angegebenen Zeitpunkt. Inhalt, Zusammenhang und Zugang einer Erklärung, der Bestand des Beweissicherungsrechts und die wirksame Beschränkung seiner Ausübung bedürfen der Feststellung. Die modellierte Empfangsermächtigung beweist den tatsächlichen Zugang nicht.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 54 (§ 54 Abs. 1 HGB, Umfang gewöhnlicher Geschäfte und Rechtshandlungen), § 55 (§ 55 Abs. 1–4 HGB), § 84 (§ 84 Abs. 1 HGB, Vertreterstellung). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 1/3856, Entwurf eines Gesetzes zur Änderung des Handelsgesetzbuches (Recht der Handelsvertreter), S. PDF-S. 38. [Archiv](../sources/originals/bt-drs-1-3856/0103856.pdf) · [Bundestag](https://dserver.bundestag.de/btd/01/038/0103856.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-agent-statutory-authority-base` | Der Nichtkaufmann erteilt seinem Handelsvertreter Abschlussvollmacht für gewöhnliche Warenverkäufe. | Der Vertreter darf dieses Geschäft für den Nichtkaufmann abschließen · § 55 HGB erfasst die Abschlussvollmacht des Handelsvertreters für den Nichtkaufmann | 9 | 0 |
+| `hgb-agent-statutory-authority-unusual` | Der ungewöhnliche Vorgang wird von der artbezogenen Vollmacht nicht gedeckt. | § 55 HGB erfasst die Abschlussvollmacht des Handelsvertreters für den Nichtkaufmann | 10 | 0 |
+| `hgb-agent-statutory-authority-loan` | Die Abschlussvollmacht allein erstreckt sich nicht auf ein Darlehen. | § 55 HGB erfasst die Abschlussvollmacht des Handelsvertreters für den Nichtkaufmann | 10 | 0 |
+| `hgb-agent-statutory-authority-special-loan` | Das konkrete Darlehen wird durch eine besondere Vollmacht erfasst. | Der Vertreter darf dieses Geschäft für den Nichtkaufmann abschließen · § 55 HGB erfasst die Abschlussvollmacht des Handelsvertreters für den Nichtkaufmann | 9 | 0 |
+| `hgb-agent-statutory-authority-no-grant` | Die behauptete Abschlussvollmacht wurde nicht erteilt. | — | 11 | 0 |
+| `hgb-agent-statutory-authority-merchant` | Der Unternehmer ist Kaufmann und fällt unmittelbar unter § 55 HGB. | — | 11 | 0 |
+| `hgb-agent-statutory-authority-another-agent` | Der Handelnde ist eine andere Person als der benannte Handelsvertreter. | — | 11 | 0 |
+| `hgb-agent-statutory-authority-classification-open` | Ob der Auftraggeber Kaufmann ist, ist ungeklärt. | — | 9 | 2 |
+| `hgb-agent-statutory-authority-amendment` | Der Vertreter will den abgeschlossenen Kaufvertrag allein aufgrund der Abschlussvollmacht ändern. | Die Abschlussvollmacht reicht für diese Vertragsänderung allein nicht aus · § 55 HGB erfasst die Abschlussvollmacht des Handelsvertreters für den Nichtkaufmann | 9 | 0 |
+| `hgb-agent-statutory-authority-amendment-granted` | Eine besondere Vollmacht erlaubt dem Vertreter die Änderung dieses Vertrags. | Die Abschlussvollmacht reicht für diese Vertragsänderung allein nicht aus · Die Vertragsänderung ist von einer gesonderten Vollmacht gedeckt · § 55 HGB erfasst die Abschlussvollmacht des Handelsvertreters für den Nichtkaufmann | 8 | 0 |
+| `hgb-agent-statutory-authority-collect` | Der Handelsvertreter soll den Kaufpreis ohne Inkassovollmacht entgegennehmen. | § 55 HGB erfasst die Abschlussvollmacht des Handelsvertreters für den Nichtkaufmann | 10 | 0 |
+| `hgb-agent-statutory-authority-collect-granted` | Eine wirksame Inkassovollmacht erfasst die Zahlung auf diesen Vertrag. | Die Zahlungsannahme ist von einer Inkassovollmacht gedeckt · § 55 HGB erfasst die Abschlussvollmacht des Handelsvertreters für den Nichtkaufmann | 9 | 0 |
+| `hgb-agent-statutory-authority-closing-defect` | Der Abschlussvertreter erhält eine Mängelrüge. | § 55 HGB erfasst die Abschlussvollmacht des Handelsvertreters für den Nichtkaufmann · Der Vertreter gilt als zur Entgegennahme der Mängelanzeige ermächtigt | 9 | 0 |
+| `hgb-agent-statutory-authority-mediator` | Die Kundin meldet den Mangel beim Handelsvertreter, der den Kaufvertrag nur vermittelt hat. | Die Empfangsermächtigung greift auch beim Vertreter ohne Abschlussvollmacht · Der Vertreter gilt als zur Entgegennahme der Mängelanzeige ermächtigt | 9 | 0 |
+| `hgb-agent-statutory-authority-without-grant` | Der Vertreter hat keine Abschlussvollmacht erhalten und kann die Mängelrüge wirksam entgegennehmen. | Die Empfangsermächtigung greift auch beim Vertreter ohne Abschlussvollmacht · Der Vertreter gilt als zur Entgegennahme der Mängelanzeige ermächtigt | 9 | 0 |
+| `hgb-agent-statutory-authority-one-off` | Der Empfänger ist ausschließlich durch einen einzelnen Vermittlungsauftrag gebunden. | — | 11 | 0 |
+| `hgb-agent-statutory-authority-outside-contract` | Die Meldung betrifft das Geschäft eines anderen Unternehmers. | — | 11 | 0 |
+| `hgb-agent-statutory-authority-goods` | Der Dritte erklärt, dass er die mangelhafte Ware zur Verfügung stellt. | Die Empfangsermächtigung greift auch beim Vertreter ohne Abschlussvollmacht · Der Vertreter kann die Erklärung zur Bereitstellung der Ware entgegennehmen | 9 | 0 |
+| `hgb-agent-statutory-authority-goods-restricted` | Dem Dritten ist bekannt, dass der Vertreter diese Erklärung nicht entgegennehmen darf. | Die Beschränkung der Ermächtigung wirkt gegenüber dem Dritten | 10 | 0 |
+| `hgb-agent-statutory-authority-equivalent` | Die Kundin behält mit einer konkreten Erklärung ihre Mängelrechte vor. | Die Empfangsermächtigung greift auch beim Vertreter ohne Abschlussvollmacht · Der Vertreter kann die vergleichbare Erklärung über Rechte aus mangelhafter Leistung entgegennehmen | 9 | 0 |
+| `hgb-agent-statutory-authority-ordinary-complaint` | Die Kundin äußert allgemeines Missfallen ohne Mängelrechte anzumelden oder vorzubehalten. | — | 11 | 0 |
+| `hgb-agent-statutory-authority-statement-open` | Der genaue Inhalt und damit die Qualität der sonstigen Erklärung stehen noch nicht fest. | — | 9 | 2 |
+| `hgb-agent-statutory-authority-hidden-limit` | Die wirksame interne Beschränkung war der Kundin weder bekannt noch erkennbar. | Die Empfangsermächtigung greift auch beim Vertreter ohne Abschlussvollmacht · Der Vertreter gilt als zur Entgegennahme der Mängelanzeige ermächtigt | 9 | 0 |
+| `hgb-agent-statutory-authority-known-limit` | Die Kundin kannte die wirksame Beschränkung der Empfangsermächtigung. | Die Beschränkung der Ermächtigung wirkt gegenüber dem Dritten | 10 | 0 |
+| `hgb-agent-statutory-authority-chargeable-limit` | Die Kundin musste die Beschränkung der Empfangsermächtigung kennen. | Die Beschränkung der Ermächtigung wirkt gegenüber dem Dritten | 10 | 0 |
+| `hgb-agent-statutory-authority-unrelated-limit` | Die bekannte Beschränkung betrifft nur eine andere Befugnis. | Die Empfangsermächtigung greift auch beim Vertreter ohne Abschlussvollmacht · Der Vertreter gilt als zur Entgegennahme der Mängelanzeige ermächtigt | 9 | 0 |
+| `hgb-agent-statutory-authority-knowledge-open` | Ob die Kundin die Beschränkung kannte, ist noch ungeklärt. | — | 8 | 3 |
+| `hgb-agent-statutory-authority-evidence` | Der lediglich vermittelnde Vertreter macht ein bestehendes Beweissicherungsrecht des Unternehmers geltend. | Der Vertreter kann das festgestellte Beweissicherungsrecht des Unternehmers geltend machen | 10 | 0 |
+| `hgb-agent-statutory-authority-evidence-hidden-limit` | Die nur intern mitgeteilte Beschränkung betrifft die Beweissicherung. | Der Vertreter kann das festgestellte Beweissicherungsrecht des Unternehmers geltend machen | 10 | 0 |
+| `hgb-agent-statutory-authority-evidence-known-limit` | Dem Dritten ist die wirksame Beschränkung der Beweissicherung bekannt. | Die Beschränkung der Ermächtigung wirkt gegenüber dem Dritten | 10 | 0 |
+| `hgb-agent-statutory-authority-no-right` | Der Unternehmer hat das geltend gemachte Recht zur Beweissicherung nicht. | — | 11 | 0 |
+| `hgb-agent-statutory-authority-right-open` | Das Bestehen des Beweissicherungsrechts des Unternehmers ist ungeklärt. | — | 10 | 1 |
 
 ## Land- und Forstwirtschaft und Nebengewerbe nach § 3 HGB
 

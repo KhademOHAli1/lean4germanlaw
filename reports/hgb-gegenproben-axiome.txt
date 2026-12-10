@@ -384,3 +384,13 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_90a_documents_and_general_form_are_separate' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_91_known_closing_restriction_does_not_bind_separate_notice_authority' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_91_nonmerchant_extension_preserves_scope_and_special_authority' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_91_nonmerchant_extension_preserves_amendment_and_collection_limits' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_91_mediation_without_grant_and_restriction_against_third_party' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_91_evidence_rights_require_entitlement_and_unopposable_restriction' depends on axioms: [propext,
+ Quot.sound]

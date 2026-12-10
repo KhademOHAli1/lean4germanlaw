@@ -14,6 +14,7 @@ import GermanLegalLean.Statutes.HGB.CommercialAgentExtraordinaryTerminationCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentIndemnityCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentSecretsCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentNonCompetitionCases
+import GermanLegalLean.Statutes.HGB.AgentStatutoryAuthorityCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -339,5 +340,49 @@ theorem section_90a_documents_and_general_form_are_separate :
 #print axioms section_90a_documents_and_general_form_are_separate
 
 end CommercialAgentNonCompetition
+
+end GermanLegalLean.HGB.Verification
+
+namespace GermanLegalLean.HGB.Verification
+
+section AgentStatutoryAuthority
+
+open AgentStatutoryAuthority
+open AgentStatutoryAuthority.Examples
+
+private def closingLimit : Review :=
+  { base with field := { base.field with authority :=
+    { base.field.authority with restrictions := [⟨.yes,.yes,.no⟩] } } }
+
+private def noticeWithClosingLimit : Review :=
+  { closingLimit with field := { closingLimit.field with act := .receiveDefectNotice } }
+
+theorem section_91_known_closing_restriction_does_not_bind_separate_notice_authority :
+    closingLimit.section55Applies.established ∧ closingLimit.mayClose.established false ∧
+    noticeWithClosingLimit.receivesDefectNotice.established := by decide
+
+#print axioms section_91_known_closing_restriction_does_not_bind_separate_notice_authority
+
+theorem section_91_nonmerchant_extension_preserves_scope_and_special_authority :
+    base.field.appliesSection54.established false ∧ base.section55Applies.established ∧ base.mayClose.established ∧ unusual.section55Applies.established ∧ unusual.mayClose.established false ∧ loan.mayClose.established false ∧ specialLoan.mayClose.established := by decide
+
+#print axioms section_91_nonmerchant_extension_preserves_scope_and_special_authority
+
+theorem section_91_nonmerchant_extension_preserves_amendment_and_collection_limits :
+    amendment.closingPowerInsufficient.established ∧ amendment.mayAmend.established false ∧ amendmentGranted.mayAmend.established ∧ collect.mayCollect.established false ∧ collectGranted.mayCollect.established ∧ merchant.field.mayClose.established := by decide
+
+#print axioms section_91_nonmerchant_extension_preserves_amendment_and_collection_limits
+
+theorem section_91_mediation_without_grant_and_restriction_against_third_party :
+    withoutGrant.section55Applies.established false ∧ withoutGrant.receivesDefectNotice.established ∧ hiddenLimit.receivesDefectNotice.established ∧ knownLimit.receivesDefectNotice.established false ∧ unrelatedLimit.receivesDefectNotice.established := by decide
+
+#print axioms section_91_mediation_without_grant_and_restriction_against_third_party
+
+theorem section_91_evidence_rights_require_entitlement_and_unopposable_restriction :
+    evidence.mayPreserveEvidence.established ∧ evidenceHiddenLimit.mayPreserveEvidence.established ∧ evidenceKnownLimit.mayPreserveEvidence.established false ∧ noRight.mayPreserveEvidence.established false := by decide
+
+#print axioms section_91_evidence_rights_require_entitlement_and_unopposable_restriction
+
+end AgentStatutoryAuthority
 
 end GermanLegalLean.HGB.Verification
