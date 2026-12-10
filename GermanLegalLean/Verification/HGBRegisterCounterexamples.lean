@@ -5,6 +5,7 @@ import GermanLegalLean.Statutes.HGB.CommercialRegisterAccessCases
 import GermanLegalLean.Statutes.HGB.CompanyRegisterAuthorityCases
 import GermanLegalLean.Statutes.HGB.EuropeanRegisterNetworkCases
 import GermanLegalLean.Statutes.HGB.DirectorDisqualificationExchangeCases
+import GermanLegalLean.Statutes.HGB.EuropeanAccessPointCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -212,5 +213,31 @@ theorem section_nine_c_ordinance_power_applies_before_individual_requests :
 #print axioms section_nine_c_ordinance_power_applies_before_individual_requests
 
 end DirectorDisqualificationExchange
+
+section EuropeanAccessPoint
+
+open EuropeanAccessPoint
+open EuropeanAccessPoint.Examples
+
+theorem section_nine_d_designation_does_not_accelerate_the_eu_submission_start :
+    let stillWaiting := { accounts with esapReportingStartReached := .no }
+    let unknownStart := { accounts with esapReportingStartReached := .unknown }
+    stillWaiting.collectorResponsible.established ∧ stillWaiting.acceptsCurrentSubmission.established false ∧
+    !(unknownStart.acceptsCurrentSubmission.established || unknownStart.acceptsCurrentSubmission.established false) := by decide
+
+theorem section_nine_d_bundesrat_consent_cannot_replace_the_finance_ministry :
+    let parliamentary := { missingAgreement with ordinance := { missingAgreement.ordinance with bundesratConsent := .yes } }
+    parliamentary.authorised.established false ∧ ordinaryOrdinance.authorised.established := by decide
+
+theorem section_nine_d_future_material_cannot_ground_a_current_ordinance :
+    let otherMaterial := securities ⟨116,some 2,none⟩
+    let regulation := { ordinaryOrdinance with filing := otherMaterial, detail := .authentication }
+    regulation.authorised.established false ∧ regulation.technicalDetail.established false := by decide
+
+#print axioms section_nine_d_designation_does_not_accelerate_the_eu_submission_start
+#print axioms section_nine_d_bundesrat_consent_cannot_replace_the_finance_ministry
+#print axioms section_nine_d_future_material_cannot_ground_a_current_ordinance
+
+end EuropeanAccessPoint
 
 end GermanLegalLean.HGB.Verification

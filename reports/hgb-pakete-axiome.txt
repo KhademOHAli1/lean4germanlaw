@@ -324,6 +324,17 @@ gllRule GermanLegalLean.HGB.DirectorDisqualificationExchange.ResponseAssessment.
 gllRule GermanLegalLean.HGB.DirectorDisqualificationExchange.ResponseAssessment.response : Unit
 gllRule GermanLegalLean.HGB.DirectorDisqualificationExchange.Role.inScope : Unit
 gllRule GermanLegalLean.HGB.DirectorDisqualificationExchange.Role.responseSource : Unit
+gllRule GermanLegalLean.HGB.EuropeanAccessPoint.Filing.acceptsCurrentSubmission : Unit
+gllRule GermanLegalLean.HGB.EuropeanAccessPoint.Filing.collectionScope : Unit
+gllRule GermanLegalLean.HGB.EuropeanAccessPoint.Filing.collectorResponsible : Unit
+gllRule GermanLegalLean.HGB.EuropeanAccessPoint.Filing.qualifyingMaterial : Unit
+gllRule GermanLegalLean.HGB.EuropeanAccessPoint.TransmissionDetail.isTechnical : Unit
+gllRule GermanLegalLean.HGB.EuropeanAccessPoint.TransmissionOrdinance.authorised : Unit
+gllRule GermanLegalLean.HGB.EuropeanAccessPoint.TransmissionOrdinance.technicalDetail : Unit
+gllRule GermanLegalLean.HGB.EuropeanAccessPoint.coveredMAR : Unit
+gllRule GermanLegalLean.HGB.EuropeanAccessPoint.coveredWpHG : Unit
+gllRule GermanLegalLean.HGB.EuropeanAccessPoint.originalPhase : Unit
+gllRule GermanLegalLean.HGB.EuropeanAccessPoint.phaseGuard : Unit
 gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.AccountingAmendment.acknowledgeReceipt : Unit
 gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.AccountingAmendment.scope : Unit
 gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.AccountingAmendment.sendPromptly : Unit
@@ -374,6 +385,14 @@ gllProof
   GermanLegalLean.HGB.DirectorDisqualificationExchange.Examples.procedure_distinguishes_competence_protocol_and_court_forwarding : Unit
 gllProof
   GermanLegalLean.HGB.DirectorDisqualificationExchange.Examples.restricted_response_checks_identity_and_separates_status_from_information : Unit
+gllProof
+  GermanLegalLean.HGB.EuropeanAccessPoint.Examples.accounting_material_requires_the_specific_forwarding_duty : Unit
+gllProof
+  GermanLegalLean.HGB.EuropeanAccessPoint.Examples.designated_disclosure_categories_use_exact_references_and_publication_evidence : Unit
+gllProof
+  GermanLegalLean.HGB.EuropeanAccessPoint.Examples.the_collector_and_the_pinned_version_are_located_separately : Unit
+gllProof
+  GermanLegalLean.HGB.EuropeanAccessPoint.Examples.transmission_regulation_requires_agreement_and_a_covered_matter : Unit
 gllProof
   GermanLegalLean.HGB.EuropeanRegisterNetwork.Examples.accounting_update_and_receipt_follow_different_cross_border_conditions : Unit
 gllProof
@@ -450,6 +469,25 @@ gllProof
  Quot.sound]
 'GermanLegalLean.HGB.DirectorDisqualificationExchange.Role.inScope' does not depend on any axioms
 'GermanLegalLean.HGB.DirectorDisqualificationExchange.Role.responseSource' does not depend on any axioms
+'GermanLegalLean.HGB.EuropeanAccessPoint.Examples.accounting_material_requires_the_specific_forwarding_duty' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.EuropeanAccessPoint.Examples.designated_disclosure_categories_use_exact_references_and_publication_evidence' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.EuropeanAccessPoint.Examples.the_collector_and_the_pinned_version_are_located_separately' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.EuropeanAccessPoint.Examples.transmission_regulation_requires_agreement_and_a_covered_matter' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.EuropeanAccessPoint.Filing.acceptsCurrentSubmission' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EuropeanAccessPoint.Filing.collectionScope' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EuropeanAccessPoint.Filing.collectorResponsible' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EuropeanAccessPoint.Filing.qualifyingMaterial' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EuropeanAccessPoint.TransmissionDetail.isTechnical' does not depend on any axioms
+'GermanLegalLean.HGB.EuropeanAccessPoint.TransmissionOrdinance.authorised' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EuropeanAccessPoint.TransmissionOrdinance.technicalDetail' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EuropeanAccessPoint.coveredMAR' does not depend on any axioms
+'GermanLegalLean.HGB.EuropeanAccessPoint.coveredWpHG' does not depend on any axioms
+'GermanLegalLean.HGB.EuropeanAccessPoint.originalPhase' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EuropeanAccessPoint.phaseGuard' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.EuropeanRegisterNetwork.AccountingAmendment.acknowledgeReceipt' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.EuropeanRegisterNetwork.AccountingAmendment.scope' depends on axioms: [propext, Quot.sound]

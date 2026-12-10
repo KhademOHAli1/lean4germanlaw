@@ -799,7 +799,7 @@ def markdown(report, json_path, case_archive=None, *, statute="BGB",
                 locators = ", ".join(item["citation"] for item in entry["provisions"])
                 lines.append(f"- {locators}. [Archiv](../{entry['xmlPath']}) · [Gesetze im Internet]({entry['url']})")
         if package.get("euSources"):
-            lines += ["", "### Amtsblatt der Europäischen Union", ""]
+            lines += ["", "### Quellen des Europäischen Unionsrechts", ""]
             for entry in package["euSources"]:
                 locators = ", ".join(dict.fromkeys(item["pinpoint"] for item in entry["locations"]))
                 lines.append(f"- {entry['title']}, {entry['citation']}, {locators}. {entry['temporalApplicability']} "

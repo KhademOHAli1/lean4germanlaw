@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-13 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 126 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 13 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 13 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+14 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 132 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 14 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 14 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 50 Beweisterme und 157 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 331 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 54 Beweisterme und 168 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 367 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 126 der 126 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 132 der 132 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 13 | 101 |
+| 1 · Handelsstand | 114 | 14 | 100 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -382,7 +382,7 @@ Für 126 der 126 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 - BZRG § 57a (§ 57a Abs. 4 Satz 1 bis 3 BZRG). [Archiv](../sources/originals/bzrg-gii-xml-20260930215506/bzrg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bzrg/xml.zip)
 - GewO § 150c (§ 150c Abs. 3 Satz 1 bis 3 GewO). [Archiv](../sources/originals/gewo-gii-xml-20261119-215513/gewo.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/gewo/xml.zip)
 
-### Amtsblatt der Europäischen Union
+### Quellen des Europäischen Unionsrechts
 
 - Richtlinie (EU) 2019/1151, ABl. L 186 vom 11.7.2019, S. 80, Art. 13i Abs. 3 bis 7 der Richtlinie (EU) 2017/1132. Art. 1 Nr. 5 fügt Art. 13i in die Richtlinie (EU) 2017/1132 ein. [Archiv](../sources/originals/eu-32019l1151/32019L1151.pdf) · [Amt für Veröffentlichungen](https://publications.europa.eu/resource/celex/32019L1151.DEU)
 - Durchführungsverordnung (EU) 2020/2244, ABl. L 439 vom 29.12.2020, S. 1, Ursprünglicher Anhang zum Informationsaustausch über disqualifizierte Personen. Historische Originalquelle der ausdrücklichen HGB-Verweisung. Aufhebung und Ersetzung durch Art. 2 der Durchführungsverordnung (EU) 2021/1042. [Archiv](../sources/originals/eu-32020r2244/32020R2244.pdf) · [Amt für Veröffentlichungen](https://publications.europa.eu/resource/celex/32020R2244.DEU)
@@ -445,6 +445,75 @@ Für 126 der 126 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-disqualification-exchange-other-necessary-rule` | Erforderliche, im Katalog nicht ausdrücklich benannte Verfahrensfrage desselben Ersuchens. | Verordnungsbestimmung ist von der Ermächtigung erfasst | 0 | 0 |
 | `hgb-disqualification-exchange-outside-procedure` | Regelung betrifft keinen Zusammenhang mit der Beantwortung oder Durchführung. | — | 1 | 0 |
 
+## Sammelstelle und Übermittlung für ESAP nach § 9d HGB
+
+[Quellenzuordnung](../sources/hgb-packages/european-access-point.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/EuropeanAccessPointCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 9d | 6 | 6 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Prüfung betrifft die am 10. Juli 2026 wirksam gewordene Erstfassung des § 9d mit der bereits vorher in Kraft getretenen mittelbaren Änderung. Ablösung des Katalogs am 10. Januar 2028 und Erweiterung für freiwillige Informationen am 10. Januar 2030 sind als künftige Fassungsgrenzen belegt.
+- Benennung der Sammelstelle und konkrete Übermittlungspflicht werden getrennt geprüft. Art. 1 Abs. 2 der Verordnung (EU) 2023/2859 verweist für den Beginn auf den jeweils einschlägigen Unionsrechtsakt. Angaben zum Eingang in ein tatsächlich angeschlossenes Produktivsystem werden aus der Benennung nicht abgeleitet.
+- Die Rechtsgrundlage der konkreten Veröffentlichung und die Inlandsemittenteneigenschaft müssen feststehen. Gleiches gilt im Anwendungsbereich des § 325 Abs. 1 Satz 3 für die Ausgabe von Wertpapieren und den Ausschluss einer Fallgruppe des § 327a.
+- Absatz 2 regelt die Verordnungsermächtigung. Einvernehmen, Übermittlungsgegenstand und der in der Verordnung geregelte Verfahrensaspekt werden gesondert geprüft.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 8b (§ 8b Abs. 1 HGB, Führung des Unternehmensregisters), § 325 (§ 325 Abs. 1 Sätze 1 bis 3 HGB), § 327a (§ 327a HGB, Erleichterung für bestimmte Inlandsemittenten). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- WpHG § 2 (§ 2 Abs. 1 und 14 WpHG, Wertpapiere und Inlandsemittent), § 5 (§ 5 Abs. 1 WpHG), § 40 (§ 40 Abs. 1 WpHG), § 41 (§ 41 Abs. 1 WpHG), § 46 (§ 46 Abs. 2 WpHG), § 50 (§ 50 Abs. 1 WpHG), § 51 (§ 51 Abs. 2 WpHG), § 114 (§ 114 Abs. 1 WpHG), § 115 (§ 115 Abs. 1 WpHG), § 116 (§ 116 Abs. 1 WpHG). [Archiv](../sources/originals/wphg-gii-xml-20261203215510/wphg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/wphg/xml.zip)
+
+### Quellen des Europäischen Unionsrechts
+
+- Verordnung (EU) 2023/2859, konsolidierter deutscher Text, Stand 2.7.2026, Ausgangsverkündung ABl. L 2023/2859 vom 20.12.2023, Art. 1 Abs. 1 und 2, Art. 2 Nr. 2. Art. 1 Abs. 1 legt die Frist für die ESMA fest. Abs. 2 knüpft die konkrete Übermittlung an den Beginn der jeweiligen Pflicht. Der konsolidierte Text ist ein Nachweis zum geprüften Stand. [Archiv](../sources/originals/eu-02023r2859-20260702/02023R2859-de.pdf) · [Amt für Veröffentlichungen](https://publications.europa.eu/resource/cellar/9693fde7-69c9-11f1-ae88-01aa75ed71a1.0005.03/DOC_1)
+- Verordnung (EU) Nr. 596/2014, ABl. L 173 vom 12.6.2014, S. 1, Art. 17 Abs. 1, Offenlegung von Insiderinformationen, Art. 19 Abs. 1, Eigengeschäfte von Führungskräften. Originalurkunde zu Art. 17 und 19. Für die konkrete Veröffentlichung gelten die einschlägigen aktuellen Fassungen und die gesonderte zeitliche Anwendbarkeit der EU-Übermittlungspflicht. [Archiv](../sources/originals/eu-32014r0596/32014R0596.pdf) · [Amt für Veröffentlichungen](https://publications.europa.eu/resource/celex/32014R0596.DEU)
+
+### Amtliche Verkündung und zeitliche Zuordnung
+
+- BGBl. 2025 I Nr. 69, Art. 1 Nr. 1 und 2, Art. 15 Abs. 5. Art. 1 und 2 treten nach Art. 15 Abs. 5 am 10. Juli 2026 in Kraft, mit der vorherigen mittelbaren Änderung in Art. 59 StoFöG. [Archiv](../sources/originals/bgbl-2025-i-69/regelungstext.pdf) · [Bundesgesetzblatt](https://www.recht.bund.de/bgbl/1/2025/69/regelungstext.pdf?__blob=publicationFile)
+- BGBl. 2026 I Nr. 33, Art. 3 Nr. 1, Ablösung des geltenden Katalogs, Art. 59 Nr. 1, vorgezogene mittelbare Änderung, Art. 64 Abs. 1, 7 und 8, Inkrafttreten. Art. 59 passt das Änderungsgesetz vor Inkrafttreten an. Art. 3 Nr. 1 ersetzt Abs. 1 ab 10. Januar 2028. Art. 4 trifft weitere Änderungen ab 10. Januar 2030. [Archiv](../sources/originals/bgbl-2026-i-33/regelungstext.pdf) · [Bundesgesetzblatt](https://www.recht.bund.de/bgbl/1/2026/33/regelungstext.pdf?__blob=publicationFile)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-esap-qualified-accounts` | Inlandsemittent gibt Wertpapiere aus, fällt nicht unter § 327a und übermittelt Rechnungslegung. | Unternehmensregister ist für die bezeichnete Information die ESAP-Sammelstelle nach dem geprüften § 9d HGB · Die Anwendbarkeit der Übermittlungspflicht erlaubt die Übermittlung zur Zugänglichmachung im ESAP | 0 | 0 |
+| `hgb-esap-exempt-accounts` | Rechnungslegungsunterlage betrifft einen Fall des § 327a HGB. | — | 2 | 0 |
+| `hgb-esap-issuer-not-domestic` | Die offenlegende Kapitalgesellschaft ist kein Inlandsemittent. | — | 2 | 0 |
+| `hgb-esap-no-securities-issued` | Die berichtende Gesellschaft begibt keine Wertpapiere. | — | 2 | 0 |
+| `hgb-esap-exemption-open` | Die Anwendbarkeit des § 327a HGB auf die konkrete Kapitalgesellschaft ist offen. | — | 0 | 2 |
+| `hgb-esap-wrong-collector` | Eine Landesjustizverwaltung soll die Unterlagen als ESAP-Sammelstelle annehmen. | — | 2 | 0 |
+| `hgb-esap-before-effective` | Die Prüfung betrifft den Abend vor Inkrafttreten der bezeichneten Fassung. | — | 2 | 0 |
+| `hgb-esap-commencement` | Die Prüfung betrifft den ersten Tag des Geltungszeitraums. | Unternehmensregister ist für die bezeichnete Information die ESAP-Sammelstelle nach dem geprüften § 9d HGB · Die Anwendbarkeit der Übermittlungspflicht erlaubt die Übermittlung zur Zugänglichmachung im ESAP | 0 | 0 |
+| `hgb-esap-last-day-of-original-scope` | Die Prüfung betrifft den letzten Tag der ursprünglichen Katalogfassung. | Unternehmensregister ist für die bezeichnete Information die ESAP-Sammelstelle nach dem geprüften § 9d HGB · Die Anwendbarkeit der Übermittlungspflicht erlaubt die Übermittlung zur Zugänglichmachung im ESAP | 0 | 0 |
+| `hgb-esap-replacement-applies` | Am 10. Januar 2028 tritt der geänderte Absatz 1 in Kraft. | — | 2 | 0 |
+| `hgb-esap-wphg-5` | Veröffentlichung des Herkunftsmitgliedstaats | Unternehmensregister ist für die bezeichnete Information die ESAP-Sammelstelle nach dem geprüften § 9d HGB · Die Anwendbarkeit der Übermittlungspflicht erlaubt die Übermittlung zur Zugänglichmachung im ESAP | 0 | 0 |
+| `hgb-esap-wphg-40` | Veröffentlichung der Beteiligungsmitteilung | Unternehmensregister ist für die bezeichnete Information die ESAP-Sammelstelle nach dem geprüften § 9d HGB · Die Anwendbarkeit der Übermittlungspflicht erlaubt die Übermittlung zur Zugänglichmachung im ESAP | 0 | 0 |
+| `hgb-esap-wphg-41` | Veröffentlichung der Gesamtstimmrechtszahl | Unternehmensregister ist für die bezeichnete Information die ESAP-Sammelstelle nach dem geprüften § 9d HGB · Die Anwendbarkeit der Übermittlungspflicht erlaubt die Übermittlung zur Zugänglichmachung im ESAP | 0 | 0 |
+| `hgb-esap-wphg-46` | Veröffentlichung nach § 46 Abs. 2 WpHG | Unternehmensregister ist für die bezeichnete Information die ESAP-Sammelstelle nach dem geprüften § 9d HGB · Die Anwendbarkeit der Übermittlungspflicht erlaubt die Übermittlung zur Zugänglichmachung im ESAP | 0 | 0 |
+| `hgb-esap-wphg-50` | Veröffentlichung nach § 50 Abs. 1 WpHG | Unternehmensregister ist für die bezeichnete Information die ESAP-Sammelstelle nach dem geprüften § 9d HGB · Die Anwendbarkeit der Übermittlungspflicht erlaubt die Übermittlung zur Zugänglichmachung im ESAP | 0 | 0 |
+| `hgb-esap-wphg-51` | Veröffentlichung nach § 51 Abs. 2 WpHG | Unternehmensregister ist für die bezeichnete Information die ESAP-Sammelstelle nach dem geprüften § 9d HGB · Die Anwendbarkeit der Übermittlungspflicht erlaubt die Übermittlung zur Zugänglichmachung im ESAP | 0 | 0 |
+| `hgb-esap-wphg-114` | Zurverfügungstellung des Jahresfinanzberichts | Unternehmensregister ist für die bezeichnete Information die ESAP-Sammelstelle nach dem geprüften § 9d HGB · Die Anwendbarkeit der Übermittlungspflicht erlaubt die Übermittlung zur Zugänglichmachung im ESAP | 0 | 0 |
+| `hgb-esap-wphg-115` | Zurverfügungstellung des Halbjahresfinanzberichts | Unternehmensregister ist für die bezeichnete Information die ESAP-Sammelstelle nach dem geprüften § 9d HGB · Die Anwendbarkeit der Übermittlungspflicht erlaubt die Übermittlung zur Zugänglichmachung im ESAP | 0 | 0 |
+| `hgb-esap-wphg-116` | Zahlungsbericht nach § 116 Abs. 1 WpHG | Unternehmensregister ist für die bezeichnete Information die ESAP-Sammelstelle nach dem geprüften § 9d HGB · Die Anwendbarkeit der Übermittlungspflicht erlaubt die Übermittlung zur Zugänglichmachung im ESAP | 0 | 0 |
+| `hgb-esap-wphg-49-omitted` | § 49 Abs. 1 WpHG war im ursprünglichen Änderungsgesetz vorgesehen, wurde vor Geltungsbeginn gestrichen. | — | 2 | 0 |
+| `hgb-esap-wphg-116-second-paragraph` | § 116 Abs. 2 WpHG gehört erst zum späteren erweiterten Katalog. | — | 2 | 0 |
+| `hgb-esap-mar-17` | Ein Inlandsemittent veröffentlicht Informationen nach Art. 17 Abs. 1 der Marktmissbrauchsverordnung. | Unternehmensregister ist für die bezeichnete Information die ESAP-Sammelstelle nach dem geprüften § 9d HGB | 1 | 0 |
+| `hgb-esap-mar-19` | Ein Inlandsemittent veröffentlicht Informationen über ein nach Art. 19 Abs. 1 gemeldetes Eigengeschäft. Die EU-Übermittlungspflicht gilt am Stichtag noch nicht. | Unternehmensregister ist für die bezeichnete Information die ESAP-Sammelstelle nach dem geprüften § 9d HGB | 1 | 0 |
+| `hgb-esap-mar-17-second-paragraph` | Art. 17 Abs. 2 der Marktmissbrauchsverordnung steht erst im erweiterten Katalog. | — | 2 | 0 |
+| `hgb-esap-unpublished-notification` | Eine Meldung nach Art. 19 Abs. 1 liegt vor. Der Inlandsemittent hat sie noch nicht veröffentlicht. | — | 2 | 0 |
+| `hgb-esap-foreign-issuer-publication` | Veröffentlichender Emittent ist kein Inlandsemittent. | — | 2 | 0 |
+| `hgb-esap-publication-basis-open` | Rechtsgrundlage der konkreten Veröffentlichung ist nicht feststellbar. | — | 1 | 1 |
+| `hgb-esap-ministerial-agreement` | Bundesministerium der Justiz regelt die Übermittlungsform im Einvernehmen mit dem Bundesministerium der Finanzen. | Die Verordnungsregelung zu Art, Zeitpunkt oder Form der Übermittlung ist in dieser Form ermächtigt · Die Ermächtigung erfasst diese technische Anforderung | 0 | 0 |
+| `hgb-esap-finance-agreement-absent` | Einvernehmen des Bundesministeriums der Finanzen fehlt. | — | 2 | 0 |
+| `hgb-esap-finance-agreement-open` | Einvernehmen des Bundesministeriums der Finanzen bleibt ungeklärt. | — | 0 | 2 |
+| `hgb-esap-outside-matter` | Regelung betrifft einen anderen Gegenstand als die ESAP-Übermittlung. | — | 2 | 0 |
+| `hgb-esap-submission-time` | Die Ministerien regeln den Übermittlungszeitpunkt. | Die Verordnungsregelung zu Art, Zeitpunkt oder Form der Übermittlung ist in dieser Form ermächtigt | 1 | 0 |
+| `hgb-esap-file-format` | Regelung des Übermittlungsdateiformats | Die Verordnungsregelung zu Art, Zeitpunkt oder Form der Übermittlung ist in dieser Form ermächtigt · Die Ermächtigung erfasst diese technische Anforderung | 0 | 0 |
+| `hgb-esap-metadata` | Regelung der anzugebenden Metadaten | Die Verordnungsregelung zu Art, Zeitpunkt oder Form der Übermittlung ist in dieser Form ermächtigt · Die Ermächtigung erfasst diese technische Anforderung | 0 | 0 |
+| `hgb-esap-identification` | Regelung der Identifizierung | Die Verordnungsregelung zu Art, Zeitpunkt oder Form der Übermittlung ist in dieser Form ermächtigt · Die Ermächtigung erfasst diese technische Anforderung | 0 | 0 |
+| `hgb-esap-authentication` | Regelung der Authentifizierung | Die Verordnungsregelung zu Art, Zeitpunkt oder Form der Übermittlung ist in dieser Form ermächtigt · Die Ermächtigung erfasst diese technische Anforderung | 0 | 0 |
+
 ## Zugang und Austausch über das Europäische System der Registervernetzung
 
 [Quellenzuordnung](../sources/hgb-packages/european-register-network.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/EuropeanRegisterNetworkCases.lean)
@@ -467,7 +536,7 @@ Für 126 der 126 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 - HRV § 9 (§ 9 Abs. 1 HRV, unbeschränkt einsehbare Registerdokumente), § 13 (§ 13 Abs. 1 HRV, Registerblatt), § 33 (§ 33 Abs. 1 HRV, Registerbekanntmachungen). [Archiv](../sources/originals/hdlregvfg-gii-xml-20260506180030/hdlregvfg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hdlregvfg/xml.zip)
 - UmwG § 316 (§ 316 Abs. 1 Satz 4 UmwG), § 329 (§ 329 Satz 3 UmwG), § 343 (§ 343 Abs. 1 Satz 4 UmwG). [Archiv](../sources/originals/umwg-gii-xml-20241231222418/umwg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/umwg_1995/xml.zip)
 
-### Amtsblatt der Europäischen Union
+### Quellen des Europäischen Unionsrechts
 
 - Richtlinie (EU) 2017/1132, ABl. L 169 vom 30.6.2017, S. 46, Art. 22 Abs. 1 bis 3, Art. 22 Abs. 5. Originalurkunde zu Art. 22. Der HGB-Fall setzt den zeitlich anwendbaren Rechtsstand voraus. [Archiv](../sources/originals/eu-32017l1132/32017L1132.pdf) · [Amt für Veröffentlichungen](https://publications.europa.eu/resource/cellar/eba5bed3-5d59-11e7-954d-01aa75ed71a1.0004.01/DOC_1)
 - Durchführungsverordnung (EU) 2021/1042, ABl. L 225 vom 25.6.2021, S. 7, Art. 1 bis 3, Anhang Nr. 4.1, Anhang Nr. 4.2 bis 4.4, Anhang Nr. 6.1.2, Anhang Nr. 6.2.2, Anhang Nr. 6.3.2, Anhang Nr. 7 und 8, Anhang Nr. 9, Anhang Nr. 11. Art. 1 verweist auf den Anhang. Anwendbarkeit und Einhaltung der technischen Vorgaben werden für den einzelnen Vorgang festgestellt. [Archiv](../sources/originals/eu-32021r1042/32021R1042.pdf) · [Amt für Veröffentlichungen](https://publications.europa.eu/resource/celex/32021R1042.DEU)

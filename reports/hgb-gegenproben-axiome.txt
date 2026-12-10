@@ -54,3 +54,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_nine_c_ordinance_power_applies_before_individual_requests' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_nine_d_designation_does_not_accelerate_the_eu_submission_start' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_nine_d_bundesrat_consent_cannot_replace_the_finance_ministry' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_nine_d_future_material_cannot_ground_a_current_ordinance' depends on axioms: [propext,
+ Quot.sound]

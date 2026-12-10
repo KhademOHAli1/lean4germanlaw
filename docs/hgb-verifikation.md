@@ -35,6 +35,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 9c unterscheidet Zuständigkeit für ein eingehendes Ersuchen, eigene Ersuchen auf Gerichtsanfrage, die Herkunft der Registerdaten und die gesetzlich beschränkte Antwort. Eine einschlägige Registerinformation und eine weiter wirksame Disqualifikation werden getrennt geprüft. Die Gegenproben betreffen unpassende Tätigkeitsverbote, widersprüchliche Registerbefunde, verfrühte Rückmeldungen, Daten eines anderen Vorgangs und den zeitlichen Beginn der Verordnungsermächtigung. Art. 2 der Durchführungsverordnung (EU) 2021/1042 leitet die im Gesetz verbliebene Bezugnahme auf die aufgehobene Verordnung (EU) 2020/2244 um. [Quellenakte](../sources/hgb-packages/director-disqualification-exchange.json) · [ABl. L 225, S. 7](../sources/originals/eu-32021r1042/32021R1042.pdf)
 
+§ 9d prüft den Katalog der ESAP-Sammelstelle und die Ermächtigung zum Erlass von Übermittlungsvorschriften. Die Erstfassung gilt ab dem 10. Juli 2026 mit der zuvor erfolgten mittelbaren Änderung. Das Standortfördergesetz belegt die Ablösung des Katalogs am 10. Januar 2028 und die weitere Änderung am 10. Januar 2030. Die Benennung und der Geltungsbeginn der einzelnen Übermittlungspflicht werden getrennt geprüft. Die Gegenproben betreffen eine noch nicht anwendbare Übermittlung, das fehlende Einvernehmen des Bundesministeriums der Finanzen und einen erst von einer künftigen Fassung erfassten Verordnungsgegenstand. [Quellenakte](../sources/hgb-packages/european-access-point.json) · [BGBl. 2025 I Nr. 69](../sources/originals/bgbl-2025-i-69/regelungstext.pdf) · [BGBl. 2026 I Nr. 33](../sources/originals/bgbl-2026-i-33/regelungstext.pdf)
+
 ## Aufrufe
 
 ```bash
