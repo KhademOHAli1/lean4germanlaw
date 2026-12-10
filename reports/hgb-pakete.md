@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-81 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 456 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 81 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 81 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+82 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 458 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 82 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 82 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 291 Beweisterme und 787 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1882 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 294 Beweisterme und 790 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1890 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 456 der 456 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 458 der 458 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 21 | 129 |
+| 4 · Handelsgeschäfte | 150 | 22 | 128 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -1616,6 +1616,34 @@ Für 456 der 456 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commission-403-third-party-execution` | Ein außenstehender Dritter führt das Ausführungsgeschäft mit dem Kommissionär durch. | — | 2 | 0 |
 | `hgb-commission-403-unauthorised-self-entry` | Der Kommissionär übernimmt die Ware trotz ausgeschlossenen Selbsteintritts. | — | 2 | 0 |
 | `hgb-commission-403-different-goods` | Der Selbsteintritt betrifft ein anderes Gut als den Gegenstand des Auftrags. | — | 2 | 0 |
+
+## Pfandrecht und Befriedigung beim Selbsteintritt nach § 404 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commission-404.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/Commission404Cases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 404 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Regeln verwenden unmittelbar die Lean-Modelle der §§ 397 und 398. Wirksamkeit des Selbsteintritts und die Voraussetzungen der konkreten Pfandverwertung werden als eigenständig festgestellte Tatsachen geführt.
+- Ein Erlöschen, Rangkonflikte oder Insolvenzfolgen sind nicht Gegenstand der Verweisungserweiterung.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 397 (§ 397 HGB, gesetzliches Pfandrecht und Verfügungsgewalt), § 398 (§ 398 HGB, Befriedigung auch bei Eigentum des Kommissionärs). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commission-404-principal-owned` | Ein wirksamer Selbsteintritt betrifft die dem Kommittenten gehörende Ware im Besitz des Kommissionärs. | Der Kommissionär hat auch im Selbsteintritt ein Pfandrecht nach § 397 HGB · Der Kommissionär darf sich im Selbsteintritt nach Maßgabe der Pfandvorschriften aus dem Gut befriedigen | 0 | 0 |
+| `hgb-commission-404-agent-owned` | Der Kommissionär ist selbst Eigentümer der Ware. Er erfüllt die Voraussetzungen der Befriedigung aus dem Gut. | Der Kommissionär darf sich im Selbsteintritt nach Maßgabe der Pfandvorschriften aus dem Gut befriedigen | 1 | 0 |
+| `hgb-commission-404-outside-claim` | Die Forderung hat weder die erforderliche Kategorie noch stammt sie aus laufender Kommissionsrechnung. | — | 2 | 0 |
+| `hgb-commission-404-without-control` | Der Kommissionär hat weder Besitz noch kann er mittels eines Papiers über das Gut verfügen. | — | 2 | 0 |
+| `hgb-commission-404-control-by-bill-of-lading` | Der Kommissionär kann das Kommissionsgut mittels Konnossements disponieren. | Der Kommissionär hat auch im Selbsteintritt ein Pfandrecht nach § 397 HGB · Der Kommissionär darf sich im Selbsteintritt nach Maßgabe der Pfandvorschriften aus dem Gut befriedigen | 0 | 0 |
+| `hgb-commission-404-realisation-unavailable` | Das Pfandrecht besteht, die Voraussetzungen der konkreten Verwertung fehlen. | Der Kommissionär hat auch im Selbsteintritt ein Pfandrecht nach § 397 HGB | 1 | 0 |
+| `hgb-commission-404-self-entry-disputed` | Ein wirksamer Selbsteintritt ist zwischen den Beteiligten streitig. | — | 0 | 2 |
+| `hgb-commission-404-no-self-entry` | Das Ausführungsgeschäft findet mit einem Dritten statt. Geprüft wird die besondere Regelung für Selbsteintritt. | — | 2 | 0 |
 
 ## Beleihung und Verordnungsermächtigungen nach § 9a HGB
 

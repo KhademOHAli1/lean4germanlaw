@@ -412,3 +412,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_403_self_entry_as_buyer_cannot_satisfy_purchase_order' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_404_ownership_allows_satisfaction_but_not_pledge' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_404_self_entry_cannot_repair_missing_third_party_consent' depends on axioms: [propext,
+ Quot.sound]

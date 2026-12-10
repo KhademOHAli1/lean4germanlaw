@@ -179,6 +179,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 403 prüft die gewöhnliche Provision und die bei Kommissionsgeschäften üblichen Kosten jeweils gesondert. [Quellenakte](../sources/hgb-packages/commission-403.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission403Counterexamples.lean)
 
+§ 404 wendet die ausführbaren Regeln der §§ 397 und 398 entsprechend auf den wirksamen Selbsteintritt an. [Quellenakte](../sources/hgb-packages/commission-404.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission404Counterexamples.lean)
+
 ## Aufrufe
 
 ```bash
