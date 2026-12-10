@@ -416,3 +416,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_404_self_entry_cannot_repair_missing_third_party_consent' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_405_cutoff_is_dispatch_submission_even_for_an_explicit_notice' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_405_communication_of_other_person_cannot_cut_off_self_entry' depends on axioms: [propext,
+ Quot.sound]

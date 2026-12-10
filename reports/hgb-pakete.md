@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-82 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 458 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 82 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 82 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+83 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 461 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 83 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 83 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 294 Beweisterme und 790 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1890 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 297 Beweisterme und 794 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1905 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 458 der 458 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 461 der 461 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 22 | 128 |
+| 4 · Handelsgeschäfte | 150 | 23 | 127 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -1644,6 +1644,43 @@ Für 458 der 458 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commission-404-realisation-unavailable` | Das Pfandrecht besteht, die Voraussetzungen der konkreten Verwertung fehlen. | Der Kommissionär hat auch im Selbsteintritt ein Pfandrecht nach § 397 HGB | 1 | 0 |
 | `hgb-commission-404-self-entry-disputed` | Ein wirksamer Selbsteintritt ist zwischen den Beteiligten streitig. | — | 0 | 2 |
 | `hgb-commission-404-no-self-entry` | Das Ausführungsgeschäft findet mit einem Dritten statt. Geprüft wird die besondere Regelung für Selbsteintritt. | — | 2 | 0 |
+
+## Ausführungsanzeige, spätere Erklärung und Widerruf nach § 405 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commission-405.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/Commission405Cases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 405 | 3 | 3 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Der Erklärungswert nach Absatz 1 besagt nicht, dass tatsächlich ein Drittgeschäft geschlossen wurde. Ob eine Erklärung ausdrücklich ist, wird als auslegungsbedürftige Tatsache vorgegeben.
+- Eine auf eine bestimmte Zahl späterer Tage lautende Klausel kann bereits vor der Anzeige geprüft werden. Der Vergleich eines vereinbarten festen Datums benötigt den Kalendertag der Anzeige.
+- Absatz 3 vergleicht die festgestellten Zeitpunkte des Zugangs und der Abgabe zur Absendung. Ein rechtserheblicher Widerruf, kompetente Parteien und präzise Ereigniszeitpunkte müssen vorliegen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 400 (§ 400 Abs. 2 Satz 2 HGB, Abgabe zur Absendung). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 130 (§ 130 Abs. 1 Satz 1 BGB, Zugang der Willenserklärung). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commission-405-notice-silent` | Die Ausführungsanzeige enthält keinen ausdrücklichen Hinweis auf Selbsteintritt. | Die Anzeige gilt als Erklärung der Ausführung durch ein Drittgeschäft für Rechnung des Kommittenten · Die Abrede über eine spätere Erklärung der Ausführungsart ist nach § 405 Abs. 2 nichtig · Der zugegangene Widerruf hat das Recht zum Selbsteintritt beendet | 0 | 0 |
+| `hgb-commission-405-explicit-self-entry` | Der Kommissionär weist in der Ausführungsanzeige ausdrücklich auf Selbsteintritt hin. | Die Abrede über eine spätere Erklärung der Ausführungsart ist nach § 405 Abs. 2 nichtig · Der zugegangene Widerruf hat das Recht zum Selbsteintritt beendet | 1 | 0 |
+| `hgb-commission-405-ambiguous-notice` | Ob die Anzeige einen ausdrücklichen Hinweis enthält, ist streitig. | Die Abrede über eine spätere Erklärung der Ausführungsart ist nach § 405 Abs. 2 nichtig · Der zugegangene Widerruf hat das Recht zum Selbsteintritt beendet | 0 | 1 |
+| `hgb-commission-405-without-notice` | Es gibt noch keine Ausführungsanzeige. Der Kommittent hat wirksam widerrufen. | Der zugegangene Widerruf hat das Recht zum Selbsteintritt beendet | 1 | 1 |
+| `hgb-commission-405-same-day-clause` | Die Abrede gestattet die Erklärung nur am selben Tag wie die Ausführungsanzeige. | Die Anzeige gilt als Erklärung der Ausführung durch ein Drittgeschäft für Rechnung des Kommittenten · Der zugegangene Widerruf hat das Recht zum Selbsteintritt beendet | 1 | 0 |
+| `hgb-commission-405-relative-deferral-without-notice` | Schon die Abrede erlaubt eine Erklärung zwei Tage nach der noch ausstehenden Ausführungsanzeige. | Die Abrede über eine spätere Erklärung der Ausführungsart ist nach § 405 Abs. 2 nichtig · Der zugegangene Widerruf hat das Recht zum Selbsteintritt beendet | 1 | 0 |
+| `hgb-commission-405-different-clause` | Die auf einen späteren Tag bezogene Abrede betrifft einen anderen Gegenstand. | Die Anzeige gilt als Erklärung der Ausführung durch ein Drittgeschäft für Rechnung des Kommittenten · Der zugegangene Widerruf hat das Recht zum Selbsteintritt beendet | 1 | 0 |
+| `hgb-commission-405-agreement-timing-open` | Der Tag, bis zu dem die Abrede die Erklärung erlaubt, ist unklar. | Die Anzeige gilt als Erklärung der Ausführung durch ein Drittgeschäft für Rechnung des Kommittenten · Der zugegangene Widerruf hat das Recht zum Selbsteintritt beendet | 0 | 1 |
+| `hgb-commission-405-revocation-before-dispatch` | Der Widerruf geht dem Kommissionär vor Abgabe der Ausführungsanzeige zur Absendung zu. | Die Anzeige gilt als Erklärung der Ausführung durch ein Drittgeschäft für Rechnung des Kommittenten · Die Abrede über eine spätere Erklärung der Ausführungsart ist nach § 405 Abs. 2 nichtig · Der zugegangene Widerruf hat das Recht zum Selbsteintritt beendet | 0 | 0 |
+| `hgb-commission-405-revocation-after-handover` | Der Widerruf geht nach der Abgabe zur Absendung, aber vor der Mitteilung an den Kommittenten zu. | Die Anzeige gilt als Erklärung der Ausführung durch ein Drittgeschäft für Rechnung des Kommittenten · Die Abrede über eine spätere Erklärung der Ausführungsart ist nach § 405 Abs. 2 nichtig | 1 | 0 |
+| `hgb-commission-405-revocation-at-same-time` | Widerrufszugang und Abgabe zur Absendung fallen nachgewiesen auf denselben Zeitpunkt. | Die Anzeige gilt als Erklärung der Ausführung durch ein Drittgeschäft für Rechnung des Kommittenten · Die Abrede über eine spätere Erklärung der Ausführungsart ist nach § 405 Abs. 2 nichtig | 1 | 0 |
+| `hgb-commission-405-no-receipt` | Der abgefasste Widerruf ist dem Kommissionär nicht zugegangen. | Die Anzeige gilt als Erklärung der Ausführung durch ein Drittgeschäft für Rechnung des Kommittenten · Die Abrede über eine spätere Erklärung der Ausführungsart ist nach § 405 Abs. 2 nichtig | 1 | 0 |
+| `hgb-commission-405-wrong-commission` | Der Zugang betrifft einen anderen Kommissionsauftrag. | Die Anzeige gilt als Erklärung der Ausführung durch ein Drittgeschäft für Rechnung des Kommittenten · Die Abrede über eine spätere Erklärung der Ausführungsart ist nach § 405 Abs. 2 nichtig | 1 | 0 |
+| `hgb-commission-405-receipt-disputed` | Der Zugang des Widerrufs ist streitig. | Die Anzeige gilt als Erklärung der Ausführung durch ein Drittgeschäft für Rechnung des Kommittenten · Die Abrede über eine spätere Erklärung der Ausführungsart ist nach § 405 Abs. 2 nichtig | 0 | 1 |
+| `hgb-commission-405-dispatch-time-open` | Es ist offen, wann die Ausführungsanzeige zur Absendung abgegeben wurde. | Die Anzeige gilt als Erklärung der Ausführung durch ein Drittgeschäft für Rechnung des Kommittenten · Die Abrede über eine spätere Erklärung der Ausführungsart ist nach § 405 Abs. 2 nichtig | 0 | 1 |
 
 ## Beleihung und Verordnungsermächtigungen nach § 9a HGB
 

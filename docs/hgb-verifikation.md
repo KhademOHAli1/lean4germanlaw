@@ -181,6 +181,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 404 wendet die ausführbaren Regeln der §§ 397 und 398 entsprechend auf den wirksamen Selbsteintritt an. [Quellenakte](../sources/hgb-packages/commission-404.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission404Counterexamples.lean)
 
+§ 405 unterscheidet die schweigende Ausführungsanzeige, eine Klausel zur Erklärung an einem späteren Tag und den rechtzeitig vor der Absendung zugegangenen Widerruf. [Quellenakte](../sources/hgb-packages/commission-405.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission405Counterexamples.lean)
+
 ## Aufrufe
 
 ```bash
