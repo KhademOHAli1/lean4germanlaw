@@ -398,3 +398,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.CommercialAgentRatification.Counterchecks.rejecting_to_agent_or_late_is_insufficient' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.InsuranceAgencyChecks.timely_payment_without_a_causal_agent_transaction_is_insufficient' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.InsuranceAgencyChecks.a_receipt_for_a_different_customer_does_not_trigger_accrual' depends on axioms: [propext,
+ Quot.sound]

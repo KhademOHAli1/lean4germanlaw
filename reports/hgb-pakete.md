@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-77 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 506 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 77 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 77 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+78 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 512 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 78 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 78 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 333 Beweisterme und 803 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1951 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 337 Beweisterme und 809 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1964 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 506 der 506 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 512 der 512 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 77 | 36 |
+| 1 · Handelsstand | 113 | 78 | 35 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -3057,6 +3057,43 @@ Für 506 der 506 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-insolvency-register-false-opening-entry` | Die Registerangabe betrifft eine angebliche Eröffnung, die Entscheidung ist tatsächlich unwirksam. | § 15 HGB ist für diese Insolvenzregistertatsache ausgeschlossen | 6 | 0 |
 | `hgb-insolvency-register-not-a-merchant` | Der Schuldner ist kein Kaufmann. | — | 7 | 0 |
 | `hgb-insolvency-register-effect-unresolved` | Die rechtliche Wirksamkeit des Eröffnungsbeschlusses steht noch nicht fest. | § 15 HGB ist für diese Insolvenzregistertatsache ausgeschlossen | 5 | 1 |
+
+## Versicherungs- und Bausparkassenvertreter nach § 92 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/insurance-agency.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/InsuranceAgencyCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 92 | 6 | 6 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Der §-84-Status und die Zurechnung des Geschäfts werden aus dem festgestellten Sachverhalt übernommen. Geprüft wird die Entstehung einer gesetzlichen Provision für die konkrete vertragliche Zahlungsgrundlage.
+- Provisionsteilung, Nichtausführung, Rückabwicklung, Abrechnung und Fälligkeit sowie abweichende Vertragsrechte bleiben gesonderte Rechtsfragen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 84 (§ 84 Abs. 1 HGB, Handelsvertreter), § 87 (§ 87 Abs. 1 Satz 1 HGB, Grundregel), § 87a (§ 87a Abs. 1 HGB, Entstehung). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 1/3856, Entwurf eines Gesetzes zur Änderung des Handelsgesetzbuches (Recht der Handelsvertreter), S. 39. [Archiv](../sources/originals/bt-drs-1-3856/0103856.pdf) · [Bundestag](https://dserver.bundestag.de/btd/01/038/0103856.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-insurance-agency-policy-mediation` | Vermittelte Police und zugehörige Erstprämie sind belegt. | Die Person ist Versicherungsvertreter. · Das allgemeine Handelsvertreterrecht gilt vorbehaltlich der Sonderregeln. · Dieses Geschäft ist auf die Tätigkeit des Vertreters zurückzuführen. · Der gesetzliche Provisionsanspruch wegen Bezirks- oder Kundenkreiszuweisung ist ausgeschlossen. · Der Provisionsanspruch ist mit der maßgebenden Zahlung entstanden. | 1 | 0 |
+| `hgb-insurance-agency-concluding-authority` | Der Vertreter ist allein mit dem Abschluss von Versicherungsverträgen betraut. | Die Person ist Versicherungsvertreter. · Das allgemeine Handelsvertreterrecht gilt vorbehaltlich der Sonderregeln. · Dieses Geschäft ist auf die Tätigkeit des Vertreters zurückzuführen. · Der gesetzliche Provisionsanspruch wegen Bezirks- oder Kundenkreiszuweisung ist ausgeschlossen. · Der Provisionsanspruch ist mit der maßgebenden Zahlung entstanden. | 1 | 0 |
+| `hgb-insurance-agency-introducer` | Die Person weist nur Kontakte nach und ist nicht mit der Vermittlung oder dem Abschluss betraut. | — | 6 | 0 |
+| `hgb-insurance-agency-agency-status-open` | Die Selbständigkeit des Vertreters ist streitig. | — | 1 | 5 |
+| `hgb-insurance-agency-ordinary-goods` | Die Vertretung betrifft den Warenhandel. | — | 6 | 0 |
+| `hgb-insurance-agency-different-principal` | Der Vertrag besteht mit einem anderen Unternehmer als dem Versicherer. | Die Person ist Versicherungsvertreter. | 5 | 0 |
+| `hgb-insurance-agency-district-without-causation` | Im zugewiesenen Bezirk wird eine neue Police ohne zurechenbare Tätigkeit abgeschlossen. | Die Person ist Versicherungsvertreter. · Das allgemeine Handelsvertreterrecht gilt vorbehaltlich der Sonderregeln. · Der gesetzliche Provisionsanspruch wegen Bezirks- oder Kundenkreiszuweisung ist ausgeschlossen. | 3 | 0 |
+| `hgb-insurance-agency-no-completed-business` | Die Versicherungsanfrage führte zu keinem Vertrag. | Die Person ist Versicherungsvertreter. · Das allgemeine Handelsvertreterrecht gilt vorbehaltlich der Sonderregeln. · Der gesetzliche Provisionsanspruch wegen Bezirks- oder Kundenkreiszuweisung ist ausgeschlossen. | 3 | 0 |
+| `hgb-insurance-agency-later-premium` | Die Zahlung geht nach dem Stichtag ein. | Die Person ist Versicherungsvertreter. · Das allgemeine Handelsvertreterrecht gilt vorbehaltlich der Sonderregeln. · Dieses Geschäft ist auf die Tätigkeit des Vertreters zurückzuführen. · Der gesetzliche Provisionsanspruch wegen Bezirks- oder Kundenkreiszuweisung ist ausgeschlossen. | 2 | 0 |
+| `hgb-insurance-agency-other-installment` | Die gezahlte Rate ist nicht die vertragliche Provisionsgrundlage. | Die Person ist Versicherungsvertreter. · Das allgemeine Handelsvertreterrecht gilt vorbehaltlich der Sonderregeln. · Dieses Geschäft ist auf die Tätigkeit des Vertreters zurückzuführen. · Der gesetzliche Provisionsanspruch wegen Bezirks- oder Kundenkreiszuweisung ist ausgeschlossen. | 2 | 0 |
+| `hgb-insurance-agency-other-contract` | Der Zahlungseingang betrifft eine andere Police des Kunden. | Die Person ist Versicherungsvertreter. · Das allgemeine Handelsvertreterrecht gilt vorbehaltlich der Sonderregeln. · Dieses Geschäft ist auf die Tätigkeit des Vertreters zurückzuführen. · Der gesetzliche Provisionsanspruch wegen Bezirks- oder Kundenkreiszuweisung ist ausgeschlossen. | 2 | 0 |
+| `hgb-insurance-agency-receipt-disputed` | Der Zahlungseingang des Versicherungsnehmers ist streitig. | Die Person ist Versicherungsvertreter. · Das allgemeine Handelsvertreterrecht gilt vorbehaltlich der Sonderregeln. · Dieses Geschäft ist auf die Tätigkeit des Vertreters zurückzuführen. · Der gesetzliche Provisionsanspruch wegen Bezirks- oder Kundenkreiszuweisung ist ausgeschlossen. | 1 | 1 |
+| `hgb-insurance-agency-savings-plan` | Der Bausparkassenvertreter vermittelt den Vertrag mit der zugehörigen provisionsbegründenden Zahlung. | Das allgemeine Handelsvertreterrecht gilt vorbehaltlich der Sonderregeln. · Dieses Geschäft ist auf die Tätigkeit des Vertreters zurückzuführen. · Der gesetzliche Provisionsanspruch wegen Bezirks- oder Kundenkreiszuweisung ist ausgeschlossen. · Der Provisionsanspruch ist mit der maßgebenden Zahlung entstanden. · Das Sonderregime gilt sinngemäß im Bauspargeschäft. | 1 | 0 |
 
 ## Änderungsanmeldungen und Eintragungen juristischer Personen nach § 34 HGB
 

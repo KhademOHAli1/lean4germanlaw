@@ -171,6 +171,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 91a HGB. Die Genehmigungsfiktion für Vermittlungs- und Abschlussvertreter wird anhand von Vollmacht, Kenntnis, vollständiger Benachrichtigung und rechtzeitiger Ablehnung gegenüber dem Dritten geprüft. [Quellenakte](../sources/hgb-packages/agent-ratification.json)
 
+§ 92 unterscheidet den Versicherungs- und Bausparkassenvertrieb, die Zurechnung des einzelnen Geschäfts und den Eingang der provisionsbegründenden Zahlung. [Quellenakte](../sources/hgb-packages/insurance-agency.json)
+
 ## Aufrufe
 
 ```bash

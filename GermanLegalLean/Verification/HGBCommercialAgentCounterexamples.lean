@@ -16,6 +16,7 @@ import GermanLegalLean.Statutes.HGB.CommercialAgentSecretsCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentNonCompetitionCases
 import GermanLegalLean.Statutes.HGB.AgentStatutoryAuthorityCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentRatificationCases
+import GermanLegalLean.Statutes.HGB.InsuranceAgencyCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -405,3 +406,22 @@ theorem rejecting_to_agent_or_late_is_insufficient :
 #print axioms rejecting_to_agent_or_late_is_insufficient
 
 end GermanLegalLean.HGB.CommercialAgentRatification.Counterchecks
+
+namespace GermanLegalLean.HGB.Verification.InsuranceAgencyChecks
+
+open GermanLegalLean.HGB.InsuranceAgency GermanLegalLean.HGB.InsuranceAgency.Examples
+
+set_option maxRecDepth 8192
+set_option maxHeartbeats 600000
+
+theorem timely_payment_without_a_causal_agent_transaction_is_insufficient :
+    paid.commissionAccrued.established ∧ districtOnly.commissionAccrued.established false ∧
+    noContract.commissionAccrued.established false := by decide
+
+theorem a_receipt_for_a_different_customer_does_not_trigger_accrual :
+    ({ paid with receipt := { receipt with payer := "Roth" } }).commissionAccrued.established false := by decide
+
+#print axioms timely_payment_without_a_causal_agent_transaction_is_insufficient
+#print axioms a_receipt_for_a_different_customer_does_not_trigger_accrual
+
+end GermanLegalLean.HGB.Verification.InsuranceAgencyChecks
