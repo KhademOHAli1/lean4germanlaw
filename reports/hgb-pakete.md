@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-68 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 411 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 68 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 68 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+69 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 413 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 69 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 69 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 257 Beweisterme und 739 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1742 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 259 Beweisterme und 744 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1757 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 411 der 411 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 413 der 413 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 68 | 45 |
+| 1 · Handelsstand | 113 | 69 | 44 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -189,6 +189,41 @@ Für 411 der 411 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-broker-diary-extract-partial-source` | Die vorgelegten Tagebuchunterlagen sind lückenhaft. Ob eine zusätzliche Preiszeile darin belegt war, bleibt offen. | Die verlangende Partei hat Anspruch auf einen Auszug zum Geschäft · Der erteilte Auszug trägt die Unterschrift des Maklers | 0 | 2 |
 | `hgb-broker-diary-extract-diary-open` | Die Vollständigkeit des zugrunde gelegten Tagebuchbestands ist ungeklärt. | Die verlangende Partei hat Anspruch auf einen Auszug zum Geschäft · Der erteilte Auszug trägt die Unterschrift des Maklers | 0 | 2 |
 | `hgb-broker-diary-extract-insurance` | Der Auftrag bezog sich auf die Vermittlung eines Versicherungsvertrags. | — | 4 | 0 |
+
+## Gerichtliche Vorlegung des Maklertagebuchs nach § 102 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/broker-diary-production.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/BrokerDiaryProductionCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 102 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Prüfung ermittelt die Befugnis zur Vorlegungsanordnung nach § 102 HGB. Das Gericht entscheidet im Einzelfall über deren Ausübung.
+- Zustellung, Durchsetzung, Verweigerungsrechte und Beweiswürdigung der vorgelegten Unterlagen richten sich nach dem jeweils einschlägigen Verfahrensrecht.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 94 (§ 94 Abs. 1 HGB, Schlußnote als Vergleichsmittel), § 100 (§ 100 Abs. 1 HGB, Maklertagebuch), § 101 (§ 101 HGB, Auszug als Vergleichsmittel), § 104 (§ 104 HGB, Ausnahmen von den Tagebuchvorschriften). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-broker-diary-production-ex-officio` | Das Prozessgericht erwägt ohne Parteiantrag den Vergleich mit der Schlußnote. | Das Gericht darf die Vorlegung zum Beweisvergleich anordnen · Das Gericht darf ohne Parteiantrag von Amts wegen handeln | 1 | 0 |
+| `hgb-broker-diary-production-party-motion` | Eine Partei hat die Vorlegung beantragt. | Das Gericht darf die Vorlegung zum Beweisvergleich anordnen | 2 | 0 |
+| `hgb-broker-diary-production-motion-open` | Ob ein Antrag vorliegt, ist ungeklärt. Das Gericht prüft seine Anordnungsbefugnis. | Das Gericht darf die Vorlegung zum Beweisvergleich anordnen | 1 | 1 |
+| `hgb-broker-diary-production-order-issued` | Das Gericht hat den Vergleich während des laufenden Rechtsstreits angeordnet. | Das Gericht darf die Vorlegung zum Beweisvergleich anordnen · Das Gericht darf ohne Parteiantrag von Amts wegen handeln · Eine Vorlegungsanordnung ist unter den Voraussetzungen des § 102 HGB ergangen | 0 | 0 |
+| `hgb-broker-diary-production-after-proceedings` | Die Anordnung ergeht nach Beendigung des Rechtsstreits. | — | 3 | 0 |
+| `hgb-broker-diary-production-previously-issued` | Die Vorlegung wurde vor dem inzwischen eingetretenen Verfahrensende angeordnet. | Eine Vorlegungsanordnung ist unter den Voraussetzungen des § 102 HGB ergangen | 2 | 0 |
+| `hgb-broker-diary-production-before-proceedings` | Der Rechtsstreit beginnt erst nach dem Stichtag. | — | 3 | 0 |
+| `hgb-broker-diary-production-other-court` | Das bezeichnete Gericht ist nicht das Gericht des Rechtsstreits. | — | 3 | 0 |
+| `hgb-broker-diary-production-different-diary` | Das angeforderte Tagebuch stammt von einem anderen Makler. | — | 3 | 0 |
+| `hgb-broker-diary-production-diary-extract` | Ein Tagebuchauszug dient als Vergleichsmittel. | Das Gericht darf die Vorlegung zum Beweisvergleich anordnen · Das Gericht darf ohne Parteiantrag von Amts wegen handeln | 1 | 0 |
+| `hgb-broker-diary-production-other-evidence` | Die geschäftliche Korrespondenz soll als anderes Beweismittel verglichen werden. | Das Gericht darf die Vorlegung zum Beweisvergleich anordnen · Das Gericht darf ohne Parteiantrag von Amts wegen handeln | 1 | 0 |
+| `hgb-broker-diary-production-unrelated-purpose` | Die Vorlage soll ausschließlich einer betriebswirtschaftlichen Prüfung dienen. | — | 3 | 0 |
+| `hgb-broker-diary-production-no-comparator` | Das Tagebuch soll ohne Vergleich mit einem Beweismittel vorgelegt werden. | — | 3 | 0 |
+| `hgb-broker-diary-production-pendency-open` | Die Beendigung des Rechtsstreits ist streitig. | — | 1 | 2 |
+| `hgb-broker-diary-production-exempt-retail` | Der Vorgang betrifft eine Vermittlung im Kleinverkehr. | — | 3 | 0 |
 
 ## Führung und Aufbewahrung des Handelsmaklertagebuchs nach § 100 HGB
 

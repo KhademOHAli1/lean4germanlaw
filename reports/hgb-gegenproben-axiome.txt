@@ -362,3 +362,6 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_101_each_entry_is_matched_with_correct_multiplicity' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_102_court_can_act_on_its_own_motion' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.Verification.section_102_order_date_controls_judicial_power' depends on axioms: [propext,
+ Quot.sound]

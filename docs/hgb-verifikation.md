@@ -151,6 +151,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 101 prüft für den einzelnen Geschäftsabschluss den Anspruch jeder Partei auf einen Auszug sowie die Übereinstimmung mit den Tagebucheinträgen und die Unterschrift des Maklers. [Quellenakte](../sources/hgb-packages/broker-diary-extract.json)
 
+§ 102 bildet die gerichtliche Befugnis zur Vorlegung des Tagebuchs im laufenden Rechtsstreit ab. Die Fälle unterscheiden den Erlasszeitpunkt vom späteren Beurteilungszeitpunkt. [Quellenakte](../sources/hgb-packages/broker-diary-production.json)
+
 ## Aufrufe
 
 ```bash

@@ -7,6 +7,7 @@ import GermanLegalLean.Statutes.HGB.BrokerLiabilityCases
 import GermanLegalLean.Statutes.HGB.BrokerFeesCases
 import GermanLegalLean.Statutes.HGB.BrokerDiaryCases
 import GermanLegalLean.Statutes.HGB.BrokerDiaryExtractCases
+import GermanLegalLean.Statutes.HGB.BrokerDiaryProductionCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -179,5 +180,22 @@ theorem section_101_each_entry_is_matched_with_correct_multiplicity :
 #print axioms section_101_each_entry_is_matched_with_correct_multiplicity
 
 end BrokerDiaryExtract
+
+section BrokerDiaryProduction
+
+open BrokerDiaryProduction
+open BrokerDiaryProduction.Examples
+
+theorem section_102_court_can_act_on_its_own_motion :
+    pending.mayOrderWithoutMotion.established ∧ pending.orderIssuedWithinPower.established false := by decide
+
+#print axioms section_102_court_can_act_on_its_own_motion
+
+theorem section_102_order_date_controls_judicial_power :
+    validHistoricalOrder.orderIssuedWithinPower.established ∧ validHistoricalOrder.mayOrder.established false ∧ afterEnd.orderIssuedWithinPower.established false := by decide
+
+#print axioms section_102_order_date_controls_judicial_power
+
+end BrokerDiaryProduction
 
 end GermanLegalLean.HGB.Verification
