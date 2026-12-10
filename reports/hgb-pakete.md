@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-65 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 421 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 65 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 65 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+66 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 431 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 66 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 66 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 259 Beweisterme und 714 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1689 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 269 Beweisterme und 724 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1719 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 421 der 421 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 431 der 431 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 65 | 48 |
+| 1 · Handelsstand | 113 | 66 | 47 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -85,6 +85,57 @@ Für 421 der 421 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-acquirer-liability-uncustomary-announcement` | Der Erwerber verwendet eine nicht handelsübliche Form der Kundmachung. | — | 1 | 0 |
 | `hgb-acquirer-liability-wrong-debt-announced` | Die Kundmachung erfasst ausschließlich eine andere Verbindlichkeit. | — | 1 | 0 |
 | `hgb-acquirer-liability-binding-ground-open` | Die Unterlagen zum besonderen Verpflichtungsgrund sind unvollständig. | — | 0 | 1 |
+
+## Entstehung, Ausfall und Fälligkeit der Provision nach § 87a HGB
+
+[Quellenzuordnung](../sources/hgb-packages/agent-commission-accrual.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/AgentCommissionAccrualCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 87a | 10 | 10 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Jede Prüfung gilt für eine wirtschaftlich abgrenzbare Tranche desselben provisionsfähigen Geschäfts. Deren Entgelt, Provisionsanteil, Ausführung und endgültiger Ausfall werden festgestellt. Verschiedene Tranchen dürfen sich nicht überschneiden.
+- Welche Umstände endgültige Nichtleistung, fehlendes Vertretenmüssen, eine angemessene Vorschusshöhe oder eine wirksame abweichende Abrede begründen, ist im Einzelfall zu ermitteln.
+- Monatsende und frühere Vorschussfälligkeit sind Kalendertage. Die Bestimmung des Abrechnungszeitraums nach § 87c und eine anwendbare Verschiebung nach § 193 BGB werden gesondert beurteilt.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 87 (§ 87 Abs. 1 HGB), § 87c (§ 87c Abs. 1 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-agent-commission-accrual-performed` | Der Unternehmer hat die erste Teillieferung ausgeführt. | Die Ausführung dieser Geschäftstranche durch den Unternehmer löst nach der gesetzlichen Grundregel Provision aus · Die verdiente Provision ist mit Erreichen des letzten Tages des Abrechnungsmonats fällig | 8 | 0 |
+| `hgb-agent-commission-accrual-outstanding` | Die zweite, getrennt bewertete Teillieferung steht noch aus. | — | 10 | 0 |
+| `hgb-agent-commission-accrual-execution-open` | Die Ausführung durch den Unternehmer ist ungeklärt. | — | 8 | 2 |
+| `hgb-agent-commission-accrual-deferred` | Nach der Abrede ist der vereinbarte Auslöser noch nicht eingetreten. | Bei abweichender Entstehungsabrede entsteht durch Unternehmerleistung ein angemessener Vorschussanspruch · Der Vorschuss wird spätestens am letzten Tag des Folgemonats fällig | 8 | 0 |
+| `hgb-agent-commission-accrual-alternative-open` | Eine wirksame abweichende Entstehungsregel ist ungeklärt. | — | 6 | 4 |
+| `hgb-agent-commission-accrual-before-deadline` | Der 28. Februar 2028 liegt vor dem letzten Tag des auf die Ausführung folgenden Monats. | Bei abweichender Entstehungsabrede entsteht durch Unternehmerleistung ein angemessener Vorschussanspruch | 9 | 0 |
+| `hgb-agent-commission-accrual-earlier` | Eine frühere wirksame Vorschussfälligkeit ist am Prüfdatum erreicht. | Bei abweichender Entstehungsabrede entsteht durch Unternehmerleistung ein angemessener Vorschussanspruch · Der Vorschuss wird spätestens am letzten Tag des Folgemonats fällig | 8 | 0 |
+| `hgb-agent-commission-accrual-later-date` | Die vereinbarte spätere Fälligkeit überschreitet das gesetzliche Monatsende. | Bei abweichender Entstehungsabrede entsteht durch Unternehmerleistung ein angemessener Vorschussanspruch · Der Vorschuss wird spätestens am letzten Tag des Folgemonats fällig | 8 | 0 |
+| `hgb-agent-commission-accrual-customer` | Der Dritte hat die Tranche trotz abweichender Vereinbarung bereits erfüllt. | Bei abweichender Entstehungsabrede entsteht durch Unternehmerleistung ein angemessener Vorschussanspruch · Der Vorschuss wird spätestens am letzten Tag des Folgemonats fällig · Die Leistung des Dritten begründet den Provisionsanspruch unabhängig von der Entstehungsabrede · Die verdiente Provision ist mit Erreichen des letzten Tages des Abrechnungsmonats fällig | 6 | 0 |
+| `hgb-agent-commission-accrual-customer-open` | Die Ausführung des Dritten ist streitig. | Bei abweichender Entstehungsabrede entsteht durch Unternehmerleistung ein angemessener Vorschussanspruch · Der Vorschuss wird spätestens am letzten Tag des Folgemonats fällig | 6 | 2 |
+| `hgb-agent-commission-accrual-agreed` | Der wirksame vertragliche Entstehungstatbestand ist eingetreten. | Bei abweichender Entstehungsabrede entsteht durch Unternehmerleistung ein angemessener Vorschussanspruch · Der Vorschuss wird spätestens am letzten Tag des Folgemonats fällig · Die verdiente Provision ist mit Erreichen des letzten Tages des Abrechnungsmonats fällig | 7 | 0 |
+| `hgb-agent-commission-accrual-received` | Ein Provisionsbetrag wurde im Voraus empfangen. Ein endgültiger Kundenausfall fehlt. | Die Ausführung dieser Geschäftstranche durch den Unternehmer löst nach der gesetzlichen Grundregel Provision aus · Die verdiente Provision ist mit Erreichen des letzten Tages des Abrechnungsmonats fällig | 8 | 0 |
+| `hgb-agent-commission-accrual-lost` | Kundenausfall ist endgültig, 67 Euro der betroffenen Provision sind bereits bezahlt. | Die Ausführung dieser Geschäftstranche durch den Unternehmer löst nach der gesetzlichen Grundregel Provision aus · Feststehender eigenständiger Kundenausfall lässt den Anspruch im betroffenen Umfang entfallen · Für die ausgefallene Tranche empfangene Provision ist zurückzugewähren | 7 | 0 |
+| `hgb-agent-commission-accrual-failure-open` | Ob die Nichtleistung endgültig feststeht, ist ungeklärt. | Die Ausführung dieser Geschäftstranche durch den Unternehmer löst nach der gesetzlichen Grundregel Provision aus | 6 | 3 |
+| `hgb-agent-commission-accrual-repayment-open` | Der endgültige Ausfall ist belegt. Der Empfang der Provision ist offen. | Die Ausführung dieser Geschäftstranche durch den Unternehmer löst nach der gesetzlichen Grundregel Provision aus · Feststehender eigenständiger Kundenausfall lässt den Anspruch im betroffenen Umfang entfallen | 7 | 1 |
+| `hgb-agent-commission-accrual-unpaid` | Die ausfallende Provision war noch nicht ausbezahlt. | Die Ausführung dieser Geschäftstranche durch den Unternehmer löst nach der gesetzlichen Grundregel Provision aus · Feststehender eigenständiger Kundenausfall lässt den Anspruch im betroffenen Umfang entfallen | 8 | 0 |
+| `hgb-agent-commission-accrual-failed` | Die weitere Nichtausführung durch den Unternehmer ist endgültig und von ihm zu vertreten. | Feststehende ganze, teilweise oder abweichende Ausführung löst den Ausgangstatbestand des Absatzes 3 aus · Die verdiente Provision ist mit Erreichen des letzten Tages des Abrechnungsmonats fällig | 8 | 0 |
+| `hgb-agent-commission-accrual-excused` | Nur die zweite Tranche ist aus nicht zu vertretenden Gründen endgültig ausgefallen. | Feststehende ganze, teilweise oder abweichende Ausführung löst den Ausgangstatbestand des Absatzes 3 aus · Der nicht zu vertretende Teil der Nichtausführung führt zum Wegfall | 8 | 0 |
+| `hgb-agent-commission-accrual-attribution-open` | Die Zurechnung des feststehenden Ausfalls ist streitig. | Feststehende ganze, teilweise oder abweichende Ausführung löst den Ausgangstatbestand des Absatzes 3 aus | 7 | 2 |
+| `hgb-agent-commission-accrual-deviation-open` | Ob die festgestellten Umstände tatsächlich eine abweichende Ausführung darstellen, ist ungeklärt. | — | 8 | 2 |
+| `hgb-agent-commission-accrual-different` | Das Geschäft wird endgültig anders als abgeschlossen ausgeführt. | Feststehende ganze, teilweise oder abweichende Ausführung löst den Ausgangstatbestand des Absatzes 3 aus · Die verdiente Provision ist mit Erreichen des letzten Tages des Abrechnungsmonats fällig | 8 | 0 |
+| `hgb-agent-commission-accrual-caused-nonpayment` | Allein die vom Unternehmer zu vertretende Nichtausführung führte zum Zahlungsausfall. | Feststehende ganze, teilweise oder abweichende Ausführung löst den Ausgangstatbestand des Absatzes 3 aus · Die verdiente Provision ist mit Erreichen des letzten Tages des Abrechnungsmonats fällig | 8 | 0 |
+| `hgb-agent-commission-accrual-month-open` | Der gesetzlich maßgebliche Abrechnungsmonat ist ungeklärt. | Die Ausführung dieser Geschäftstranche durch den Unternehmer löst nach der gesetzlichen Grundregel Provision aus | 8 | 1 |
+| `hgb-agent-commission-accrual-not-yet-due` | Es fehlt noch ein Tag bis zum Ende des maßgeblichen Abrechnungsmonats. | Die Ausführung dieser Geschäftstranche durch den Unternehmer löst nach der gesetzlichen Grundregel Provision aus | 9 | 0 |
+| `hgb-agent-commission-accrual-harmful-loss` | Eine nachteilige Abrede erleichtert den Wegfall der Provision bei Kundenverzug. | Die Ausführung dieser Geschäftstranche durch den Unternehmer löst nach der gesetzlichen Grundregel Provision aus · Die verdiente Provision ist mit Erreichen des letzten Tages des Abrechnungsmonats fällig · Die nachteilige Abweichung betrifft einen der in Absatz 5 bezeichneten Regelungsgegenstände | 7 | 0 |
+| `hgb-agent-commission-accrual-harmful-failure` | Eine Abrede benachteiligt den Vertreter bei Nichtausführung durch den Unternehmer. | Die Ausführung dieser Geschäftstranche durch den Unternehmer löst nach der gesetzlichen Grundregel Provision aus · Die verdiente Provision ist mit Erreichen des letzten Tages des Abrechnungsmonats fällig · Die nachteilige Abweichung betrifft einen der in Absatz 5 bezeichneten Regelungsgegenstände | 7 | 0 |
+| `hgb-agent-commission-accrual-harmful-delay` | Eine nachteilige Abrede verschiebt die gesetzliche Fälligkeit. | Die Ausführung dieser Geschäftstranche durch den Unternehmer löst nach der gesetzlichen Grundregel Provision aus · Die verdiente Provision ist mit Erreichen des letzten Tages des Abrechnungsmonats fällig · Die nachteilige Abweichung betrifft einen der in Absatz 5 bezeichneten Regelungsgegenstände | 7 | 0 |
+| `hgb-agent-commission-accrual-repayment-clause` | Die Abrede regelt ausschließlich die Rückzahlung schon empfangener Provision. | Die Ausführung dieser Geschäftstranche durch den Unternehmer löst nach der gesetzlichen Grundregel Provision aus · Die verdiente Provision ist mit Erreichen des letzten Tages des Abrechnungsmonats fällig | 8 | 0 |
+| `hgb-agent-commission-accrual-harmless` | Die abweichende Vereinbarung über die Fälligkeit benachteiligt den Vertreter nicht. | Die Ausführung dieser Geschäftstranche durch den Unternehmer löst nach der gesetzlichen Grundregel Provision aus · Die verdiente Provision ist mit Erreichen des letzten Tages des Abrechnungsmonats fällig | 8 | 0 |
+| `hgb-agent-commission-accrual-harm-open` | Ob die Abrede nachteilig ist, bleibt offen. | Die Ausführung dieser Geschäftstranche durch den Unternehmer löst nach der gesetzlichen Grundregel Provision aus · Die verdiente Provision ist mit Erreichen des letzten Tages des Abrechnungsmonats fällig | 7 | 1 |
 
 ## Provisionsberechtigung und Nachfolge nach § 87 HGB
 

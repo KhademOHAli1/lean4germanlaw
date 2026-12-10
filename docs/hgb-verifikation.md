@@ -145,6 +145,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 87 trennt persönliche und bezirksbezogene Provisionsgründe, die zeitlichen Alternativen nach Vertragsende, den Vorrang eines Vorgängers, die Billigkeitsteilung und das Inkasso. Der verbleibende Provisionsanteil ist in Basispunkten prüfbar. [Quellenakte](../sources/hgb-packages/agent-commission-entitlement.json)
 
+§ 87a behandelt Ausführung und Ausfall je Geschäftstranche, den angemessenen Vorschuss, die Rückzahlung empfangener Provision und beide Monatsendtermine. Die Fälle prüfen auch Schaltjahr, Teilgeschäft und nachteilige Abreden. [Quellenakte](../sources/hgb-packages/agent-commission-accrual.json)
+
 ## Aufrufe
 
 ```bash

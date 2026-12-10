@@ -341,3 +341,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.AgentCommissionEntitlementCountercheck.an_early_offer_is_a_separate_route_to_post_contract_commission' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.AgentCommissionAccrualCountercheck.separate_performance_lots_protect_only_the_earned_component' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.AgentCommissionAccrualCountercheck.refund_matches_receipt_and_maturity_uses_calendar_months' depends on axioms: [propext,
+ Quot.sound]

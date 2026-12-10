@@ -63,6 +63,7 @@ import GermanLegalLean.Statutes.HGB.CommercialAgentDutiesCases
 import GermanLegalLean.Statutes.HGB.PrincipalAgentSupportCases
 import GermanLegalLean.Statutes.HGB.AgentDelCredereCases
 import GermanLegalLean.Statutes.HGB.AgentCommissionEntitlementCases
+import GermanLegalLean.Statutes.HGB.AgentCommissionAccrualCases
 
 namespace GermanLegalLean.HGB
 
@@ -88,6 +89,7 @@ def packages : List BGB.Package :=
    CommercialAgentDuties.package,
    PrincipalAgentSupport.package,
    AgentDelCredere.package,
-   AgentCommissionEntitlement.package]
+   AgentCommissionEntitlement.package,
+   AgentCommissionAccrual.package]
 
 end GermanLegalLean.HGB

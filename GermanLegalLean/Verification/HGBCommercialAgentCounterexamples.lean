@@ -4,6 +4,7 @@ import GermanLegalLean.Statutes.HGB.CommercialAgentDutiesCases
 import GermanLegalLean.Statutes.HGB.PrincipalAgentSupportCases
 import GermanLegalLean.Statutes.HGB.AgentDelCredereCases
 import GermanLegalLean.Statutes.HGB.AgentCommissionEntitlementCases
+import GermanLegalLean.Statutes.HGB.AgentCommissionAccrualCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -124,3 +125,24 @@ theorem an_early_offer_is_a_separate_route_to_post_contract_commission :
 #print axioms an_early_offer_is_a_separate_route_to_post_contract_commission
 
 end GermanLegalLean.HGB.AgentCommissionEntitlementCountercheck
+
+namespace GermanLegalLean.HGB.AgentCommissionAccrualCountercheck
+open GermanLegalLean.HGB.AgentCommissionAccrual
+open GermanLegalLean.HGB.AgentCommissionAccrual.Examples
+
+set_option maxRecDepth 8192
+set_option maxHeartbeats 800000
+
+theorem separate_performance_lots_protect_only_the_earned_component :
+    sale.earnedCents = some 12000 ∧ awaiting.earnedCents = some 0 ∧ failed.earnedCents = some 8000 ∧
+    excused.earnedCents = some 0 ∧ breachLedToNonpayment.earnedCents = some 8000 := by decide
+
+theorem refund_matches_receipt_and_maturity_uses_calendar_months :
+    lost.repayableCents = some 6700 ∧ nothingReceived.repayableCents = some 0 ∧ paidOpen.repayableCents = none ∧
+    subsequentDate.advanceDueDate = some date("2028-02-29") ∧
+    monthEnd date("2027-12-09") 1 = date("2028-01-31") := by decide
+
+#print axioms separate_performance_lots_protect_only_the_earned_component
+#print axioms refund_matches_receipt_and_maturity_uses_calendar_months
+
+end GermanLegalLean.HGB.AgentCommissionAccrualCountercheck
