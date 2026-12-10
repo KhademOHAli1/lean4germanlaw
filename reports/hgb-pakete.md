@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-63 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 403 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 63 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 63 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+64 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 407 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 64 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 64 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 239 Beweisterme und 705 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1647 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 243 Beweisterme und 713 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1662 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 403 der 403 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 407 der 407 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 3 | 147 |
+| 4 · Handelsgeschäfte | 150 | 4 | 146 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -976,6 +976,42 @@ Für 403 der 403 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commission-385-price-limit-only` | Ausschließlich ein Höchst- oder Mindestpreis wird missachtet. | Die nicht gerechtfertigte Weisungsverletzung begründet einen Schadensersatzanspruch | 2 | 0 |
 | `hgb-commission-385-approval-disputed` | Ob der Kommissionär eine Billigung annehmen durfte, ist streitig. | — | 0 | 3 |
 | `hgb-commission-385-no-governing-instruction` | Eine wirksame Weisung für dieses Geschäft ist ausgeschlossen. | — | 3 | 0 |
+
+## Preislimit, Zurückweisung und Deckung nach § 386 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commission-386.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/Commission386Cases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 386 | 4 | 4 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Preisgrenzen und Ausführungspreise werden auf derselben Preisbasis in Cent angegeben. Die richterliche Bewertung der unverzüglichen Erklärung, der Preisvergleichsgrundlage und der rechtlich vollständigen Anzeige bleibt Fallprämisse.
+- Der Preiszweig entscheidet keine Rechtsfolge einer weiteren, eigenständigen Weisungsverletzung und setzt für Mehrschaden einen selbständig begründeten Anspruch voraus.
+
+### Gelesene Quellen für externe Prämissen
+
+- BGB § 121 (§ 121 Abs. 1 Satz 1 BGB, Begriff der Unverzüglichkeit). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+- HGB § 384 (§ 384 Abs. 2 HGB, Ausführungsanzeige), § 385 (§ 385 Abs. 1 HGB, Ersatz eines Weisungsschadens). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commission-386-prompt-sale-rejection` | Der Kommissionär unterschreitet den Mindestpreis und der Kommittent widerspricht unverzüglich. | Der Kommittent hat das Geschäft wegen einer Preisabweichung wirksam zurückgewiesen | 3 | 0 |
+| `hgb-commission-386-prompt-purchase-rejection` | Der Kommissionär überschreitet den Höchstpreis und der Kommittent widerspricht unverzüglich. | Der Kommittent hat das Geschäft wegen einer Preisabweichung wirksam zurückgewiesen | 3 | 0 |
+| `hgb-commission-386-at-limit` | Der Verkaufspreis entspricht der Vorgabe. | — | 4 | 0 |
+| `hgb-commission-386-no-rejection` | Der Kommittent lässt die Gelegenheit zur unverzüglichen Zurückweisung nach der Anzeige verstreichen. | Die Abweichung von der Preisbestimmung gilt als genehmigt | 3 | 0 |
+| `hgb-commission-386-still-time` | Die Gelegenheit zur unverzüglichen Zurückweisung ist nachweislich noch nicht verstrichen. | — | 4 | 0 |
+| `hgb-commission-386-late-rejection` | Der Kommittent weist die Preisabweichung schuldhaft verspätet zurück. | Die Abweichung von der Preisbestimmung gilt als genehmigt | 3 | 0 |
+| `hgb-commission-386-full-cover` | Der Kommissionär bietet bereits mit der Anzeige vollständige Deckung an. | Ein vollständiges gleichzeitiges Deckungsangebot schließt die Zurückweisung aus · Ein über den Preisunterschied hinausgehender Schadensersatzanspruch bleibt bestehen | 2 | 0 |
+| `hgb-commission-386-incomplete-cover` | Das gleichzeitige Angebot deckt den Preisunterschied um einen Cent zu wenig. | Der Kommittent hat das Geschäft wegen einer Preisabweichung wirksam zurückgewiesen | 3 | 0 |
+| `hgb-commission-386-late-cover` | Der Kommissionär bietet die volle Differenz erst nach der Anzeige an. | Der Kommittent hat das Geschäft wegen einer Preisabweichung wirksam zurückgewiesen | 3 | 0 |
+| `hgb-commission-386-simultaneity-open` | Ob das Deckungsangebot die Anzeige begleitet, ist ungeklärt. | — | 1 | 3 |
+| `hgb-commission-386-no-excess` | Der begründete Schaden entspricht exakt dem Preisunterschied. | Ein vollständiges gleichzeitiges Deckungsangebot schließt die Zurückweisung aus | 3 | 0 |
+| `hgb-commission-386-excess-entitlement-unproved` | Der rechnerische Mehrschaden steht fest, aber die Anspruchsvoraussetzungen sind ungeklärt. | Ein vollständiges gleichzeitiges Deckungsangebot schließt die Zurückweisung aus | 2 | 1 |
+| `hgb-commission-386-unrelated-notice` | Die Ausführungsanzeige betrifft ein anderes Geschäft. | — | 4 | 0 |
+| `hgb-commission-386-no-notice` | Eine Ausführungsanzeige ist noch nicht zugegangen. | — | 4 | 0 |
+| `hgb-commission-386-notice-insufficient` | Die Anzeige ermöglicht mangels maßgeblicher Preisangaben keine Prüfung der Preisabweichung. | — | 4 | 0 |
 
 ## Beleihung und Verordnungsermächtigungen nach § 9a HGB
 

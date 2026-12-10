@@ -143,6 +143,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 385 prüft Weisungsverletzung, Schadensersatz, Zurückweisung und die erlaubte Abweichung nach § 665 BGB. [Quellenakte](../sources/hgb-packages/commission-385.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission385Counterexamples.lean)
 
+§ 386 berechnet einen Preislimitverstoß bei Kauf oder Verkauf. Anzeige, Zurückweisung, Genehmigungsfiktion, Deckungsangebot und etwaiger Mehrschaden werden gesondert beurteilt. [Quellenakte](../sources/hgb-packages/commission-386.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission386Counterexamples.lean)
+
 ## Aufrufe
 
 ```bash
