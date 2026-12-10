@@ -145,6 +145,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 98 prüft für jede Partei den Zusammenhang zwischen der schuldhaften Pflichtverletzung des Handelsmaklers und ihrem Schaden. [Quellenakte](../sources/hgb-packages/broker-liability.json)
 
+§ 99 berücksichtigt zuerst die Vereinbarung, danach den abweichenden Ortsgebrauch und schließlich die gesetzliche Teilung des Maklerlohns. Der BGH bestätigt den Vorrang der Parteivereinbarung (Beschluss vom 9. Mai 2018, I ZB 77/17, Rn. 28). [Quellenakte](../sources/hgb-packages/broker-fees.json)
+
 ## Aufrufe
 
 ```bash

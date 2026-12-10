@@ -346,3 +346,7 @@
 'GermanLegalLean.HGB.Verification.section_98_the_second_party_can_be_injured' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.Verification.section_98_damage_must_result_from_broker_fault' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_99_contractual_half_share_has_its_own_basis' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_99_local_custom_and_agreement_can_allocate_unequally' depends on axioms: [propext,
+ Quot.sound]

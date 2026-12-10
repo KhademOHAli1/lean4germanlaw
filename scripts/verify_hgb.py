@@ -138,33 +138,63 @@ def load_packages(source, root):
     return packages
 
 
+def judgment_xml_paragraphs(publication):
+    document_id = publication["documentId"]
+    if not re.fullmatch(r"KORE[0-9]{9}", document_id):
+        raise ValueError(f"Ungültige Entscheidungskennung {document_id}.")
+    basename = "jb-" + document_id
+    url = f"https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/{basename}.zip"
+    path = archived_package_source(publication, ".zip", re.escape(url))
+    with ZipFile(path) as archive:
+        root = ET.fromstring(archive.read(basename + ".xml"))
+    if (root.tag != "dokument" or root.findtext("doknr") != document_id
+            or root.findtext("ecli") != publication["citation"]
+            or root.findtext("aktenzeichen") != publication["docket"]
+            or root.findtext("entsch-datum") != publication["decisionAt"].replace("-", "")):
+        raise ValueError(f"Entscheidungsdaten für {document_id} weichen ab.")
+    paragraphs = {}
+    for entry in root.findall(".//dl[@class='RspDL']"):
+        number = entry.findtext("dt/a")
+        if number and number.isdecimal() and entry.find("dd") is not None:
+            paragraphs[int(number)] = normalized_text(entry.find("dd"))
+    return paragraphs
+
+
+def judgment_html_paragraphs(publication):
+    nrw = r"https://nrwe\.justiz\.nrw\.de/olgs/[a-z]+/j[0-9]{4}/[A-Z0-9a-z_]+\.html"
+    brandenburg = r"https://gerichtsentscheidungen\.brandenburg\.de/gerichtsentscheidung/[0-9]+"
+    kvasir = r"https://kvasir\.legal/dec/bund/KORE[0-9]{9}"
+    path = archived_package_source(publication, ".html", f"(?:{nrw}|{brandenburg}|{kvasir})")
+    content = path.read_text(encoding="utf-8")
+    if publication["citation"] not in content:
+        raise ValueError(f"Abweichendes Aktenzeichen oder ECLI für {publication['id']}.")
+    if re.fullmatch(brandenburg, publication["url"]):
+        bodies = re.findall(r"<p><body>(.*?)</body></p>", content, re.S)
+        if len(bodies) != 2:
+            raise ValueError(f"Entscheidungsgründe für {publication['id']} fehlen.")
+        paragraphs = enumerate(re.findall(r"<p>(.*?)</p>", bodies[1], re.S), start=1)
+    elif re.fullmatch(kvasir, publication["url"]):
+        paragraphs = re.findall(
+            r'<dl class="RspDL"><dt><a name="rd_[0-9]+">([0-9]+)</a></dt><dd>(.*?)</dd></dl>', content, re.S
+        )
+    else:
+        paragraphs = re.findall(
+            r'<span class="absatzRechts">([0-9]+)</span>\s*<p class="absatzLinks">(.*?)</p>', content, re.S
+        )
+    return {int(number): " ".join(unescape(re.sub(r"<[^>]*>", "", paragraph)).split())
+                for number, paragraph in paragraphs}
+
+
 def verify_case_law_sources(publications, statement_ids):
     for publication in require_list(publications, "Rechtsprechung"):
-        if publication.get("mediaType") != "text/html":
+        media_type = publication.get("mediaType")
+        if media_type == "application/zip":
+            numbered = judgment_xml_paragraphs(publication)
+        elif media_type == "text/html":
+            numbered = judgment_html_paragraphs(publication)
+        else:
             verify_pdf_passages([publication], COURT_DECISION_PDF, statement_ids)
             continue
-        nrw = r"https://nrwe\.justiz\.nrw\.de/olgs/[a-z]+/j[0-9]{4}/[A-Z0-9a-z_]+\.html"
-        brandenburg = r"https://gerichtsentscheidungen\.brandenburg\.de/gerichtsentscheidung/[0-9]+"
-        kvasir = r"https://kvasir\.legal/dec/bund/KORE[0-9]{9}"
-        path = archived_package_source(publication, ".html", f"(?:{nrw}|{brandenburg}|{kvasir})")
-        content = path.read_text(encoding="utf-8")
-        if publication["citation"] not in content:
-            raise ValueError(f"Abweichendes Aktenzeichen oder ECLI für {publication['id']}.")
-        if re.fullmatch(brandenburg, publication["url"]):
-            bodies = re.findall(r"<p><body>(.*?)</body></p>", content, re.S)
-            if len(bodies) != 2:
-                raise ValueError(f"Entscheidungsgründe für {publication['id']} fehlen.")
-            paragraphs = enumerate(re.findall(r"<p>(.*?)</p>", bodies[1], re.S), start=1)
-        elif re.fullmatch(kvasir, publication["url"]):
-            paragraphs = re.findall(
-                r'<dl class="RspDL"><dt><a name="rd_[0-9]+">([0-9]+)</a></dt><dd>(.*?)</dd></dl>', content, re.S
-            )
-        else:
-            paragraphs = re.findall(
-                r'<span class="absatzRechts">([0-9]+)</span>\s*<p class="absatzLinks">(.*?)</p>', content, re.S
-            )
-        numbered = {int(number): " ".join(unescape(re.sub(r"<[^>]*>", "", paragraph)).split())
-                    for number, paragraph in paragraphs}
         locations = require_list(publication["locations"], f"Fundstellen zu {publication['id']}")
         if not locations:
             raise ValueError(f"Fehlende Fundstellen für {publication['id']}.")

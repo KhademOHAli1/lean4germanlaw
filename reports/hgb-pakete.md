@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-65 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 401 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 65 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 65 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+66 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 402 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 66 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 66 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 243 Beweisterme und 715 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1681 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 245 Beweisterme und 719 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1690 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 401 der 401 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 402 der 402 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 65 | 48 |
+| 1 · Handelsstand | 113 | 66 | 47 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -151,6 +151,40 @@ Für 401 der 401 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-broker-closing-note-wrong-recipient` | Die Nachricht über die Verweigerung geht an die verweigernde Partei zurück. | Der Handelsmakler schuldet die Zustellung der Schlußnote · Beide Parteien haben rechtzeitig eine unterzeichnete Schlußnote erhalten · Die für die Parteien bestimmten Ausfertigungen geben die vorgeschriebenen Angaben wieder · Die vorgesehenen Ausfertigungen wurden beiden Parteien zur Unterschrift zugestellt · Jeder Partei wurde die von der anderen unterzeichnete Schlußnote übersandt · Der Makler muss der anderen Partei die Verweigerung anzeigen | 1 | 0 |
 | `hgb-broker-closing-note-delayed-notice` | Der Makler verzögert die Nachricht über die Verweigerung schuldhaft. | Der Handelsmakler schuldet die Zustellung der Schlußnote · Beide Parteien haben rechtzeitig eine unterzeichnete Schlußnote erhalten · Die für die Parteien bestimmten Ausfertigungen geben die vorgeschriebenen Angaben wieder · Die vorgesehenen Ausfertigungen wurden beiden Parteien zur Unterschrift zugestellt · Jeder Partei wurde die von der anderen unterzeichnete Schlußnote übersandt · Der Makler muss der anderen Partei die Verweigerung anzeigen | 1 | 0 |
 | `hgb-broker-closing-note-unrelated-refusal` | Die erklärte Ablehnung bezieht sich auf ein anderes Schriftstück. | Der Handelsmakler schuldet die Zustellung der Schlußnote · Beide Parteien haben rechtzeitig eine unterzeichnete Schlußnote erhalten · Die für die Parteien bestimmten Ausfertigungen geben die vorgeschriebenen Angaben wieder · Die vorgesehenen Ausfertigungen wurden beiden Parteien zur Unterschrift zugestellt · Jeder Partei wurde die von der anderen unterzeichnete Schlußnote übersandt | 2 | 0 |
+
+## Verteilung des Handelsmaklerlohns nach § 99 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/broker-fees.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/BrokerFeesCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 99 | 1 | 1 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Das Paket ermittelt die Verteilung eines feststehenden geschuldeten Gesamtlohns. Feststellungen zum Bestehen des Anspruchs, zur Wirksamkeit der Vereinbarung und zum einschlägigen Ortsgebrauch werden vorausgesetzt.
+- Betragsanteile werden als exakte Centbrüche geprüft. Die praktische Abwicklung einer Rundungsdifferenz wird nicht vorweggenommen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 93 (§ 93 Abs. 1 HGB, Handelsmakler). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 652 (§ 652 Abs. 1 BGB, Maklerlohn und Erfolg), § 653 (§ 653 Abs. 2 BGB, Höhe des Maklerlohns). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- BGH, Beschluss vom 9. Mai 2018 – I ZB 77/17, ECLI:DE:BGH:2018:090518BIZB77.17.0, Rn. 28. [Archiv](../sources/originals/bgh-i-zb-77-17/jb-KORE308982018.zip) · [Gericht](https://www.rechtsprechung-im-internet.de/jportal/docs/bsjrs/jb-KORE308982018.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-broker-fees-half` | Der Lohn von 100,01 Euro ist mangels Vereinbarung und abweichenden Ortsgebrauchs hälftig zu tragen. | Jede Partei hat kraft Gesetzes die Hälfte des Lohnes zu tragen · Die erste Partei trägt tatsächlich exakt die Hälfte · Die zweite Partei trägt tatsächlich exakt die Hälfte | 2 | 0 |
+| `hgb-broker-fees-consistent-custom` | Der Ortsgebrauch entspricht der hälftigen Verteilung. | Jede Partei hat kraft Gesetzes die Hälfte des Lohnes zu tragen · Die erste Partei trägt tatsächlich exakt die Hälfte · Die zweite Partei trägt tatsächlich exakt die Hälfte | 2 | 0 |
+| `hgb-broker-fees-divergent-local-usage` | Am Ort trägt die erste Partei drei Viertel des Maklerlohns. | Der abweichende Ortsgebrauch bestimmt die Verteilung | 4 | 0 |
+| `hgb-broker-fees-agreement-before-usage` | Die Parteien vereinbaren abweichend vom Ortsgebrauch die volle Tragung durch die zweite Partei. | Die Parteien haben die Verteilung eigenständig vereinbart | 4 | 0 |
+| `hgb-broker-fees-agreed-half` | Die Parteien vereinbaren Halbteilung bei abweichendem Ortsgebrauch. | Die Parteien haben die Verteilung eigenständig vereinbart · Die erste Partei trägt tatsächlich exakt die Hälfte · Die zweite Partei trägt tatsächlich exakt die Hälfte | 2 | 0 |
+| `hgb-broker-fees-no-fee` | Ein Anspruch auf Maklerlohn besteht nicht. | — | 5 | 0 |
+| `hgb-broker-fees-open-local-usage` | Der behauptete abweichende Ortsgebrauch ist ungeklärt. | — | 1 | 4 |
+| `hgb-broker-fees-open-agreement` | Ob eine Verteilungsabrede getroffen wurde, ist ungeklärt. | — | 1 | 4 |
+| `hgb-broker-fees-no-deal` | Der geltend gemachte Lohn betrifft ein nicht zustande gekommenes Vermittlungsgeschäft. | — | 5 | 0 |
 
 ## Haftung des Handelsmaklers nach § 98 HGB
 

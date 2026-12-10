@@ -4,6 +4,7 @@ import GermanLegalLean.Statutes.HGB.BrokerReservedPartyCases
 import GermanLegalLean.Statutes.HGB.BrokerSamplesCases
 import GermanLegalLean.Statutes.HGB.BrokerReceiptCases
 import GermanLegalLean.Statutes.HGB.BrokerLiabilityCases
+import GermanLegalLean.Statutes.HGB.BrokerFeesCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -115,5 +116,22 @@ theorem section_98_damage_must_result_from_broker_fault :
 #print axioms section_98_damage_must_result_from_broker_fault
 
 end BrokerLiability
+
+section BrokerFees
+
+open BrokerFees
+open BrokerFees.Examples
+
+theorem section_99_contractual_half_share_has_its_own_basis :
+    agreedHalf.halfByStatute.established false ∧ (agreedHalf.shareEquals BrokerFees.Examples.deal.firstParty 10001 2).established := by decide
+
+#print axioms section_99_contractual_half_share_has_its_own_basis
+
+theorem section_99_local_custom_and_agreement_can_allocate_unequally :
+    (BrokerFees.Examples.localRule.shareEquals BrokerFees.Examples.deal.firstParty 30003 4).established ∧ (partiesAgreed.shareEquals BrokerFees.Examples.deal.firstParty 0 1).established := by decide
+
+#print axioms section_99_local_custom_and_agreement_can_allocate_unequally
+
+end BrokerFees
 
 end GermanLegalLean.HGB.Verification
