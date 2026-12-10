@@ -19,6 +19,7 @@ import GermanLegalLean.Statutes.HGB.ForeignLimitedCompanyBranchCases
 import GermanLegalLean.Statutes.HGB.DomesticSeatRelocationCases
 import GermanLegalLean.Statutes.HGB.CommercialRegisterCoercionCases
 import GermanLegalLean.Statutes.HGB.CommercialRegisterPublicityCases
+import GermanLegalLean.Statutes.HGB.PublicServiceOnCompaniesCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -660,5 +661,33 @@ theorem section_fifteen_attribution_and_actual_knowledge_control_independent_con
 #print axioms section_fifteen_attribution_and_actual_knowledge_control_independent_conditions
 
 end CommercialRegisterPublicity
+
+section PublicServiceOnCompanies
+
+open PublicServiceOnCompanies
+open PublicServiceOnCompanies.Examples
+
+theorem section_fifteen_a_a_reachable_registered_agent_still_blocks_the_special_route :
+    let withBoth := { agentReachable with alternativeAddresses := overseasAddress :: agentReachable.alternativeAddresses }
+    let publishedAnyway := { notice with application := withBoth }
+    overseasReachable.eligible.established ∧ withBoth.eligible.established false ∧
+    publishedAnyway.correctlyPublished.established false := by decide
+
+theorem section_fifteen_a_notices_removed_early_do_not_create_service_after_expiry :
+    let removedBeforeEnd := { elapsed with removedAt := .occurred beforeExpiry }
+    elapsed.correctlyPublished.established ∧ removedBeforeEnd.correctlyPublished.established ∧
+    elapsed.deemedReceipt.established ∧ removedBeforeEnd.deemedReceipt.established false := by decide
+
+theorem section_fifteen_a_unverified_jurisdiction_does_not_replace_the_general_service_route :
+    let generalRoute := { otherCivilRoute with application := unidentifiedAddress }
+    (unidentifiedAddress.venue districtCourt).established false ∧
+    (generalRoute.independentPublicRoute .unknownWhereabouts .domicile).established ∧
+    generalRoute.independentBailiffReceipt.established := by decide
+
+#print axioms section_fifteen_a_a_reachable_registered_agent_still_blocks_the_special_route
+#print axioms section_fifteen_a_notices_removed_early_do_not_create_service_after_expiry
+#print axioms section_fifteen_a_unverified_jurisdiction_does_not_replace_the_general_service_route
+
+end PublicServiceOnCompanies
 
 end GermanLegalLean.HGB.Verification

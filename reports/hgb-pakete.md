@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-27 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 263 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 27 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 27 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+28 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 267 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 28 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 28 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 106 Beweisterme und 389 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 812 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 110 Beweisterme und 403 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 845 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 263 der 263 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 267 der 267 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 27 | 87 |
+| 1 · Handelsstand | 114 | 28 | 86 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -1497,6 +1497,68 @@ Für 263 der 263 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-stock-branch-general-partner` | Für die KGaA handelt der vertretungsbefugte persönlich haftende Gesellschafter. | Der zuständige persönlich haftende Gesellschafter kann entsprechend anmelden | 0 | 0 |
 | `hgb-stock-branch-partnership-specific-rule` | Die besondere KGaA-Regelung schließt die geprüfte Anmeldung aus. | — | 1 | 0 |
 | `hgb-stock-branch-partnership-rule-for-gmbh` | Der Antrag betrifft eine GmbH. | — | 1 | 0 |
+
+## Öffentliche Zustellung an juristische Personen nach § 15a HGB
+
+[Quellenzuordnung](../sources/hgb-packages/public-service-on-companies.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/PublicServiceOnCompaniesCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 15a | 4 | 4 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Prüfung betrifft den Zugang einer konkreten empfangsbedürftigen Willenserklärung seit dem MoMiG und verwendet das Verfahren der archivierten ZPO-Fassung.
+- Der Nachweis der fehlenden Zugänglichkeit beruht auf den einschlägigen Anschriften dieser Empfängerin und den konkret dokumentierten Zustellungsumständen.
+- Die Monatsfrist wird aus der Benachrichtigung bestimmt. Gesetzlich anerkannte Feiertage sind für den maßgeblichen Gerichtsbezirk tatsächliche, eigenständig festgestellte Eingaben.
+- Geprüft werden die wirksame öffentliche Zustellung und die daneben grundsätzlich eröffneten Wege des § 132 BGB. Heilung anderer Zustellungsmängel und eine etwaige Rückwirkung auf Folgeverfahren richten sich nach den gesonderten Vorschriften.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 13e (§ 13e Abs. 2 Satz 3 und 4 sowie Abs. 3a HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- GmbHG § 8 (§ 8 Abs. 4 Nr. 1 GmbHG), § 10 (§ 10 Abs. 1 und 2 GmbHG), § 35 (§ 35 Abs. 2 GmbHG). [Archiv](../sources/originals/gmbhg-gii-xml-20261202215516/gmbhg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/gmbhg/xml.zip)
+- BGB § 132 (§ 132 Abs. 1 und 2 BGB), § 187 (§ 187 Abs. 1 BGB), § 188 (§ 188 Abs. 2 und 3 BGB). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+- ZPO § 185 (§ 185 Nr. 2 ZPO), § 186 (§ 186 Abs. 1 bis 3 ZPO), § 187 (§ 187 ZPO), § 188 (§ 188 ZPO), § 191 (§ 191 ZPO), § 222 (§ 222 Abs. 1 und 2 ZPO). [Archiv](../sources/originals/zpo-gii-xml-20261130-215505/zpo.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/zpo/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 16/6140, S. 50–51. [Archiv](../sources/originals/bt-drs-16-6140/1606140.pdf) · [Bundestag](https://dserver.bundestag.de/btd/16/061/1606140.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-public-service-domestic-addressees-unreachable` | Eingetragene Geschäftsanschrift, Empfangsanschrift und die ohne Ermittlungen bekannte inländische Anschrift sind unerreichbar. | Die Erklärung darf nach § 15a öffentlich zugestellt werden | 0 | 0 |
+| `hgb-public-service-business-address-works` | Die Erklärung kann an der eingetragenen Geschäftsanschrift zugehen. | — | 1 | 0 |
+| `hgb-public-service-registered-address-unchecked` | Die Erreichbarkeit an der eingetragenen Geschäftsanschrift ist noch nicht geprüft. | — | 0 | 1 |
+| `hgb-public-service-agent-address-works` | Zugang bei der eingetragenen Empfangsperson ist möglich. | — | 1 | 0 |
+| `hgb-public-service-another-address-works` | Die bekannte andere inländische Anschrift ist geeignet. | — | 1 | 0 |
+| `hgb-public-service-overseas-address` | Nur eine Auslandsanschrift ist erreichbar. | Die Erklärung darf nach § 15a öffentlich zugestellt werden | 0 | 0 |
+| `hgb-public-service-investigation-open` | Welche relevanten inländischen Empfangsanschriften bekannt sind, ist offen. | — | 0 | 1 |
+| `hgb-public-service-individual` | Der Empfänger ist eine natürliche Person. | — | 1 | 0 |
+| `hgb-public-service-no-register-duty` | Die juristische Person unterliegt keiner Anmeldepflicht für eine inländische Geschäftsanschrift. | — | 1 | 0 |
+| `hgb-public-service-not-declaration` | Das Dokument enthält keine empfangsbedürftige Willenserklärung. | — | 1 | 0 |
+| `hgb-public-service-registered-business-district` | Das Amtsgericht der eingetragenen Geschäftsanschrift wird angerufen. | Das Amtsgericht der eingetragenen Geschäftsanschrift ist zuständig | 0 | 0 |
+| `hgb-public-service-agent-district` | Das Amtsgericht am Ort der Empfangsperson wird angerufen. | — | 1 | 0 |
+| `hgb-public-service-regional-court` | Ein Landgericht desselben Orts soll bewilligen. | — | 1 | 0 |
+| `hgb-public-service-no-registered-address` | Eine eingetragene Geschäftsanschrift fehlt. | — | 1 | 0 |
+| `hgb-public-service-proper-board-notice` | Das Amtsgericht bewilligt und hängt eine vollständige Benachrichtigung aus. | Die Benachrichtigung wurde nach Bewilligung ordnungsgemäß veröffentlicht · Die Erklärung gilt als zugestellt | 0 | 0 |
+| `hgb-public-service-proper-electronic-notice` | Die elektronische Benachrichtigung ist im Gericht öffentlich zugänglich. | Die Benachrichtigung wurde nach Bewilligung ordnungsgemäß veröffentlicht · Die Erklärung gilt als zugestellt | 0 | 0 |
+| `hgb-public-service-private-electronic-notice` | Das elektronische System ist nur gerichtsintern zugänglich. | — | 2 | 0 |
+| `hgb-public-service-newspaper-only` | Die Bekanntmachung erscheint ausschließlich in einer Zeitung. | — | 2 | 0 |
+| `hgb-public-service-different-document` | Das Aktenstück gehört zu einer anderen Erklärung. | — | 2 | 0 |
+| `hgb-public-service-approval-after-posting` | Die Bewilligung erfolgte erst nach dem Aushang. | — | 2 | 0 |
+| `hgb-public-service-missing-loss-warning` | Die Benachrichtigung weist nicht auf möglichen Rechtsverlust hin. | — | 2 | 0 |
+| `hgb-public-service-missing-additional-publication` | Die zusätzlich angeordnete Veröffentlichung ist unterblieben. | — | 2 | 0 |
+| `hgb-public-service-wrong-approving-court` | Das Amtsgericht am Ort der Empfangsperson bewilligt. | — | 2 | 0 |
+| `hgb-public-service-too-early-for-receipt` | Der durch Aushang am Monatsende ausgelöste Zustellungsmonat läuft noch. | Die Benachrichtigung wurde nach Bewilligung ordnungsgemäß veröffentlicht | 1 | 0 |
+| `hgb-public-service-receipt-at-exact-boundary` | Die Monatsfrist mit einem Samstag als rechnerischem Endtag läuft am Ende des nächsten Werktags ab. | Die Benachrichtigung wurde nach Bewilligung ordnungsgemäß veröffentlicht · Die Erklärung gilt als zugestellt | 0 | 0 |
+| `hgb-public-service-holiday-status-open` | Der Feiertagsstatus des ersten Werktags nach dem Wochenende ist offen. | Die Benachrichtigung wurde nach Bewilligung ordnungsgemäß veröffentlicht | 0 | 1 |
+| `hgb-public-service-removed-before-expiry` | Der Aushang wurde vor Ablauf der Zustellungsfrist abgenommen. | Die Benachrichtigung wurde nach Bewilligung ordnungsgemäß veröffentlicht | 1 | 0 |
+| `hgb-public-service-longer-period-still-open` | Der gesetzliche Monat ist abgelaufen, die wirksam verlängerte Frist läuft weiterhin. | Die Benachrichtigung wurde nach Bewilligung ordnungsgemäß veröffentlicht | 1 | 0 |
+| `hgb-public-service-extension-elapsed` | Auch die längere gerichtlich bestimmte Frist ist abgelaufen. | Die Benachrichtigung wurde nach Bewilligung ordnungsgemäß veröffentlicht · Die Erklärung gilt als zugestellt | 0 | 0 |
+| `hgb-public-service-shorter-than-month` | Der Beschluss bestimmt eine kürzere Frist als den gesetzlichen Monat. | Die Benachrichtigung wurde nach Bewilligung ordnungsgemäß veröffentlicht | 1 | 0 |
+| `hgb-public-service-independent-civil-routes` | § 132 BGB wird für dieselbe Erklärung unabhängig von der fehlenden handelsrechtlichen Zuständigkeit geprüft. | § 132 BGB eröffnet eine eigenständige öffentliche Zustellung · § 132 BGB trägt den Zugang durch Gerichtsvollzieherzustellung | 0 | 0 |
+| `hgb-public-service-unrelated-civil-declaration` | Die vorgelegten BGB-Zustellungsunterlagen betreffen eine andere Erklärung. | — | 2 | 0 |
+| `hgb-public-service-known-whereabouts` | Der Aufenthaltsort ist bekannt. Eine gerichtsvollzieherliche Zustellung derselben Erklärung ist nachgewiesen. | § 132 BGB trägt den Zugang durch Gerichtsvollzieherzustellung | 1 | 0 |
 
 ## Öffentlich-rechtliche Gewerbebeschränkungen nach § 7 HGB
 

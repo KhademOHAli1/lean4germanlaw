@@ -764,6 +764,32 @@
             "§ 13g wird wie folgt geändert",
             "Angaben nach § 13e Abs. 2 Satz 3 bis 5"
           ]
+        },
+        {
+          "pdfPage": 17,
+          "pinpoint": "Art. 3 Nr. 6 MoMiG, § 15a HGB, BGBl. I 2008 S. 2033",
+          "usedBy": [
+            "hgb.15a.1.public-service-after-domestic-addresses-fail",
+            "hgb.15a.1.public-service-under-zpo",
+            "hgb.15a.2.amtsgericht-at-registered-business-address",
+            "hgb.15a.3.bgb-132-remains-applicable"
+          ],
+          "excerpts": [
+            "ohne Ermittlungen bekannten anderen inländischen Anschrift",
+            "Zuständig ist das Amtsgericht",
+            "§ 132 des Bürgerlichen Gesetzbuchs bleibt unberührt"
+          ]
+        },
+        {
+          "pdfPage": 20,
+          "pinpoint": "Art. 8 Nr. 5 MoMiG, § 185 Nr. 2 ZPO, BGBl. I 2008 S. 2036",
+          "usedBy": [
+            "hgb.15a.1.public-service-after-domestic-addresses-fail",
+            "hgb.15a.1.public-service-under-zpo"
+          ],
+          "excerpts": [
+            "ohne Ermittlungen bekannten anderen inländischen Anschrift"
+          ]
         }
       ]
     },

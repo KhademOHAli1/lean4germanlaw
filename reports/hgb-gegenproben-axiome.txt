@@ -146,3 +146,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_fifteen_attribution_and_actual_knowledge_control_independent_conditions' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_fifteen_a_a_reachable_registered_agent_still_blocks_the_special_route' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_fifteen_a_notices_removed_early_do_not_create_service_after_expiry' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_fifteen_a_unverified_jurisdiction_does_not_replace_the_general_service_route' depends on axioms: [propext,
+ Quot.sound]

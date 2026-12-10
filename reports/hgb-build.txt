@@ -92,3 +92,7 @@ Für beide inventarisierten Aussagen des § 14 sind gestützte und widerlegte Fo
 Publizität des Handelsregisters
 Prüfdatum 2026-12-10. § 15 HGB. Der saubere Neuaufbau mit python3 scripts/verify_hgb.py --clean bestätigt 27 Normpakete, 106 Lean-Nachweise, 812 ausgeführte Fälle und 74 gesonderte Gegenproben. Acht erzeugte Berichte stimmen mit dem vorangegangenen Lauf bytegleich überein.
 Für alle neun inventarisierten Aussagen des § 15 sind gestützte und widerlegte Folgenbefunde dokumentiert. Die Prüfung umfasst 41 neue Fälle und vier neue Gegenproben. Der Textauszug aus dem Entscheidungsabdruck des Bundesgerichtshofs lässt sich bytegleich aus dem archivierten PDF erzeugen. Das Gerichtsdokument des OLG Brandenburg ist mit bestätigtem Abrufhash und geprüften Wortlautankern erfasst. Der Fassungsvergleich weist weiterhin keine Änderung der Einzelparagraphen aus.
+
+Öffentliche Zustellung an juristische Personen
+Prüfdatum 2026-12-10. § 15a HGB. Der saubere Neuaufbau mit python3 scripts/verify_hgb.py --clean bestätigt 28 Normpakete, 110 Lean-Nachweise, 845 ausgeführte Fälle und 77 gesonderte Gegenproben. Acht erzeugte Berichte stimmen mit dem vorangegangenen Lauf bytegleich überein.
+Für alle vier inventarisierten Aussagen des § 15a sind gestützte und widerlegte Folgenbefunde dokumentiert. Die Prüfung umfasst 33 neue Fälle und drei neue Gegenproben. Die Wege nach § 132 BGB nutzen die vorhandene BGB-Formalisierung. Der Fassungsvergleich weist weiterhin keine Änderung der Einzelparagraphen aus.
