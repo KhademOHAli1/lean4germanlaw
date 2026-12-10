@@ -1072,6 +1072,20 @@
           "excerpts": [
             "Im übrigen tritt dieses Gesetz am 1. J uli 1998 in Kraft."
           ]
+        },
+        {
+          "pdfPage": 3,
+          "pinpoint": "Art. 3 Nr. 11 HRefG, BGBl. I 1998 S. 1475",
+          "usedBy": [
+            "hgb.18.1.1.capacity-to-identify-merchant",
+            "hgb.18.1.1.inherent-distinctiveness",
+            "hgb.18.2.1.materially-misleading-statement-in-firm",
+            "hgb.18.2.2.apparent-misleading-capacity-before-register-court"
+          ],
+          "excerpts": [
+            "zur Kennzeichnung des Kaufmanns geeignet sein und Unterscheidungskraft besitzen",
+            "wenn sie ersichtlich ist."
+          ]
         }
       ]
     }

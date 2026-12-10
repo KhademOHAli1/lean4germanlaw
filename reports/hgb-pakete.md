@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-30 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 274 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 30 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 30 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+31 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 278 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 31 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 31 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 117 Beweisterme und 422 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 910 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 121 Beweisterme und 432 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 934 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 274 der 274 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 278 der 278 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 30 | 84 |
+| 1 · Handelsstand | 114 | 31 | 83 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -1266,6 +1266,61 @@ Für 274 der 274 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-european-register-received-amendment` | Die Änderung der Rechnungslegung einer EU-Gesellschaft mit Inlandsniederlassung geht über BRIS ein. | Unternehmensregister bestätigt den Eingang über BRIS | 2 | 0 |
 | `hgb-european-register-not-received-through-bris` | Die ausländische Rechnungslegungsänderung ist nicht über BRIS eingegangen. | — | 3 | 0 |
 | `hgb-european-register-company-law-unresolved` | Das Recht der ausländischen Gesellschaft ist streitig oder unbekannt. | — | 2 | 1 |
+
+## Kennzeichnung, Unterscheidungskraft und Irreführung nach § 18 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/firm-name-criteria.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/FirmNameCriteriaCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 18 | 4 | 4 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Prüfung bezieht sich auf die konkrete Gesamtbezeichnung und die nachgewiesene Verkehrsauffassung. Aus einer bloßen Zeichenfolge wird keine Verkehrsauffassung abgeleitet.
+- Die originäre Unterscheidungskraft nach § 18 wird getrennt von der örtlichen Kollisionsprüfung nach § 30 und den Rechtsformzusätzen nach § 19 HGB geprüft.
+- Der registerrechtliche Filter der Ersichtlichkeit wirkt auf die Prüfung nach § 18 Abs. 2 Satz 2. Die materielle Regel des Satzes 1 gilt daneben. Schutzrechte, wettbewerbsrechtliche Ansprüche und andere Eintragungsvoraussetzungen werden eigenständig geprüft.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 17 (§ 17 Abs. 1 HGB, Namensfunktion), § 30 (§ 30 Abs. 1 HGB, eigenständige örtliche Kollisionsprüfung). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 13/8444, Entwurf des Handelsrechtsreformgesetzes, S. 52–54. [Archiv](../sources/originals/bt-drs-13-8444/1308444.pdf) · [Bundestag](https://dserver.bundestag.de/btd/13/084/1308444.pdf)
+
+### Veröffentlichte Rechtsprechung
+
+- BGH, Beschluss vom 25. Januar 2022 – II ZB 15/21, Entscheidungsabdruck DNotI, II ZB 15/21, Rn. 12–13, Artikulierbarkeit und Sonderzeichen. [Archiv](../sources/originals/bgh-ii-zb-15-21/II_ZB_15-21.pdf) · [Gericht](https://www.dnoti.de/download/?cHash=788296218979bb0cce81002ff366cda2&tx_dnotionlineplusapi_download%5Bnodeid%5D=fbb2849c-aaae-4cfa-ae8e-547e7b94c551)
+- BGH, Beschluss vom 11. März 2025 – II ZB 9/24, Entscheidungsabdruck DNotI, II ZB 9/24, Rn. 7–8, abstrakte Unterscheidungskraft und Gattungsbezeichnungen, Rn. 13–14, bloße Top-Level-Domain. [Archiv](../sources/originals/bgh-ii-zb-9-24/II_ZB_9-24.pdf) · [Gericht](https://www.dnoti.de/download/?cHash=17aba5d6186bbbaf133592781274d223&tx_dnotionlineplusapi_download%5Bnodeid%5D=7c257692-6509-4610-9fb3-20ec514b81d5&tx_dnotionlineplusapi_download%5Bpreview%5D=1)
+- OLG Düsseldorf, Beschluss vom 15. August 2023 – 3 Wx 104/23, 3 Wx 104/23, Gründe II, Maßstab des durchschnittlichen Verkehrsangehörigen, Gründe II, Bewertung der gesamten Firmenbezeichnung im Registerverfahren. [Archiv](../sources/originals/olg-duesseldorf-3-wx-104-23/3_Wx_104_23_Beschluss_20230815.html) · [Gericht](https://nrwe.justiz.nrw.de/olgs/duesseldorf/j2023/3_Wx_104_23_Beschluss_20230815.html)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-firm-name-can-identify-merchant` | Der individualisierte Name ist artikulierbar und bezeichnet den Unternehmensträger. | Die Gesamtfirma ist als Name des Kaufmanns geeignet | 0 | 0 |
+| `hgb-firm-name-usable-spelled-out` | Die Buchstabenfolge lässt sich einzeln artikulieren und im Verkehr als Name verwenden. | Die Gesamtfirma ist als Name des Kaufmanns geeignet | 0 | 0 |
+| `hgb-firm-name-unpronounceable-logo` | Die grafischen Zeichen lassen keine sprachliche Wiedergabe als Firmenname zu. | — | 1 | 0 |
+| `hgb-firm-name-graphic-prefix` | Vor dem artikulierbaren Namen steht ein rein grafisch eingesetztes, bei der Aussprache übergangenes Sonderzeichenpaar. | — | 1 | 0 |
+| `hgb-firm-name-articulation-unresolved` | Die Möglichkeit der sprachlichen Wiedergabe wurde noch nicht festgestellt. | — | 0 | 1 |
+| `hgb-firm-name-individual-name` | Ein individuell geprägter Zusatz hebt den Namen von Bezeichnungen anderer Unternehmen ab. | Die Gesamtfirma besitzt originäre Unterscheidungskraft | 0 | 0 |
+| `hgb-firm-name-distinctive-letter-sequence` | Die artikulierbare Buchstabenfolge kennzeichnet ein Unternehmen im allgemeinen Geschäftsverkehr. | Die Gesamtfirma besitzt originäre Unterscheidungskraft | 0 | 0 |
+| `hgb-firm-name-industry-category-only` | Der Name erschöpft sich in der Beschreibung der Branche nebst Rechtsform. | — | 1 | 0 |
+| `hgb-firm-name-domain-ending-only` | Die Domain kombiniert den Gattungsbegriff nur mit einer Top-Level-Domain. | — | 1 | 0 |
+| `hgb-firm-name-domain-with-distinctive-core` | Bei der Domainbezeichnung individualisiert bereits der Kern vor der Endung. | Die Gesamtfirma besitzt originäre Unterscheidungskraft | 0 | 0 |
+| `hgb-firm-name-distinctiveness-unresolved` | Die Unterscheidungskraft der Gesamtbezeichnung ist noch ungeklärt. | — | 0 | 1 |
+| `hgb-firm-name-no-misleading-statement` | Die vollständige Prüfung ergibt keine irreführende Angabe. | — | 2 | 0 |
+| `hgb-firm-name-apparent-governmental-impression` | Der Name erweckt erkennbar den falschen Eindruck einer staatlichen Prüfstelle, der für gewerbliche Auftraggeber wesentlich ist. | Die Gesamtfirma enthält eine wesentlich irreführende Angabe · Die Eignung zur wesentlichen Irreführung wird im Registerverfahren berücksichtigt | 0 | 0 |
+| `hgb-firm-name-true-business-fact` | Die in der Firma bezeichnete Funktion ist im konkreten Fall nachgewiesen. | — | 2 | 0 |
+| `hgb-firm-name-immaterial-inaccuracy` | Die Unrichtigkeit ist für den angesprochenen Verkehrskreis ohne wesentliche Bedeutung. | — | 2 | 0 |
+| `hgb-firm-name-unrelated-to-business-affairs` | Die Angabe betrifft keine geschäftlichen Verhältnisse des Unternehmens. | — | 2 | 0 |
+| `hgb-firm-name-audience-does-not-infer-claim` | Die Gesamtbezeichnung vermittelt Durchschnittsangehörigen des Verkehrskreises die unterstellte Angabe nicht. | — | 2 | 0 |
+| `hgb-firm-name-material-but-not-apparent` | Die materielle Täuschungseignung steht fest, sie ist für das Registergericht jedoch nicht ersichtlich. | Die Gesamtfirma enthält eine wesentlich irreführende Angabe | 1 | 0 |
+| `hgb-firm-name-whether-apparent-unresolved` | Die Unrichtigkeit ist wesentlich, die Ersichtlichkeit in der Registerprüfung bleibt offen. | Die Gesamtfirma enthält eine wesentlich irreführende Angabe | 0 | 1 |
+| `hgb-firm-name-examination-incomplete` | Die vorgelegten Feststellungen decken die wesentlichen Firmenangaben noch nicht vollständig ab. | — | 0 | 2 |
+| `hgb-firm-name-accuracy-unresolved` | Ob die wesentliche Angabe zutrifft, ist nicht geklärt. | — | 0 | 2 |
+| `hgb-firm-name-false-claim-among-true-statements` | Eine neben einer wahren Angabe verwendete zweite Angabe ist ersichtlich wesentlich irreführend. | Die Gesamtfirma enthält eine wesentlich irreführende Angabe · Die Eignung zur wesentlichen Irreführung wird im Registerverfahren berücksichtigt | 0 | 0 |
+| `hgb-firm-name-claim-in-another-name` | Die irreführende Angabe betrifft nachweislich eine andere Firma. | — | 2 | 0 |
+| `hgb-firm-name-institute-in-full-context` | Der Zusatz zu Institut vermittelt bei der Gesamtbezeichnung keine wissenschaftliche oder öffentlich beaufsichtigte Tätigkeit. | — | 2 | 0 |
 
 ## Inländische Zweigniederlassungen ausländischer Kapitalgesellschaften nach § 13e HGB
 

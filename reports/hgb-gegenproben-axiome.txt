@@ -164,3 +164,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_seventeen_civil_name_and_firm_designations_do_not_create_two_holders' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_eighteen_an_articulable_industry_term_still_lacks_distinctiveness' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_eighteen_appearance_alone_does_not_make_a_business_statement_misleading' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_eighteen_unclear_appearance_leaves_the_register_issue_open' depends on axioms: [propext,
+ Quot.sound]

@@ -28,6 +28,7 @@ import GermanLegalLean.Statutes.HGB.CommercialRegisterPublicityCases
 import GermanLegalLean.Statutes.HGB.PublicServiceOnCompaniesCases
 import GermanLegalLean.Statutes.HGB.RegistrationByJudgmentCases
 import GermanLegalLean.Statutes.HGB.CommercialFirmCases
+import GermanLegalLean.Statutes.HGB.FirmNameCriteriaCases
 
 namespace GermanLegalLean.HGB
 
@@ -44,6 +45,6 @@ def packages : List BGB.Package :=
    DomesticBranchRegistration.package, EuropeanBranchRegistration.package,
    ForeignCompanyBranchRegistration.package, ForeignCapitalCompanyBranch.package, ForeignStockCompanyBranch.package, ForeignLimitedCompanyBranch.package,
    DomesticSeatRelocation.package, CommercialRegisterCoercion.package, CommercialRegisterPublicity.package,
-   PublicServiceOnCompanies.package, RegistrationByJudgment.package, CommercialFirm.package]
+   PublicServiceOnCompanies.package, RegistrationByJudgment.package, CommercialFirm.package, FirmNameCriteria.package]
 
 end GermanLegalLean.HGB

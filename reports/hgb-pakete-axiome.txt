@@ -763,6 +763,16 @@ gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.RegisterMessage.item : Unit
 gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.StateArrangement.corresponds : Unit
 gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.Supplier.operatorAt : Unit
 gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.Transformation.certificateBasis : Unit
+gllRule GermanLegalLean.HGB.FirmNameCriteria.DistinctiveContent.distinguishes : Unit
+gllRule GermanLegalLean.HGB.FirmNameCriteria.FirmCandidate.distinctive : Unit
+gllRule GermanLegalLean.HGB.FirmNameCriteria.FirmCandidate.identifying : Unit
+gllRule GermanLegalLean.HGB.FirmNameCriteria.FirmCandidate.scope : Unit
+gllRule GermanLegalLean.HGB.FirmNameCriteria.NameReview.materialProhibition : Unit
+gllRule GermanLegalLean.HGB.FirmNameCriteria.NameReview.meetsSectionAtRegister : Unit
+gllRule GermanLegalLean.HGB.FirmNameCriteria.NameReview.registerBarForMisleadingName : Unit
+gllRule GermanLegalLean.HGB.FirmNameCriteria.NameReview.remainingIssues : Unit
+gllRule GermanLegalLean.HGB.FirmNameCriteria.Representation.apparentlyMisleads : Unit
+gllRule GermanLegalLean.HGB.FirmNameCriteria.Representation.materiallyMisleads : Unit
 gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.applicant : Unit
 gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.branchData : Unit
 gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.existence : Unit
@@ -803,35 +813,6 @@ gllRule GermanLegalLean.HGB.ForeignCompanyBranchRegistration.EstablishmentRecord
 gllRule GermanLegalLean.HGB.ForeignCompanyBranchRegistration.ForeignHeadOffice.foreignLocation : Unit
 gllRule GermanLegalLean.HGB.ForeignCompanyBranchRegistration.ForeignHeadOffice.scope : Unit
 gllRule GermanLegalLean.HGB.ForeignCompanyBranchRegistration.ForeignHeadOffice.specialCapitalCompany : Unit
-gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.AgreementAmendment.completeTextCertified : Unit
-gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.AgreementAmendment.domesticProcedure : Unit
-gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.AgreementAmendment.managersFile : Unit
-gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.AgreementAmendment.referenceSuffices : Unit
-gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.AgreementAttachment.copyComplies : Unit
-gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.AgreementAttachment.filingRoute : Unit
-gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.AgreementAttachment.translationComplies : Unit
-gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.AgreementAttachment.translationRequired : Unit
-gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.BranchFiling.inFirstTwoYears : Unit
-gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.ClosureFiling.complies : Unit
-gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.ContributionDisclosure.complies : Unit
-gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.ContributionDisclosure.required : Unit
-gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.LaterFiling.completion : Unit
-gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.LaterFiling.dissolution : Unit
-gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.LaterFiling.domesticProcedure : Unit
-gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.LaterFiling.liquidatorChange : Unit
-gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.LaterFiling.managementChange : Unit
-gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.LaterFiling.newManagerAssuranceComplies : Unit
-gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.LaterFiling.newManagerAssuranceException : Unit
-gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.LaterFiling.newManagerCase : Unit
-gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.ManagementFiling.addressAndPowers : Unit
-gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.ManagementFiling.appointmentProof : Unit
-gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.ManagementFiling.assuranceComplies : Unit
-gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.ManagementFiling.assuranceException : Unit
-gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.ManagementFiling.assuranceRequired : Unit
-gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.RegisterEntry.branchFields : Unit
-gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.RegisterEntry.companyFields : Unit
-gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.RegisterEntry.inScope : Unit
-gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.appliesTo : Unit
 gllProof
   GermanLegalLean.HGB.DomesticBranchRegistration.Examples.application_details_and_entry_belong_to_the_primary_commercial_register : Unit
 gllProof
@@ -874,6 +855,13 @@ gllProof
 gllProof
   GermanLegalLean.HGB.EuropeanRegisterNetwork.Examples.source_records_are_supplied_only_when_needed_and_by_the_correct_authority : Unit
 gllProof
+  GermanLegalLean.HGB.FirmNameCriteria.Examples.descriptive_terms_and_domain_endings_do_not_supply_inherent_distinctiveness : Unit
+gllProof
+  GermanLegalLean.HGB.FirmNameCriteria.Examples.false_business_impression_must_be_material_to_the_audience_and_belong_to_the_firm : Unit
+gllProof GermanLegalLean.HGB.FirmNameCriteria.Examples.naming_capacity_depends_on_articulation_as_a_name : Unit
+gllProof
+  GermanLegalLean.HGB.FirmNameCriteria.Examples.register_threshold_does_not_remove_the_substantive_prohibition : Unit
+gllProof
   GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Examples.application_matches_corporate_form_court_and_required_information : Unit
 gllProof
   GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Examples.authority_and_service_follow_registration_publication_and_actual_knowledge : Unit
@@ -889,16 +877,6 @@ gllProof
   GermanLegalLean.HGB.ForeignCompanyBranchRegistration.Examples.the_establishment_entry_records_domestic_address_and_any_existing_suffix : Unit
 gllProof
   GermanLegalLean.HGB.ForeignCompanyBranchRegistration.Examples.venue_depends_on_the_domestic_branch_and_the_correct_foreign_location : Unit
-gllProof
-  GermanLegalLean.HGB.ForeignLimitedCompanyBranch.Examples.closure_applies_the_appropriate_formalities_to_the_identified_branch : Unit
-gllProof
-  GermanLegalLean.HGB.ForeignLimitedCompanyBranch.Examples.company_agreement_and_manager_evidence_follow_form_and_applicable_law : Unit
-gllProof
-  GermanLegalLean.HGB.ForeignLimitedCompanyBranch.Examples.entry_and_amendment_distinguish_company_data_and_applicable_documents : Unit
-gllProof
-  GermanLegalLean.HGB.ForeignLimitedCompanyBranch.Examples.only_a_timely_establishment_with_applicable_contributions_requires_their_disclosure : Unit
-gllProof
-  GermanLegalLean.HGB.ForeignLimitedCompanyBranch.Examples.subsequent_filings_depend_on_the_actual_event_and_filing_organ : Unit
 'GermanLegalLean.HGB.DomesticBranchRegistration.BranchDetails.complete' does not depend on any axioms
 'GermanLegalLean.HGB.DomesticBranchRegistration.BranchOffice.branchCharacter' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.DomesticBranchRegistration.BranchOffice.competentForum' depends on axioms: [propext, Quot.sound]
@@ -1029,6 +1007,24 @@ gllProof
 'GermanLegalLean.HGB.EuropeanRegisterNetwork.StateArrangement.corresponds' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.EuropeanRegisterNetwork.Supplier.operatorAt' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.EuropeanRegisterNetwork.Transformation.certificateBasis' does not depend on any axioms
+'GermanLegalLean.HGB.FirmNameCriteria.DistinctiveContent.distinguishes' does not depend on any axioms
+'GermanLegalLean.HGB.FirmNameCriteria.Examples.descriptive_terms_and_domain_endings_do_not_supply_inherent_distinctiveness' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.FirmNameCriteria.Examples.false_business_impression_must_be_material_to_the_audience_and_belong_to_the_firm' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.FirmNameCriteria.Examples.naming_capacity_depends_on_articulation_as_a_name' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.FirmNameCriteria.Examples.register_threshold_does_not_remove_the_substantive_prohibition' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.FirmNameCriteria.FirmCandidate.distinctive' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.FirmNameCriteria.FirmCandidate.identifying' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.FirmNameCriteria.FirmCandidate.scope' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.FirmNameCriteria.NameReview.materialProhibition' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.FirmNameCriteria.NameReview.meetsSectionAtRegister' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.FirmNameCriteria.NameReview.registerBarForMisleadingName' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.FirmNameCriteria.NameReview.remainingIssues' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.FirmNameCriteria.Representation.apparentlyMisleads' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.FirmNameCriteria.Representation.materiallyMisleads' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.applicant' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.branchData' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.existence' depends on axioms: [propext, Quot.sound]
@@ -1108,62 +1104,35 @@ gllProof
 'GermanLegalLean.HGB.ForeignCompanyBranchRegistration.ForeignHeadOffice.scope' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.ForeignCompanyBranchRegistration.ForeignHeadOffice.specialCapitalCompany' depends on axioms: [propext,
  Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.AgreementAmendment.completeTextCertified' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.AgreementAmendment.domesticProcedure' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.AgreementAmendment.managersFile' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.AgreementAmendment.referenceSuffices' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.AgreementAttachment.copyComplies' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.AgreementAttachment.filingRoute' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.AgreementAttachment.translationComplies' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.AgreementAttachment.translationRequired' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.BranchFiling.inFirstTwoYears' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.ClosureFiling.complies' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.ContributionDisclosure.complies' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.ContributionDisclosure.required' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.Examples.closure_applies_the_appropriate_formalities_to_the_identified_branch' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.Examples.company_agreement_and_manager_evidence_follow_form_and_applicable_law' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.Examples.entry_and_amendment_distinguish_company_data_and_applicable_documents' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.Examples.only_a_timely_establishment_with_applicable_contributions_requires_their_disclosure' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.Examples.subsequent_filings_depend_on_the_actual_event_and_filing_organ' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.LaterFiling.completion' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.LaterFiling.dissolution' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.LaterFiling.domesticProcedure' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.LaterFiling.liquidatorChange' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.LaterFiling.managementChange' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.LaterFiling.newManagerAssuranceComplies' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.LaterFiling.newManagerAssuranceException' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.LaterFiling.newManagerCase' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.ManagementFiling.addressAndPowers' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.ManagementFiling.appointmentProof' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.ManagementFiling.assuranceComplies' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.ManagementFiling.assuranceException' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.ManagementFiling.assuranceRequired' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.RegisterEntry.branchFields' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.RegisterEntry.companyFields' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.RegisterEntry.inScope' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.appliesTo' depends on axioms: [propext, Quot.sound]
+gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.AgreementAmendment.completeTextCertified : Unit
+gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.AgreementAmendment.domesticProcedure : Unit
+gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.AgreementAmendment.managersFile : Unit
+gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.AgreementAmendment.referenceSuffices : Unit
+gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.AgreementAttachment.copyComplies : Unit
+gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.AgreementAttachment.filingRoute : Unit
+gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.AgreementAttachment.translationComplies : Unit
+gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.AgreementAttachment.translationRequired : Unit
+gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.BranchFiling.inFirstTwoYears : Unit
+gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.ClosureFiling.complies : Unit
+gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.ContributionDisclosure.complies : Unit
+gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.ContributionDisclosure.required : Unit
+gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.LaterFiling.completion : Unit
+gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.LaterFiling.dissolution : Unit
+gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.LaterFiling.domesticProcedure : Unit
+gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.LaterFiling.liquidatorChange : Unit
+gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.LaterFiling.managementChange : Unit
+gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.LaterFiling.newManagerAssuranceComplies : Unit
+gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.LaterFiling.newManagerAssuranceException : Unit
+gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.LaterFiling.newManagerCase : Unit
+gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.ManagementFiling.addressAndPowers : Unit
+gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.ManagementFiling.appointmentProof : Unit
+gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.ManagementFiling.assuranceComplies : Unit
+gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.ManagementFiling.assuranceException : Unit
+gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.ManagementFiling.assuranceRequired : Unit
+gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.RegisterEntry.branchFields : Unit
+gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.RegisterEntry.companyFields : Unit
+gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.RegisterEntry.inScope : Unit
+gllRule GermanLegalLean.HGB.ForeignLimitedCompanyBranch.appliesTo : Unit
 gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.ArticlesAmendment.boardFiling : Unit
 gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.ArticlesAmendment.completeTextCertified : Unit
 gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.ArticlesAmendment.domesticProcedure : Unit
@@ -1236,6 +1205,16 @@ gllRule GermanLegalLean.HGB.RegistrationByJudgment.ProhibitionObjection.prohibit
 gllRule GermanLegalLean.HGB.RegistrationByJudgment.RevocationApplication.correctlyRecorded : Unit
 gllRule GermanLegalLean.HGB.RegistrationByJudgment.RevocationApplication.recordRequired : Unit
 gllProof
+  GermanLegalLean.HGB.ForeignLimitedCompanyBranch.Examples.closure_applies_the_appropriate_formalities_to_the_identified_branch : Unit
+gllProof
+  GermanLegalLean.HGB.ForeignLimitedCompanyBranch.Examples.company_agreement_and_manager_evidence_follow_form_and_applicable_law : Unit
+gllProof
+  GermanLegalLean.HGB.ForeignLimitedCompanyBranch.Examples.entry_and_amendment_distinguish_company_data_and_applicable_documents : Unit
+gllProof
+  GermanLegalLean.HGB.ForeignLimitedCompanyBranch.Examples.only_a_timely_establishment_with_applicable_contributions_requires_their_disclosure : Unit
+gllProof
+  GermanLegalLean.HGB.ForeignLimitedCompanyBranch.Examples.subsequent_filings_depend_on_the_actual_event_and_filing_organ : Unit
+gllProof
   GermanLegalLean.HGB.ForeignStockCompanyBranch.Examples.closure_and_partnership_require_their_specific_corresponding_application : Unit
 gllProof
   GermanLegalLean.HGB.ForeignStockCompanyBranch.Examples.formalities_match_the_company_its_articles_and_the_applicable_board_rules : Unit
@@ -1275,6 +1254,62 @@ gllProof
   GermanLegalLean.HGB.RegistrationByJudgment.Examples.later_reversal_is_noted_on_request_for_the_existing_entry : Unit
 gllProof
   GermanLegalLean.HGB.RegistrationByJudgment.Examples.only_a_qualifying_ruling_on_the_same_matter_substitutes_for_the_missing_party : Unit
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.AgreementAmendment.completeTextCertified' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.AgreementAmendment.domesticProcedure' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.AgreementAmendment.managersFile' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.AgreementAmendment.referenceSuffices' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.AgreementAttachment.copyComplies' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.AgreementAttachment.filingRoute' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.AgreementAttachment.translationComplies' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.AgreementAttachment.translationRequired' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.BranchFiling.inFirstTwoYears' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.ClosureFiling.complies' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.ContributionDisclosure.complies' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.ContributionDisclosure.required' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.Examples.closure_applies_the_appropriate_formalities_to_the_identified_branch' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.Examples.company_agreement_and_manager_evidence_follow_form_and_applicable_law' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.Examples.entry_and_amendment_distinguish_company_data_and_applicable_documents' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.Examples.only_a_timely_establishment_with_applicable_contributions_requires_their_disclosure' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.Examples.subsequent_filings_depend_on_the_actual_event_and_filing_organ' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.LaterFiling.completion' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.LaterFiling.dissolution' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.LaterFiling.domesticProcedure' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.LaterFiling.liquidatorChange' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.LaterFiling.managementChange' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.LaterFiling.newManagerAssuranceComplies' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.LaterFiling.newManagerAssuranceException' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.LaterFiling.newManagerCase' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.ManagementFiling.addressAndPowers' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.ManagementFiling.appointmentProof' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.ManagementFiling.assuranceComplies' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.ManagementFiling.assuranceException' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.ManagementFiling.assuranceRequired' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.RegisterEntry.branchFields' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.RegisterEntry.companyFields' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.RegisterEntry.inScope' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignLimitedCompanyBranch.appliesTo' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.ForeignStockCompanyBranch.ArticlesAmendment.boardFiling' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.ForeignStockCompanyBranch.ArticlesAmendment.completeTextCertified' depends on axioms: [propext,
  Quot.sound]

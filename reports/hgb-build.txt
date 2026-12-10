@@ -107,3 +107,6 @@ Beginn des dritten Abschnitts Handelsfirma
 
 Prüfdatum 2026-12-10. § 17 HGB. Der saubere Neuaufbau mit python3 scripts/verify_hgb.py --clean --section 010020 bestätigt 30 Normpakete, 117 Lean-Nachweise, 910 ausgeführte Fälle und 83 gesonderte Gegenproben. Acht erzeugte Berichte stimmen mit dem vorangegangenen Lauf bytegleich überein.
 Für alle drei inventarisierten Aussagen des § 17 sind gestützte und widerlegte Folgenbefunde dokumentiert. Die Prüfung umfasst 25 neue Fälle und drei neue Gegenproben. Das Fassungsvergleichsprotokoll weist weiterhin keine Änderung der Einzelparagraphen aus.
+
+Prüfdatum 2026-12-10. § 18 HGB. Der saubere Neuaufbau bestätigt 31 Normpakete, 121 Lean-Nachweise, 934 ausgeführte Fälle und 86 gesonderte Gegenproben. Acht erzeugte Berichte stimmen mit dem vorangegangenen Lauf bytegleich überein.
+Für alle vier inventarisierten Aussagen des § 18 sind gestützte und widerlegte Folgenbefunde dokumentiert. Die Prüfung umfasst 24 neue Fälle und drei neue Gegenproben. Das Fassungsvergleichsprotokoll weist weiterhin keine Änderung der Einzelparagraphen aus.
