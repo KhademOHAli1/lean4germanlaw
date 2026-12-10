@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-67 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 408 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 67 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 67 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+68 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 411 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 68 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 68 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 253 Beweisterme und 733 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1724 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 257 Beweisterme und 739 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1742 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 408 der 408 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 411 der 411 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 67 | 46 |
+| 1 · Handelsstand | 113 | 68 | 45 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -151,6 +151,44 @@ Für 408 der 408 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-broker-closing-note-wrong-recipient` | Die Nachricht über die Verweigerung geht an die verweigernde Partei zurück. | Der Handelsmakler schuldet die Zustellung der Schlußnote · Beide Parteien haben rechtzeitig eine unterzeichnete Schlußnote erhalten · Die für die Parteien bestimmten Ausfertigungen geben die vorgeschriebenen Angaben wieder · Die vorgesehenen Ausfertigungen wurden beiden Parteien zur Unterschrift zugestellt · Jeder Partei wurde die von der anderen unterzeichnete Schlußnote übersandt · Der Makler muss der anderen Partei die Verweigerung anzeigen | 1 | 0 |
 | `hgb-broker-closing-note-delayed-notice` | Der Makler verzögert die Nachricht über die Verweigerung schuldhaft. | Der Handelsmakler schuldet die Zustellung der Schlußnote · Beide Parteien haben rechtzeitig eine unterzeichnete Schlußnote erhalten · Die für die Parteien bestimmten Ausfertigungen geben die vorgeschriebenen Angaben wieder · Die vorgesehenen Ausfertigungen wurden beiden Parteien zur Unterschrift zugestellt · Jeder Partei wurde die von der anderen unterzeichnete Schlußnote übersandt · Der Makler muss der anderen Partei die Verweigerung anzeigen | 1 | 0 |
 | `hgb-broker-closing-note-unrelated-refusal` | Die erklärte Ablehnung bezieht sich auf ein anderes Schriftstück. | Der Handelsmakler schuldet die Zustellung der Schlußnote · Beide Parteien haben rechtzeitig eine unterzeichnete Schlußnote erhalten · Die für die Parteien bestimmten Ausfertigungen geben die vorgeschriebenen Angaben wieder · Die vorgesehenen Ausfertigungen wurden beiden Parteien zur Unterschrift zugestellt · Jeder Partei wurde die von der anderen unterzeichnete Schlußnote übersandt | 2 | 0 |
+
+## Auszug aus dem Tagebuch nach § 101 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/broker-diary-extract.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/BrokerDiaryExtractCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 101 | 3 | 3 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Vollständigkeit des Auszugs betrifft den Inhalt der tatsächlich vorhandenen Eintragungen bis zur Ausgabe. Ob das Tagebuch selbst zutreffend und vollständig geführt wurde, bestimmt § 100 HGB.
+- Die Formprüfung bildet die vom Makler geleistete Unterschrift ab. Elektronische Formersetzung, Anspruchsdurchsetzung, Verjährung und Geheimhaltung bedürfen gesonderter Prüfung. Erläuternder Begleittext außerhalb der als Tagebucheinträge ausgewiesenen Zeilen ist nicht Gegenstand der Inhaltsprüfung.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 93 (§ 93 Abs. 1 HGB, Maklerstellung), § 100 (§ 100 Abs. 1 HGB, Eintragungen zu abgeschlossenen Geschäften), § 104 (§ 104 HGB, Ausnahmen von den Tagebuchvorschriften). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-broker-diary-extract-complete` | Die erste Partei verlangt Monate nach Abschluss den Auszug. Er enthält alle einschlägigen Eintragungen. | Die verlangende Partei hat Anspruch auf einen Auszug zum Geschäft · Der erteilte Auszug trägt die Unterschrift des Maklers · Der Auszug gibt sämtliche Eintragungen zum Geschäft wieder · Die Auszugspflicht wurde erfüllt | 0 | 0 |
+| `hgb-broker-diary-extract-other-party` | Die andere Partei verlangt und erhält selbst einen Auszug. | Die verlangende Partei hat Anspruch auf einen Auszug zum Geschäft · Der erteilte Auszug trägt die Unterschrift des Maklers · Der Auszug gibt sämtliche Eintragungen zum Geschäft wieder · Die Auszugspflicht wurde erfüllt | 0 | 0 |
+| `hgb-broker-diary-extract-outsider` | Ein am Geschäft unbeteiligter Dritter verlangt einen Auszug. | — | 4 | 0 |
+| `hgb-broker-diary-extract-no-demand` | Eine Partei verlangt keinen Auszug. | — | 4 | 0 |
+| `hgb-broker-diary-extract-request-unresolved` | Der Zugang des Verlangens ist ungeklärt. | — | 0 | 4 |
+| `hgb-broker-diary-extract-other-broker` | Die Anfrage richtet sich an ein anderes Maklerhaus. | — | 4 | 0 |
+| `hgb-broker-diary-extract-wrong-recipient` | Die Übergabe erfolgt an die andere Partei als diejenige, die den Auszug verlangt hat. | Die verlangende Partei hat Anspruch auf einen Auszug zum Geschäft | 3 | 0 |
+| `hgb-broker-diary-extract-unsigned` | Das zutreffende Dokument trägt keine Maklerunterschrift. | Die verlangende Partei hat Anspruch auf einen Auszug zum Geschäft · Der Auszug gibt sämtliche Eintragungen zum Geschäft wieder | 2 | 0 |
+| `hgb-broker-diary-extract-signature-disputed` | Die Echtheit der Unterschrift ist streitig. | Die verlangende Partei hat Anspruch auf einen Auszug zum Geschäft · Der Auszug gibt sämtliche Eintragungen zum Geschäft wieder | 0 | 2 |
+| `hgb-broker-diary-extract-missing-line` | Die ergänzende Tagebucheintragung zum Liefertag fehlt. | Die verlangende Partei hat Anspruch auf einen Auszug zum Geschäft · Der erteilte Auszug trägt die Unterschrift des Maklers | 2 | 0 |
+| `hgb-broker-diary-extract-changed-content` | Eine Verdoppelung der ersten Eintragung ersetzt die ergänzte Lieferabrede. | Die verlangende Partei hat Anspruch auf einen Auszug zum Geschäft · Der erteilte Auszug trägt die Unterschrift des Maklers | 2 | 0 |
+| `hgb-broker-diary-extract-invented-price` | Zusätzlich zu sämtlichen echten Einträgen weist der Auszug einen erfundenen Preis als Tagebucheintrag aus. | Die verlangende Partei hat Anspruch auf einen Auszug zum Geschäft · Der erteilte Auszug trägt die Unterschrift des Maklers | 2 | 0 |
+| `hgb-broker-diary-extract-unrelated-entry` | Eine zusätzliche Zeile stammt aus einem anderen Geschäft desselben Maklers. | Die verlangende Partei hat Anspruch auf einen Auszug zum Geschäft · Der erteilte Auszug trägt die Unterschrift des Maklers | 2 | 0 |
+| `hgb-broker-diary-extract-spurious-duplicate` | Der Auszug weist eine einzige Tagebucheintragung zweimal aus. | Die verlangende Partei hat Anspruch auf einen Auszug zum Geschäft · Der erteilte Auszug trägt die Unterschrift des Maklers | 2 | 0 |
+| `hgb-broker-diary-extract-genuine-repeat` | Zwei gleichlautende Einträge stehen tatsächlich im Tagebuch und werden beide im Auszug wiedergegeben. | Die verlangende Partei hat Anspruch auf einen Auszug zum Geschäft · Der erteilte Auszug trägt die Unterschrift des Maklers · Der Auszug gibt sämtliche Eintragungen zum Geschäft wieder · Die Auszugspflicht wurde erfüllt | 0 | 0 |
+| `hgb-broker-diary-extract-partial-source` | Die vorgelegten Tagebuchunterlagen sind lückenhaft. Ob eine zusätzliche Preiszeile darin belegt war, bleibt offen. | Die verlangende Partei hat Anspruch auf einen Auszug zum Geschäft · Der erteilte Auszug trägt die Unterschrift des Maklers | 0 | 2 |
+| `hgb-broker-diary-extract-diary-open` | Die Vollständigkeit des zugrunde gelegten Tagebuchbestands ist ungeklärt. | Die verlangende Partei hat Anspruch auf einen Auszug zum Geschäft · Der erteilte Auszug trägt die Unterschrift des Maklers | 0 | 2 |
+| `hgb-broker-diary-extract-insurance` | Der Auftrag bezog sich auf die Vermittlung eines Versicherungsvertrags. | — | 4 | 0 |
 
 ## Führung und Aufbewahrung des Handelsmaklertagebuchs nach § 100 HGB
 

@@ -149,6 +149,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 100 modelliert die Pflicht zur Führung des Tagebuchs, zur täglichen Eintragung in Zeitfolge, zu den Geschäftsangaben und zur täglichen Unterschrift. Die Aufbewahrungspflicht für ein vorhandenes Tagebuch gilt bereits vor dem Beginn des zehnjährigen Fristlaufs. Feststehende Fehler und Lücken in den Belegen werden getrennt ausgewertet. [Quellenakte](../sources/hgb-packages/broker-diary.json)
 
+§ 101 prüft für den einzelnen Geschäftsabschluss den Anspruch jeder Partei auf einen Auszug sowie die Übereinstimmung mit den Tagebucheinträgen und die Unterschrift des Maklers. [Quellenakte](../sources/hgb-packages/broker-diary-extract.json)
+
 ## Aufrufe
 
 ```bash

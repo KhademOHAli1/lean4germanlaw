@@ -358,3 +358,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_100_an_observed_defect_survives_an_incomplete_inventory' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_101_unrecorded_addition_defeats_fulfilment' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_101_each_entry_is_matched_with_correct_multiplicity' depends on axioms: [propext,
+ Quot.sound]

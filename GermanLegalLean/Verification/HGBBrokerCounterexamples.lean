@@ -6,6 +6,7 @@ import GermanLegalLean.Statutes.HGB.BrokerReceiptCases
 import GermanLegalLean.Statutes.HGB.BrokerLiabilityCases
 import GermanLegalLean.Statutes.HGB.BrokerFeesCases
 import GermanLegalLean.Statutes.HGB.BrokerDiaryCases
+import GermanLegalLean.Statutes.HGB.BrokerDiaryExtractCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -161,5 +162,22 @@ theorem section_100_an_observed_defect_survives_an_incomplete_inventory :
 #print axioms section_100_an_observed_defect_survives_an_incomplete_inventory
 
 end BrokerDiary
+
+section BrokerDiaryExtract
+
+open BrokerDiaryExtract
+open BrokerDiaryExtract.Examples
+
+theorem section_101_unrecorded_addition_defeats_fulfilment :
+    inventedAddition.signed.established ∧ inventedAddition.fulfilled.established false ∧ genuineRepeat.fulfilled.established := by decide
+
+#print axioms section_101_unrecorded_addition_defeats_fulfilment
+
+theorem section_101_each_entry_is_matched_with_correct_multiplicity :
+    foreignAddition.complete.established false ∧ repeatedAddition.complete.established false ∧ !(partialSource.complete.established || partialSource.complete.established false) := by decide
+
+#print axioms section_101_each_entry_is_matched_with_correct_multiplicity
+
+end BrokerDiaryExtract
 
 end GermanLegalLean.HGB.Verification
