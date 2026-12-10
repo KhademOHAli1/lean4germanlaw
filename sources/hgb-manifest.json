@@ -1121,6 +1121,17 @@
           "excerpts": [
             "auch wenn sie den Namen des bisherigen Geschäftsinhabers enthält"
           ]
+        },
+        {
+          "pdfPage": 3,
+          "pinpoint": "Art. 3 Nr. 15 HRefG, BGBl. I 1998 S. 1475",
+          "usedBy": [
+            "hgb.24.1.1.continuation-after-admission-entry-or-departure"
+          ],
+          "excerpts": [
+            "In § 24 Abs. 1 werden nach den Wörtern",
+            "von Gesellschaftern enthält"
+          ]
         }
       ]
     }

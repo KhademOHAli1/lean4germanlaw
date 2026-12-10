@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-35 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 289 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 35 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 35 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+36 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 291 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 36 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 36 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 132 Beweisterme und 460 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1006 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 134 Beweisterme und 469 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1023 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 289 der 289 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 291 der 291 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 35 | 79 |
+| 1 · Handelsstand | 114 | 36 | 78 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -1353,6 +1353,48 @@ Für 289 der 289 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-firm-rename-firm-age-open` | Ob die Firma vor der Namensänderung bereits geführt wurde, bleibt offen. | — | 0 | 1 |
 | `hgb-firm-rename-different-trading-name` | Unter Berufung auf § 21 soll eine gänzlich andere Firma angenommen werden. | — | 1 | 0 |
 | `hgb-firm-rename-different-business` | Die Nutzung der bisherigen Firma ist für einen anderen Betrieb vorgesehen. | — | 1 | 0 |
+
+## Firmenfortführung bei Gesellschafterwechsel nach § 24 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/firm-continuation-on-partner-change.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/FirmContinuationOnPartnerChange.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 24 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Geprüft wird die Fortführung eines bestehenden Handelsgeschäfts bei Aufnahme, Eintritt oder Ausscheiden. Die gesellschaftsrechtliche Wirksamkeit des Wechsels wird eigenständig festgestellt.
+- Der unmittelbare Anwendungsbereich betrifft die in Absatz 1 genannten Handelsverhältnisse. Die Zustimmung zur Fortführung des Namens einer Kapitalgesellschaft, Anmeldung und Haftung werden gesondert geprüft.
+- Die Rechtsform- und Haftungszusätze können der geänderten Trägerschaft angepasst werden müssen. Die bloße Wortgleichheit eines Nachnamens ersetzt keine Feststellung zur namentlichen Bezeichnung des ausgeschiedenen Gesellschafters.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 19 (§ 19 Abs. 1 Eingangssatz und Abs. 2 HGB, fortgeltende Firmenzusätze), § 22 (§ 22 Abs. 1 HGB, Fortführung bei selbständigem Geschäftserwerb). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 13/8444, Entwurf des Handelsrechtsreformgesetzes, S. 55–56. [Archiv](../sources/originals/bt-drs-13-8444/1308444.pdf) · [Bundestag](https://dserver.bundestag.de/btd/13/084/1308444.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-partner-change-admission-into-existing-business` | Eine Person wird als Gesellschafter in ein bestehendes Handelsgeschäft aufgenommen. | Die Veränderung trägt die Fortführung der bisherigen Firma grundsätzlich | 0 | 0 |
+| `hgb-partner-change-joinder-to-company` | Eine Person tritt in eine fortbestehende Handelsgesellschaft ein. | Die Veränderung trägt die Fortführung der bisherigen Firma grundsätzlich | 0 | 0 |
+| `hgb-partner-change-partner-departs` | Ein Gesellschafter scheidet aus der fortbestehenden Handelsgesellschaft aus. | Die Veränderung trägt die Fortführung der bisherigen Firma grundsätzlich | 0 | 0 |
+| `hgb-partner-change-last-other-partner-leaves` | Der verbleibende Partner einer zweigliedrigen Gesellschaft führt das Handelsgeschäft ohne Liquidation weiter. | Die Veränderung trägt die Fortführung der bisherigen Firma grundsätzlich | 0 | 0 |
+| `hgb-partner-change-unrelated-change` | Die Veränderung betrifft eine Angestellte und den Gesellschafterbestand nicht. | — | 1 | 0 |
+| `hgb-partner-change-future-entry` | Der verabredete Eintritt wird erst nach dem Stichtag wirksam. | — | 1 | 0 |
+| `hgb-partner-change-different-firm-core` | Nach dem Wechsel soll eine Firma mit anderem prägenden Kern gebildet werden. | — | 1 | 0 |
+| `hgb-partner-change-business-discontinued` | Der bisherige Geschäftsbetrieb wird nach der Veränderung nicht fortgeführt. | — | 1 | 0 |
+| `hgb-partner-change-named-partner-agrees` | Der namentlich genannte ausgeschiedene Partner stimmt ausdrücklich zu. | Die Firma darf unter Wahrung der Zustimmungsvoraussetzungen fortgeführt werden | 0 | 0 |
+| `hgb-partner-change-departing-partner-not-named` | Der ausgeschiedene Partner ist nicht in der Firma bezeichnet. | Die Firma darf unter Wahrung der Zustimmungsvoraussetzungen fortgeführt werden | 0 | 0 |
+| `hgb-partner-change-authorised-heirs-agree` | Die befugten Erben des ausgeschiedenen namensgebenden Partners stimmen ausdrücklich zu. | Die Firma darf unter Wahrung der Zustimmungsvoraussetzungen fortgeführt werden | 0 | 0 |
+| `hgb-partner-change-heirs-of-another-person` | Die Erklärung stammt von Erben einer anderen Person. | — | 1 | 0 |
+| `hgb-partner-change-permission-absent` | Ein namensgebender Partner scheidet ohne Zustimmung zur Fortführung aus. | — | 1 | 0 |
+| `hgb-partner-change-permission-only-implied` | Die Fortführung wird lediglich geduldet. | — | 1 | 0 |
+| `hgb-partner-change-named-status-open` | Ob der Name des ausscheidenden Partners in der Firma enthalten ist, steht noch nicht fest. | — | 0 | 1 |
+| `hgb-partner-change-new-partner-cannot-displace-objection` | Neben dem Eintritt eines neuen Partners bleibt die Einwilligung des gleichzeitig ausscheidenden namensgebenden Partners erforderlich. | — | 1 | 0 |
+| `hgb-partner-change-two-named-partners-one-consent` | Zwei namensgebende Gesellschafter scheiden aus, die Erklärung stammt nur von einem. | — | 1 | 0 |
 
 ## Rechtsformzusatz und Haftungshinweis nach § 19 HGB
 

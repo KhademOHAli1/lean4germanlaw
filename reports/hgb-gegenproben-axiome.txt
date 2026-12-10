@@ -190,3 +190,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_twenty_three_a_temporary_permission_does_not_transfer_the_firm_right' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_twenty_four_the_right_to_continue_is_subject_to_named_departing_partners' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_twenty_four_another_firms_consent_does_not_cover_the_previous_firm' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_twenty_four_a_consent_for_one_partner_does_not_apply_to_both' depends on axioms: [propext,
+ Quot.sound]

@@ -4,6 +4,7 @@ import GermanLegalLean.Statutes.HGB.FirmLegalForm
 import GermanLegalLean.Statutes.HGB.FirmContinuationOnNameChange
 import GermanLegalLean.Statutes.HGB.FirmContinuationOnAcquisition
 import GermanLegalLean.Statutes.HGB.FirmTransferWithBusiness
+import GermanLegalLean.Statutes.HGB.FirmContinuationOnPartnerChange
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -119,5 +120,24 @@ theorem section_twenty_three_a_temporary_permission_does_not_transfer_the_firm_r
 
 #print axioms section_twenty_three_the_transferees_identity_links_the_firm_and_business
 #print axioms section_twenty_three_a_temporary_permission_does_not_transfer_the_firm_right
+
+open FirmContinuationOnPartnerChange
+open FirmContinuationOnPartnerChange.Examples
+
+theorem section_twenty_four_the_right_to_continue_is_subject_to_named_departing_partners :
+    simultaneousJoinAndExit.groundForContinuation.established ∧ simultaneousJoinAndExit.allowed.established false := by decide
+
+theorem section_twenty_four_another_firms_consent_does_not_cover_the_previous_firm :
+    let otherFirm := { departure with
+      kind := .departsCommercialPartnership .yes (some { stated with firm := "Andere Gesellschaft OHG" }) }
+    let differentFirmConsent := { namedLeaves with changes := [otherFirm] }
+    differentFirmConsent.groundForContinuation.established ∧ differentFirmConsent.allowed.established false := by decide
+
+theorem section_twenty_four_a_consent_for_one_partner_does_not_apply_to_both :
+    namedLeaves.allowed.established ∧ twoNamedDepartures.allowed.established false := by decide
+
+#print axioms section_twenty_four_the_right_to_continue_is_subject_to_named_departing_partners
+#print axioms section_twenty_four_another_firms_consent_does_not_cover_the_previous_firm
+#print axioms section_twenty_four_a_consent_for_one_partner_does_not_apply_to_both
 
 end GermanLegalLean.HGB.Verification

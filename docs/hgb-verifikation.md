@@ -81,6 +81,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 23 prüft, ob die Firma isoliert veräußert wird. Mitübertragung setzt das konkret zugeordnete Handelsgeschäft und denselben Erwerber voraus. Die Fälle unterscheiden den Übergang einzelner Vermögensgegenstände und eine vorübergehende Nutzungsgestattung zur Abwicklung. [Quellenakte](../sources/hgb-packages/firm-transfer-with-business.json) · [BGH, II ZB 21/17, Rn. 19](../sources/originals/bgh-ii-zb-21-17/II_ZB_21-17.pdf)
 
+§ 24 prüft die Fortführung der bisherigen Firma bei Aufnahme, Eintritt oder Ausscheiden eines Gesellschafters. Ein im Namen bezeichneter ausgeschiedener Gesellschafter oder seine verfügungsbefugten Erben müssen ausdrücklich zustimmen. Die Gegenproben betreffen den gleichzeitigen Eintritt einer anderen Person, eine auf eine fremde Firma bezogene Erklärung und mehrere ausscheidende Namensträger. [Quellenakte](../sources/hgb-packages/firm-continuation-on-partner-change.json) · [BGBl. I 1998 S. 1474](../sources/originals/bgbl-1998-i-38-s1474/bgbl1_1998_38.pdf) · [BGH, II ZR 142/88](https://dejure.org/1989,1661)
+
 ## Aufrufe
 
 ```bash
