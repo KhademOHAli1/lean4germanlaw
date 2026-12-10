@@ -91,6 +91,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 28 prüft den Eintritt als Gesellschafter in das Geschäft eines Einzelkaufmanns, die Haftung der Gesellschaft auch bei Firmenwechsel und die Forderungsfiktion gegenüber dem jeweiligen Schuldner. Fälle zum Haftungsausschluss prüfen dessen Eintragung und Bekanntmachung oder die Mitteilung an den Dritten. Wird der bisherige Inhaber Kommanditist, verwendet die Prüfung die Fristregeln des § 26 und weist eine eigenständige Kommanditistenhaftung gesondert aus. [Quellenakte](../sources/hgb-packages/partnership-admission-liability.json) · [BGBl. I 1994 S. 560](../sources/originals/bgbl-1994-i-18-s560/bgbl1_1994_18.pdf) · [BGH, IX ZR 65/01](../sources/originals/bgh-ix-zr-65-01/IX_ZR_65-01.pdf)
 
+§ 29 prüft die Anmeldepflicht des Kaufmanns, das für die Handelsniederlassung zuständige Registergericht und die Angabe von Firma, Ort und inländischer Geschäftsanschrift. Die Erfüllungsprüfung verwendet die Formregeln des § 12. Die Fälle unterscheiden eine vollständige Anmeldung, einzelne fehlende oder falsche Angaben sowie den noch offenen Status eines Kleingewerbes. [Quellenakte](../sources/hgb-packages/initial-firm-registration.json) · [BGBl. I 2008 S. 2026](../sources/originals/bgbl-2008-i-48-s2026/bgbl1_2008_48.pdf) · [BT-Drs. 16/6140](../sources/originals/bt-drs-16-6140/1606140.pdf)
+
 ## Aufrufe
 
 ```bash

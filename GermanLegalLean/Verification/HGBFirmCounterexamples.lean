@@ -9,6 +9,7 @@ import GermanLegalLean.Statutes.HGB.AcquirerLiabilityOnFirmContinuationCases
 import GermanLegalLean.Statutes.HGB.FormerHolderAfterLiabilityCases
 import GermanLegalLean.Statutes.HGB.HeirBusinessLiabilityCases
 import GermanLegalLean.Statutes.HGB.PartnershipAdmissionLiabilityCases
+import GermanLegalLean.Statutes.HGB.InitialFirmRegistrationCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -240,5 +241,23 @@ theorem section_twenty_eight_management_does_not_prevent_release_or_absorb_limit
 #print axioms section_twenty_eight_management_does_not_prevent_release_or_absorb_limited_partner_liability
 
 end PartnershipAdmissionLiability
+
+section InitialFirmRegistration
+
+open InitialFirmRegistration
+open InitialFirmRegistration.Examples
+
+theorem section_twenty_nine_valid_content_does_not_make_another_court_competent :
+    (wrongCourt.correctAddress merchant).established ∧
+    (wrongCourt.correctCourt merchant).established false ∧ (wrongCourt.fulfilled merchant).established false := by decide
+
+theorem section_twenty_nine_an_incomplete_address_does_not_displace_the_duty :
+    merchant.duty.established ∧ (missingAddress.correctPlace merchant).established ∧
+    (missingAddress.correctAddress merchant).established false ∧ (missingAddress.fulfilled merchant).established false := by decide
+
+#print axioms section_twenty_nine_valid_content_does_not_make_another_court_competent
+#print axioms section_twenty_nine_an_incomplete_address_does_not_displace_the_duty
+
+end InitialFirmRegistration
 
 end GermanLegalLean.HGB.Verification

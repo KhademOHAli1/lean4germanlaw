@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-40 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 311 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 40 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 40 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+41 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 316 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 41 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 41 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 155 Beweisterme und 537 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1173 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 159 Beweisterme und 543 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1192 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 311 der 311 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 316 der 316 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 40 | 74 |
+| 1 · Handelsstand | 114 | 41 | 73 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -2016,6 +2016,52 @@ Für 311 der 311 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-heir-business-longer-disclaimer-period` | Das Ausschlagungsrecht ist bei Ablauf der Dreimonatsfrist noch nicht verloren. | Das fortbestehende Ausschlagungsrecht verlängert die Einstellungsfrist | 0 | 0 |
 | `hgb-heir-business-already-no-disclaimer-right` | Das Ausschlagungsrecht besteht bei Ablauf der Dreimonatsfrist nicht mehr. | — | 1 | 0 |
 | `hgb-heir-business-statutory-end-unproved` | Die zeitliche Grenze der fortbestehenden Ausschlagungsmöglichkeit ist ungeklärt. | — | 0 | 1 |
+
+## Anmeldung der Handelsfirma zur Eintragung nach § 29 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/initial-firm-registration.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/InitialFirmRegistrationCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 29 | 5 | 5 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Das Paket prüft die allgemeine handelsrechtliche Erstanmeldung. Ergänzende Vorschriften für eine Rechtsform und die gesonderte Zweigniederlassung folgen den einschlägigen Normen.
+- Die wirksame Zuständigkeitszuweisung, die unternehmensbezogene Zuordnung von Firma, Ort und Anschrift und die Identität des Anmeldevorgangs sind Sachverhaltsprämissen.
+- Das Modell prüft die Anmeldung einschließlich der Form aus § 12 HGB. Die materielle Eintragungsfähigkeit, Vollmachts- oder Rechtsnachfolgekonstellationen und der tatsächliche Registervollzug haben eigene Voraussetzungen.
+- Änderungen und Erlöschen einer bereits eingetragenen Firma sind Gegenstand des § 31 HGB.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 1 (§ 1 Abs. 1 HGB, Kaufmann kraft Betriebs eines Handelsgewerbes), § 2 (§ 2 HGB, Wahlrecht und Eintragung), § 12 (§ 12 Abs. 1 HGB, elektronische Anmeldung und öffentliche Beglaubigung), § 17 (§ 17 Abs. 1 HGB, Geschäfts- und Unterschriftsname). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- FamFG § 376 (§ 376 Abs. 2 FamFG, abweichende Zuständigkeitszuweisungen), § 377 (§ 377 Abs. 1 FamFG, ausschließliche örtliche Zuständigkeit). [Archiv](../sources/originals/famfg-gii-xml-20261207-215506/famfg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/famfg/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 16/6140, S. 49. [Archiv](../sources/originals/bt-drs-16-6140/1606140.pdf) · [Bundestag](https://dserver.bundestag.de/btd/16/061/1606140.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-initial-firm-registration-standard` | Ein bereits kraft Betriebsstellung bestehender Kaufmann meldet seine Firma mit Ort und inländischer Geschäftsanschrift an. | Der Kaufmann ist zur Anmeldung zur Eintragung verpflichtet · Die Anmeldepflicht ist am Prüfzeitpunkt formgerecht erfüllt · Die Anmeldung ist an das zuständige Registergericht gerichtet · Die Anmeldung bezeichnet die Firma des Kaufmanns · Die Anmeldung bezeichnet den Ort der Handelsniederlassung · Die Anmeldung enthält die inländische Geschäftsanschrift | 0 | 0 |
+| `hgb-initial-firm-registration-application-absent` | Ein Kaufmann hat noch keine Anmeldung zur Eintragung eingereicht. | Der Kaufmann ist zur Anmeldung zur Eintragung verpflichtet | 1 | 0 |
+| `hgb-initial-firm-registration-optional-before-entry` | Ein Kleingewerbe hat sein Wahlrecht nach § 2 HGB noch nicht ausgeübt. | — | 2 | 0 |
+| `hgb-initial-firm-registration-merchant-status-open` | Die Kaufmannseigenschaft des Unternehmensträgers ist noch offen. | — | 1 | 1 |
+| `hgb-initial-firm-registration-firm-evidence-open` | Der Kaufmann meldet an, die rechtliche Zuordnung der angegebenen Bezeichnung als Firma ist ungeklärt. | Der Kaufmann ist zur Anmeldung zur Eintragung verpflichtet · Die Anmeldung ist an das zuständige Registergericht gerichtet · Die Anmeldung bezeichnet den Ort der Handelsniederlassung · Die Anmeldung enthält die inländische Geschäftsanschrift | 0 | 2 |
+| `hgb-initial-firm-registration-wrong-court` | Die Anmeldung geht bei einem anderen Registergericht ein. | Der Kaufmann ist zur Anmeldung zur Eintragung verpflichtet · Die Anmeldung bezeichnet die Firma des Kaufmanns · Die Anmeldung bezeichnet den Ort der Handelsniederlassung · Die Anmeldung enthält die inländische Geschäftsanschrift | 2 | 0 |
+| `hgb-initial-firm-registration-other-business` | Die Anmeldung betrifft ein anderes Handelsgeschäft des Kaufmanns. | Der Kaufmann ist zur Anmeldung zur Eintragung verpflichtet | 5 | 0 |
+| `hgb-initial-firm-registration-name-absent` | Die Anmeldung enthält keine Firma. | Der Kaufmann ist zur Anmeldung zur Eintragung verpflichtet · Die Anmeldung ist an das zuständige Registergericht gerichtet · Die Anmeldung bezeichnet den Ort der Handelsniederlassung · Die Anmeldung enthält die inländische Geschäftsanschrift | 2 | 0 |
+| `hgb-initial-firm-registration-civil-name-only` | Die Anmeldung nennt statt der geführten Firma lediglich den bürgerlichen Namen des Inhabers. | Der Kaufmann ist zur Anmeldung zur Eintragung verpflichtet · Die Anmeldung ist an das zuständige Registergericht gerichtet · Die Anmeldung bezeichnet den Ort der Handelsniederlassung · Die Anmeldung enthält die inländische Geschäftsanschrift | 2 | 0 |
+| `hgb-initial-firm-registration-place-absent` | Der Ort der Niederlassung fehlt im vorgesehenen Feld. | Der Kaufmann ist zur Anmeldung zur Eintragung verpflichtet · Die Anmeldung ist an das zuständige Registergericht gerichtet · Die Anmeldung bezeichnet die Firma des Kaufmanns · Die Anmeldung enthält die inländische Geschäftsanschrift | 2 | 0 |
+| `hgb-initial-firm-registration-different-place` | Die Anmeldung bezeichnet einen anderen Ort als den der Handelsniederlassung. | Der Kaufmann ist zur Anmeldung zur Eintragung verpflichtet · Die Anmeldung ist an das zuständige Registergericht gerichtet · Die Anmeldung bezeichnet die Firma des Kaufmanns · Die Anmeldung enthält die inländische Geschäftsanschrift | 2 | 0 |
+| `hgb-initial-firm-registration-address-absent` | Die Anmeldung enthält den Ort, die genaue Geschäftsanschrift fehlt. | Der Kaufmann ist zur Anmeldung zur Eintragung verpflichtet · Die Anmeldung ist an das zuständige Registergericht gerichtet · Die Anmeldung bezeichnet die Firma des Kaufmanns · Die Anmeldung bezeichnet den Ort der Handelsniederlassung | 2 | 0 |
+| `hgb-initial-firm-registration-address-mismatch` | Die Anmeldung gibt eine andere Hausnummer an. | Der Kaufmann ist zur Anmeldung zur Eintragung verpflichtet · Die Anmeldung ist an das zuständige Registergericht gerichtet · Die Anmeldung bezeichnet die Firma des Kaufmanns · Die Anmeldung bezeichnet den Ort der Handelsniederlassung | 2 | 0 |
+| `hgb-initial-firm-registration-foreign-address` | Die angegebene Geschäftsanschrift liegt im Ausland. | Der Kaufmann ist zur Anmeldung zur Eintragung verpflichtet · Die Anmeldung ist an das zuständige Registergericht gerichtet · Die Anmeldung bezeichnet die Firma des Kaufmanns · Die Anmeldung bezeichnet den Ort der Handelsniederlassung | 2 | 0 |
+| `hgb-initial-firm-registration-address-country-open` | Ob die angegebene Geschäftsanschrift im Inland liegt, ist offen. | Der Kaufmann ist zur Anmeldung zur Eintragung verpflichtet · Die Anmeldung ist an das zuständige Registergericht gerichtet · Die Anmeldung bezeichnet die Firma des Kaufmanns · Die Anmeldung bezeichnet den Ort der Handelsniederlassung | 0 | 2 |
+| `hgb-initial-firm-registration-paper-only` | Die öffentliche Beglaubigung liegt vor, das Gericht erhält die Anmeldung nur auf Papier. | Der Kaufmann ist zur Anmeldung zur Eintragung verpflichtet · Die Anmeldung ist an das zuständige Registergericht gerichtet · Die Anmeldung bezeichnet die Firma des Kaufmanns · Die Anmeldung bezeichnet den Ort der Handelsniederlassung · Die Anmeldung enthält die inländische Geschäftsanschrift | 1 | 0 |
+| `hgb-initial-firm-registration-ordinary-signature` | Die Anmeldung geht elektronisch mit einfacher Unterschrift ein. | Der Kaufmann ist zur Anmeldung zur Eintragung verpflichtet · Die Anmeldung ist an das zuständige Registergericht gerichtet · Die Anmeldung bezeichnet die Firma des Kaufmanns · Die Anmeldung bezeichnet den Ort der Handelsniederlassung · Die Anmeldung enthält die inländische Geschäftsanschrift | 1 | 0 |
+| `hgb-initial-firm-registration-official-video` | Die Anmeldung geht nach ordnungsgemäßer Videobeglaubigung elektronisch ein. | Der Kaufmann ist zur Anmeldung zur Eintragung verpflichtet · Die Anmeldepflicht ist am Prüfzeitpunkt formgerecht erfüllt · Die Anmeldung ist an das zuständige Registergericht gerichtet · Die Anmeldung bezeichnet die Firma des Kaufmanns · Die Anmeldung bezeichnet den Ort der Handelsniederlassung · Die Anmeldung enthält die inländische Geschäftsanschrift | 0 | 0 |
+| `hgb-initial-firm-registration-future-filing` | Der elektronisch beglaubigte Antrag geht erst nach dem Prüfzeitpunkt ein. | Der Kaufmann ist zur Anmeldung zur Eintragung verpflichtet · Die Anmeldung ist an das zuständige Registergericht gerichtet · Die Anmeldung bezeichnet die Firma des Kaufmanns · Die Anmeldung bezeichnet den Ort der Handelsniederlassung · Die Anmeldung enthält die inländische Geschäftsanschrift | 1 | 0 |
 
 ## Haftung bei Eintritt in das Geschäft eines Einzelkaufmanns nach § 28 HGB
 

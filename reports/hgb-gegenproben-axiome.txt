@@ -220,3 +220,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_twenty_eight_management_does_not_prevent_release_or_absorb_limited_partner_liability' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_twenty_nine_valid_content_does_not_make_another_court_competent' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_twenty_nine_an_incomplete_address_does_not_displace_the_duty' depends on axioms: [propext,
+ Quot.sound]
