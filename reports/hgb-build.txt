@@ -170,3 +170,5 @@ Prüfdatum 2026-12-10. § 58 HGB und Abschluss des Abschnitts Prokura und Handlu
 Prüfdatum 2026-12-10. § 59 HGB. Der inkrementelle Prüflauf bestätigt 60 Normpakete, 228 Lean-Nachweise, 1594 ausgeführte Fälle und 164 gesonderte Gegenproben.
 
 Prüfdatum 2026-12-10. § 60 HGB. Der inkrementelle Prüflauf bestätigt 61 Normpakete, 231 Lean-Nachweise, 1607 ausgeführte Fälle und 166 gesonderte Gegenproben.
+
+Prüfdatum 2026-12-10. § 74 HGB. Der inkrementelle Prüflauf bestätigt 62 Normpakete, 234 Lean-Nachweise, 1616 ausgeführte Fälle und 168 gesonderte Gegenproben.

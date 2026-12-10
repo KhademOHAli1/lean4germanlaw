@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-61 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 393 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 61 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 61 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+62 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 397 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 62 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 62 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 231 Beweisterme und 688 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1607 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 234 Beweisterme und 692 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1616 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 393 der 393 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 397 der 397 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 61 | 52 |
+| 1 · Handelsstand | 113 | 62 | 51 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -1314,6 +1314,40 @@ Für 393 der 393 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-employee-competition-helper` | Die Hilfstätigkeit hat keinen Wettbewerbsbezug. | — | 3 | 0 |
 | `hgb-employee-competition-consent` | Der Prinzipal hat vorab wirksam eingewilligt. | — | 3 | 0 |
 | `hgb-employee-competition-knowledge-disputed` | Kenntnis des Prinzipals bei der Einstellung ist streitig. | — | 1 | 2 |
+
+## Form und Pflichtentschädigung des Wettbewerbsverbots nach § 74 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/employee-noncompete.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/EmployeeNoncompeteCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 74 | 4 | 4 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Vergleichsbeträge setzen eine rechtlich zugeordnete Berechnung der zuletzt bezogenen vertragsmäßigen Leistungen voraus. Die Bemessung wechselnder Bezüge ist in § 74b geregelt.
+- Die Prüfung der Arbeitgeberbindung in diesem Paket erfasst die Voraussetzungen des § 74. Zusätzliche sachliche, zeitliche und persönliche Grenzen des § 74a werden gesondert beurteilt.
+
+### Gelesene Quellen für externe Prämissen
+
+- BGB § 126 (§ 126 Abs. 1 BGB, Unterzeichnung). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- BAG, Urteil vom 22. März 2017 – 10 AZR 448/15, 10 AZR 448/15, Leitsatz, fehlende Zusage einer Karenzentschädigung. [Archiv](../sources/originals/bag-10-azr-448-15/10-AZR-448-15.pdf) · [Gericht](https://www.bundesarbeitsgericht.de/wp-content/uploads/2021/01/10-AZR-448-15.pdf)
+- BAG, Urteil vom 16. Dezember 2021 – 8 AZR 498/20, 8 AZR 498/20, Wirksamkeit und Aushändigung der Urkunde. [Archiv](../sources/originals/bag-8-azr-498-20/8-AZR-498-20.pdf) · [Gericht](https://www.bundesarbeitsgericht.de/wp-content/uploads/2022/05/8-AZR-498-20.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-employee-noncompete-signed-and-delivered` | Die gegenseitig unterzeichnete Vereinbarung wird ausgehändigt. In beiden Jahren erreicht die Zusage die Hälfte der Bezugsgröße. | Das nachvertragliche Wettbewerbsverbot ist schriftlich vereinbart · Die Urkunde wurde dem Gehilfen vollständig und unterschrieben ausgehändigt · Für die gesamte Dauer ist eine Entschädigung zugesagt · Die Entschädigung erreicht in jedem Vergleichszeitraum die gesetzliche Hälfte | 2 | 0 |
+| `hgb-employee-noncompete-one-declaration` | Der Beleg enthält nur eine einzelne Erklärung statt des formgerechten Vertrags beider Seiten. | Die Urkunde wurde dem Gehilfen vollständig und unterschrieben ausgehändigt · Für die gesamte Dauer ist eine Entschädigung zugesagt · Die Entschädigung erreicht in jedem Vergleichszeitraum die gesetzliche Hälfte | 3 | 0 |
+| `hgb-employee-noncompete-no-delivery` | Die wirksame schriftliche Vereinbarung wurde dem Gehilfen nicht ausgehändigt. | Das nachvertragliche Wettbewerbsverbot ist schriftlich vereinbart · Für die gesamte Dauer ist eine Entschädigung zugesagt · Die Entschädigung erreicht in jedem Vergleichszeitraum die gesetzliche Hälfte · Der Gehilfe kann die ansonsten wirksame Abrede durch Wettbewerbsenthaltung erfüllen | 2 | 0 |
+| `hgb-employee-noncompete-incomplete-copy` | Die ausgehändigte Urkunde lässt vereinbarte Wettbewerbsbestimmungen aus. | Das nachvertragliche Wettbewerbsverbot ist schriftlich vereinbart · Für die gesamte Dauer ist eine Entschädigung zugesagt · Die Entschädigung erreicht in jedem Vergleichszeitraum die gesetzliche Hälfte · Der Gehilfe kann die ansonsten wirksame Abrede durch Wettbewerbsenthaltung erfüllen | 2 | 0 |
+| `hgb-employee-noncompete-no-promise` | Es ist überhaupt keine Karenzentschädigung zugesagt. | Das nachvertragliche Wettbewerbsverbot ist schriftlich vereinbart · Die Urkunde wurde dem Gehilfen vollständig und unterschrieben ausgehändigt · Das Wettbewerbsverbot ist wegen fehlender Entschädigungszusage nichtig | 3 | 0 |
+| `hgb-employee-noncompete-short-promise` | Die Zusage endet vor Ablauf der Karenzzeit. | Das nachvertragliche Wettbewerbsverbot ist schriftlich vereinbart · Die Urkunde wurde dem Gehilfen vollständig und unterschrieben ausgehändigt · Der Gehilfe kann die ansonsten wirksame Abrede durch Wettbewerbsenthaltung erfüllen | 3 | 0 |
+| `hgb-employee-noncompete-second-year-short` | Eine überhöhte Zahlung im ersten Jahr gleicht die Unterdeckung des zweiten rechnerisch aus. | Das nachvertragliche Wettbewerbsverbot ist schriftlich vereinbart · Die Urkunde wurde dem Gehilfen vollständig und unterschrieben ausgehändigt · Für die gesamte Dauer ist eine Entschädigung zugesagt · Der Gehilfe kann die ansonsten wirksame Abrede durch Wettbewerbsenthaltung erfüllen | 2 | 0 |
+| `hgb-employee-noncompete-delivery-open` | Die Aushändigung ist ungeklärt. | Das nachvertragliche Wettbewerbsverbot ist schriftlich vereinbart · Für die gesamte Dauer ist eine Entschädigung zugesagt · Die Entschädigung erreicht in jedem Vergleichszeitraum die gesetzliche Hälfte | 1 | 2 |
+| `hgb-employee-noncompete-during-service-only` | Die Abrede betrifft nur den bestehenden Dienstvertrag. | — | 6 | 0 |
 
 ## Sammelstelle und Übermittlung für ESAP nach § 9d HGB
 

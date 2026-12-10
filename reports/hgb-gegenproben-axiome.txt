@@ -330,3 +330,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.Employee60.later_knowledge_does_not_create_deemed_consent_at_hiring' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.hgb74_compensation_surplus_does_not_carry_to_next_year' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.hgb74_delivery_to_someone_else_preserves_employee_election' depends on axioms: [propext,
+ Quot.sound]

@@ -137,6 +137,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 60 prüft das Wettbewerbsverbot im bestehenden Dienstverhältnis und den Umfang einer bei Einstellung vermuteten Einwilligung. Die Fälle unterscheiden Wettbewerbsgeschäfte, Vorbereitung und Hilfstätigkeiten. [BAG, 10 AZR 8/19, Rn. 54](../sources/originals/bag-10-azr-8-19/10-AZR-8-19.pdf#page=18) [Quellenakte](../sources/hgb-packages/employee-competition.json)
 
+§ 74 prüft Schriftform, Übergabe der unterzeichneten Urkunde sowie die Entschädigungszusage und deren Mindesthöhe für jedes Verbotsjahr. Die Fallproben unterscheiden fehlende Zusage, Unterdeckung und ausgebliebene Übergabe. [BAG, 10 AZR 448/15](../sources/originals/bag-10-azr-448-15/10-AZR-448-15.pdf) · [BAG, 8 AZR 498/20](../sources/originals/bag-8-azr-498-20/8-AZR-498-20.pdf) [Quellenakte](../sources/hgb-packages/employee-noncompete.json)
+
 ## Aufrufe
 
 ```bash
