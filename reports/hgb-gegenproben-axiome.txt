@@ -369,3 +369,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.CommercialAgentExtraordinaryTermination.Counterchecks.contract_clause_does_not_supply_cause' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.CommercialAgentIndemnity.Counterchecks.short_fraction_and_last_five_years' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.CommercialAgentIndemnity.Counterchecks.sector_ceiling_does_not_replace_entitlement' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.CommercialAgentIndemnity.Counterchecks.premature_substitution_and_causeless_resignation' depends on axioms: [propext,
+ Quot.sound]

@@ -11,6 +11,7 @@ import GermanLegalLean.Statutes.HGB.AgentOrdinaryExpensesCases
 import GermanLegalLean.Statutes.HGB.AgentRetentionCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentOrdinaryNoticeCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentExtraordinaryTerminationCases
+import GermanLegalLean.Statutes.HGB.CommercialAgentIndemnityCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -272,3 +273,26 @@ theorem contract_clause_does_not_supply_cause :
 #print axioms contract_clause_does_not_supply_cause
 
 end GermanLegalLean.HGB.CommercialAgentExtraordinaryTermination.Counterchecks
+
+namespace GermanLegalLean.HGB.CommercialAgentIndemnity.Counterchecks
+
+open Examples
+set_option maxHeartbeats 600000
+set_option maxRecDepth 8192
+
+theorem short_fraction_and_last_five_years :
+    shortTerm.payable.established ∧ shortOver.payable.established false ∧ baseReview.payable.established ∧ overCap.payable.established false := by decide
+
+#print axioms short_fraction_and_last_five_years
+
+theorem sector_ceiling_does_not_replace_entitlement :
+    insurance.payable.established ∧ savings.payable.established ∧ wrongAsset.insuranceCap.established ∧ wrongAsset.payable.established false ∧ tooHigh.payable.established false := by decide
+
+#print axioms sector_ceiling_does_not_replace_entitlement
+
+theorem premature_substitution_and_causeless_resignation :
+    earlyTransfer.payable.established ∧ transfer.payable.established false ∧ resignation.payable.established false ∧ illness.payable.established := by decide
+
+#print axioms premature_substitution_and_causeless_resignation
+
+end GermanLegalLean.HGB.CommercialAgentIndemnity.Counterchecks

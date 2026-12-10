@@ -161,6 +161,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 89a HGB. Die beiderseitige außerordentliche Kündigung, ihr zwingender Charakter und der durch die Aufhebung entstandene Schaden werden getrennt geprüft. [Quellenakte](../sources/hgb-packages/agent-extraordinary-termination.json)
 
+§ 89b HGB. Der Ausgleich verbindet geworbene oder wesentlich erweiterte Geschäfte mit fortdauernden Vorteilen, Billigkeit, gesetzlichen Ausschlüssen, Jahresfrist und den branchenspezifischen Höchstbeträgen. [Quellenakte](../sources/hgb-packages/agent-indemnity.json)
+
 ## Aufrufe
 
 ```bash
