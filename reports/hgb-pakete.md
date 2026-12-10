@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-79 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 518 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 79 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 79 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+80 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 525 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 80 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 80 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 341 Beweisterme und 816 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1978 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 346 Beweisterme und 824 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1992 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 518 der 518 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 525 der 525 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 79 | 34 |
+| 1 · Handelsstand | 113 | 80 | 33 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -3282,6 +3282,45 @@ Für 518 der 518 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-local-firm-distinction-land-designation-wrong-pair` | Die Landesbestimmung erfasst nur ein anderes Paar von Orten. | Die neue Firma unterscheidet sich deutlich von allen örtlich maßgeblichen Voreintragungen | 5 | 0 |
 | `hgb-local-firm-distinction-land-designation-not-neighbours` | Der Vorlage fehlt die Voraussetzung benachbarter Orte. | Die neue Firma unterscheidet sich deutlich von allen örtlich maßgeblichen Voreintragungen | 5 | 0 |
 | `hgb-local-firm-distinction-land-designation-unresolved` | Eine mögliche Landesbestimmung für die beiden Orte ist noch ungeklärt. | — | 3 | 3 |
+
+## Handelsvertreter im Nebenberuf nach § 92b HGB
+
+[Quellenzuordnung](../sources/hgb-packages/part-time-agency.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/PartTimeAgencyCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 92b | 7 | 7 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Geprüft wird die Berufung des Unternehmers auf Absatz 1. Die Verkehrsauffassung wird für das konkrete Tätigkeitsbild festgestellt. Wirtschaftliche Gewichtung, Zeitumfang und sonstige Umstände haben im Modell keine starren Schwellenwerte.
+- Die Terminprüfung betrifft die gesetzliche Regelung. Bei vereinbarten Fristen wird die Gleichheit der Dauer geprüft. Die Auslegung oder Ersetzung unwirksamer Klauseln und eine außerordentliche Kündigung bleiben gesondert zu beurteilen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 87a (§ 87a Abs. 1 Satz 2 HGB, Vorschuss), § 89 (§ 89 Abs. 1 HGB, ordentliche Kündigung), § 89b (§ 89b Abs. 1 HGB, Ausgleich), § 92 (§ 92 Abs. 5 HGB, Bausparkasse). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 187 (§ 187 Abs. 1 BGB, Ereignistag), § 188 (§ 188 Abs. 2 BGB, Monatsfrist). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 1/3856, Entwurf eines Gesetzes zur Änderung des Handelsgesetzbuches (Recht der Handelsvertreter), S. 42–43. [Archiv](../sources/originals/bt-drs-1-3856/0103856.pdf) · [Bundestag](https://dserver.bundestag.de/btd/01/038/0103856.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-part-time-agency-short-february` | Eine am 31. Januar zugegangene Kündigung erklärt als Endtermin den 28. Februar 2026. | Der Unternehmer kann die Nichtanwendung der §§ 89 und 89b einwenden. · Die Kündigung wahrt im gesetzlichen Monatsmodell den erklärten Termin. · Der angemessene Vorschuss ist vertraglich ausgeschlossen. · Der Unternehmer kann sich auf Absatz 1 berufen. · Ein Handelsvertreter im Nebenberuf liegt nach der Verkehrsauffassung vor. | 2 | 0 |
+| `hgb-part-time-agency-advance-retained` | Für den Nebenberuf ist kein Ausschluss des Vorschusses vereinbart. | Der Unternehmer kann die Nichtanwendung der §§ 89 und 89b einwenden. · Die Kündigung wahrt im gesetzlichen Monatsmodell den erklärten Termin. · Der Unternehmer kann sich auf Absatz 1 berufen. · Ein Handelsvertreter im Nebenberuf liegt nach der Verkehrsauffassung vor. | 3 | 0 |
+| `hgb-part-time-agency-designation-missing` | Der Vertreter ist tatsächlich nebenberuflich tätig. Der Unternehmer hat ihn in dieser Eigenschaft lediglich stillschweigend betraut. | Ein Handelsvertreter im Nebenberuf liegt nach der Verkehrsauffassung vor. | 6 | 0 |
+| `hgb-part-time-agency-designation-inaccurate` | Der ausdrücklich als nebenberuflich bezeichnete Vertreter ist nach der Verkehrsauffassung hauptberuflich tätig. | — | 7 | 0 |
+| `hgb-part-time-agency-classification-open` | Die Verkehrsauffassung zur konkreten Tätigkeit steht noch nicht fest. | — | 2 | 5 |
+| `hgb-part-time-agency-fixed-term` | Es besteht ein befristetes Vertragsverhältnis. | Der Unternehmer kann die Nichtanwendung der §§ 89 und 89b einwenden. · Der angemessene Vorschuss ist vertraglich ausgeschlossen. · Der Unternehmer kann sich auf Absatz 1 berufen. · Ein Handelsvertreter im Nebenberuf liegt nach der Verkehrsauffassung vor. | 3 | 0 |
+| `hgb-part-time-agency-not-month-end` | Trotz hinreichenden Zeitabstands ist der erklärte Termin kein Monatsende. | Der Unternehmer kann die Nichtanwendung der §§ 89 und 89b einwenden. · Der angemessene Vorschuss ist vertraglich ausgeschlossen. · Der Unternehmer kann sich auf Absatz 1 berufen. · Ein Handelsvertreter im Nebenberuf liegt nach der Verkehrsauffassung vor. | 3 | 0 |
+| `hgb-part-time-agency-notice-too-late` | Zugang am 1. Februar wahrt den 28. Februar als Kündigungstermin nicht. | Der Unternehmer kann die Nichtanwendung der §§ 89 und 89b einwenden. · Der angemessene Vorschuss ist vertraglich ausgeschlossen. · Der Unternehmer kann sich auf Absatz 1 berufen. · Ein Handelsvertreter im Nebenberuf liegt nach der Verkehrsauffassung vor. | 3 | 0 |
+| `hgb-part-time-agency-receipt-disputed` | Der Zugang der Erklärung ist streitig. | Der Unternehmer kann die Nichtanwendung der §§ 89 und 89b einwenden. · Der angemessene Vorschuss ist vertraglich ausgeschlossen. · Der Unternehmer kann sich auf Absatz 1 berufen. · Ein Handelsvertreter im Nebenberuf liegt nach der Verkehrsauffassung vor. | 2 | 1 |
+| `hgb-part-time-agency-equal-agreed-periods` | Der Vertrag bestimmt für die Parteien zwei Wochen und vierzehn Tage. | Der Unternehmer kann die Nichtanwendung der §§ 89 und 89b einwenden. · Die vereinbarten abweichenden Kündigungsfristen sind für beide Seiten gleich. · Der angemessene Vorschuss ist vertraglich ausgeschlossen. · Der Unternehmer kann sich auf Absatz 1 berufen. · Ein Handelsvertreter im Nebenberuf liegt nach der Verkehrsauffassung vor. | 2 | 0 |
+| `hgb-part-time-agency-unequal-agreed-periods` | Die Fristen von einem Kalendermonat und vier Wochen haben generell unterschiedliche Dauer. | Der Unternehmer kann die Nichtanwendung der §§ 89 und 89b einwenden. · Der angemessene Vorschuss ist vertraglich ausgeschlossen. · Der Unternehmer kann sich auf Absatz 1 berufen. · Ein Handelsvertreter im Nebenberuf liegt nach der Verkehrsauffassung vor. | 3 | 0 |
+| `hgb-part-time-agency-insurance-agent` | Eine Versicherungsvertreterin erfüllt die Voraussetzungen der Nebenberuflichkeit. | Der Unternehmer kann die Nichtanwendung der §§ 89 und 89b einwenden. · Die Kündigung wahrt im gesetzlichen Monatsmodell den erklärten Termin. · Der angemessene Vorschuss ist vertraglich ausgeschlossen. · Der Unternehmer kann sich auf Absatz 1 berufen. · Ein Handelsvertreter im Nebenberuf liegt nach der Verkehrsauffassung vor. · Absätze 1 bis 3 gelten für diese Vertretersparte sinngemäß. | 1 | 0 |
+| `hgb-part-time-agency-building-society-agent` | Ein Bausparkassenvertreter ist im Nebenberuf ausdrücklich betraut. | Der Unternehmer kann die Nichtanwendung der §§ 89 und 89b einwenden. · Die Kündigung wahrt im gesetzlichen Monatsmodell den erklärten Termin. · Der angemessene Vorschuss ist vertraglich ausgeschlossen. · Der Unternehmer kann sich auf Absatz 1 berufen. · Ein Handelsvertreter im Nebenberuf liegt nach der Verkehrsauffassung vor. · Absätze 1 bis 3 gelten für diese Vertretersparte sinngemäß. | 1 | 0 |
+| `hgb-part-time-agency-excluded-role` | Die Person vermittelt gelegentlich als Maklerin außerhalb eines Handelsvertreterverhältnisses. | — | 7 | 0 |
 
 ## Haftung bei Eintritt in das Geschäft eines Einzelkaufmanns nach § 28 HGB
 

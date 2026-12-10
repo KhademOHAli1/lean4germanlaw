@@ -77,6 +77,7 @@ import GermanLegalLean.Statutes.HGB.AgentStatutoryAuthorityCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentRatificationCases
 import GermanLegalLean.Statutes.HGB.InsuranceAgencyCases
 import GermanLegalLean.Statutes.HGB.DependentAgentMinimumCases
+import GermanLegalLean.Statutes.HGB.PartTimeAgencyCases
 
 namespace GermanLegalLean.HGB
 
@@ -116,6 +117,7 @@ def packages : List BGB.Package :=
    AgentStatutoryAuthority.package,
    CommercialAgentRatification.package,
    InsuranceAgency.package,
-   DependentAgentMinimum.package]
+   DependentAgentMinimum.package,
+   PartTimeAgency.package]
 
 end GermanLegalLean.HGB

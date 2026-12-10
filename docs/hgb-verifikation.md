@@ -175,6 +175,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 92a prüft die Einfirmenbindung, den Erlass und die Bindungswirkung einer Mindestleistungsverordnung sowie Schuldnerschaft und Innenausgleich bei verbundenen Versicherern. [Quellenakte](../sources/hgb-packages/dependent-agent-minimum.json)
 
+§ 92b verknüpft die Verkehrsauffassung mit der ausdrücklichen Betrauung. Die Fälle prüfen den Zugang zum Monatsende, die Gleichheit abweichender Fristen und den vertraglichen Ausschluss des Vorschusses auch im Versicherungs- und Bausparvertrieb. [Quellenakte](../sources/hgb-packages/part-time-agency.json)
+
 ## Aufrufe
 
 ```bash

@@ -406,3 +406,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.DependentAgentMinimumChecks.two_contracts_with_the_same_insurer_do_not_make_a_network' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.PartTimeAgencyChecks.leap_february_ends_only_on_the_twenty_ninth' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.PartTimeAgencyChecks.agreeing_equal_periods_does_not_replace_express_appointment' depends on axioms: [propext,
+ Quot.sound]

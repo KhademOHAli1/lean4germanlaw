@@ -18,6 +18,7 @@ import GermanLegalLean.Statutes.HGB.AgentStatutoryAuthorityCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentRatificationCases
 import GermanLegalLean.Statutes.HGB.InsuranceAgencyCases
 import GermanLegalLean.Statutes.HGB.DependentAgentMinimumCases
+import GermanLegalLean.Statutes.HGB.PartTimeAgencyCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -445,3 +446,22 @@ theorem two_contracts_with_the_same_insurer_do_not_make_a_network :
 #print axioms two_contracts_with_the_same_insurer_do_not_make_a_network
 
 end GermanLegalLean.HGB.Verification.DependentAgentMinimumChecks
+
+namespace GermanLegalLean.HGB.Verification.PartTimeAgencyChecks
+
+open GermanLegalLean.HGB.PartTimeAgency GermanLegalLean.HGB.PartTimeAgency.Examples
+
+set_option maxRecDepth 8192
+set_option maxHeartbeats 600000
+
+theorem leap_february_ends_only_on_the_twenty_ninth :
+    let r : Review := { february with noticeReceived := .occurred ⟨date("2024-01-31"),0⟩, effectiveDay := date("2024-02-29") }
+    r.statutorilyTimely.established ∧ ({ r with effectiveDay := date("2024-02-28") }).statutorilyTimely.established false := by decide
+
+theorem agreeing_equal_periods_does_not_replace_express_appointment :
+    ({ equalTerms with expressPartTimeAppointment := .no }).equalAgreedPeriods.established false := by decide
+
+#print axioms leap_february_ends_only_on_the_twenty_ninth
+#print axioms agreeing_equal_periods_does_not_replace_express_appointment
+
+end GermanLegalLean.HGB.Verification.PartTimeAgencyChecks

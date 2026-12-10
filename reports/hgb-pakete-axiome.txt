@@ -2536,6 +2536,14 @@ gllProof
 'GermanLegalLean.HGB.LocalFirmDistinction.TerritorialRelation.expands' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.LocalFirmDistinction.TerritorialRelation.sameLocality' depends on axioms: [propext, Quot.sound]
 gllRule GermanLegalLean.BGB.Representation.permissibleRecipient : Unit
+gllRule GermanLegalLean.HGB.PartTimeAgency.Review.advanceExcluded : Unit
+gllRule GermanLegalLean.HGB.PartTimeAgency.Review.advanceMayBeExcluded : Unit
+gllRule GermanLegalLean.HGB.PartTimeAgency.Review.equalAgreedPeriods : Unit
+gllRule GermanLegalLean.HGB.PartTimeAgency.Review.ordinaryNoticeAndIndemnityExcluded : Unit
+gllRule GermanLegalLean.HGB.PartTimeAgency.Review.partTime : Unit
+gllRule GermanLegalLean.HGB.PartTimeAgency.Review.principalMayInvoke : Unit
+gllRule GermanLegalLean.HGB.PartTimeAgency.Review.sectorExtension : Unit
+gllRule GermanLegalLean.HGB.PartTimeAgency.Review.statutorilyTimely : Unit
 gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.Admission.formedPartnership : Unit
 gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.ContraryTerms.opposable : Unit
 gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.FormerMerchant.limitedPartnerLiabilityPreserved : Unit
@@ -2597,9 +2605,12 @@ gllRule GermanLegalLean.HGB.ProcurationScope.Review.propertyRestriction : Unit
 gllRule GermanLegalLean.HGB.ProcurationScope.Review.specialGrantCovers : Unit
 gllRule GermanLegalLean.HGB.ProcurationScope.Transaction.commercialType : Unit
 gllRule GermanLegalLean.HGB.ProcurationScope.Transaction.needsSpecialGrant : Unit
-gllRule GermanLegalLean.HGB.ProcuristSigning.Review.bindingDespiteSignatureDefect : Unit
-gllRule GermanLegalLean.HGB.ProcuristSigning.Review.properlySigned : Unit
-gllRule GermanLegalLean.HGB.ProcuristSigning.Signature.proper : Unit
+gllProof GermanLegalLean.HGB.PartTimeAgency.Examples.advance_requires_an_agreed_exclusion : Unit
+gllProof GermanLegalLean.HGB.PartTimeAgency.Examples.agreed_periods_must_have_equal_duration : Unit
+gllProof GermanLegalLean.HGB.PartTimeAgency.Examples.designation_and_trade_usage_are_independent_requirements : Unit
+gllProof GermanLegalLean.HGB.PartTimeAgency.Examples.insurance_and_savings_receive_the_same_rules : Unit
+gllProof
+  GermanLegalLean.HGB.PartTimeAgency.Examples.notice_requires_indefinite_term_full_calendar_month_and_month_end : Unit
 gllProof
   GermanLegalLean.HGB.PartnershipAdmissionLiability.Examples.an_agreement_against_the_third_party_requires_publication_or_partner_notice : Unit
 gllProof
@@ -2653,10 +2664,25 @@ gllProof
   GermanLegalLean.HGB.ProcurationScope.Examples.third_party_land_requires_explicit_choice_of_interpretation_if_no_special_grant_exists : Unit
 gllProof
   GermanLegalLean.HGB.ProcurationScope.Examples.transfer_and_encumbrance_require_specific_effective_authority_covering_the_act_and_land : Unit
-gllProof
-  GermanLegalLean.HGB.ProcuristSigning.Examples.proper_signing_requires_firm_name_and_procuration_indicator : Unit
-gllProof GermanLegalLean.HGB.ProcuristSigning.Examples.signing_defect_does_not_replace_or_negate_actual_authority : Unit
 'GermanLegalLean.BGB.Representation.permissibleRecipient' does not depend on any axioms
+'GermanLegalLean.HGB.PartTimeAgency.Examples.advance_requires_an_agreed_exclusion' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.PartTimeAgency.Examples.agreed_periods_must_have_equal_duration' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.PartTimeAgency.Examples.designation_and_trade_usage_are_independent_requirements' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.PartTimeAgency.Examples.insurance_and_savings_receive_the_same_rules' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.PartTimeAgency.Examples.notice_requires_indefinite_term_full_calendar_month_and_month_end' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.PartTimeAgency.Review.advanceExcluded' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.PartTimeAgency.Review.advanceMayBeExcluded' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.PartTimeAgency.Review.equalAgreedPeriods' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.PartTimeAgency.Review.ordinaryNoticeAndIndemnityExcluded' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.PartTimeAgency.Review.partTime' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.PartTimeAgency.Review.principalMayInvoke' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.PartTimeAgency.Review.sectorExtension' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.PartTimeAgency.Review.statutorilyTimely' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.PartnershipAdmissionLiability.Admission.formedPartnership' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.PartnershipAdmissionLiability.ContraryTerms.opposable' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.PartnershipAdmissionLiability.Examples.an_agreement_against_the_third_party_requires_publication_or_partner_notice' depends on axioms: [propext,
@@ -2783,13 +2809,9 @@ gllProof GermanLegalLean.HGB.ProcuristSigning.Examples.signing_defect_does_not_r
 'GermanLegalLean.HGB.ProcurationScope.Review.specialGrantCovers' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.ProcurationScope.Transaction.commercialType' does not depend on any axioms
 'GermanLegalLean.HGB.ProcurationScope.Transaction.needsSpecialGrant' does not depend on any axioms
-'GermanLegalLean.HGB.ProcuristSigning.Examples.proper_signing_requires_firm_name_and_procuration_indicator' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ProcuristSigning.Examples.signing_defect_does_not_replace_or_negate_actual_authority' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ProcuristSigning.Review.bindingDespiteSignatureDefect' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ProcuristSigning.Review.properlySigned' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ProcuristSigning.Signature.proper' does not depend on any axioms
+gllRule GermanLegalLean.HGB.ProcuristSigning.Review.bindingDespiteSignatureDefect : Unit
+gllRule GermanLegalLean.HGB.ProcuristSigning.Review.properlySigned : Unit
+gllRule GermanLegalLean.HGB.ProcuristSigning.Signature.proper : Unit
 gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.Address.delivery : Unit
 gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.AlternativeAddress.delivery : Unit
 gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.GeneralServiceAlternative.independentBailiffReceipt : Unit
@@ -2841,6 +2863,9 @@ gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.damagesPreserved : 
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.ProhibitionOrder.mayProceed : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.Use.unlawful : Unit
 gllProof
+  GermanLegalLean.HGB.ProcuristSigning.Examples.proper_signing_requires_firm_name_and_procuration_indicator : Unit
+gllProof GermanLegalLean.HGB.ProcuristSigning.Examples.signing_defect_does_not_replace_or_negate_actual_authority : Unit
+gllProof
   GermanLegalLean.HGB.PublicServiceOnCompanies.Examples.civil_service_routes_remain_available_for_the_same_declaration : Unit
 gllProof
   GermanLegalLean.HGB.PublicServiceOnCompanies.Examples.court_approval_public_notice_and_the_month_boundary_form_one_procedure : Unit
@@ -2882,6 +2907,13 @@ gllProof
   GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.penalty_requires_effective_notice_resolution_of_objection_and_later_misuse : Unit
 gllProof
   GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.register_court_may_proceed_against_firm_use_without_entitlement : Unit
+'GermanLegalLean.HGB.ProcuristSigning.Examples.proper_signing_requires_firm_name_and_procuration_indicator' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ProcuristSigning.Examples.signing_defect_does_not_replace_or_negate_actual_authority' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ProcuristSigning.Review.bindingDespiteSignatureDefect' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ProcuristSigning.Review.properlySigned' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ProcuristSigning.Signature.proper' does not depend on any axioms
 'GermanLegalLean.HGB.PublicServiceOnCompanies.Address.delivery' does not depend on any axioms
 'GermanLegalLean.HGB.PublicServiceOnCompanies.AlternativeAddress.delivery' does not depend on any axioms
 'GermanLegalLean.HGB.PublicServiceOnCompanies.Examples.civil_service_routes_remain_available_for_the_same_declaration' depends on axioms: [propext,
