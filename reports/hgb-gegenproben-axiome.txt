@@ -342,3 +342,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.Employee62.unsettled_household_leaves_consequential_rules_open' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.Employee64.disputed_previous_payment_day_is_irrelevant_after_statutory_maturity' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.Employee64.absence_of_an_entitlement_excludes_both_rules' depends on axioms: [propext,
+ Quot.sound]

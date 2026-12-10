@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-64 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 408 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 64 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 64 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+65 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 410 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 65 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 65 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 241 Beweisterme und 705 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1647 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 243 Beweisterme und 708 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1658 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 408 der 408 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 410 der 410 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 64 | 49 |
+| 1 · Handelsstand | 113 | 65 | 48 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -1425,6 +1425,37 @@ Für 408 der 408 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-employee-protection-disputed-household` | Die Haushaltsaufnahme ist streitig. | — | 2 | 3 |
 | `hgb-employee-protection-unknown-danger` | Die Eignung der Maßnahme für den Gesundheitsschutz ist ungeklärt. | — | 2 | 3 |
 | `hgb-employee-protection-unknown-decency` | Der Bezug zur Sicherung des Anstands ist ungeklärt. | — | 3 | 2 |
+
+## Monatlicher Gehaltstermin nach § 64 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/employee-salary-date.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/EmployeeSalaryDateCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 64 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Prüfung betrifft die Fälligkeit von Gehalt, für das die individuelle Zugehörigkeit und der Anspruch für den Prüfmonat festgestellt sind. Provisionsfälligkeit, rechtzeitige Erfüllung, Banklaufzeiten, Verzug und Verzugszinsen sind eigenständige Fragen.
+- Der variable Monatsbezug wird anhand eines einzelnen repräsentativen Tages angegeben. Beim ersten ungeklärten Werktag bleibt die Datumsberechnung offen.
+
+### Gelesene Quellen für externe Prämissen
+
+- BGB § 192 (§ 192), § 193 (§ 193). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-employee-salary-date-leap-month` | Im Schaltjahr endet der Gehaltsmonat am 29. Februar. | Das zustehende Monatsgehalt ist zur Zahlung fällig | 1 | 0 |
+| `hgb-employee-salary-date-prior-day` | Am Vortag fehlt eine frühere Abrede. | — | 2 | 0 |
+| `hgb-employee-salary-date-deferral` | Die Parteien vereinbaren den 15. des Folgemonats. | Das zustehende Monatsgehalt ist zur Zahlung fällig · Die vertragliche Verschiebung des Gehaltstermins ist nichtig | 0 | 0 |
+| `hgb-employee-salary-date-early` | Ein früherer Werktag ist vereinbart und erreicht. | Das zustehende Monatsgehalt ist zur Zahlung fällig | 1 | 0 |
+| `hgb-employee-salary-date-equal-date` | Die Abrede bestätigt den gesetzlichen Termin. | Das zustehende Monatsgehalt ist zur Zahlung fällig | 1 | 0 |
+| `hgb-employee-salary-date-weekend-holiday` | Der März endet an einem Sonntag, der folgende Montag ist Feiertag. | — | 2 | 0 |
+| `hgb-employee-salary-date-next-working-day` | Am Dienstag ist der verschobene Zahlungstag erreicht. | Das zustehende Monatsgehalt ist zur Zahlung fällig | 1 | 0 |
+| `hgb-employee-salary-date-holiday-open` | Der örtliche Feiertagsbefund fehlt. | — | 1 | 1 |
+| `hgb-employee-salary-date-disputed-agreement` | Vor Monatsende ist eine frühere Zahlungsabrede streitig. | — | 0 | 2 |
+| `hgb-employee-salary-date-commission` | Die geprüfte Position ist ausschließlich eine Provision. | — | 2 | 0 |
+| `hgb-employee-salary-date-no-entitlement` | Für den angegebenen Monat steht kein Gehalt zu. | — | 2 | 0 |
 
 ## Sammelstelle und Übermittlung für ESAP nach § 9d HGB
 

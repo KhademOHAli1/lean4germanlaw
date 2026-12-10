@@ -143,6 +143,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 62 HGB unterscheidet den Schutz im Betrieb von den zusätzlichen Pflichten bei Aufnahme in den Haushalt. Die Prüfung ordnet gesundheitliche und immaterielle Schutzinteressen der konkreten Maßnahme zu, prüft den Verweis auf §§ 842–846 BGB und berücksichtigt die Unwirksamkeit vertraglicher Vorabbeschränkungen. [Quellenakte](../sources/hgb-packages/employee-protection.json)
 
+§ 64 HGB bestimmt für zustehendes Monatsgehalt den Zahlungstermin aus dem konkreten Kalendermonat und dem örtlichen Feiertagskalender. Eine spätere Abrede lässt die gesetzliche Fälligkeit bestehen. Fälle prüfen den Schaltfebruar, einen Ostersonntag mit anschließendem Feiertag und eine frühere Zahlungsvereinbarung. [Quellenakte](../sources/hgb-packages/employee-salary-date.json)
+
 ## Aufrufe
 
 ```bash
