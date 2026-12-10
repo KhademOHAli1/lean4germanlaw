@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-66 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 426 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 66 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 66 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+67 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 430 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 67 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 67 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 261 Beweisterme und 772 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1780 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 266 Beweisterme und 781 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1800 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 426 der 426 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 430 der 430 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 6 | 144 |
+| 4 · Handelsgeschäfte | 150 | 7 | 143 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -3540,3 +3540,46 @@ Für 426 der 426 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-unauthorised-firm-use-public-interest-only` | Die Anregung betrifft ausschließlich das allgemeine öffentliche Interesse. | Das Registergericht muss dem unbefugten Firmengebrauch entgegentreten · Das Registergericht darf Ordnungsgeld festsetzen | 2 | 0 |
 | `hgb-unauthorised-firm-use-damages-without-recurrence` | Ein Anspruch aus einer anderen Vorschrift ist begründet, ein weiterer unbefugter Gebrauch droht nicht. | Das Registergericht muss dem unbefugten Firmengebrauch entgegentreten · Das Registergericht darf Ordnungsgeld festsetzen · Ein anderweitig begründeter Schadensersatzanspruch bleibt bestehen | 1 | 0 |
 | `hgb-unauthorised-firm-use-damages-open` | Die Grundlage eines selbständigen Schadensersatzanspruchs ist noch offen. | Das Registergericht muss dem unbefugten Firmengebrauch entgegentreten · Das Registergericht darf Ordnungsgeld festsetzen · Die konkret beeinträchtigte Person kann privatrechtlich Unterlassung verlangen | 0 | 1 |
+
+## § 380 HGB – Tara, Gutgewicht und Refaktie beim Kauf nach Gewicht
+
+[Quellenzuordnung](../sources/hgb-packages/weight-pricing.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/WeightPricingCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 380 | 4 | 4 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Erfüllungsort, wirksame Vertragsregel und für Ware, Branche und Geschäft einschlägiger Handelsgebrauch sind geprüfte Fallprämissen. Das Nichtbestehen einer einschlägigen Regel muss festgestellt sein. Ein Handelsbrauch eines anderen Orts belegt keine Abweichung.
+- Ein vertraglicher Bruttoansatz setzt die rechtliche Wirksamkeit der Vereinbarung voraus. Das Modell entscheidet die Reichweite zwingender Vorschriften, insbesondere § 26 MessEG, nicht.
+- Tara wird in Gramm oder exakten Bruchteilen von Gramm berechnet. Prüfung und Rundung der Messung, Multiplikation mit dem Preis je Gewichtseinheit und Verrechnung mit Gutgewicht oder Refaktie sind gesonderte Schritte.
+- Gutgewicht und Refaktie werden nur in der für dieses Los maßgeblichen, bereits ermittelten Höhe geprüft. Die Refaktie in Cent ist eine eigenständige Vergütungsposition. Allgemeine Gewährleistungsansprüche und die rechtzeitige Mängelanzeige nach § 377 bedürfen gesonderter Prüfung.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 343 (§ 343 Abs. 1 HGB), § 344 (§ 344 Abs. 1 HGB), § 345 (§ 345 HGB), § 346 (§ 346 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 269 (§ 269 Abs. 1 bis 3 BGB). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-weight-pricing-measured-tare` | Vom Bruttogewicht wird das gemessene Verpackungsgewicht abgezogen. | Das tatsächliche Verpackungsgewicht ist abzuziehen · Nach Taraabzug sind 9550/1 Gramm anzusetzen | 3 | 0 |
+| `hgb-weight-pricing-piece-pricing` | Der Kaufpreis ist nach Stückzahl bestimmt. | — | 5 | 0 |
+| `hgb-weight-pricing-tare-unmeasured` | Das tatsächliche Verpackungsgewicht ist noch ungeklärt. | Das tatsächliche Verpackungsgewicht ist abzuziehen | 3 | 1 |
+| `hgb-weight-pricing-impossible-measurement` | Das genannte Verpackungsgewicht übersteigt das Bruttogewicht. | Das tatsächliche Verpackungsgewicht ist abzuziehen | 4 | 0 |
+| `hgb-weight-pricing-local-fixed-tare` | Am Erfüllungsort des Verkäufers gilt ein fester Abzug von 400 Gramm. | Nach Taraabzug sind 9650/1 Gramm anzusetzen · Die Tara bestimmt sich nach einem festen Ansatz oder einem Verhältnis | 3 | 0 |
+| `hgb-weight-pricing-other-town` | Nur am Wohnort des Käufers besteht ein Handelsgebrauch zur Tara. | Das tatsächliche Verpackungsgewicht ist abzuziehen · Nach Taraabzug sind 9550/1 Gramm anzusetzen | 3 | 0 |
+| `hgb-weight-pricing-different-trade` | Eine andere Branche am Erfüllungsort verwendet einen festen Abzug. | Das tatsächliche Verpackungsgewicht ist abzuziehen · Nach Taraabzug sind 9550/1 Gramm anzusetzen | 3 | 0 |
+| `hgb-weight-pricing-place-open` | Der Erfüllungsort des Verkäufers lässt sich noch nicht feststellen. | — | 2 | 3 |
+| `hgb-weight-pricing-contract-disputed` | Eine vorrangige Vertragsregel ist streitig. | — | 2 | 3 |
+| `hgb-weight-pricing-contract-gross` | Ein wirksamer vertraglicher Bruttoansatz geht dem örtlichen Taraansatz vor. | Nach Taraabzug sind 10050/1 Gramm anzusetzen | 4 | 0 |
+| `hgb-weight-pricing-proportional-tare` | Die vereinbarte Tara beträgt exakt ein Viertel des Bruttogewichts. | Nach Taraabzug sind 15075/2 Gramm anzusetzen · Die Tara bestimmt sich nach einem festen Ansatz oder einem Verhältnis | 3 | 0 |
+| `hgb-weight-pricing-rounded-fraction` | Preisgewicht nach Rundung auf ganze Gramm ohne ermittelte Rundungsregel. | Die Tara bestimmt sich nach einem festen Ansatz oder einem Verhältnis | 4 | 0 |
+| `hgb-weight-pricing-invalid-proportion` | Der Nenner des angefragten Taraanteils ist null. | — | 5 | 0 |
+| `hgb-weight-pricing-weight-allowance` | Der örtliche Handelsgebrauch gewährt dem Käufer 30 Gramm Gutgewicht. | Das tatsächliche Verpackungsgewicht ist abzuziehen · Nach Taraabzug sind 9550/1 Gramm anzusetzen · Dem Käufer sind 30 Gramm als Gutgewicht gutzuschreiben | 2 | 0 |
+| `hgb-weight-pricing-allowance-wrong-town` | Der geltend gemachte Gutgewichtsbrauch besteht an einem anderen Ort. | Das tatsächliche Verpackungsgewicht ist abzuziehen · Nach Taraabzug sind 9550/1 Gramm anzusetzen | 3 | 0 |
+| `hgb-weight-pricing-allowance-open` | Es ist offen, ob ein Vertrag das Gutgewicht anders bestimmt. | Das tatsächliche Verpackungsgewicht ist abzuziehen · Nach Taraabzug sind 9550/1 Gramm anzusetzen | 2 | 1 |
+| `hgb-weight-pricing-compensation-agreed` | Der wirksame Vertrag gewährt 120 Cent Vergütung für schadhafte Teile. | Das tatsächliche Verpackungsgewicht ist abzuziehen · Nach Taraabzug sind 9550/1 Gramm anzusetzen · Der Käufer kann 120 Cent als Refaktie beanspruchen | 2 | 0 |
+| `hgb-weight-pricing-sound-goods` | Die Ware weist keine schadhaften oder unbrauchbaren Teile auf. | Das tatsächliche Verpackungsgewicht ist abzuziehen · Nach Taraabzug sind 9550/1 Gramm anzusetzen | 3 | 0 |
+| `hgb-weight-pricing-defect-disputed` | Das Vorliegen schadhafter oder unbrauchbarer Teile ist streitig. | Das tatsächliche Verpackungsgewicht ist abzuziehen · Nach Taraabzug sind 9550/1 Gramm anzusetzen | 2 | 1 |
+| `hgb-weight-pricing-one-commercial-party` | Nur für den Verkäufer gehört der Kauf zu seinem Handelsgewerbe. | Das tatsächliche Verpackungsgewicht ist abzuziehen · Nach Taraabzug sind 9550/1 Gramm anzusetzen | 3 | 0 |

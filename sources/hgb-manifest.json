@@ -24,7 +24,8 @@
     "GermanLegalLean/Verification/HGBSpecificationPurchaseCounterexamples.lean",
     "GermanLegalLean/Verification/HGBFixedCommercialSaleCounterexamples.lean",
     "GermanLegalLean/Verification/HGBDefectNoticeCounterexamples.lean",
-    "GermanLegalLean/Verification/HGBRejectedGoodsCareCounterexamples.lean"
+    "GermanLegalLean/Verification/HGBRejectedGoodsCareCounterexamples.lean",
+    "GermanLegalLean/Verification/HGBWeightPricingCounterexamples.lean"
   ],
   "comparison": {
     "id": "hgb-gii-xml-20261209-215502",

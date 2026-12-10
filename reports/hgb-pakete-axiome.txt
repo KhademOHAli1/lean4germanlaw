@@ -2661,6 +2661,15 @@ gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.cessation : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.damagesPreserved : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.ProhibitionOrder.mayProceed : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.Use.unlawful : Unit
+gllRule @GermanLegalLean.HGB.WeightPricing.LocalUsage.atPlace : Unit
+gllRule GermanLegalLean.HGB.WeightPricing.Review.billableWeight : Unit
+gllRule GermanLegalLean.HGB.WeightPricing.Review.buyerWeightAllowance : Unit
+gllRule GermanLegalLean.HGB.WeightPricing.Review.compensation : Unit
+gllRule GermanLegalLean.HGB.WeightPricing.Review.exactTare : Unit
+gllRule GermanLegalLean.HGB.WeightPricing.Review.fixedOrProportionalTare : Unit
+gllRule GermanLegalLean.HGB.WeightPricing.Review.governingTare : Unit
+gllRule GermanLegalLean.HGB.WeightPricing.Review.tareMethod : Unit
+gllRule @GermanLegalLean.HGB.WeightPricing.Terms.governing : Unit
 gllProof
   GermanLegalLean.HGB.SpecificationPurchase.Examples.buyer_default_requires_due_unfulfilled_and_responsible_delay : Unit
 gllProof
@@ -2679,6 +2688,13 @@ gllProof
   GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.penalty_requires_effective_notice_resolution_of_objection_and_later_misuse : Unit
 gllProof
   GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.register_court_may_proceed_against_firm_use_without_entitlement : Unit
+gllProof
+  GermanLegalLean.HGB.WeightPricing.Examples.buyer_allowance_requires_a_governing_term_and_the_exact_positive_amount : Unit
+gllProof GermanLegalLean.HGB.WeightPricing.Examples.compensation_requires_a_governing_term_and_affected_goods : Unit
+gllProof GermanLegalLean.HGB.WeightPricing.Examples.proportional_deduction_is_exact_and_requires_a_valid_share : Unit
+gllProof
+  GermanLegalLean.HGB.WeightPricing.Examples.standard_tare_uses_actual_packaging_weight_when_weight_determines_price : Unit
+gllProof GermanLegalLean.HGB.WeightPricing.Examples.valid_contract_controls_before_usage_at_sellers_place : Unit
 'GermanLegalLean.HGB.SpecificationPurchase.DefaultTrigger.effective' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.SpecificationPurchase.Determination.matches' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.SpecificationPurchase.Examples.buyer_default_requires_due_unfulfilled_and_responsible_delay' depends on axioms: [propext,
@@ -2714,3 +2730,22 @@ gllProof
 'GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.damagesPreserved' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.UnauthorisedFirmUse.ProhibitionOrder.mayProceed' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.UnauthorisedFirmUse.Use.unlawful' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.WeightPricing.Examples.buyer_allowance_requires_a_governing_term_and_the_exact_positive_amount' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.WeightPricing.Examples.compensation_requires_a_governing_term_and_affected_goods' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.WeightPricing.Examples.proportional_deduction_is_exact_and_requires_a_valid_share' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.WeightPricing.Examples.standard_tare_uses_actual_packaging_weight_when_weight_determines_price' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.WeightPricing.Examples.valid_contract_controls_before_usage_at_sellers_place' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.WeightPricing.LocalUsage.atPlace' does not depend on any axioms
+'GermanLegalLean.HGB.WeightPricing.Review.billableWeight' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.WeightPricing.Review.buyerWeightAllowance' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.WeightPricing.Review.compensation' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.WeightPricing.Review.exactTare' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.WeightPricing.Review.fixedOrProportionalTare' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.WeightPricing.Review.governingTare' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.WeightPricing.Review.tareMethod' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.WeightPricing.Terms.governing' does not depend on any axioms

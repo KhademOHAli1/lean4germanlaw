@@ -64,6 +64,7 @@ import GermanLegalLean.Statutes.HGB.SpecificationPurchaseCases
 import GermanLegalLean.Statutes.HGB.FixedCommercialSaleCases
 import GermanLegalLean.Statutes.HGB.DefectNoticeCases
 import GermanLegalLean.Statutes.HGB.RejectedGoodsCareCases
+import GermanLegalLean.Statutes.HGB.WeightPricingCases
 
 namespace GermanLegalLean.HGB
 
@@ -89,6 +90,7 @@ def packages : List BGB.Package :=
    SpecificationPurchase.package,
    FixedCommercialSale.package,
    DefectNotice.package,
-   RejectedGoodsCare.package]
+   RejectedGoodsCare.package,
+   WeightPricing.package]
 
 end GermanLegalLean.HGB

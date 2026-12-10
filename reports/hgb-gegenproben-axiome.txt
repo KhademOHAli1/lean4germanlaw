@@ -366,3 +366,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_three_seventy_nine_urgency_excuses_warning_but_not_invariably_completion_notice' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_eighty_usage_cannot_override_a_valid_term_or_settle_disputed_terms' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_eighty_neither_fraction_nor_actual_tare_can_create_negative_weight' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_eighty_default_weight_does_not_by_itself_grant_any_extra_adjustment' depends on axioms: [propext,
+ Quot.sound]

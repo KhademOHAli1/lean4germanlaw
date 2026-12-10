@@ -149,6 +149,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 379 prüft die einstweilige Aufbewahrung der aus einem anderen Ort übersandten und beanstandeten Ware. Das Paket setzt das Verkaufsverfahren nach § 373 beim Notverkauf mit vertauschten Rollen um und erfasst drohenden Verderb und Gefahr im Verzug. [Quellenakte](../sources/hgb-packages/rejected-goods-care.json) · [BGH, VIII ZR 236/77, Rn. 14–15](https://www.anwalt24.de/urteile/bgh/1978-12-20/viii-zr-236_77)
 
+§ 380 prüft die Abrechnung nach Gewicht und den Abzug der Verpackung. Das Paket erfasst die Wirkung von Vertrag oder Handelsbrauch sowie Tara nach bestimmtem Ansatz, Gutgewicht und Refaktie. [Quellenakte](../sources/hgb-packages/weight-pricing.json)
+
 ## Aufrufe
 
 ```bash
