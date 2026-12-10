@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-70 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 409 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 70 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 70 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+71 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 412 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 71 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 71 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 257 Beweisterme und 727 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1730 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 260 Beweisterme und 733 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1742 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 409 der 409 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 412 der 412 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 10 | 140 |
+| 4 · Handelsgeschäfte | 150 | 11 | 139 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -1005,6 +1005,38 @@ Für 409 der 409 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commercial-register-reference-only` | Das angebotene Verzeichnis enthält einen Hinweis auf das amtliche Handelsregister. Der Hinweis ist als Quellenverweis eingeordnet. | — | 2 | 0 |
 | `hgb-commercial-register-undistributed` | Eine nicht in den Verkehr gebrachte interne Datensammlung trägt die Bezeichnung. | — | 2 | 0 |
 | `hgb-commercial-register-other-collection-record` | Der Nachweis zum Inverkehrbringen betrifft eine andere Sammlung. | — | 1 | 1 |
+
+## Provision, Lagergeld und Leistungszinsen nach § 354 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-remuneration.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialRemunerationCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 354 | 3 | 3 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die rechtliche Grundlage der Geschäftsbesorgung, der Gegenstand der Leistung sowie eine wirksame abweichende Vergütungs- oder Zinsabrede werden eigens festgestellt.
+- Die ortsüblichen Sätze und der für die Bemessung maßgebliche Ort werden als Eingaben geprüft. Eine Gebühren-, Markt- oder Zinstagesberechnung bleibt außerhalb dieses Modells.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 352 (§ 352 Abs. 2 HGB, Zinshöhe). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commercial-remuneration-business-service` | Eine Kauffrau leistet betrieblich Dienste ohne abweichende Vergütungsabrede und zahlt einen Vorschuss. | Für die Leistung kann ortsübliche Provision gefordert werden · Die vermögenswerte Leistung ist ab dem Tag ihrer Erbringung zu verzinsen | 1 | 0 |
+| `hgb-commercial-remuneration-storage` | Eine betriebliche Aufbewahrung ist erbracht und ihr ortsüblicher Satz ist festgestellt. | Für die Leistung kann ortsübliche Provision gefordert werden · Für die Aufbewahrung kann ortsübliches Lagergeld gefordert werden · Die vermögenswerte Leistung ist ab dem Tag ihrer Erbringung zu verzinsen | 0 | 0 |
+| `hgb-commercial-remuneration-storage-disputed` | Die Parteien streiten darüber, ob die übernommene Tätigkeit eine Aufbewahrung ist. | Für die Leistung kann ortsübliche Provision gefordert werden · Die vermögenswerte Leistung ist ab dem Tag ihrer Erbringung zu verzinsen | 0 | 1 |
+| `hgb-commercial-remuneration-price-open` | Der Anspruch auf Lagergeld steht fest, der ortsübliche Satz ist offen. | Für die Leistung kann ortsübliche Provision gefordert werden · Für die Aufbewahrung kann ortsübliches Lagergeld gefordert werden · Die vermögenswerte Leistung ist ab dem Tag ihrer Erbringung zu verzinsen | 0 | 0 |
+| `hgb-commercial-remuneration-agreed-remuneration` | Die Parteien haben die Vergütung abschließend geregelt. | Die vermögenswerte Leistung ist ab dem Tag ihrer Erbringung zu verzinsen | 2 | 0 |
+| `hgb-commercial-remuneration-unsolicited` | Für die gegen den Empfängerwillen erbrachte Tätigkeit gibt es keine tragfähige Grundlage. | Die vermögenswerte Leistung ist ab dem Tag ihrer Erbringung zu verzinsen | 2 | 0 |
+| `hgb-commercial-remuneration-service-open` | Die Grundlage für eine vergütungspflichtige Tätigkeit bleibt offen. | Die vermögenswerte Leistung ist ab dem Tag ihrer Erbringung zu verzinsen | 1 | 1 |
+| `hgb-commercial-remuneration-no-merchant` | Die Leistung erbringt eine nichtkaufmännische Person. | — | 3 | 0 |
+| `hgb-commercial-remuneration-no-outlay` | Ein Vorschuss ist verabredet, wurde bis zum Prüfzeitpunkt jedoch nicht geleistet. | Für die Leistung kann ortsübliche Provision gefordert werden | 2 | 0 |
+| `hgb-commercial-remuneration-later-outlay` | Eine Auslage wird erst nach dem Prüfzeitpunkt geleistet. | Für die Leistung kann ortsübliche Provision gefordert werden | 2 | 0 |
+| `hgb-commercial-remuneration-unrelated-outlay` | Die erfasste Überweisung ist keine vermögenswerte Leistung im Sinne des § 354 Abs. 2 HGB. | Für die Leistung kann ortsübliche Provision gefordert werden | 2 | 0 |
+| `hgb-commercial-remuneration-outlay-open` | Die Art der behaupteten vermögenswerten Leistung ist ungeklärt. | Für die Leistung kann ortsübliche Provision gefordert werden | 1 | 1 |
 
 ## Formausnahmen für Handelsgeschäfte nach § 350 HGB
 

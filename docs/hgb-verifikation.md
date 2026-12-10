@@ -157,6 +157,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 353 HGB erfasst den Zinsanspruch ab Fälligkeit zwischen Kaufleuten aus einem beiderseitigen Handelsgeschäft. Zinsen auf Zinsen bleiben für diese Anspruchsgrundlage ausgeschlossen. [Quellenakte](../sources/hgb-packages/interest-from-maturity.json)
 
+§ 354 HGB umfasst Provision und Lagergeld nach dem ortsüblichen Satz und Zinsen auf geschäftsbezogene Verwendungen ab Leistung. [Quellenakte](../sources/hgb-packages/commercial-remuneration.json)
+
 ## Aufrufe
 
 ```bash
