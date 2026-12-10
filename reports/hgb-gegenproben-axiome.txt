@@ -356,3 +356,7 @@
 'GermanLegalLean.HGB.Verification.hgb74c_credit_cannot_exceed_income_or_compensation' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.Verification.hgb74c_relocation_fraction_is_exact' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.Verification.employee_75a_late_written_waiver_does_not_release_compensation' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.employee_75a_leap_year_and_anniversary_have_distinct_end_results' depends on axioms: [propext,
+ Quot.sound]

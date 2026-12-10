@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-68 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 427 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 68 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 68 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+69 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 429 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 69 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 69 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 256 Beweisterme und 725 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1688 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 258 Beweisterme und 727 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1696 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 427 der 427 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 429 der 429 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 68 | 45 |
+| 1 · Handelsstand | 113 | 69 | 44 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -1417,6 +1417,34 @@ Für 427 der 427 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-employee-competition-helper` | Die Hilfstätigkeit hat keinen Wettbewerbsbezug. | — | 3 | 0 |
 | `hgb-employee-competition-consent` | Der Prinzipal hat vorab wirksam eingewilligt. | — | 3 | 0 |
 | `hgb-employee-competition-knowledge-disputed` | Kenntnis des Prinzipals bei der Einstellung ist streitig. | — | 1 | 2 |
+
+## Verzicht auf das Wettbewerbsverbot nach § 75a HGB
+
+[Quellenzuordnung](../sources/hgb-packages/employee-covenant-waiver.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/EmployeeCovenantWaiverCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 75a | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die arbeitsvertragliche Bindung, die Auslegung als Verzicht, die Schriftform und die grundsätzlich geschuldete Entschädigung sind anhand der konkreten Vereinbarung festzustellen.
+- Der Befund betrifft die Befreiung für die Zukunft. Höhe, Fälligkeit, vorzeitiges Ende einer kürzeren Karenz und bereits entstandene Ansprüche werden gesondert beurteilt.
+
+### Gelesene Quellen für externe Prämissen
+
+- BGB § 130 (§ 130 Abs. 1 Satz 1 BGB, Zugang), § 187 (§ 187 Abs. 1 BGB, Ereignisfrist), § 188 (§ 188 Abs. 2 BGB, Jahresfrist). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-employee-covenant-waiver-waiver` | Ein schriftlicher Verzicht geht der Gehilfin vor Vertragsende zu. Das folgende Kalenderjahr ist abgelaufen. | Der Verzicht des Prinzipals auf das bezeichnete Verbot ist wirksam · Der Verzicht befreit ab dem Prüfzeitpunkt von der Entschädigungspflicht | 0 | 0 |
+| `hgb-employee-covenant-waiver-anniversary` | Am Ende des Jahrestags besteht die Nachlauffrist noch. | Der Verzicht des Prinzipals auf das bezeichnete Verbot ist wirksam | 1 | 0 |
+| `hgb-employee-covenant-waiver-late` | Die Erklärung geht genau bei Beendigung des Dienstverhältnisses zu. | — | 2 | 0 |
+| `hgb-employee-covenant-waiver-oral` | Die Erklärung wahrt die Schriftform nicht. | — | 2 | 0 |
+| `hgb-employee-covenant-waiver-receipt-open` | Der Zugang ist noch ungeklärt. | — | 0 | 2 |
+| `hgb-employee-covenant-waiver-wrong-person` | Die Erklärung bezeichnet eine andere Person. | — | 2 | 0 |
+| `hgb-employee-covenant-waiver-no-pay` | Eine zugrunde liegende Entschädigungspflicht fehlt. | Der Verzicht des Prinzipals auf das bezeichnete Verbot ist wirksam | 1 | 0 |
+| `hgb-employee-covenant-waiver-leap-year` | Auf den Zugang am 29. Februar folgt das Fristende am 28. Februar des Folgejahres. | Der Verzicht des Prinzipals auf das bezeichnete Verbot ist wirksam · Der Verzicht befreit ab dem Prüfzeitpunkt von der Entschädigungspflicht | 0 | 0 |
 
 ## Reichweite und Nichtigkeit nach § 74a HGB
 

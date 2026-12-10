@@ -151,6 +151,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 74c ermittelt den Abzug für tatsächlichen und böswillig unterlassenen anderweitigen Arbeitserwerb. Die Fälle prüfen beide Schwellen, den erzwungenen Wohnsitzwechsel, die Dauer der Strafverbüßung und das Auskunftsverlangen des Prinzipals. [BAG, 10 AZR 340/18](../sources/originals/bag-10-azr-340-18/10-AZR-340-18.pdf) [Quellenakte](../sources/hgb-packages/employee-compensation-offset.json)
 
+§ 75a verknüpft den schriftlichen Verzicht des Prinzipals mit dem Zugang vor Dienstende. Für die Entschädigung prüft das Modell das vollständige Kalenderjahr einschließlich des Fristendes bei Zugang am Schalttag. [Quellenakte](../sources/hgb-packages/employee-covenant-waiver.json)
+
 ## Aufrufe
 
 ```bash
