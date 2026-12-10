@@ -147,6 +147,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 99 berücksichtigt zuerst die Vereinbarung, danach den abweichenden Ortsgebrauch und schließlich die gesetzliche Teilung des Maklerlohns. Der BGH bestätigt den Vorrang der Parteivereinbarung (Beschluss vom 9. Mai 2018, I ZB 77/17, Rn. 28). [Quellenakte](../sources/hgb-packages/broker-fees.json)
 
+§ 100 modelliert die Pflicht zur Führung des Tagebuchs, zur täglichen Eintragung in Zeitfolge, zu den Geschäftsangaben und zur täglichen Unterschrift. Die Aufbewahrungspflicht für ein vorhandenes Tagebuch gilt bereits vor dem Beginn des zehnjährigen Fristlaufs. Feststehende Fehler und Lücken in den Belegen werden getrennt ausgewertet. [Quellenakte](../sources/hgb-packages/broker-diary.json)
+
 ## Aufrufe
 
 ```bash

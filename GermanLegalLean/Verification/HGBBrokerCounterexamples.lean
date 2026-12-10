@@ -5,6 +5,7 @@ import GermanLegalLean.Statutes.HGB.BrokerSamplesCases
 import GermanLegalLean.Statutes.HGB.BrokerReceiptCases
 import GermanLegalLean.Statutes.HGB.BrokerLiabilityCases
 import GermanLegalLean.Statutes.HGB.BrokerFeesCases
+import GermanLegalLean.Statutes.HGB.BrokerDiaryCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -133,5 +134,32 @@ theorem section_99_local_custom_and_agreement_can_allocate_unequally :
 #print axioms section_99_local_custom_and_agreement_can_allocate_unequally
 
 end BrokerFees
+
+section BrokerDiary
+
+open BrokerDiary
+open BrokerDiary.Examples
+
+theorem section_100_separate_signatures_can_cover_the_daily_entries :
+    separatelySigned.everyDaySigned.established ∧ partialSignature.everyDaySigned.established false := by decide
+
+#print axioms section_100_separate_signatures_can_cover_the_daily_entries
+
+theorem section_100_archiving_does_not_cure_illegible_digital_keeping :
+    unreadableDuringUse.bookkeepingMet.established false ∧ legiblePaper.bookkeepingMet.established := by decide
+
+#print axioms section_100_archiving_does_not_cure_illegible_digital_keeping
+
+theorem section_100_preservation_and_ordinary_retention_start_at_different_times :
+    (compliant.mustPreserveAt lastEntryYearEnd).established ∧ (compliant.retentionRunsAt lastEntryYearEnd).established false ∧ (compliant.retentionRunsAt firstDayOfPeriod).established ∧ (compliant.retentionRunsAt followingYear).established false := by decide
+
+#print axioms section_100_preservation_and_ordinary_retention_start_at_different_times
+
+theorem section_100_an_observed_defect_survives_an_incomplete_inventory :
+    observedDefect.defectiveDiary.established ∧ !(missingEvidence.defectiveDiary.established || missingEvidence.defectiveDiary.established false) := by decide
+
+#print axioms section_100_an_observed_defect_survives_an_incomplete_inventory
+
+end BrokerDiary
 
 end GermanLegalLean.HGB.Verification

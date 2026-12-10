@@ -350,3 +350,11 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_99_local_custom_and_agreement_can_allocate_unequally' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_100_separate_signatures_can_cover_the_daily_entries' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_100_archiving_does_not_cure_illegible_digital_keeping' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_100_preservation_and_ordinary_retention_start_at_different_times' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_100_an_observed_defect_survives_an_incomplete_inventory' depends on axioms: [propext,
+ Quot.sound]
