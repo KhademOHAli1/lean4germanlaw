@@ -68,3 +68,7 @@ Für alle acht inventarisierten Aussagen des § 13a sind gestützte und widerleg
 Inländische Zweigniederlassungen von Unternehmen mit ausländischem Sitz
 Prüfdatum 2026-12-10. § 13d HGB. Der saubere Neuaufbau mit python3 scripts/verify_hgb.py --clean bestätigt 21 Normpakete, 79 Lean-Nachweise, 550 ausgeführte Fälle und 55 gesonderte Gegenproben. Acht erzeugte Berichte stimmen mit dem vorangegangenen Lauf bytegleich überein.
 Für alle sechs inventarisierten Aussagen des § 13d sind gestützte und widerlegte Folgenbefunde dokumentiert. Die Prüfung umfasst 22 neue Fälle und drei neue Gegenproben. Der Auszug aus dem Bundesgesetzblatt lässt sich bytegleich aus dem archivierten PDF erzeugen. Der Fassungsvergleich weist weiterhin keine Änderung der Einzelparagraphen aus.
+
+Inländische Zweigniederlassungen ausländischer Kapitalgesellschaften
+Prüfdatum 2026-12-10. § 13e HGB. Der saubere Neuaufbau mit python3 scripts/verify_hgb.py --clean bestätigt 22 Normpakete, 84 Lean-Nachweise, 599 ausgeführte Fälle und 58 gesonderte Gegenproben. Acht erzeugte Berichte stimmen mit dem vorangegangenen Lauf bytegleich überein.
+Für alle 21 inventarisierten Aussagen des § 13e sind gestützte und widerlegte Folgenbefunde dokumentiert. Die Prüfung umfasst 49 neue Fälle und drei neue Gegenproben. Der Auszug aus dem Bundesgesetzblatt von 2014 lässt sich bytegleich aus dem archivierten PDF erzeugen. Der Fassungsvergleich weist weiterhin keine Änderung der Einzelparagraphen aus.

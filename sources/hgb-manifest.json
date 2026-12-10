@@ -351,7 +351,28 @@
             "hgb.13a.3.1.1.branch-establishment-closure-or-deletion",
             "hgb.13a.3.1.2.branch-firm",
             "hgb.13a.3.1.3.branch-address-and-state",
-            "hgb.13a.3.1.4.branch-register-number-and-euid"
+            "hgb.13a.3.1.4.branch-register-number-and-euid",
+            "hgb.13e.1.1.supplementary-capital-company-rules",
+            "hgb.13e.2.1.authorised-corporate-applicant",
+            "hgb.13e.2.2.proof-of-company-existence",
+            "hgb.13e.2.3.domestic-address-and-branch-purpose",
+            "hgb.13e.2.4.optional-receiving-agent",
+            "hgb.13e.2.4.receiving-authority-presumed-until-published-deletion",
+            "hgb.13e.2.4.actual-knowledge-of-missing-receiving-authority",
+            "hgb.13e.2.5.1.home-register-and-number",
+            "hgb.13e.2.5.2.company-legal-form",
+            "hgb.13e.2.5.3.permanent-representatives-and-powers",
+            "hgb.13e.2.5.4.third-country-governing-law",
+            "hgb.13e.3.1.report-changes-to-permanent-representatives",
+            "hgb.13e.3.2.third-country-representative-disqualification",
+            "hgb.13e.3a.1.service-at-branch-address",
+            "hgb.13e.3a.2.service-at-receiving-agent-address",
+            "hgb.13e.4.1.report-company-insolvency-events",
+            "hgb.13e.5.1.single-register-for-articles",
+            "hgb.13e.5.2.report-selected-register-and-number",
+            "hgb.13e.6.1.forward-foreign-company-bris-data",
+            "hgb.13e.7.1.acknowledge-incoming-bris-data",
+            "hgb.13e.7.2.request-missing-change-application"
           ],
           "excerpts": [
             "Dieses Gesetz tritt vorbehaltlich des Absatzes 2 am 1. August 2022 in Kraft"
@@ -409,6 +430,19 @@
             "Das zuständige Registergericht bestätigt den Eingang der Daten",
             "trägt unverzüglich von Amts wegen",
             "Eintragungsnummer und einheitliche europäische Kennung der Zweigniederlassung"
+          ]
+        },
+        {
+          "pdfPage": 6,
+          "pinpoint": "Art. 1 Nr. 10 DiRUG, § 13e Abs. 3 Satz 2 und Abs. 7, BGBl. I 2021 S. 3342",
+          "usedBy": [
+            "hgb.13e.3.2.third-country-representative-disqualification",
+            "hgb.13e.7.1.acknowledge-incoming-bris-data",
+            "hgb.13e.7.2.request-missing-change-application"
+          ],
+          "excerpts": [
+            "gelten für die gesetzlichen Vertreter der Gesellschaft in Bezug auf die Zweigniederlassung",
+            "zum Zeitpunkt des Dateneingangs bei dem Registergericht"
           ]
         }
       ]
@@ -547,6 +581,27 @@
             "2. § 13d wird wie folgt geändert",
             "Bekanntmachungen und Änderungen einzutragender Tatsachen"
           ]
+        },
+        {
+          "pdfPage": 17,
+          "pinpoint": "Art. 3 Nr. 3 MoMiG, § 13e HGB, BGBl. I 2008 S. 2033",
+          "usedBy": [
+            "hgb.13e.2.2.proof-of-company-existence",
+            "hgb.13e.2.3.domestic-address-and-branch-purpose",
+            "hgb.13e.2.4.optional-receiving-agent",
+            "hgb.13e.2.4.receiving-authority-presumed-until-published-deletion",
+            "hgb.13e.2.4.actual-knowledge-of-missing-receiving-authority",
+            "hgb.13e.3.2.third-country-representative-disqualification",
+            "hgb.13e.3a.1.service-at-branch-address",
+            "hgb.13e.3a.2.service-at-receiving-agent-address",
+            "hgb.13e.4.1.report-company-insolvency-events"
+          ],
+          "excerpts": [
+            "eine inländische Geschäftsanschrift",
+            "bis sie im Handelsregister gelöscht",
+            "dass die fehlende Empfangsberechtigung dem Dritten bekannt war",
+            "Unabhängig hiervon können die Abgabe und die Zustellung"
+          ]
         }
       ]
     },
@@ -591,6 +646,74 @@
           ],
           "excerpts": [
             "1. November 1993 in Kraft"
+          ]
+        },
+        {
+          "pdfPage": 3,
+          "pinpoint": "Art. 1 Nr. 2 des Gesetzes zur Durchführung der Elften gesellschaftsrechtlichen Richtlinie, § 13e Abs. 1 und 2 HGB",
+          "usedBy": [
+            "hgb.13e.1.1.supplementary-capital-company-rules",
+            "hgb.13e.2.1.authorised-corporate-applicant"
+          ],
+          "excerpts": [
+            "gelten ergänzend zu § 13d die folgenden Vorschriften",
+            "durch die Geschäftsführer zur"
+          ]
+        },
+        {
+          "pdfPage": 4,
+          "pinpoint": "Art. 1 Nr. 2, § 13e Abs. 2 bis 5 HGB in der Ursprungsfassung",
+          "usedBy": [
+            "hgb.13e.2.2.proof-of-company-existence",
+            "hgb.13e.2.3.domestic-address-and-branch-purpose",
+            "hgb.13e.2.5.1.home-register-and-number",
+            "hgb.13e.2.5.2.company-legal-form",
+            "hgb.13e.2.5.3.permanent-representatives-and-powers",
+            "hgb.13e.2.5.4.third-country-governing-law",
+            "hgb.13e.3.1.report-changes-to-permanent-representatives",
+            "hgb.13e.4.1.report-company-insolvency-events",
+            "hgb.13e.5.1.single-register-for-articles",
+            "hgb.13e.5.2.report-selected-register-and-number"
+          ],
+          "excerpts": [
+            "das Bestehen der Gesellschaft als solcher",
+            "unter Angabe ihrer Befugnisse",
+            "nach Wahl der Gesellschaft nur zum Handelsregister",
+            "welches Register die Gesellschaft gewählt hat"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bgbl-2014-i-63-s2409",
+      "url": "https://media.offenegesetze.de/bgbl1/2014/bgbl1_2014_63.pdf",
+      "retrievedAt": "2026-12-10T11:18:46+00:00",
+      "path": "sources/originals/bgbl-2014-i-63-s2409/bgbl1_2014_63.pdf",
+      "sha256": "52081bccab72209315f7079b1b26a3f44477cbb1a1f95948d135193bb68aaca7",
+      "citation": "BGBl. I 2014 S. 2409",
+      "extraction": "pdftotext -raw",
+      "textPath": "sources/extracts/bgbl-2014-i-63-s2409.txt",
+      "textSha256": "a2d5417d3db112b64460aa5ea6b0d0a071b72e738de8bc06544bd3323aa26d16",
+      "locations": [
+        {
+          "pdfPage": 5,
+          "pinpoint": "Art. 1 Nr. 2, § 13e Abs. 6 HGB, BGBl. I 2014 S. 2409",
+          "usedBy": [
+            "hgb.13e.6.1.forward-foreign-company-bris-data"
+          ],
+          "excerpts": [
+            "Dem § 13e wird folgender Absatz 6 angefügt"
+          ]
+        },
+        {
+          "pdfPage": 6,
+          "pinpoint": "Art. 1 Nr. 2 und Art. 3, BGBl. I 2014 S. 2410",
+          "usedBy": [
+            "hgb.13e.6.1.forward-foreign-company-bris-data"
+          ],
+          "excerpts": [
+            "an das Registergericht weitergeleitet werden",
+            "Dieses Gesetz tritt am Tag nach der Verkündung in Kraft"
           ]
         }
       ]

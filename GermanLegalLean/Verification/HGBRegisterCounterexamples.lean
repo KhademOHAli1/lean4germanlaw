@@ -13,6 +13,7 @@ import GermanLegalLean.Statutes.HGB.CommercialRegisterFilingCases
 import GermanLegalLean.Statutes.HGB.DomesticBranchRegistrationCases
 import GermanLegalLean.Statutes.HGB.EuropeanBranchRegistrationCases
 import GermanLegalLean.Statutes.HGB.ForeignCompanyBranchRegistrationCases
+import GermanLegalLean.Statutes.HGB.ForeignCapitalCompanyBranchCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -469,5 +470,34 @@ theorem section_thirteen_d_a_publication_is_distinct_from_an_establishment_entry
 #print axioms section_thirteen_d_a_publication_is_distinct_from_an_establishment_entry
 
 end ForeignCompanyBranchRegistration
+
+section ForeignCapitalCompanyBranch
+
+open ForeignCapitalCompanyBranch
+open ForeignCapitalCompanyBranch.Examples
+
+theorem section_thirteen_e_an_unrelated_publication_cannot_establish_deletion :
+    let unrelated := { exposedEarlier with sameDeletionEntry := .no }
+    let prematureTime := BGB.AvoidanceGrounds.Moment.mk date("2026-10-13") 3601
+    let premature := { exposedEarlier with deletion := .occurred prematureTime }
+    exposedEarlier.publishedDeletion.established ∧ unrelated.publishedDeletion.established false ∧
+    unrelated.continuesAgainstThirdParty.established ∧ premature.publishedDeletion.established false := by decide
+
+theorem section_thirteen_e_service_routes_depend_on_their_own_registered_addresses :
+    representativeService.allowed.established ∧ wrongAgentAddress.allowed.established false ∧
+    agentService.allowed.established ∧ wrongRepresentativeAddress.allowed.established false := by decide
+
+theorem section_thirteen_e_a_filing_between_the_two_receipts_can_satisfy_the_rule :
+    let between := BGB.AvoidanceGrounds.Moment.mk date("2026-03-16") 4500
+    let existing := { existingFiling with receivedApplication := .occurred between }
+    let different := { existing with concernsSameChangedFacts := .no }
+    existing.requestRequired.established false ∧ different.requestRequired.established ∧
+    laterFiling.requestRequired.established := by decide
+
+#print axioms section_thirteen_e_an_unrelated_publication_cannot_establish_deletion
+#print axioms section_thirteen_e_service_routes_depend_on_their_own_registered_addresses
+#print axioms section_thirteen_e_a_filing_between_the_two_receipts_can_satisfy_the_rule
+
+end ForeignCapitalCompanyBranch
 
 end GermanLegalLean.HGB.Verification

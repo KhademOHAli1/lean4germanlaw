@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-21 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 181 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 21 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 21 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+22 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 202 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 22 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 22 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 79 Beweisterme und 247 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 550 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 84 Beweisterme und 278 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 599 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 181 der 181 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 202 der 202 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 21 | 93 |
+| 1 · Handelsstand | 114 | 22 | 92 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -999,6 +999,89 @@ Für 181 der 181 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-european-register-received-amendment` | Die Änderung der Rechnungslegung einer EU-Gesellschaft mit Inlandsniederlassung geht über BRIS ein. | Unternehmensregister bestätigt den Eingang über BRIS | 2 | 0 |
 | `hgb-european-register-not-received-through-bris` | Die ausländische Rechnungslegungsänderung ist nicht über BRIS eingegangen. | — | 3 | 0 |
 | `hgb-european-register-company-law-unresolved` | Das Recht der ausländischen Gesellschaft ist streitig oder unbekannt. | — | 2 | 1 |
+
+## Inländische Zweigniederlassungen ausländischer Kapitalgesellschaften nach § 13e HGB
+
+[Quellenzuordnung](../sources/hgb-packages/foreign-capital-company-branch.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/ForeignCapitalCompanyBranchCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 13e | 21 | 21 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Geprüft wird die archivierte Fassung nach dem DiRUG. Frühere Fassungen sind über die Verkündungsquellen dokumentiert.
+- Ausländisches Gründungs-, Sitz-, Vertretungs- und Insolvenzrecht wird über die festgestellten Falltatsachen desselben Unternehmens berücksichtigt.
+- Anwendung der Bestellungshindernisse erfordert belegte Tat-, Strafmaß-, Frist- und Verbotsbefunde. Die Regeln gelten entsprechend für den gesetzlichen Vertreter in Bezug auf die konkrete Zweigniederlassung.
+- Die Prüfung einer BRIS-Eingangsmeldung umfasst die Rückbestätigung und gegebenenfalls die Aufforderung zur Anmeldung nach § 13e Abs. 7. Die Form und übrigen Voraussetzungen der nachfolgenden Anmeldung werden gesondert beurteilt.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 9b (§ 9b Abs. 2 HGB), § 10 (§ 10 Abs. 1 und 4 HGB), § 12 (§ 12 Abs. 1 HGB), § 13d (§ 13d Abs. 1 und 3 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- GmbHG § 6 (§ 6 Abs. 2 Satz 2 bis 4). [Archiv](../sources/originals/gmbhg-gii-xml-20261202215516/gmbhg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/gmbhg/xml.zip)
+- AktG § 76 (§ 76 Abs. 3 Satz 2 bis 4). [Archiv](../sources/originals/aktg-gii-xml-20261202-215523/aktg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/aktg/xml.zip)
+
+### Quellen des Europäischen Unionsrechts
+
+- Richtlinie (EU) 2019/1151, ABl. L 186 vom 11.7.2019, S. 80, Art. 1 Nr. 16, Art. 30a der Richtlinie (EU) 2017/1132. Art. 30a der Gesellschaftsrechtsrichtlinie in der Fassung der Änderungsrichtlinie betrifft mitteilungsbedürftige Angaben der Gesellschaft. [Archiv](../sources/originals/eu-32019l1151/32019L1151.pdf) · [Amt für Veröffentlichungen](https://publications.europa.eu/resource/celex/32019L1151.DEU)
+- Durchführungsverordnung (EU) 2021/1042, ABl. L 225 vom 25.6.2021, S. 7, Anhang Nr. 4.4 Buchstabe c der Durchführungsverordnung (EU) 2021/1042. Der BRIS-Nachrichtenablauf zu Änderungen der Gesellschaftsdaten bestimmt die zeitnahe Rückbestätigung. [Archiv](../sources/originals/eu-32021r1042/32021R1042.pdf) · [Amt für Veröffentlichungen](https://publications.europa.eu/resource/celex/32021R1042.DEU)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 19/28177, Entwurf eines Gesetzes zur Umsetzung der Digitalisierungsrichtlinie, S. 98–99. [Archiv](../sources/originals/bt-drs-19-28177/1928177.pdf) · [Bundestag](https://dserver.bundestag.de/btd/19/281/1928177.pdf)
+- BT-Drs. 16/6140, S. 49–50. [Archiv](../sources/originals/bt-drs-16-6140/1606140.pdf) · [Bundestag](https://dserver.bundestag.de/btd/16/061/1606140.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-capital-branch-foreign-ag` | Eine ausländische Aktiengesellschaft errichtet eine inländische Zweigniederlassung. | Die ergänzenden Vorschriften gelten | 0 | 0 |
+| `hgb-capital-branch-other-entity` | Die Zweigniederlassung gehört zu einer sonstigen Handelsgesellschaft. | — | 1 | 0 |
+| `hgb-capital-branch-board` | Der Vorstand der ausländischen Aktiengesellschaft meldet die Zweigniederlassung mit den erforderlichen Belegen an. | Das gesetzlich zuständige Organ meldet die Errichtung ordnungsgemäß an · Das Bestehen der Gesellschaft ist nachgewiesen · Inländische Geschäftsanschrift und Gegenstand sind angegeben · Die nach dem Sitzrecht erforderlichen Registerangaben liegen vor · Die Rechtsform ist angegeben · Ständige Vertreter und deren Befugnisse sind vollständig angegeben | 1 | 0 |
+| `hgb-capital-branch-third-country-management` | Der Geschäftsführer einer Drittstaatengesellschaft legt vollständige Informationen einschließlich des anwendbaren Rechts vor. | Das gesetzlich zuständige Organ meldet die Errichtung ordnungsgemäß an · Das Bestehen der Gesellschaft ist nachgewiesen · Inländische Geschäftsanschrift und Gegenstand sind angegeben · Die nach dem Sitzrecht erforderlichen Registerangaben liegen vor · Die Rechtsform ist angegeben · Ständige Vertreter und deren Befugnisse sind vollständig angegeben · Das maßgebliche Drittstaatenrecht ist benannt | 0 | 0 |
+| `hgb-capital-branch-incomplete` | Die GmbH-Anmeldung geht ohne zuständiges Organ, Existenznachweis, Gegenstand und mehrere Pflichtangaben ein. | — | 7 | 0 |
+| `hgb-capital-branch-home-register-not-required` | Das Sitzrecht sieht für diese Gesellschaft keine Registereintragung vor. | Das gesetzlich zuständige Organ meldet die Errichtung ordnungsgemäß an · Das Bestehen der Gesellschaft ist nachgewiesen · Inländische Geschäftsanschrift und Gegenstand sind angegeben · Die nach dem Sitzrecht erforderlichen Registerangaben liegen vor · Die Rechtsform ist angegeben · Ständige Vertreter und deren Befugnisse sind vollständig angegeben | 1 | 0 |
+| `hgb-capital-branch-actor-open` | Die Organstellung ist noch ungeklärt. | Das Bestehen der Gesellschaft ist nachgewiesen · Inländische Geschäftsanschrift und Gegenstand sind angegeben · Die nach dem Sitzrecht erforderlichen Registerangaben liegen vor · Die Rechtsform ist angegeben · Ständige Vertreter und deren Befugnisse sind vollständig angegeben | 1 | 1 |
+| `hgb-capital-branch-wrong-kind-of-proceeding` | Die Partei hat eine Unterlage eingereicht, meldet damit die Errichtung aber nicht an. | — | 7 | 0 |
+| `hgb-capital-branch-agent` | Die Gesellschaft bestellt eine Empfangsperson mit inländischer Anschrift. | Die Empfangsperson kann angemeldet werden | 0 | 0 |
+| `hgb-capital-branch-former-agent` | Die genannte Person ist nicht mehr zum Empfang für die Gesellschaft berechtigt. | — | 1 | 0 |
+| `hgb-capital-branch-authority-persists` | Der Dritte kennt den Widerruf nicht. Die eingetragene Empfangsbefugnis wurde noch nicht gelöscht. | Die Empfangsberechtigung gilt dem Dritten gegenüber als fortbestehend | 1 | 0 |
+| `hgb-capital-branch-deletion-unpublished` | Die Löschung wurde eingetragen. Im maßgeblichen Zeitpunkt war sie noch nicht bekannt gemacht. | Die Empfangsberechtigung gilt dem Dritten gegenüber als fortbestehend | 1 | 0 |
+| `hgb-capital-branch-published-deletion` | Die konkrete Löschung war bei der Zustellung bereits veröffentlicht. | — | 2 | 0 |
+| `hgb-capital-branch-known-revocation` | Der Dritte weiß bereits vor der Löschung, dass die Empfangsbefugnis entfallen ist. | Kenntnis von der fehlenden Empfangsberechtigung schließt den Vertrauensschutz aus | 1 | 0 |
+| `hgb-capital-branch-knowledge-open` | Ob der Dritte vom Entfallen der Empfangsbefugnis wusste, ist ungeklärt. | — | 0 | 2 |
+| `hgb-capital-branch-unregistered-agent` | Die frühere Empfangsperson war nicht eingetragen. | — | 2 | 0 |
+| `hgb-capital-branch-representative-change` | Die Befugnisse eines ständigen Vertreters ändern sich. | Der betroffene Vorgang ist durch den zuständigen Vertreter anzumelden | 0 | 0 |
+| `hgb-capital-branch-no-representative-change` | Die mitgeteilte Tatsache betrifft weder eine Person noch deren Vertretungsmacht. | — | 1 | 0 |
+| `hgb-capital-branch-third-country-check` | Der gesetzliche Vertreter einer Drittstaatengesellschaft unterliegt der entsprechenden deutschen Prüfung. | Die inländischen Bestellungshindernisse gelten entsprechend · Die entsprechend geltenden Bestellungshindernisse greifen nicht | 0 | 0 |
+| `hgb-capital-branch-eu-check-excluded` | Der Vertreter einer Gesellschaft nach dem Recht eines EU-Mitgliedstaats fällt nicht unter diese Drittstaatenprüfung. | — | 2 | 0 |
+| `hgb-capital-branch-third-country-officer-barred` | Ein entsprechend anwendbares deutsches Bestellungshindernis ist festgestellt. | Die inländischen Bestellungshindernisse gelten entsprechend | 1 | 0 |
+| `hgb-capital-branch-property-consent-order` | Für die Vermögensangelegenheiten der betreuten Person gilt ein Einwilligungsvorbehalt. | Die inländischen Bestellungshindernisse gelten entsprechend | 1 | 0 |
+| `hgb-capital-branch-qualifying-conviction` | Die vorsätzliche Vergleichstat erfüllt das Strafmaß und der Ausschluss läuft noch. | Die inländischen Bestellungshindernisse gelten entsprechend | 1 | 0 |
+| `hgb-capital-branch-expired-exclusion` | Die Verurteilung fällt nach Ablauf der Ausschlussfrist nicht mehr ins Gewicht. | Die inländischen Bestellungshindernisse gelten entsprechend · Die entsprechend geltenden Bestellungshindernisse greifen nicht | 0 | 0 |
+| `hgb-capital-branch-overlap-open` | Es ist noch ungeklärt, ob das Gewerbeverbot die Tätigkeit der Zweigniederlassung erfasst. | Die inländischen Bestellungshindernisse gelten entsprechend | 0 | 1 |
+| `hgb-capital-branch-representative-service` | Der ständige Vertreter erhält die Erklärung an der eingetragenen Geschäftsanschrift der Zweigniederlassung. | Der Zustellungsweg an den ständigen Vertreter ist eröffnet | 0 | 0 |
+| `hgb-capital-branch-representative-address-mismatch` | Die Erklärung an den ständigen Vertreter geht an eine andere Anschrift. | — | 1 | 0 |
+| `hgb-capital-branch-agent-service` | Die Zustellung erfolgt an der eingetragenen eigenen Anschrift der Empfangsperson. | Der eigene Zustellungsweg an die Empfangsperson ist eröffnet | 0 | 0 |
+| `hgb-capital-branch-agent-address-mismatch` | Die Empfangsperson soll unter der Geschäftsanschrift der Zweigniederlassung erreicht werden, die nicht als ihre Empfangsanschrift eingetragen ist. | — | 1 | 0 |
+| `hgb-capital-branch-insolvency-refused` | Die Eröffnung über das Gesellschaftsvermögen wurde abgelehnt und ein ständiger Vertreter ist angemeldet. | Der Insolvenzvorgang ist anzumelden · Die bezeichnete Person ist für die Anmeldung verantwortlich | 0 | 0 |
+| `hgb-capital-branch-fallback-reporter` | Ein ähnliches Verfahren wurde eröffnet und es ist kein ständiger Vertreter angemeldet. | Der Insolvenzvorgang ist anzumelden · Die bezeichnete Person ist für die Anmeldung verantwortlich | 0 | 0 |
+| `hgb-capital-branch-wrong-fallback` | Der gesetzliche Vertreter meldet, obwohl ein ständiger Vertreter angemeldet ist. | Der Insolvenzvorgang ist anzumelden | 1 | 0 |
+| `hgb-capital-branch-other-estate` | Das Insolvenzverfahren betrifft das Vermögen eines Dritten. | — | 2 | 0 |
+| `hgb-capital-branch-single-selected-register` | Die Gesellschaft wählt für die Satzungsänderung eines von zwei inländischen Registern. | Eine einmalige Einreichung im ausgewählten Register genügt | 0 | 0 |
+| `hgb-capital-branch-only-one-branch` | Die Gesellschaft unterhält nur eine inländische Zweigniederlassung. | — | 1 | 0 |
+| `hgb-capital-branch-not-an-articles-document` | Die Gesellschaft will ein anderes Dokument über denselben Wahlweg einreichen. | — | 1 | 0 |
+| `hgb-capital-branch-correct-cross-reference` | Beim Register der anderen Zweigniederlassung nennt der Anmeldepflichtige das gewählte Register und die richtige Nummer. | Der erforderliche Registerverweis ist ordnungsgemäß angemeldet | 0 | 0 |
+| `hgb-capital-branch-wrong-cross-reference` | Die Verweisanmeldung enthält eine fremde Eintragungsnummer. | — | 1 | 0 |
+| `hgb-capital-branch-matching-bris-forwarding` | Entgegengenommene BRIS-Daten werden an das zuständige inländische Registergericht weitergeleitet. | Die Landesjustizverwaltung muss diese BRIS-Daten weiterleiten · Die Daten werden an das zuständige Gericht der inländischen Zweigniederlassung geleitet | 0 | 0 |
+| `hgb-capital-branch-outside-bris` | Die Nachricht über die ausländische Gesellschaft wird direkt per E-Mail zugeschickt. | — | 2 | 0 |
+| `hgb-capital-branch-forwarded-to-unrelated-court` | Die BRIS-Nachricht betrifft die Gesellschaft, wird aber an ein unzuständiges Gericht weitergeleitet. | Die Landesjustizverwaltung muss diese BRIS-Daten weiterleiten | 1 | 0 |
+| `hgb-capital-branch-matching-ack` | Das örtlich zuständige Registergericht bestätigt genau diese Meldung unverzüglich über BRIS. | Der Eingang wurde ordnungsgemäß über BRIS bestätigt | 0 | 0 |
+| `hgb-capital-branch-unrelated-ack` | Die Rückmeldung bezeichnet eine andere BRIS-Nachricht. | — | 1 | 0 |
+| `hgb-capital-branch-late-ack` | Das Gericht bestätigt die Änderungsmeldung schuldhaft verspätet. | — | 1 | 0 |
+| `hgb-capital-branch-missing-application` | Beim BRIS-Eingang liegt keine Anmeldung vor. | Das Registergericht fordert zur unverzüglichen Anmeldung der geänderten Tatsache auf | 0 | 0 |
+| `hgb-capital-branch-matching-application` | Bei Eingang beim Registergericht liegt eine Anmeldung derselben Tatsache vor. | — | 1 | 0 |
+| `hgb-capital-branch-application-arrived-late` | Die Anmeldung derselben Tatsache geht erst nach der Mitteilung ein. | Das Registergericht fordert zur unverzüglichen Anmeldung der geänderten Tatsache auf | 0 | 0 |
+| `hgb-capital-branch-different-fact-application` | Bei BRIS-Eingang liegt lediglich eine Anmeldung einer anderen Tatsache vor. | Das Registergericht fordert zur unverzüglichen Anmeldung der geänderten Tatsache auf | 0 | 0 |
+| `hgb-capital-branch-application-subject-open` | Die Zuordnung der rechtzeitig eingegangenen Anmeldung zur mitgeteilten Tatsache ist offen. | — | 0 | 1 |
 
 ## Inländische Zweigniederlassung eines Auslandsunternehmens nach § 13d HGB
 

@@ -108,3 +108,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_thirteen_d_a_publication_is_distinct_from_an_establishment_entry' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirteen_e_an_unrelated_publication_cannot_establish_deletion' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirteen_e_service_routes_depend_on_their_own_registered_addresses' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirteen_e_a_filing_between_the_two_receipts_can_satisfy_the_rule' depends on axioms: [propext,
+ Quot.sound]
