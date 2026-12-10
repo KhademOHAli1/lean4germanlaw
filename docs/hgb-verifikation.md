@@ -25,6 +25,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 8a prüft die beiden Wirksamkeitsbedingungen für dieselbe Eintragung und den Vorrang einer inhaltlich einschlägigen Bundesverordnung. Die Gegenproben prüfen die spätere Speicheraufnahme und eine Übertragung aus einem anderen Land. [§ 387 FamFG](https://www.gesetze-im-internet.de/famfg/__387.html) · [Quellenakte](../sources/hgb-packages/commercial-register-entry.json)
 
+§ 8b bindet die vierzehn Zugangsgruppen an eigene Listennummern. Die Gegenproben prüfen die Zuständigkeit für Originaldaten, die Zweckbindung der Weitergabe, die Reichweite der WpHG-Verweisungen, eine Ersatzübermittlung ohne Übermittlungspflicht und die zeitlichen Grenzen von Beleihung und Datenaustausch. Art. 88 EGHGB grenzt die Geschäftsjahre vor 2022 und den Beginn des Austauschs nach § 9c ab. Das amtliche Änderungsblatt zur eBAnzV belegt die Befristung bis Ende 2031 und das Inkrafttreten der Verlängerung. [Quellenakte](../sources/hgb-packages/company-register.json) · [BGBl. 2025 I Nr. 366](../sources/originals/bgbl-2025-i-366/regelungstext.pdf)
+
 ## Aufrufe
 
 ```bash

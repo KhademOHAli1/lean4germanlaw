@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-8 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 19 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 8 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 8 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+9 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 47 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 9 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 9 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 20 Beweisterme und 38 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 54 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 28 Beweisterme und 67 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 117 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 19 der 19 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 47 der 47 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 8 | 106 |
+| 1 · Handelsstand | 114 | 9 | 105 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -132,6 +132,105 @@ Für 19 der 19 modellierten Paketaussagen enthalten die ausdrücklich zugeordnet
 | `hgb-commercial-register-reference-only` | Das angebotene Verzeichnis enthält einen Hinweis auf das amtliche Handelsregister. Der Hinweis ist als Quellenverweis eingeordnet. | — | 2 | 0 |
 | `hgb-commercial-register-undistributed` | Eine nicht in den Verkehr gebrachte interne Datensammlung trägt die Bezeichnung. | — | 2 | 0 |
 | `hgb-commercial-register-other-collection-record` | Der Nachweis zum Inverkehrbringen betrifft eine andere Sammlung. | — | 1 | 1 |
+
+## Führung, Zugriff, Übermittlung und Aufsicht nach § 8b HGB
+
+[Quellenzuordnung](../sources/hgb-packages/company-register.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CompanyRegisterCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 8b | 28 | 28 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Geprüft wird § 8b HGB im gepinnten Normenstand. Die einzelnen Offenlegungs-, Bekanntmachungs- und Mitteilungspflichten der Bezugsgesetze bleiben sachverhaltsbezogene Voraussetzungen.
+- Zur dauerhaften Hinterlegung eingestellte Unterlagen werden übermittelt, fallen aber weder unter den allgemeinen Zugang nach Abs. 2 Nr. 4 noch unter die daran anknüpfende Beglaubigung nach Abs. 4. Der Kopienzugang auf Antrag ist Gegenstand von § 9 Abs. 6 Satz 3 HGB.
+- Für einschlägige Rechnungslegungsunterlagen und Unternehmensberichte ist der Beginn des Geschäftsjahrs maßgeblich. Das Modell erkennt den Übergang nach Art. 88 Abs. 2 EGHGB. Die alte Übermittlungsroute für vor 2022 begonnene Geschäftsjahre wird hier nicht abgeleitet.
+- Die Voraussetzungen und Reichweite der Beleihung, der Pflichten aus anderen Vorschriften, der Authentifizierung nach der Verordnung (EU) Nr. 910/2014 sowie des Informationsaustauschs nach § 9c sind grundsätzlich gesondert festzustellen. Die eBAnzV liefert Identität, Beendigungsgrund und Befristung für den dokumentierten Beleihungsfall.
+- Die URV ist als Anschlussquelle für Übertragung, Zugangsform und zeitliche Zuordnung geprüft. Übertragungsformate, Löschungsfristen und technische Einzelheiten der URV werden im Paket nicht entschieden.
+- Die redaktionelle Fußnote zu § 45 Abs. 4 KAGB benennt eine historische Fundstelle. In der archivierten aktuellen Fassung von § 45 KAGB ist kein Absatz 4 ausgewiesen. Daraus wird keine aktuelle Sonderroute abgeleitet.
+
+### Gelesene Quellen für externe Prämissen
+
+- EGHGB Art 75 (Art. 75 Abs. 3 EGHGB), Art 88 (Art. 88 Abs. 1 und 2 EGHGB). [Archiv](../sources/originals/hgbeg-gii-xml-20261109215504/hgbeg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgbeg/xml.zip)
+- eBAnzV § 1 (§ 1 eBAnzV), § 3 (§ 3 Abs. 4 eBAnzV), § 5 (§ 5 eBAnzV). [Archiv](../sources/originals/ebanzv-gii-xml-20260506174638/ebanzv.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/ebanzv/xml.zip)
+- URV § 5 (§ 5 Abs. 1 und 2 URV), § 10 (§ 10 URV), § 11 (§ 11 URV), § 12 (§ 12 Abs. 1 URV), § 13 (§ 13 Abs. 2 und 4 URV), § 18 (§ 18 URV). [Archiv](../sources/originals/urv-gii-xml-20241010214011/urv.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/urv/xml.zip)
+- HGB § 9 (§ 9 Abs. 3 und 4 sowie Abs. 6 Satz 3 HGB), § 9a (§ 9a Abs. 1 HGB), § 9c (§ 9c Abs. 1 bis 5 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- AktG § 127a (§ 127a Abs. 1 AktG). [Archiv](../sources/originals/aktg-gii-xml-20261202-215523/aktg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/aktg/xml.zip)
+- InsO § 9 (§ 9 Abs. 1 InsO und Ausschluss des Zehnten Teils in § 8b HGB), § 335 (§ 335 InsO, Zehnter Teil). [Archiv](../sources/originals/inso-gii-xml-20261204-215518/inso.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/inso/xml.zip)
+- VermAnlG § 31 (§ 31 Abs. 4 VermAnlG). [Archiv](../sources/originals/vermanlg-gii-xml-20260618-215517/vermanlg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/vermanlg/xml.zip)
+- KAGB § 45 (§ 45 KAGB; im aktuellen Archiv ohne Abs. 4). [Archiv](../sources/originals/kagb-gii-xml-20260817-215511/kagb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/kagb/xml.zip)
+- WpHG § 6 (§ 6 Abs. 3 Satz 1 und 3, Abs. 15 und 16 WpHG), § 13 (§ 13 WpHG), § 18 (§ 18 WpHG), § 21 (§ 21 WpHG), § 5 (§ 5 WpHG), § 26 (§ 26 Abs. 1 und 2 WpHG), § 40 (§ 40 Abs. 1 WpHG), § 41 (§ 41 WpHG), § 46 (§ 46 Abs. 2 WpHG), § 50 (§ 50 WpHG), § 51 (§ 51 Abs. 2 WpHG), § 127 (§ 127 WpHG), § 107 (§ 107 Abs. 1 Satz 6 WpHG), § 109 (§ 109 Abs. 2 Satz 1 und 5, Abs. 3 Satz 2 WpHG), § 114 (§ 114 ab Abs. 1 WpHG), § 115 (§ 115 WpHG), § 116 (§ 116 bis Abs. 2 WpHG), § 117 (§ 117 WpHG), § 118 (§ 118 Abs. 4 WpHG). [Archiv](../sources/originals/wphg-gii-xml-20261203215510/wphg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/wphg/xml.zip)
+
+### Amtliche Verkündung und zeitliche Zuordnung
+
+- BGBl. 2025 I Nr. 366, Art. 1 Nr. 2 und Art. 2 der Änderungsverordnung. § 5 eBAnzV in der geänderten Fassung und Art. 2 der Änderungsverordnung. [Archiv](../sources/originals/bgbl-2025-i-366/regelungstext.pdf) · [Bundesgesetzblatt](https://www.recht.bund.de/bgbl/1/2025/366/regelungstext.pdf?__blob=publicationFile)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-company-register-ministry` | Die geprüfte Registerführung fällt mangels wirksamer Beleihung an das Bundesministerium. | Die geprüfte Stelle führt das Unternehmensregister elektronisch in ihrer Zuständigkeit | 0 | 0 |
+| `hgb-company-register-appointed-operator` | Die nach eBAnzV bestellte Stelle führt das Register elektronisch. Eine vorzeitige Beendigung ist im Fall ausgeschlossen. | Die geprüfte Stelle führt das Unternehmensregister elektronisch in ihrer Zuständigkeit | 0 | 0 |
+| `hgb-company-register-designation-open` | Das Bestehen einer wirksamen Beleihung ist ungeklärt. | — | 0 | 1 |
+| `hgb-company-register-wrong-operator` | Eine andere GmbH beruft sich auf die dokumentierte Beleihung. | — | 1 | 0 |
+| `hgb-company-register-commercial-entry` | Eintragung im Handelsregister | Daten sind über die Internetseite des Unternehmensregisters zugänglich zu machen | 0 | 0 |
+| `hgb-company-register-commercial-entry-wrong-origin` | Herkunft nicht belegt, weil die Unterlage nachweislich anders einzuordnen ist. Prüfart: Eintragung im Handelsregister | — | 1 | 0 |
+| `hgb-company-register-cooperative-document` | Zum Genossenschaftsregister eingereichtes Dokument | Daten sind über die Internetseite des Unternehmensregisters zugänglich zu machen | 0 | 0 |
+| `hgb-company-register-cooperative-document-wrong-origin` | Herkunft nicht belegt, weil die Unterlage nachweislich anders einzuordnen ist. Prüfart: Zum Genossenschaftsregister eingereichtes Dokument | — | 1 | 0 |
+| `hgb-company-register-company-document` | Zum Gesellschaftsregister eingereichtes Dokument | Daten sind über die Internetseite des Unternehmensregisters zugänglich zu machen | 0 | 0 |
+| `hgb-company-register-company-document-wrong-origin` | Herkunft nicht belegt, weil die Unterlage nachweislich anders einzuordnen ist. Prüfart: Zum Gesellschaftsregister eingereichtes Dokument | — | 1 | 0 |
+| `hgb-company-register-partnership-entry` | Eintragung im Partnerschaftsregister | Daten sind über die Internetseite des Unternehmensregisters zugänglich zu machen | 0 | 0 |
+| `hgb-company-register-partnership-entry-wrong-origin` | Herkunft nicht belegt, weil die Unterlage nachweislich anders einzuordnen ist. Prüfart: Eintragung im Partnerschaftsregister | — | 1 | 0 |
+| `hgb-company-register-accounting` | Offengelegte Rechnungslegung für ein am 1. Januar 2022 begonnenes Geschäftsjahr | Daten sind über die Internetseite des Unternehmensregisters zugänglich zu machen | 0 | 0 |
+| `hgb-company-register-accounting-wrong-origin` | Herkunft nicht belegt, weil die Unterlage nachweislich anders einzuordnen ist. Prüfart: Offengelegte Rechnungslegung für ein am 1. Januar 2022 begonnenes Geschäftsjahr | — | 1 | 0 |
+| `hgb-company-register-company-law-notice` | Gesellschaftsrechtliche Bekanntmachung im Bundesanzeiger | Daten sind über die Internetseite des Unternehmensregisters zugänglich zu machen | 0 | 0 |
+| `hgb-company-register-company-law-notice-wrong-origin` | Herkunft nicht belegt, weil die Unterlage nachweislich anders einzuordnen ist. Prüfart: Gesellschaftsrechtliche Bekanntmachung im Bundesanzeiger | — | 1 | 0 |
+| `hgb-company-register-shareholders-forum` | Veröffentlichte Eintragung im Aktionärsforum nach § 127a AktG | Daten sind über die Internetseite des Unternehmensregisters zugänglich zu machen | 0 | 0 |
+| `hgb-company-register-shareholders-forum-wrong-origin` | Herkunft nicht belegt, weil die Unterlage nachweislich anders einzuordnen ist. Prüfart: Veröffentlichte Eintragung im Aktionärsforum nach § 127a AktG | — | 1 | 0 |
+| `hgb-company-register-market-gazette` | Veröffentlichung des Aufsichtsrats nach dem WpÜG im Bundesanzeiger | Daten sind über die Internetseite des Unternehmensregisters zugänglich zu machen | 0 | 0 |
+| `hgb-company-register-market-gazette-wrong-origin` | Herkunft nicht belegt, weil die Unterlage nachweislich anders einzuordnen ist. Prüfart: Veröffentlichung des Aufsichtsrats nach dem WpÜG im Bundesanzeiger | — | 1 | 0 |
+| `hgb-company-register-fund-notice` | Bekanntmachung einer extern verwalteten Investmentgesellschaft nach dem KAGB im Bundesanzeiger | Daten sind über die Internetseite des Unternehmensregisters zugänglich zu machen | 0 | 0 |
+| `hgb-company-register-fund-notice-wrong-origin` | Herkunft nicht belegt, weil die Unterlage nachweislich anders einzuordnen ist. Prüfart: Bekanntmachung einer extern verwalteten Investmentgesellschaft nach dem KAGB im Bundesanzeiger | — | 1 | 0 |
+| `hgb-company-register-wps-information` | Öffentliche Information nach § 46 Abs. 2 WpHG ohne Einstellung über Nr. 7 | Daten sind über die Internetseite des Unternehmensregisters zugänglich zu machen | 0 | 0 |
+| `hgb-company-register-wps-information-wrong-origin` | Herkunft nicht belegt, weil die Unterlage nachweislich anders einzuordnen ist. Prüfart: Öffentliche Information nach § 46 Abs. 2 WpHG ohne Einstellung über Nr. 7 | — | 1 | 0 |
+| `hgb-company-register-bafin-notification` | Mitteilung an die BaFin für eine über Nr. 7 und 9 noch nicht eingestellte Veröffentlichung | Daten sind über die Internetseite des Unternehmensregisters zugänglich zu machen | 0 | 0 |
+| `hgb-company-register-bafin-notification-wrong-origin` | Herkunft nicht belegt, weil die Unterlage nachweislich anders einzuordnen ist. Prüfart: Mitteilung an die BaFin für eine über Nr. 7 und 9 noch nicht eingestellte Veröffentlichung | — | 1 | 0 |
+| `hgb-company-register-insolvency-notice` | Bekanntmachung des Insolvenzgerichts nach § 9 InsO außerhalb des Zehnten Teils | Daten sind über die Internetseite des Unternehmensregisters zugänglich zu machen | 0 | 0 |
+| `hgb-company-register-insolvency-notice-wrong-origin` | Herkunft nicht belegt, weil die Unterlage nachweislich anders einzuordnen ist. Prüfart: Bekanntmachung des Insolvenzgerichts nach § 9 InsO außerhalb des Zehnten Teils | — | 1 | 0 |
+| `hgb-company-register-civil-partnership-notice` | Registerbekanntmachung aus dem Gesellschaftsregister | Daten sind über die Internetseite des Unternehmensregisters zugänglich zu machen | 0 | 0 |
+| `hgb-company-register-civil-partnership-notice-wrong-origin` | Herkunft nicht belegt, weil die Unterlage nachweislich anders einzuordnen ist. Prüfart: Registerbekanntmachung aus dem Gesellschaftsregister | — | 1 | 0 |
+| `hgb-company-register-bafin-notice` | BaFin-Bekanntmachung nach § 109 Abs. 3 Satz 2 WpHG | Daten sind über die Internetseite des Unternehmensregisters zugänglich zu machen | 0 | 0 |
+| `hgb-company-register-bafin-notice-wrong-origin` | Herkunft nicht belegt, weil die Unterlage nachweislich anders einzuordnen ist. Prüfart: BaFin-Bekanntmachung nach § 109 Abs. 3 Satz 2 WpHG | — | 1 | 0 |
+| `hgb-company-register-bafin-asset-notice` | BaFin-Bekanntmachung nach § 31 Abs. 4 VermAnlG | Daten sind über die Internetseite des Unternehmensregisters zugänglich zu machen | 0 | 0 |
+| `hgb-company-register-bafin-asset-notice-wrong-origin` | Herkunft nicht belegt, weil die Unterlage nachweislich anders einzuordnen ist. Prüfart: BaFin-Bekanntmachung nach § 31 Abs. 4 VermAnlG | — | 1 | 0 |
+| `hgb-company-register-only-deposited` | Die dauerhaft hinterlegte Rechnungslegung ist nicht im Weg der Offenlegung zugänglich. | — | 1 | 0 |
+| `hgb-company-register-old-accounts` | Das Geschäftsjahr beginnt am 31. Dezember 2021. | — | 1 | 0 |
+| `hgb-company-register-period-open` | Für die Unterlage ist der Geschäftsjahresbeginn ungeklärt. | — | 0 | 1 |
+| `hgb-company-register-information-via-seven` | Dieselbe Information ist bereits über Nr. 7 eingestellt. | — | 1 | 0 |
+| `hgb-company-register-notice-via-nine` | Die der Mitteilung zugrundeliegende Veröffentlichung ist bereits über Nr. 9 eingestellt. | — | 1 | 0 |
+| `hgb-company-register-duplication-open` | Einstellung derselben Veröffentlichung über Nr. 7 bleibt offen. | — | 0 | 1 |
+| `hgb-company-register-insolvency-part-ten` | Die Bekanntmachung betrifft ein Verfahren nach dem Zehnten Teil der Insolvenzordnung. | — | 1 | 0 |
+| `hgb-company-register-bafin-other-sentence` | Die BaFin-Entscheidung beruht auf § 109 Abs. 3 Satz 1 WpHG. | — | 1 | 0 |
+| `hgb-company-register-gazette-sends` | Der Bundesanzeiger-Betreiber übermittelt eine Bekanntmachung nach Nr. 7. | Übermittlung durch den Betreiber des Bundesanzeigers | 3 | 0 |
+| `hgb-company-register-debtor-sends` | Der Offenlegungspflichtige übermittelt dem Unternehmensregister die Rechnungslegung vor der Einstellung. | Übermittlung durch den Verpflichteten oder seinen beauftragten Dritten | 3 | 0 |
+| `hgb-company-register-agent-deposits` | Der beauftragte Dritte übermittelt Unterlagen zur dauerhaften Hinterlegung. | Übermittlung durch den Verpflichteten oder seinen beauftragten Dritten | 3 | 0 |
+| `hgb-company-register-agent-without-mandate` | Der Dritte ist für diese Unterlage nachweislich nicht beauftragt. | — | 4 | 0 |
+| `hgb-company-register-bafin-sends` | Die BaFin übermittelt ihre eigene Bekanntmachung nach Nr. 13. | Übermittlung der eigenen Bekanntmachung durch die BaFin | 3 | 0 |
+| `hgb-company-register-state-sends` | Die zuständige Landesjustizverwaltung übermittelt für den Originalzugang erforderliche Daten. | Erforderliche Übermittlung durch die zuständige Landesjustizverwaltung | 3 | 0 |
+| `hgb-company-register-state-need-absent` | Der Originalzugang setzt die konkrete Übermittlung nicht voraus. | — | 4 | 0 |
+| `hgb-company-register-necessary-matching` | Die nach Satz 2 erhaltenen Daten werden zur Zuordnung der Forumseinreichung benötigt. | Bereitstellung der erforderlichen Zuordnungsdaten · Verwendung im Rahmen der gebundenen Zuordnungsaufgabe | 0 | 0 |
+| `hgb-company-register-unrelated-purpose` | Der Bundesanzeiger-Betreiber möchte die Daten für einen anderen Zweck verwenden. | — | 2 | 0 |
+| `hgb-company-register-state-data-not-received` | Daten sind noch nicht nach Satz 2 von der Landesjustizverwaltung eingegangen. | — | 2 | 0 |
+| `hgb-company-register-incomplete-transfer` | Die gebotene Übermittlung nach § 116 Abs. 2 WpHG ist unvollständig. | Übermittlung unterliegt der BaFin-Überwachung · BaFin kann die konkrete Anordnung treffen · BaFin kann die Übermittlung auf Kosten des Pflichtigen vornehmen · Die bezeichnete WpHG-Regel ist im Rahmen dieser Aufsicht entsprechend anwendbar | 0 | 0 |
+| `hgb-company-register-proper-transfer` | Die gebotene Übermittlung ist vollständig und ordnungsgemäß. | Übermittlung unterliegt der BaFin-Überwachung · BaFin kann die konkrete Anordnung treffen | 2 | 0 |
+| `hgb-company-register-outside-supervision` | Die Information betrifft § 116 Abs. 3 WpHG und fällt außerhalb der Verweisung. | — | 4 | 0 |
+| `hgb-company-register-enforcement-open` | Erforderlichkeit der Anordnung ist offen und der Übermittlungsmangel ist streitig. | Übermittlung unterliegt der BaFin-Überwachung · Die bezeichnete WpHG-Regel ist im Rahmen dieser Aufsicht entsprechend anwendbar | 0 | 2 |
+| `hgb-company-register-official-print` | Amtlicher Ausdruck der eingestellten Rechnungslegung wird ohne Verzicht beantragt. | Beantragte Unterlage fällt in den Dienstleistungsumfang · Ausdruck ist als amtlicher Ausdruck zu fertigen | 1 | 0 |
+| `hgb-company-register-waived-certification` | Der Ausdruck wird mit Verzicht auf die Beglaubigung beantragt. | Beantragte Unterlage fällt in den Dienstleistungsumfang | 2 | 0 |
+| `hgb-company-register-trust-service-certification` | Für die elektronische Beglaubigung wird ein eIDAS-Vertrauensdienst verwendet. | Beantragte Unterlage fällt in den Dienstleistungsumfang · Die geprüfte elektronische Beglaubigung ist möglich | 1 | 0 |
+| `hgb-company-register-missing-trust-service` | Die elektronische Authentifizierung erfolgt ohne einschlägigen Vertrauensdienst. | Beantragte Unterlage fällt in den Dienstleistungsumfang | 2 | 0 |
+| `hgb-company-register-deposit-certification` | Elektronische Beglaubigung wird für eine nur hinterlegte Unterlage beantragt. | — | 3 | 0 |
+| `hgb-company-register-section-nine-c` | Das Ersuchen fällt unter den gesetzlich geregelten Austausch über Disqualifikationen. | Der nach § 9c qualifizierte Informationsaustausch gehört zur Registerführung | 0 | 0 |
+| `hgb-company-register-other-exchange` | Das Ersuchen fällt außerhalb des Informationsaustauschs nach § 9c. | — | 1 | 0 |
 
 ## Öffentlich-rechtliche Gewerbebeschränkungen nach § 7 HGB
 

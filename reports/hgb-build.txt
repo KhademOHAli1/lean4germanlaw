@@ -15,3 +15,8 @@ Wirksamkeit der Eintragung und Verordnungsermächtigung
 Prüfdatum 2026-12-10. python3 scripts/verify_hgb.py mit Lean 4.19.0 auf macOS arm64 und Apples Linker.
 § 8a HGB. Acht HGB-Normpakete mit 20 Lean-Nachweisen und 54 Fällen sowie neun gesonderten Gegenproben geprüft.
 Der Fassungsvergleich verweist weiterhin auf dieselben Einzelparagraphen. Die Paketquellen binden § 387 Abs. 2 FamFG und den ursprünglichen Wortlaut des § 8a Abs. 1 im EHUG ein.
+
+Unternehmensregister
+Prüfdatum 2026-12-10. § 8b HGB. Sauberer Build mit Lean 4.19.0 auf macOS arm64 und Apples Linker. Die abschließenden Prüfungen mit python3 scripts/verify_hgb.py bestätigten neun HGB-Normpakete, 28 Lean-Nachweise, 117 Fallläufe und 13 gesonderte Gegenproben. Acht erzeugte Berichte stimmten in zwei aufeinanderfolgenden Prüfungen bytegleich überein.
+Für alle 28 inventarisierten Aussagen des § 8b sind gestützte und widerlegte Folgenbefunde dokumentiert. Die Prüfung umfasst 63 neue Fälle und vier neue Gegenproben. Der Fassungsvergleich weist weiterhin keine Änderung der Einzelparagraphen aus.
+Die BGB-Quellenprüfung akzeptierte alle 598 vorhandenen Pakete weiterhin. Der Textauszug aus dem amtlichen Änderungsblatt zur eBAnzV wurde erneut aus dem archivierten PDF erzeugt und bytegleich bestätigt.

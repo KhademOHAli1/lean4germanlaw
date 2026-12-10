@@ -16,3 +16,11 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_eight_a_rejects_a_delegation_that_belongs_to_another_state' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_eight_b_refers_to_the_original_state_and_limits_the_reuse' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_eight_b_distinguishes_oversight_from_publication_inclusion' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_eight_b_substitution_requires_a_duty_even_when_filing_was_omitted' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_eight_b_applies_the_term_of_delegation_and_start_of_exchange' depends on axioms: [propext,
+ Quot.sound]

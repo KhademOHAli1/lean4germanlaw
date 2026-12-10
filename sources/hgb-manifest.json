@@ -109,6 +109,28 @@
             "bestimmten Datenspeicher aufgenommen ist",
             "unverändert in lesbarer Form wiedergegeben"
           ]
+        },
+        {
+          "pdfPage": 1,
+          "pinpoint": "Art. 1 Nr. 2 EHUG, ursprünglicher § 8b HGB",
+          "usedBy": [
+            "hgb.8b.1.1.electronic-register-operator"
+          ],
+          "excerpts": [
+            "vom Bundesministerium der Justiz elektronisch geführt"
+          ]
+        },
+        {
+          "pdfPage": 2,
+          "pinpoint": "Art. 1 Nr. 2 EHUG, ursprünglicher § 8b HGB",
+          "usedBy": [
+            "hgb.8b.3.2.state-transmission-for-original-access",
+            "hgb.8b.4.1.accounting-prints-and-certification"
+          ],
+          "excerpts": [
+            "Eröffnung eines Zugangs zu den Originaldaten",
+            "Erteilung von Ausdrucken sowie die Beglaubigung"
+          ]
         }
       ]
     }

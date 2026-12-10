@@ -184,14 +184,19 @@ def verify_external_sources(package):
                 or not nonempty_string(record["promulgationEvidence"])):
             raise ValueError(f"Abweichende Fassungsangaben oder fehlende Prüfgrenze für {identity}.")
         entries = require_list(record["sections"], f"Fundstellen für {identity}")
-        identifiers([entry["paragraph"] for entry in entries], f"Fundstellen für {identity}", r"[0-9]+[a-z]?")
-        available = sections(root)
+        identifiers([entry.get("provision", "§ " + entry.get("paragraph", "")) for entry in entries],
+                    f"Fundstellen für {identity}", r"(?:§ |Art )[0-9]+[a-z]?")
+        available = {node.findtext("metadaten/enbez"): node for node in root.findall("norm")}
         for entry in entries:
-            node = available.get(entry["paragraph"])
-            linked = identifiers(entry["usedBy"], f"Aussagen für {identity} § {entry['paragraph']}")
+            label = entry.get("provision", "§ " + entry.get("paragraph", ""))
+            node = available.get(label)
+            linked = identifiers(entry["usedBy"], f"Aussagen für {identity} {label}")
             if (node is None or node.get("doknr") != entry["xmlDocumentId"] or section_digest(node) != entry["sha256"]
                     or not nonempty_string(entry["pinpoint"]) or not linked or not linked <= claims):
-                raise ValueError(f"Quellenanker für {identity} § {entry['paragraph']} weicht ab.")
+                raise ValueError(f"Quellenanker für {identity} {label} weicht ab.")
+            for passage in require_list(entry.get("passages", []), f"Wortlautanker für {identity} {label}"):
+                if not matches_excerpt(node, passage):
+                    raise ValueError(f"Wortlautanker für {identity} {label} weicht ab.")
         if not entries:
             raise ValueError(f"Für {identity} fehlen zugeordnete Fundstellen.")
 
@@ -786,7 +791,9 @@ def markdown(report, json_path, case_archive=None, *, statute="BGB",
         if package.get("externalSources") or package.get("crossReferences"):
             lines += ["", "### Gelesene Quellen für externe Prämissen", ""]
             for entry in package.get("externalSources", []):
-                locators = ", ".join(f"§ {item['paragraph']} ({item['pinpoint']})" for item in entry["sections"])
+                locators = ", ".join(
+                    f"{item['provision'] if 'provision' in item else '§ ' + item['paragraph']} ({item['pinpoint']})"
+                    for item in entry["sections"])
                 lines.append(f"- {entry['statute']} {locators}. [Archiv](../{entry['path']}) · [Gesetze im Internet]({entry['url']})")
             for entry in package.get("crossReferences", []):
                 locators = ", ".join(item["citation"] for item in entry["provisions"])
