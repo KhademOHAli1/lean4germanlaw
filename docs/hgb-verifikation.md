@@ -167,6 +167,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 65 prüft die geschäftsbezogene Provisionsabrede und die genaue Reichweite des Verweises auf § 87 Abs. 1 und 3 sowie §§ 87a bis 87c. Die Fälle unterscheiden den Abschluss während und nach dem Dienstverhältnis sowie gesonderte Umsatzprämien. [BAG, 8 AZR 67/15, Rn. 77–78](../sources/originals/bag-8-azr-67-15/8-AZR-67-15.pdf) [Quellenakte](../sources/hgb-packages/employee-commission.json)
 
+§ 75 prüft die schriftliche und fristgerechte Lossagung nach Kündigung. Die Fälle unterscheiden den erheblichen persönlichen Anlass und die bei der Kündigung erklärte volle Leistungszusage. Absatz 3 gilt in seiner Neufassung seit dem 1. Januar 2025. [BGBl. 2024 I Nr. 323](../sources/originals/bgbl-2024-i-323/regelungstext.pdf) · [BAG, 10 AZR 260/14, Rn. 12–15](../sources/originals/bag-10-azr-260-14/10-AZR-260-14.pdf) [Quellenakte](../sources/hgb-packages/employee-noncompete-termination.json)
+
 ## Aufrufe
 
 ```bash

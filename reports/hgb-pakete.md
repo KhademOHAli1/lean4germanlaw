@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-76 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 446 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 76 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 76 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+77 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 453 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 77 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 77 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 275 Beweisterme und 758 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1775 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 280 Beweisterme und 765 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1789 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 446 der 446 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 453 der 453 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 76 | 37 |
+| 1 · Handelsstand | 113 | 77 | 36 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -1637,6 +1637,53 @@ Für 446 der 446 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-employee-noncompete-limits-third-party` | Ein Elternteil übernimmt die Verpflichtung an Stelle der Gehilfin. | Die Übernahme an Stelle des Gehilfen macht die Vereinbarung nichtig | 7 | 0 |
 | `hgb-employee-noncompete-limits-independently-immoral` | Die gesonderte Würdigung ergibt einen Verstoß gegen die guten Sitten. | Sittenwidrigkeit begründet selbständig Nichtigkeit | 7 | 0 |
 | `hgb-employee-noncompete-limits-interest-age-open` | Schutzinteresse und Alter bei Abschluss sind ungeklärt. | — | 5 | 3 |
+
+## Lossagung bei Kündigung nach § 75 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/employee-noncompete-termination.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/EmployeeNoncompeteTerminationCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 75 | 7 | 7 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Das Paket prüft Kündigungen, die seit dem 1. Januar 2025 zugehen. § 75 Abs. 3 in der gepinnten Fassung übernimmt das beiderseitige Wahlrecht, das das BAG zur älteren nichtigen Fassung entwickelt hat. Die Auslegung von Altfällen und die richterrechtliche Erweiterung auf eine erkennbar als milderes Mittel erklärte ordentliche Arbeitgeberkündigung bleiben eigenständig zu beurteilen.
+- Die Wirksamkeit der ordentlichen Kündigung, der erhebliche Anlass in der Person des Gehilfen und die rechtliche Zuordnung der vollen Leistungszusage zur Kündigung sind einzelfallbezogene Prämissen. Das Paket prüft eine bezeichnete Lossagung und einen Bezugsmonat der Karenz. Der Zeitpunkt etwaiger vorausgegangener Erklärungen bleibt eigenständig zu ermitteln.
+
+### Gelesene Quellen für externe Prämissen
+
+- BGB § 626 (§ 626 Abs. 1 BGB, wichtiger Grund), § 623 (§ 623 BGB, Form der Kündigung), § 126 (§ 126 Abs. 1 BGB, Schriftform), § 130 (§ 130 Abs. 1 Satz 1 BGB, Zugang der Erklärung), § 187 (§ 187 Abs. 1 BGB, Fristbeginn), § 188 (§ 188 Abs. 3 BGB, fehlender Kalendertag), § 193 (§ 193 BGB, Verschiebung des Fristendes). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+- HGB § 74b (§ 74b Abs. 1 HGB, Monatsendzahlung). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 20/11306, Entwurf des Vierten Bürokratieentlastungsgesetzes, S. S. 85. [Archiv](../sources/originals/bt-drs-20-11306/2011306.pdf) · [Bundestag](https://dserver.bundestag.de/btd/20/113/2011306.pdf)
+
+### Amtliche Verkündung und zeitliche Zuordnung
+
+- BGBl. 2024 I Nr. 323, Art. 1 Nr. 1 Buchst. a, § 626 BGB in § 75 Abs. 1 HGB, Art. 1 Nr. 1 Buchst. b, Neufassung von § 75 Abs. 3 HGB, Art. 74 Abs. 1, Inkrafttreten. Art. 1 Nr. 1 tritt nach Art. 74 Abs. 1 am 1. Januar 2025 in Kraft. [Archiv](../sources/originals/bgbl-2024-i-323/regelungstext.pdf) · [Bundesgesetzblatt](https://www.recht.bund.de/bgbl/1/2024/323/regelungstext.pdf?__blob=publicationFile&v=3)
+
+### Veröffentlichte Rechtsprechung
+
+- BAG, Urteil vom 7. Juli 2015 – 10 AZR 260/14, 10 AZR 260/14, Rn. 12–13, Nichtigkeit der damaligen Regelung zur Karenzentschädigung, Rn. 14, beiderseitiges Wahlrecht und rechtzeitige Erklärung. [Archiv](../sources/originals/bag-10-azr-260-14/10-AZR-260-14.pdf) · [Gericht](https://www.bundesarbeitsgericht.de/wp-content/uploads/2021/01/10-AZR-260-14.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-employee-noncompete-termination-employee-notice` | Die Gehilfin kündigt fristlos wegen einer schweren Pflichtverletzung des Prinzipals und erklärt schriftlich die Lossagung. | Die Gehilfin hat nach § 626 BGB wegen der Pflichtverletzung des Prinzipals gekündigt · Das Wettbewerbsverbot wird nach der Kündigung der Gehilfin durch ihre Lossagung unwirksam | 6 | 0 |
+| `hgb-employee-noncompete-termination-month-last-workday` | Auf die Kündigung am 29. Januar folgt im Februar ein Monatsende am Sonntag. Die Erklärung geht am Montag ein. | Die Gehilfin hat nach § 626 BGB wegen der Pflichtverletzung des Prinzipals gekündigt · Das Wettbewerbsverbot wird nach der Kündigung der Gehilfin durch ihre Lossagung unwirksam | 6 | 0 |
+| `hgb-employee-noncompete-termination-outside-month` | Die Erklärung geht erst am Dienstag nach dem verlängerten Fristende ein. | Die Gehilfin hat nach § 626 BGB wegen der Pflichtverletzung des Prinzipals gekündigt | 7 | 0 |
+| `hgb-employee-noncompete-termination-calendar-open` | Für den Montag fehlt der örtliche Feiertagsbefund. | Die Gehilfin hat nach § 626 BGB wegen der Pflichtverletzung des Prinzipals gekündigt | 6 | 1 |
+| `hgb-employee-noncompete-termination-another-reason` | Die Kündigung beruht nicht auf der bezeichneten Pflichtverletzung. | — | 8 | 0 |
+| `hgb-employee-noncompete-termination-ordinary-dismissal` | Der Prinzipal kündigt. Es gibt weder einen erheblichen persönlichen Anlass noch eine volle Leistungszusage. | Die Gehilfin löst das Verbot nach Arbeitgeberkündigung durch ihre Lossagung | 7 | 0 |
+| `hgb-employee-noncompete-termination-personal-reason` | Die Kündigung hat einen erheblichen Anlass in der Person der Gehilfin. | Ein erheblicher Anlass in der Person der Gehilfin schließt ihre Lossagung nach Absatz 2 aus | 7 | 0 |
+| `hgb-employee-noncompete-termination-wrong-form` | Die Akte enthält eine Vertragsurkunde beider Parteien anstelle der einseitigen Lossagung. | — | 8 | 0 |
+| `hgb-employee-noncompete-termination-full-offer` | Der Prinzipal verspricht bei Ausspruch der Kündigung die vollen letzten Vertragsleistungen für die ganze Karenz. | Das bei Kündigung abgegebene volle Leistungsangebot schließt die Lossagung nach Absatz 2 aus · Die Regeln des § 74b sind auf die zugesagten vollen Leistungen entsprechend anzuwenden · Fälligkeit und Berechnung der geprüften vollen Leistung entsprechen § 74b | 5 | 0 |
+| `hgb-employee-noncompete-termination-partial-offer` | Die bindende Zusage unterschreitet die vollen letzten Vertragsleistungen um eine Einheit. | Die Gehilfin löst das Verbot nach Arbeitgeberkündigung durch ihre Lossagung | 7 | 0 |
+| `hgb-employee-noncompete-termination-late-offer` | Die Zusage erreicht die Gehilfin erst am Tag nach der Kündigung. | Die Gehilfin löst das Verbot nach Arbeitgeberkündigung durch ihre Lossagung | 7 | 0 |
+| `hgb-employee-noncompete-termination-personal-reason-open` | Der erhebliche Anlass in der Person der Gehilfin ist ungeklärt. | — | 6 | 2 |
+| `hgb-employee-noncompete-termination-employer-election` | Der Prinzipal kündigt wirksam außerordentlich wegen eines Vertragsverstoßes der Gehilfin und erklärt schriftlich die Lossagung. | Ein erheblicher Anlass in der Person der Gehilfin schließt ihre Lossagung nach Absatz 2 aus · Bei außerordentlicher Kündigung wegen des Vertragsverstoßes der Gehilfin löst die fristgerechte Lossagung das Verbot | 6 | 0 |
+| `hgb-employee-noncompete-termination-employer-no-election` | Nach derselben wirksamen Kündigung geht keine Lossagung zu. | Ein erheblicher Anlass in der Person der Gehilfin schließt ihre Lossagung nach Absatz 2 aus | 7 | 0 |
 
 ## Form und Pflichtentschädigung des Wettbewerbsverbots nach § 74 HGB
 

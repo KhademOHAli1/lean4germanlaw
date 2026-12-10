@@ -388,3 +388,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.employee65_earlier_qualified_offer_resolves_unsettled_post_contract_timing' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.hgb75_reversing_the_notice_addressee_disables_lossagung' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.hgb75_full_offer_covers_duration_and_uses_section74b_for_matching_basis' depends on axioms: [propext,
+ Quot.sound]
