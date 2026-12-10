@@ -163,6 +163,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 395 prüft das Indossament beim übernommenen Wechselankauf auf übliche Form und vorbehaltlose Indossierung. [Quellenakte](../sources/hgb-packages/commission-395.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission395Counterexamples.lean)
 
+§ 396 unterscheidet die regelmäßige Provision und ihre Fortgeltung bei Nichtausführung von Aufwendungsersatz und Nutzungsvergütung für eigene Mittel. [Quellenakte](../sources/hgb-packages/commission-396.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission396Counterexamples.lean)
+
 ## Aufrufe
 
 ```bash

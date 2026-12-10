@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-73 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 436 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 73 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 73 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+74 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 440 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 74 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 74 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 266 Beweisterme und 752 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1769 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 269 Beweisterme und 756 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1783 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 436 der 436 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 440 der 440 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 13 | 137 |
+| 4 · Handelsgeschäfte | 150 | 14 | 136 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -1320,6 +1320,46 @@ Für 436 der 436 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commission-395-reservations-disputed` | Üblichkeit und Vorbehalt bleiben im Sachverhalt ungeklärt. | — | 0 | 2 |
 | `hgb-commission-395-other-bill` | Das Indossament bezieht sich auf einen anderen Wechsel. | — | 2 | 0 |
 | `hgb-commission-395-sale-not-purchase` | Der Kommissionsauftrag betrifft den Verkauf eines Wechsels. | — | 2 | 0 |
+
+## Provision, Auslieferungsprovision und Aufwendungsersatz nach § 396 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commission-396.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/Commission396Cases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 396 | 4 | 4 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Das Modell verwendet die Einordnung nach § 383 HGB. Die entsprechende Anwendung auf weitere Geschäfte oder Werkgegenstände ist Gegenstand des § 406.
+- Der Abschluss und die Ausführung des Ausführungsgeschäfts werden als nachgewiesene Zeitpunkte zugrunde gelegt. Teilausführung und die Höhe der Vergütungen hängen vom konkreten Vertrag und Handelsbrauch ab.
+- Die ausschließliche Risikosphäre des Kommittenten ist aufgrund der nachgewiesenen Ursachen zu beurteilen. Eigenes Verschulden ist keine zusätzliche Voraussetzung.
+- Der Nachweis zu Abs. 2 betrifft die Benutzung eigener Einrichtungen. Ersatz sonstiger Aufwendungen und Freistellung bleiben nach dem BGB gesondert zu beurteilen.
+
+### Gelesene Quellen für externe Prämissen
+
+- BGB § 670 (§ 670 BGB, Aufwendungsersatz bei rechtlich erforderlichem Aufwand), § 675 (§ 675 Abs. 1 BGB, entsprechende Anwendung des Auftragsrechts auf Geschäftsbesorgungsverträge). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- Bundesgerichtshof, Urteil über einen Versteigerungsauftrag, BGH, Urteil vom 16. Mai 2013 – IX ZR 204/11, Rn. 25, Rn. 25, Provisionsanspruch bei ausschließlich dem Kommittenten zuzurechnender Nichtausführung. [Archiv](../sources/originals/bgh-ix-zr-204-11/IX_ZR_204-11.pdf) · [Gericht](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2011/IX_ZR_204-11.pdf?__blob=publicationFile&v=1)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commission-396-fulfilled-transaction` | Die Parteien haben das Ausführungsgeschäft durchgeführt. Die Lagerung im eigenen Lager war erforderlich. | Die Ausführung begründet den gewöhnlichen Provisionsanspruch · Die Vergütung für die Benutzung der eigenen Einrichtung gehört zum Aufwendungsersatz | 2 | 0 |
+| `hgb-commission-396-nonexecution-no-special-ground` | Das Geschäft bleibt unausgeführt und eine Sondervoraussetzung ist ausgeschlossen. | Die Vergütung für die Benutzung der eigenen Einrichtung gehört zum Aufwendungsersatz | 3 | 0 |
+| `hgb-commission-396-customary-delivery-commission` | Das Geschäft bleibt unausgeführt. Am maßgeblichen Ort ist eine Auslieferungsprovision üblich. | Trotz ausgebliebener Ausführung besteht eine ortsübliche Auslieferungsprovision · Die Vergütung für die Benutzung der eigenen Einrichtung gehört zum Aufwendungsersatz | 2 | 0 |
+| `hgb-commission-396-exclusive-principal-risk` | Der Vertrag ist geschlossen. Seine Ausführung scheitert ausschließlich in der Risikosphäre des Kommittenten. | Die ausschließliche Risikosphäre des Kommittenten begründet Provision trotz Nichtausführung · Die Vergütung für die Benutzung der eigenen Einrichtung gehört zum Aufwendungsersatz | 2 | 0 |
+| `hgb-commission-396-only-preliminary-negotiations` | Es fehlt an einem abgeschlossenen Ausführungsgeschäft. | Die Vergütung für die Benutzung der eigenen Einrichtung gehört zum Aufwendungsersatz | 3 | 0 |
+| `hgb-commission-396-disputed-risk` | Die Parteien bestreiten, wessen Risikosphäre allein für das Scheitern verantwortlich ist. | Die Vergütung für die Benutzung der eigenen Einrichtung gehört zum Aufwendungsersatz | 2 | 1 |
+| `hgb-commission-396-execution-unknown` | Eine Auslieferungsprovision ist üblich. Ob ausgeführt wurde, ist ungeklärt. | Die Vergütung für die Benutzung der eigenen Einrichtung gehört zum Aufwendungsersatz | 1 | 2 |
+| `hgb-commission-396-another-transaction` | Der Vertragsschluss und die Ausführung betreffen einen anderen Auftrag. | Die Vergütung für die Benutzung der eigenen Einrichtung gehört zum Aufwendungsersatz | 3 | 0 |
+| `hgb-commission-396-premature-execution` | Das behauptete Ausführungsdatum liegt vor dem Vertragsabschluss. | Die Vergütung für die Benutzung der eigenen Einrichtung gehört zum Aufwendungsersatz | 3 | 0 |
+| `hgb-commission-396-own-transport` | Das eigene Fahrzeug wird in erforderlicher Weise benutzt. | Die Vergütung für die Benutzung der eigenen Einrichtung gehört zum Aufwendungsersatz | 3 | 0 |
+| `hgb-commission-396-unnecessary-storage` | Das Lager wird benutzt. Die Benutzung durfte nicht für erforderlich gehalten werden. | Die Ausführung begründet den gewöhnlichen Provisionsanspruch | 3 | 0 |
+| `hgb-commission-396-no-actual-use` | Das eigene Fahrzeug war verfügbar und wurde tatsächlich nicht eingesetzt. | Die Ausführung begründet den gewöhnlichen Provisionsanspruch | 3 | 0 |
+| `hgb-commission-396-expense-for-another-commission` | Der Lagerbeleg gehört zu einem anderen Auftrag. | Die Ausführung begründet den gewöhnlichen Provisionsanspruch | 3 | 0 |
+| `hgb-commission-396-facility-not-classified` | Die Zuordnung der benutzten Einrichtung zum Kommissionär ist ungeklärt. | Die Ausführung begründet den gewöhnlichen Provisionsanspruch | 2 | 1 |
 
 ## Beleihung und Verordnungsermächtigungen nach § 9a HGB
 

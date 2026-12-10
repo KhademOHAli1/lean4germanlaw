@@ -380,3 +380,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_395_later_endorsement_changes_result_at_actual_cutoff' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_396_risk_and_custom_do_not_carry_to_a_different_commission' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_396_successful_performance_does_not_make_an_unused_facility_reimbursable' depends on axioms: [propext,
+ Quot.sound]
