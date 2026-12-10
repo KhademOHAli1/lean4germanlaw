@@ -2791,6 +2791,11 @@ gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.Ordinance.authorizedWithoutBun
 gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.OrdinanceTopic.covered : Unit
 gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.PaperSignature.reproductionSuffices : Unit
 gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.PaperSignature.satisfies : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptTradition.Possession.existsAt : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptTradition.Tradition.eventInstant : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptTradition.Tradition.firstEquivalent : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptTradition.Tradition.possessionAtEvent : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptTradition.Tradition.transferEquivalent : Unit
 gllProof
   GermanLegalLean.HGB.WarehouseReceiptDelivery.Examples.demand_requires_formal_legitimation_and_existing_quantity : Unit
 gllProof
@@ -2818,6 +2823,10 @@ gllProof
 gllProof
   GermanLegalLean.HGB.WarehouseReceiptIssue.Examples.rulemaking_requires_joint_agreement_and_a_covered_topic : Unit
 gllProof GermanLegalLean.HGB.WarehouseReceiptIssue.Examples.the_keeper_can_add_a_useful_entry : Unit
+gllProof
+  GermanLegalLean.HGB.WarehouseReceiptTradition.Examples.first_issuance_with_possession_substitutes_for_physical_delivery : Unit
+gllProof
+  GermanLegalLean.HGB.WarehouseReceiptTradition.Examples.later_transfer_requires_qualifying_possession_at_that_transfer : Unit
 'GermanLegalLean.HGB.WarehouseReceiptDelivery.Deduction.keeperSigned' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.WarehouseReceiptDelivery.Deduction.permitsPartialDelivery' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.WarehouseReceiptDelivery.Deduction.recorded' depends on axioms: [propext, Quot.sound]
@@ -2897,3 +2906,12 @@ gllProof GermanLegalLean.HGB.WarehouseReceiptIssue.Examples.the_keeper_can_add_a
 'GermanLegalLean.HGB.WarehouseReceiptIssue.OrdinanceTopic.covered' does not depend on any axioms
 'GermanLegalLean.HGB.WarehouseReceiptIssue.PaperSignature.reproductionSuffices' does not depend on any axioms
 'GermanLegalLean.HGB.WarehouseReceiptIssue.PaperSignature.satisfies' does not depend on any axioms
+'GermanLegalLean.HGB.WarehouseReceiptTradition.Examples.first_issuance_with_possession_substitutes_for_physical_delivery' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.WarehouseReceiptTradition.Examples.later_transfer_requires_qualifying_possession_at_that_transfer' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.WarehouseReceiptTradition.Possession.existsAt' does not depend on any axioms
+'GermanLegalLean.HGB.WarehouseReceiptTradition.Tradition.eventInstant' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.WarehouseReceiptTradition.Tradition.firstEquivalent' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.WarehouseReceiptTradition.Tradition.possessionAtEvent' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.WarehouseReceiptTradition.Tradition.transferEquivalent' depends on axioms: [propext, Quot.sound]

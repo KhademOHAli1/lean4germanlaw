@@ -165,6 +165,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 475f unterscheidet Einwendungen gegen dokumentierte Erklärungen, aus dem Lagerscheininhalt und unmittelbar gegen den Berechtigten. Ein bloßer Verweis begründet keinen Lagerscheininhalt. [Quellenakte](../sources/hgb-packages/warehouse-receipt-defenses.json)
 
+§ 475g prüft Begebung und Übertragung als Übergabeersatz und verlangt den Besitz am identischen Lagergut im maßgeblichen Zeitpunkt. [Quellenakte](../sources/hgb-packages/warehouse-receipt-tradition.json)
+
 ## Aufrufe
 
 ```bash

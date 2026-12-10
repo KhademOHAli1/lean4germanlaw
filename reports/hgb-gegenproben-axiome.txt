@@ -392,3 +392,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_475f_validity_objection_does_not_require_written_defence_term' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_475g_later_possession_does_not_substitute_for_earlier_possession' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_475g_paper_transfer_does_not_replace_the_right_goods' depends on axioms: [propext,
+ Quot.sound]

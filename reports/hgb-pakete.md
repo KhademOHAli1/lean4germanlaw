@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-75 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 465 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 75 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 75 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+76 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 467 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 76 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 76 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 284 Beweisterme und 827 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1840 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 286 Beweisterme und 832 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1849 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 465 der 465 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 467 der 467 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 15 | 135 |
+| 4 · Handelsgeschäfte | 150 | 16 | 134 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -3812,3 +3812,36 @@ Für 465 der 465 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-warehouse-receipt-issue-electronic-record-authenticity-open` | Ob sich der Aussteller technisch verifizieren lässt, steht noch nicht fest. | Der Lagerhalter stellt nach Übernahme einen Lagerschein aus · Ausstellungsort und -tag sind angegeben · Name und Anschrift des Einlagerers sind angegeben · Name und Anschrift des Lagerhalters sind angegeben · Einlagerungsort und -tag sind angegeben · Die Bezeichnung von Gut und Verpackung entspricht der Sollangabe · Anzahl, Zeichen und Nummern der Packstücke sind angegeben · Rohgewicht oder sonstige Menge ist angegeben · Die Sollangabe zur Sammellagerung ist gewahrt · Der Lagerhalter darf die weitere Angabe aufnehmen · Die Papierfassung ist vom Lagerhalter unterzeichnet · Die geprüfte Regelung ist ohne Zustimmung des Bundesrates von der Verordnungsermächtigung erfasst | 1 | 1 |
 | `hgb-warehouse-receipt-issue-ordinance-overreaches` | Die Verordnung soll zusätzlich einen sachfremden Vorgang regeln. | Der Lagerhalter stellt nach Übernahme einen Lagerschein aus · Ausstellungsort und -tag sind angegeben · Name und Anschrift des Einlagerers sind angegeben · Name und Anschrift des Lagerhalters sind angegeben · Einlagerungsort und -tag sind angegeben · Die Bezeichnung von Gut und Verpackung entspricht der Sollangabe · Anzahl, Zeichen und Nummern der Packstücke sind angegeben · Rohgewicht oder sonstige Menge ist angegeben · Die Sollangabe zur Sammellagerung ist gewahrt · Der Lagerhalter darf die weitere Angabe aufnehmen · Die Papierfassung ist vom Lagerhalter unterzeichnet · Die elektronische Aufzeichnung ist dem Lagerschein gleichgestellt | 2 | 0 |
 | `hgb-warehouse-receipt-issue-ordinance-consent-open` | Das Einvernehmen zwischen den Ministerien ist ungeklärt. | Der Lagerhalter stellt nach Übernahme einen Lagerschein aus · Ausstellungsort und -tag sind angegeben · Name und Anschrift des Einlagerers sind angegeben · Name und Anschrift des Lagerhalters sind angegeben · Einlagerungsort und -tag sind angegeben · Die Bezeichnung von Gut und Verpackung entspricht der Sollangabe · Anzahl, Zeichen und Nummern der Packstücke sind angegeben · Rohgewicht oder sonstige Menge ist angegeben · Die Sollangabe zur Sammellagerung ist gewahrt · Der Lagerhalter darf die weitere Angabe aufnehmen · Die Papierfassung ist vom Lagerhalter unterzeichnet · Die elektronische Aufzeichnung ist dem Lagerschein gleichgestellt | 1 | 1 |
+
+## Begebung und Übertragung als Übergabeersatz nach § 475g HGB
+
+[Quellenzuordnung](../sources/hgb-packages/warehouse-receipt-tradition.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/WarehouseReceiptTraditionCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 475g | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Aussage betrifft die Gleichwirkung mit der Übergabe. Die übrigen Voraussetzungen des jeweiligen dinglichen Rechtserwerbs sind gesondert zu prüfen.
+- Die konkrete Übertragungsform und die Voraussetzungen eines Besitzmittlungsverhältnisses sind Tatsachenprämissen. Das Modell prüft Identität von Lagerhalter und Gut sowie den Zeitpunkt.
+
+### Gelesene Quellen für externe Prämissen
+
+- BGB § 868 (§ 868 BGB, mittelbarer Besitz), § 929 (§ 929 Satz 1 BGB, Einigung und Übergabe). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- Entwurf eines Gesetzes zur Reform des Seehandelsrechts, BT-Drs. 17/10309, S. 62. [Archiv](../sources/originals/bt-drs-17-10309/1710309.pdf) · [Bundestag](https://dserver.bundestag.de/btd/17/103/1710309.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-warehouse-receipt-tradition-first-taker` | Bei Begebung an die im Lagerschein benannte Empfängerin hat der Lagerhalter das Gut unmittelbar in Besitz. | Die Begebung an den benannten Empfänger steht der Übergabe des Lagerguts gleich | 1 | 0 |
+| `hgb-warehouse-receipt-tradition-without-possession` | Der Lagerhalter hat den Besitz an der Ware bei der Begebung bereits verloren. | — | 2 | 0 |
+| `hgb-warehouse-receipt-tradition-unrelated-goods` | Die Besitzfeststellung betrifft eine andere Palette. | — | 2 | 0 |
+| `hgb-warehouse-receipt-tradition-different-first-taker` | Der erste Nehmer ist im Lagerschein nicht als empfangsberechtigt benannt. | — | 2 | 0 |
+| `hgb-warehouse-receipt-tradition-indirect-possession` | Bei der weiteren Übertragung hält ein Besitzmittler dieselbe Palette für den Lagerhalter. | Die Übertragung an den Dritten steht der Übergabe des Lagerguts gleich | 1 | 0 |
+| `hgb-warehouse-receipt-tradition-historical-possession` | Der Besitz des Lagerhalters ist nur zum Zeitpunkt der ersten Begebung belegt. | — | 2 | 0 |
+| `hgb-warehouse-receipt-tradition-invalid-transfer` | Der spätere Besitzer hat den Schein nicht wirksam übertragen erhalten. | — | 2 | 0 |
+| `hgb-warehouse-receipt-tradition-custodian-mismatch` | Die Feststellung bezeichnet den Lagerhalter selbst als seinen Besitzmittler. | — | 2 | 0 |
+| `hgb-warehouse-receipt-tradition-possession-open` | Ob der Lagerhalter im Übertragungszeitpunkt noch Besitz hatte, ist ungeklärt. | — | 1 | 1 |
