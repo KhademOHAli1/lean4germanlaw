@@ -7,7 +7,7 @@ Geprüfter Normenstand `hgb-gii-xml-20261204-215503` mit 814 XML-Datensätzen un
 |---|---|---:|---:|---:|---:|
 | `010010` | Kaufleute | 6 | 6 | 0 | 0 |
 | `010020` | Handelsregister; Unternehmensregister | 23 | 23 | 0 | 0 |
-| `010030` | Handelsfirma | 20 | 7 | 0 | 13 |
+| `010030` | Handelsfirma | 20 | 8 | 0 | 12 |
 | `010040` | Handelsbücher | 0 | 0 | 0 | 0 |
 | `010050` | Prokura und Handlungsvollmacht | 11 | 0 | 0 | 11 |
 | `010060` | Handlungsgehilfen und Handlungslehrlinge | 19 | 0 | 0 | 19 |

@@ -196,3 +196,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_twenty_four_a_consent_for_one_partner_does_not_apply_to_both' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_twenty_five_publication_or_notice_changes_the_relevant_third_party_result' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_twenty_five_consent_affects_the_receivable_fiction_independently_of_debt_liability' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_twenty_five_incomplete_insolvency_evidence_is_distinct_from_the_opened_estate' depends on axioms: [propext,
+ Quot.sound]

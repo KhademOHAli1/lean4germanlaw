@@ -83,6 +83,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 24 prüft die Fortführung der bisherigen Firma bei Aufnahme, Eintritt oder Ausscheiden eines Gesellschafters. Ein im Namen bezeichneter ausgeschiedener Gesellschafter oder seine verfügungsbefugten Erben müssen ausdrücklich zustimmen. Die Gegenproben betreffen den gleichzeitigen Eintritt einer anderen Person, eine auf eine fremde Firma bezogene Erklärung und mehrere ausscheidende Namensträger. [Quellenakte](../sources/hgb-packages/firm-continuation-on-partner-change.json) · [BGBl. I 1998 S. 1474](../sources/originals/bgbl-1998-i-38-s1474/bgbl1_1998_38.pdf) · [BGH, II ZR 142/88](https://dejure.org/1989,1661)
 
+§ 25 prüft die Haftung des Erwerbers für betriebliche Altverbindlichkeiten und die Forderungsfiktion gegenüber dem Schuldner. Die Fälle unterscheiden tatsächliche Firmenfortführung, werbende Bezeichnung und Erwerb aus einer eröffneten Insolvenz einschließlich Eigenverwaltung. Eine abweichende Vereinbarung wirkt bei zeitnaher Eintragung und Bekanntmachung oder rechtzeitiger Einzelmitteilung. Ohne Firmenfortführung werden ein besonderer Verpflichtungsgrund und eine handelsübliche Kundmachung durch den Erwerber geprüft. [Quellenakte](../sources/hgb-packages/acquirer-liability-on-firm-continuation.json) · [BGH, II ZR 457/18](../sources/originals/bgh-ii-zr-457-18/II_ZR_457-18.pdf) · [OLG Hamm, 27 W 9/14](https://nrwe.justiz.nrw.de/olgs/hamm/j2014/27_W_9_14_Beschluss_20140227.html)
+
 ## Aufrufe
 
 ```bash

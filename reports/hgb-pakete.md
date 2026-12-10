@@ -2,19 +2,89 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-36 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 291 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 36 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 36 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+37 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 295 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 37 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 37 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 134 Beweisterme und 469 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1023 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 138 Beweisterme und 483 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1065 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 291 der 291 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 295 der 295 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 36 | 78 |
+| 1 · Handelsstand | 114 | 37 | 77 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
 | 5 · Seehandel | 144 | 0 | 144 |
+
+## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/acquirer-liability-on-firm-continuation.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/AcquirerLiabilityOnFirmContinuationCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 25 | 4 | 4 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die tatsächliche Fortführung des Betriebs und die erkennbare Firmenkontinuität werden anhand eigenständig festgestellter Umstände beurteilt.
+- Der Beginn und die Rechtzeitigkeit der Publizitäts- und Benachrichtigungsvorgänge richten sich nach dem konkreten Fall. Eine starre Zahl von Tagen ist im Normpaket nicht vorgegeben.
+- Die gesetzliche Schuldhaftung, die Forderungsfiktion gegenüber dem Schuldner und die besondere Verpflichtungsgrundlage haben eigene Voraussetzungen. Ansprüche aus anderen Vorschriften, die Resthaftung des Veräußerers und der Erbfall werden gesondert beurteilt.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 10 (§ 10 Abs. 1 HGB, Bekanntmachung der Registereintragung), § 17 (§ 17 Abs. 1 HGB, Namensfunktion im Geschäftsverkehr). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 398 (§ 398 BGB, rechtsgeschäftliche Abtretung), § 414 (§ 414 BGB, Vertrag zur Schuldübernahme). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- OLG Saarbrücken, Beschluss vom 16. Januar 2018 – 5 W 73/17, Entscheidungsabdruck DNotI, 5 W 73/17, Gründe II.2.b, firmenmäßige Verwendung statt bloßer Werbung. [Archiv](../sources/originals/olg-saarbruecken-5-w-73-17/5_W_73-17.pdf) · [Gericht](https://www.dnoti.de/download/?cHash=556bcab20c8dd9894218c2e103286298&tx_dnotionlineplusapi_download%5Bnodeid%5D=40e43511-40ae-4079-a977-27dcb2e40318)
+- BGH, Urteil vom 3. Dezember 2019 – II ZR 457/18, Entscheidungsabdruck DNotI, II ZR 457/18, Rn. 8–9, Erwerb im eröffneten Insolvenzverfahren einschließlich Eigenverwaltung. [Archiv](../sources/originals/bgh-ii-zr-457-18/II_ZR_457-18.pdf) · [Gericht](https://www.dnoti.de/download/?cHash=c48ddfe0ef2c0be4669b664b2425f48a&tx_dnotionlineplusapi_download%5Bnodeid%5D=8306528e-01c1-4b31-a4ce-fce4bfc7cf14)
+- OLG Hamm, Beschluss vom 27. Februar 2014 – 27 W 9/14, 27 W 9/14, Gründe, Unverzüglichkeit von Eintragung und Bekanntmachung. [Archiv](../sources/originals/olg-hamm-27-w-9-14/27_W_9_14_Beschluss_20140227.html) · [Gericht](https://nrwe.justiz.nrw.de/olgs/hamm/j2014/27_W_9_14_Beschluss_20140227.html)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-acquirer-liability-usual-acquisition` | Der Käufer führt den bestehenden Handelsbetrieb und seine Firma tatsächlich weiter. | Der Erwerber haftet für die konkret bezeichnete Altverbindlichkeit | 0 | 0 |
+| `hgb-acquirer-liability-successor-suffix` | Der führende Firmenkern bleibt trotz Nachfolgezusatz im Verkehr wiedererkennbar. | Der Erwerber haftet für die konkret bezeichnete Altverbindlichkeit | 0 | 0 |
+| `hgb-acquirer-liability-separated-assets` | Die Übernahme einzelner Vermögensgegenstände setzt den Betrieb nicht im Kern fort. | — | 1 | 0 |
+| `hgb-acquirer-liability-name-only-in-advertising` | Die alte Bezeichnung wird bloß werbend und nicht als Firma verwendet. | — | 1 | 0 |
+| `hgb-acquirer-liability-inheritance-separate-route` | Der Betrieb geht durch Erbfolge über. Die Haftung des Erben hat ihre eigene Rechtsgrundlage. | — | 1 | 0 |
+| `hgb-acquirer-liability-opened-insolvency` | Der Kauf erfolgt aus der Masse im eröffneten Insolvenzverfahren. | — | 1 | 0 |
+| `hgb-acquirer-liability-opened-insolvency-in-self-administration` | Der Schuldner veräußert nach Eröffnung des Insolvenzverfahrens in Eigenverwaltung. | — | 1 | 0 |
+| `hgb-acquirer-liability-insolvency-status-open` | Ob der Betrieb aus der Masse eines eröffneten Verfahrens erworben wurde, bleibt offen. | — | 0 | 1 |
+| `hgb-acquirer-liability-private-debt` | Der Vorinhaber begründete die Verbindlichkeit außerhalb des Handelsgeschäfts. | — | 1 | 0 |
+| `hgb-acquirer-liability-other-business-debt` | Die Verbindlichkeit betrifft ein anderes Unternehmen des Vorinhabers. | — | 1 | 0 |
+| `hgb-acquirer-liability-debt-arose-later` | Die Verbindlichkeit entstand erst nach dem Inhaberwechsel. | — | 1 | 0 |
+| `hgb-acquirer-liability-continuity-unresolved` | Ob die gewählte Firmenführung den bisherigen Betrieb im Verkehr erkennen lässt, bleibt offen. | — | 0 | 1 |
+| `hgb-acquirer-liability-consent-to-firm-continuation` | Der bisherige Inhaber willigt für diese Fortführung ein. | Die Forderung gilt dem Schuldner gegenüber als übergegangen | 0 | 0 |
+| `hgb-acquirer-liability-authorised-heirs-consent` | Die verfügungsbefugten Erben willigen für dieses Geschäft und diesen Erwerber ein. | Die Forderung gilt dem Schuldner gegenüber als übergegangen | 0 | 0 |
+| `hgb-acquirer-liability-no-permission` | Der frühere Inhaber hat der Fortführung nicht zugestimmt. | — | 1 | 0 |
+| `hgb-acquirer-liability-different-acquirer` | Die Einwilligung betrifft einen anderen Erwerber. | — | 1 | 0 |
+| `hgb-acquirer-liability-debtor-is-target-of-fiction` | Gegenstand ist eine Schuld des Vorinhabers und keine ihm zustehende Forderung. | — | 1 | 0 |
+| `hgb-acquirer-liability-receivable-agreement-to-debtor` | Der Schuldner erhält eine wirksame abweichende Vereinbarung über die Forderung. | — | 1 | 0 |
+| `hgb-acquirer-liability-unclear-heir-authority` | Die Berechtigung der erklärenden Person ist ungeklärt. | — | 0 | 1 |
+| `hgb-acquirer-liability-private-only` | Die Parteien vereinbaren den Ausschluss intern ohne Publizität oder Mitteilung. | — | 1 | 0 |
+| `hgb-acquirer-liability-registered-and-published` | Die Vereinbarung ist zeitnah eingetragen und zutreffend bekannt gemacht. | Die abweichende Vereinbarung wirkt gegenüber dem konkret betroffenen Dritten | 0 | 0 |
+| `hgb-acquirer-liability-registered-only` | Zum Registereintrag fehlt die gesetzliche Bekanntmachung. | — | 1 | 0 |
+| `hgb-acquirer-liability-wrong-register-entry` | Der vorgenommene Eintrag betrifft eine andere Vereinbarung. | — | 1 | 0 |
+| `hgb-acquirer-liability-wrong-register-holder` | Die Mitteilung im Register ist einem anderen Unternehmensträger zugeordnet. | — | 1 | 0 |
+| `hgb-acquirer-liability-late-registration` | Eintragung und Bekanntmachung erfolgen nach dem angemessenen zeitlichen Zusammenhang. | — | 1 | 0 |
+| `hgb-acquirer-liability-registration-timing-open` | Ob Eintragung und Bekanntmachung noch zeitnah waren, ist nicht geklärt. | — | 0 | 1 |
+| `hgb-acquirer-liability-entry-without-agreement` | Der bekannt gemachten Eintragung fehlt eine wirksame zugrunde liegende Vereinbarung. | — | 1 | 0 |
+| `hgb-acquirer-liability-notice-by-seller` | Der Veräußerer teilt dem Gläubiger die einschlägige Vereinbarung rechtzeitig mit. | Die abweichende Vereinbarung wirkt gegenüber dem konkret betroffenen Dritten | 0 | 0 |
+| `hgb-acquirer-liability-notice-by-buyer` | Der Erwerber teilt dem Gläubiger die einschlägige Vereinbarung rechtzeitig mit. | Die abweichende Vereinbarung wirkt gegenüber dem konkret betroffenen Dritten | 0 | 0 |
+| `hgb-acquirer-liability-wrong-creditor-notified` | Die Mitteilung geht einem anderen Gläubiger zu. | — | 1 | 0 |
+| `hgb-acquirer-liability-notice-by-stranger` | Die Mitteilung stammt ohne Zurechnung von einem Unbeteiligten. | — | 1 | 0 |
+| `hgb-acquirer-liability-notice-in-future` | Die Mitteilung wird erst nach dem Prüfungsstichtag empfangen. | — | 1 | 0 |
+| `hgb-acquirer-liability-ineffectively-late-notice` | Die Mitteilung geht für diesen Gläubiger außerhalb des maßgeblichen zeitlichen Zusammenhangs ein. | — | 1 | 0 |
+| `hgb-acquirer-liability-scope-omits-debt` | Die bekannt gegebene Vereinbarung nimmt diese Verbindlichkeit nicht aus. | — | 1 | 0 |
+| `hgb-acquirer-liability-customary-announcement` | Bei geänderter Firma gibt der Erwerber die Übernahme dieser Schuld handelsüblich bekannt. | Der besondere Verpflichtungsgrund trägt die Haftung bei geänderter Firma | 0 | 0 |
+| `hgb-acquirer-liability-another-obligation-basis` | Bei geänderter Firma ist ein anderer besonderer Verpflichtungsgrund nachgewiesen. | Der besondere Verpflichtungsgrund trägt die Haftung bei geänderter Firma | 0 | 0 |
+| `hgb-acquirer-liability-no-special-undertaking` | Bei geänderter Firma fehlt ein besonderer Verpflichtungsgrund. | — | 1 | 0 |
+| `hgb-acquirer-liability-firm-continued` | Die Firma wird fortgeführt, sodass Absatz 3 nicht der einschlägige Tatbestand ist. | — | 1 | 0 |
+| `hgb-acquirer-liability-seller-announces` | Nur der Veräußerer gibt die Übernahme bekannt. | — | 1 | 0 |
+| `hgb-acquirer-liability-uncustomary-announcement` | Der Erwerber verwendet eine nicht handelsübliche Form der Kundmachung. | — | 1 | 0 |
+| `hgb-acquirer-liability-wrong-debt-announced` | Die Kundmachung erfasst ausschließlich eine andere Verbindlichkeit. | — | 1 | 0 |
+| `hgb-acquirer-liability-binding-ground-open` | Die Unterlagen zum besonderen Verpflichtungsgrund sind unvollständig. | — | 0 | 1 |
 
 ## Land- und Forstwirtschaft und Nebengewerbe nach § 3 HGB
 

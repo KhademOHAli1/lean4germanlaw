@@ -120,3 +120,5 @@ Prüfdatum 2026-12-10. § 22 HGB. Der inkrementelle Prüflauf bestätigt 34 Norm
 Prüfdatum 2026-12-10. § 23 HGB. Der inkrementelle Prüflauf bestätigt 35 Normpakete, 132 Lean-Nachweise, 1006 ausgeführte Fälle und 96 gesonderte Gegenproben. Die Aussage des § 23 hat gestützte, widerlegte und offene Fallbefunde. Die Prüfung umfasst 10 neue Fälle und zwei neue Gegenproben.
 
 Prüfdatum 2026-12-10. § 24 HGB. Der inkrementelle Prüflauf bestätigt 36 Normpakete, 134 Lean-Nachweise, 1023 ausgeführte Fälle und 99 gesonderte Gegenproben. Beide inventarisierten Aussagen des § 24 haben gestützte und widerlegte Fallbefunde. Die Prüfung umfasst 17 neue Fälle und drei neue Gegenproben.
+
+Prüfdatum 2026-12-10. § 25 HGB. Der inkrementelle Prüflauf bestätigt 37 Normpakete, 138 Lean-Nachweise, 1065 ausgeführte Fälle und 102 gesonderte Gegenproben. Alle vier inventarisierten Aussagen des § 25 haben gestützte und widerlegte Fallbefunde. Die Prüfung umfasst 42 neue Fälle und drei neue Gegenproben.

@@ -5,6 +5,7 @@ import GermanLegalLean.Statutes.HGB.FirmContinuationOnNameChange
 import GermanLegalLean.Statutes.HGB.FirmContinuationOnAcquisition
 import GermanLegalLean.Statutes.HGB.FirmTransferWithBusiness
 import GermanLegalLean.Statutes.HGB.FirmContinuationOnPartnerChange
+import GermanLegalLean.Statutes.HGB.AcquirerLiabilityOnFirmContinuationCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -139,5 +140,33 @@ theorem section_twenty_four_a_consent_for_one_partner_does_not_apply_to_both :
 #print axioms section_twenty_four_the_right_to_continue_is_subject_to_named_departing_partners
 #print axioms section_twenty_four_another_firms_consent_does_not_cover_the_previous_firm
 #print axioms section_twenty_four_a_consent_for_one_partner_does_not_apply_to_both
+
+section AcquirerLiabilityOnFirmContinuation
+
+open AcquirerLiabilityOnFirmContinuation
+open AcquirerLiabilityOnFirmContinuation.Examples
+
+theorem section_twenty_five_publication_or_notice_changes_the_relevant_third_party_result :
+    (liableFor takeover debt (.agreement privateTerms)).established ∧
+    (liableFor takeover debt (.agreement publishedTerms)).established false ∧
+    (liableFor takeover debt (.agreement notified)).established false ∧
+    (liableFor takeover debt (.agreement wrongCreditor)).established := by decide
+
+theorem section_twenty_five_consent_affects_the_receivable_fiction_independently_of_debt_liability :
+    (liableFor takeover debt .noAgreement).established ∧
+    (deemedTransferredToAcquirer takeover receivable noConsent .noAgreement).established false ∧
+    (deemedTransferredToAcquirer takeover receivable consent .noAgreement).established := by decide
+
+theorem section_twenty_five_incomplete_insolvency_evidence_is_distinct_from_the_opened_estate :
+    let unclear := liableFor openedProceedingsUnclear debt .noAgreement
+    (liableFor acquiredFromEstate debt .noAgreement).established false ∧
+    (liableFor acquiredInSelfAdministration debt .noAgreement).established false ∧
+    !(unclear.established || unclear.established false) := by decide
+
+#print axioms section_twenty_five_publication_or_notice_changes_the_relevant_third_party_result
+#print axioms section_twenty_five_consent_affects_the_receivable_fiction_independently_of_debt_liability
+#print axioms section_twenty_five_incomplete_insolvency_evidence_is_distinct_from_the_opened_estate
+
+end AcquirerLiabilityOnFirmContinuation
 
 end GermanLegalLean.HGB.Verification
