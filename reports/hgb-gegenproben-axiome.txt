@@ -378,3 +378,9 @@
 'GermanLegalLean.HGB.CommercialAgentSecrets.Counterchecks.secrecy_must_persist' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.CommercialAgentSecrets.Counterchecks.knowledge_is_not_disclosure' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_90a_waiver_ends_restraint_before_payment' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_90a_statutory_ceiling_limits_only_tested_scope' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_90a_documents_and_general_form_are_separate' depends on axioms: [propext,
+ Quot.sound]

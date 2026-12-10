@@ -165,6 +165,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 90 HGB. Geschäfts- und Betriebsgeheimnisse, Kenntniserwerb, Verwertung und Mitteilung werden auch für zeitlich belegte Handlungen nach Vertragsende geprüft. [Quellenakte](../sources/hgb-packages/agent-secrets.json)
 
+§ 90a erfasst Form, Aushändigung und Grenzen der nachvertraglichen Wettbewerbsabrede. Der Verzicht, die sechsmonatige Entschädigungspflicht und die fristgebundene Lossagung werden getrennt geprüft. Zur zeitlichen Anwendbarkeit und zum verbleibenden Umfang individualvertraglicher Abreden siehe [BGH, Urteil vom 25. Oktober 2012, VII ZR 56/11, Rn. 24–42](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=2012-10&Gericht=bgh&Seite=1&anz=303&nr=62285&pos=58). [Quellenakte](../sources/hgb-packages/agent-noncompetition.json)
+
 ## Aufrufe
 
 ```bash

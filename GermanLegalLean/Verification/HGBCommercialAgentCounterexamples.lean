@@ -13,6 +13,7 @@ import GermanLegalLean.Statutes.HGB.CommercialAgentOrdinaryNoticeCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentExtraordinaryTerminationCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentIndemnityCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentSecretsCases
+import GermanLegalLean.Statutes.HGB.CommercialAgentNonCompetitionCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -315,3 +316,28 @@ theorem knowledge_is_not_disclosure :
 #print axioms knowledge_is_not_disclosure
 
 end GermanLegalLean.HGB.CommercialAgentSecrets.Counterchecks
+
+namespace GermanLegalLean.HGB.Verification
+
+section CommercialAgentNonCompetition
+
+open CommercialAgentNonCompetition.Examples
+
+theorem section_90a_waiver_ends_restraint_before_payment :
+    waiverBeforeRelease.waiverEffective.established ∧ waiverBeforeRelease.restrictionInForce.established false ∧ waiverBeforeRelease.compensationObligation.established ∧ waiverAfterRelease.compensationObligation.established false := by decide
+
+#print axioms section_90a_waiver_ends_restraint_before_payment
+
+theorem section_90a_statutory_ceiling_limits_only_tested_scope :
+    limitDay.restrictionInForce.established ∧ afterLimit.restrictionInForce.established false ∧ outsideMarket.restrictionInForce.established false ∧ differentSubject.restrictionInForce.established false := by decide
+
+#print axioms section_90a_statutory_ceiling_limits_only_tested_scope
+
+theorem section_90a_documents_and_general_form_are_separate :
+    oral.documentDelivered.established ∧ oral.writtenFormHeld.established false ∧ missingTerms.writtenFormHeld.established ∧ missingTerms.documentDelivered.established false := by decide
+
+#print axioms section_90a_documents_and_general_form_are_separate
+
+end CommercialAgentNonCompetition
+
+end GermanLegalLean.HGB.Verification
