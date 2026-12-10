@@ -448,3 +448,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_368_equal_time_marks_need_independent_proof_of_event_order' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_369_a_document_does_not_replace_a_qualifying_original_receipt' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_369_a_surety_cannot_revive_a_right_excluded_by_an_instruction' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_369_defences_against_the_debtor_do_not_make_the_debtor_a_third_party' depends on axioms: [propext,
+ Quot.sound]

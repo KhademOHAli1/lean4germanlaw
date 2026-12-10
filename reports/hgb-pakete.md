@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-87 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 465 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 87 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 87 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+88 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 472 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 88 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 88 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 311 Beweisterme und 823 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 2004 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 316 Beweisterme und 837 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 2031 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 465 der 465 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 472 der 472 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 27 | 123 |
+| 4 · Handelsgeschäfte | 150 | 28 | 122 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -1371,6 +1371,54 @@ Für 465 der 465 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commercial-remuneration-later-outlay` | Eine Auslage wird erst nach dem Prüfzeitpunkt geleistet. | Für die Leistung kann ortsübliche Provision gefordert werden | 2 | 0 |
 | `hgb-commercial-remuneration-unrelated-outlay` | Die erfasste Überweisung ist keine vermögenswerte Leistung im Sinne des § 354 Abs. 2 HGB. | Für die Leistung kann ortsübliche Provision gefordert werden | 2 | 0 |
 | `hgb-commercial-remuneration-outlay-open` | Die Art der behaupteten vermögenswerten Leistung ist ungeklärt. | Für die Leistung kann ortsübliche Provision gefordert werden | 1 | 1 |
+
+## Kaufmännisches Zurückbehaltungsrecht nach § 369 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-retention.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialRetentionCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 369 | 7 | 7 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Forderungsentstehung und Fälligkeit, rechtlich maßgebliche Eigentumslage, Verpfändbarkeit, Besitzerwerb und Besitzfortbestand sind Eingaben. Das Paket setzt keine Identität zwischen Forderungs- und Besitzgeschäft voraus.
+- Das Paket prüft bei Dritten den für die jeweilige Person einschlägigen Einwendungstatbestand und bei Sicherheitsleistung deren Wirkung auf die Ausübung. Allgemeines Besitzrecht, konkurrierende Pfandrechte und Anspruchs- oder Sicherungshöhe werden nicht berechnet.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 343 (§ 343 Abs. 1 HGB), § 448 (§ 448 HGB), § 475g (§ 475g HGB), § 524 (§ 524 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 232 (§ 232 Abs. 1 und 2 BGB), § 854 (§ 854 Abs. 1 BGB), § 986 (§ 986 Abs. 2 BGB). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commercial-retention-due-bilateral-claim` | Die fällige Forderung stammt aus einem beiderseitigen Handelsgeschäft. Der Gläubiger besitzt die Sache mit Willen des Schuldners. | Das kaufmännische Zurückbehaltungsrecht besteht · Das Zurückbehaltungsrecht wirkt gegenüber dem bezeichneten Dritten · Das Zurückbehaltungsrecht darf ausgeübt werden | 5 | 0 |
+| `hgb-commercial-retention-claim-not-due` | Die Forderung ist noch nicht fällig. | — | 8 | 0 |
+| `hgb-commercial-retention-claim-due-open` | Die Fälligkeit der Forderung ist streitig. | — | 5 | 3 |
+| `hgb-commercial-retention-retained-security` | Der Gläubiger besitzt mit Willen des Schuldners ein verpfändbares Wertpapier. | Das kaufmännische Zurückbehaltungsrecht besteht · Das Zurückbehaltungsrecht wirkt gegenüber dem bezeichneten Dritten · Das Zurückbehaltungsrecht darf ausgeübt werden | 5 | 0 |
+| `hgb-commercial-retention-one-sided-claim` | Nur der Gläubiger ist Kaufmann und schloss das Geschäft im Betrieb. | — | 8 | 0 |
+| `hgb-commercial-retention-possession-without-consent` | Die Sache gelangte ohne den Willen des Schuldners in den Besitz des Gläubigers. | — | 8 | 0 |
+| `hgb-commercial-retention-non-commercial-receipt` | Der Besitzerwerb geht nicht auf ein Handelsgeschäft zurück. | — | 8 | 0 |
+| `hgb-commercial-retention-possession-lost` | Der Gläubiger hat Besitz und Verfügungsmacht über den Gegenstand verloren. | — | 8 | 0 |
+| `hgb-commercial-retention-bill-of-lading` | Der Gläubiger kann mittels des Konnossements weiterhin über die Sache verfügen. | Das kaufmännische Zurückbehaltungsrecht besteht · Das Retentionsrecht beruht auf fortbestehender Verfügung mittels Traditionspapier · Das Zurückbehaltungsrecht wirkt gegenüber dem bezeichneten Dritten · Das Zurückbehaltungsrecht darf ausgeübt werden | 4 | 0 |
+| `hgb-commercial-retention-consignment-note` | Der Gläubiger kann mittels Ladescheins weiterhin über die Sache verfügen. | Das kaufmännische Zurückbehaltungsrecht besteht · Das Retentionsrecht beruht auf fortbestehender Verfügung mittels Traditionspapier · Das Zurückbehaltungsrecht wirkt gegenüber dem bezeichneten Dritten · Das Zurückbehaltungsrecht darf ausgeübt werden | 4 | 0 |
+| `hgb-commercial-retention-warehouse-receipt` | Der Gläubiger kann mittels Lagerscheins weiterhin verfügen. | Das kaufmännische Zurückbehaltungsrecht besteht · Das Retentionsrecht beruht auf fortbestehender Verfügung mittels Traditionspapier · Das Zurückbehaltungsrecht wirkt gegenüber dem bezeichneten Dritten · Das Zurückbehaltungsrecht darf ausgeübt werden | 4 | 0 |
+| `hgb-commercial-retention-document-control-open` | Ob der Lagerschein dem Gläubiger die Verfügung ermöglicht, ist ungeklärt. | — | 4 | 4 |
+| `hgb-commercial-retention-foreign-ownership` | Die Sache gehört einem Dritten und es besteht keine Rückübertragungspflicht des Gläubigers. | — | 8 | 0 |
+| `hgb-commercial-retention-retransfer-after-debtor` | Der Schuldner hat dem Gläubiger das Eigentum mit Rückübertragungspflicht verschafft. | Das kaufmännische Zurückbehaltungsrecht besteht · Das Retentionsrecht besteht trotz Eigentums des rückübertragungspflichtigen Gläubigers · Das Zurückbehaltungsrecht wirkt gegenüber dem bezeichneten Dritten · Das Zurückbehaltungsrecht darf ausgeübt werden | 4 | 0 |
+| `hgb-commercial-retention-retransfer-after-third` | Ein Dritter hat dem Gläubiger das Eigentum für den Schuldner übertragen. Der Gläubiger muss es zurückübertragen. | Das kaufmännische Zurückbehaltungsrecht besteht · Das Retentionsrecht besteht trotz Eigentums des rückübertragungspflichtigen Gläubigers · Das Zurückbehaltungsrecht wirkt gegenüber dem bezeichneten Dritten · Das Zurückbehaltungsrecht darf ausgeübt werden | 4 | 0 |
+| `hgb-commercial-retention-no-retransfer-duty` | Der Gläubiger erwarb das Eigentum ohne Rückübertragungspflicht. | — | 8 | 0 |
+| `hgb-commercial-retention-retransfer-duty-open` | Ob der Gläubiger das Eigentum zurückübertragen muss, steht noch nicht fest. | — | 4 | 4 |
+| `hgb-commercial-retention-bound-third` | Der Dritte muss die Einwendungen gegen den Herausgabeanspruch des Schuldners gegen sich gelten lassen. | Das kaufmännische Zurückbehaltungsrecht besteht · Das Zurückbehaltungsrecht wirkt gegenüber dem bezeichneten Dritten · Das Zurückbehaltungsrecht darf ausgeübt werden | 5 | 0 |
+| `hgb-commercial-retention-free-third` | Die Einwendungen gegen den Herausgabeanspruch des Schuldners greifen gegenüber dem Dritten nicht. | Das kaufmännische Zurückbehaltungsrecht besteht · Das Zurückbehaltungsrecht darf ausgeübt werden | 6 | 0 |
+| `hgb-commercial-retention-third-defences-open` | Die Einwendbarkeit gegenüber dem Dritten bleibt offen. | Das kaufmännische Zurückbehaltungsrecht besteht · Das Zurückbehaltungsrecht darf ausgeübt werden | 5 | 1 |
+| `hgb-commercial-retention-timely-instruction` | Das Zurückbehalten widerspricht einer vor der Übergabe erteilten Anweisung des Schuldners. | Eine Anweisung oder übernommene Verpflichtung schließt die Zurückbehaltung aus | 7 | 0 |
+| `hgb-commercial-retention-assumed-obligation` | Das Zurückbehalten widerspricht einer vom Gläubiger übernommenen Verpflichtung. | Eine Anweisung oder übernommene Verpflichtung schließt die Zurückbehaltung aus | 7 | 0 |
+| `hgb-commercial-retention-conflict-open` | Ob eine rechtzeitige Anweisung der Zurückbehaltung widerspricht, ist ungeklärt. | — | 4 | 4 |
+| `hgb-commercial-retention-suitable-deposit` | Der Schuldner hat eine taugliche Sicherheit für die bezeichnete Forderung hinterlegt. | Das kaufmännische Zurückbehaltungsrecht besteht · Das Zurückbehaltungsrecht wirkt gegenüber dem bezeichneten Dritten · Eine taugliche Sicherheitsleistung wendet die Ausübung des Zurückbehaltungsrechts ab | 5 | 0 |
+| `hgb-commercial-retention-insufficient-security` | Die geleistete Sicherheit reicht für diese Forderung nicht aus. | Das kaufmännische Zurückbehaltungsrecht besteht · Das Zurückbehaltungsrecht wirkt gegenüber dem bezeichneten Dritten · Das Zurückbehaltungsrecht darf ausgeübt werden | 5 | 0 |
+| `hgb-commercial-retention-surety-only` | Der Schuldner möchte die Ausübung durch einen Bürgen abwenden. | Das kaufmännische Zurückbehaltungsrecht besteht · Das Zurückbehaltungsrecht wirkt gegenüber dem bezeichneten Dritten · Die angebotene Sicherheitsleistung durch Bürgen ist ausgeschlossen · Das Zurückbehaltungsrecht darf ausgeübt werden | 4 | 0 |
+| `hgb-commercial-retention-security-form-open` | Die rechtliche Art der angebotenen Sicherheitsleistung ist ungeklärt. | Das kaufmännische Zurückbehaltungsrecht besteht · Das Zurückbehaltungsrecht wirkt gegenüber dem bezeichneten Dritten | 3 | 3 |
 
 ## Formausnahmen für Handelsgeschäfte nach § 350 HGB
 

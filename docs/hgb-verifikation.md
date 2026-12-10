@@ -191,6 +191,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 368 HGB verkürzt die gesetzliche Wartefrist beim Pfandverkauf auf eine Woche. Das Paket unterscheidet beiderseitige Handelsgeschäfte und die Ausnahmen für Frachtführer, Verfrachter und Spediteur. Die Frist wird ab wirksamer Androhung oder bei Untunlichkeit ab Eintritt der Verkaufsberechtigung berechnet. [Quellenakte](../sources/hgb-packages/commercial-pledge-sale-period.json)
 
+§ 369 HGB prüft das kaufmännische Zurückbehaltungsrecht an beweglichen Sachen und Wertpapieren für fällige Forderungen aus beiderseitigen Handelsgeschäften. Erfasst sind fortbestehender Besitz und Verfügung mittels Traditionspapier, rückübertragungspflichtiges Eigentum des Gläubigers, die Wirkung gegenüber Dritten, entgegenstehende Anweisungen oder Pflichten und die Abwendung durch taugliche Sicherheit. [Quellenakte](../sources/hgb-packages/commercial-retention.json)
+
 ## Aufrufe
 
 ```bash
