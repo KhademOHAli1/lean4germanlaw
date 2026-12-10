@@ -2350,11 +2350,18 @@ gllRule GermanLegalLean.HGB.SilentPartnershipSharing.Terms.appropriateShareContr
 gllRule GermanLegalLean.HGB.SilentPartnershipSharing.Terms.effectiveFraction : Unit
 gllRule GermanLegalLean.HGB.SilentPartnershipSharing.Terms.mayExcludeLoss : Unit
 gllRule GermanLegalLean.HGB.SilentPartnershipSharing.Terms.profitExclusionIneffective : Unit
-gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PenaltyReview.mayImpose : Unit
-gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.cessation : Unit
-gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.damagesPreserved : Unit
-gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.ProhibitionOrder.mayProceed : Unit
-gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.Use.unlawful : Unit
+gllRule GermanLegalLean.HGB.SilentPartnershipTermination.DeathReview.noDissolutionByDeath : Unit
+gllRule GermanLegalLean.HGB.SilentPartnershipTermination.Notice.byPartner : Unit
+gllRule GermanLegalLean.HGB.SilentPartnershipTermination.Notice.creditorDissolution : Unit
+gllRule GermanLegalLean.HGB.SilentPartnershipTermination.Notice.creditorTermination : Unit
+gllRule GermanLegalLean.HGB.SilentPartnershipTermination.Notice.damagesForImproperTiming : Unit
+gllRule GermanLegalLean.HGB.SilentPartnershipTermination.Notice.forImportantGround : Unit
+gllRule GermanLegalLean.HGB.SilentPartnershipTermination.Notice.immediateForImportantGround : Unit
+gllRule GermanLegalLean.HGB.SilentPartnershipTermination.Notice.ordinaryDissolution : Unit
+gllRule GermanLegalLean.HGB.SilentPartnershipTermination.Notice.ordinaryTermination : Unit
+gllRule GermanLegalLean.HGB.SilentPartnershipTermination.Notice.restrictionIneffective : Unit
+gllRule GermanLegalLean.HGB.SilentPartnershipTermination.Notice.scope : Unit
+gllRule @GermanLegalLean.HGB.SilentPartnershipTermination.Notice.whenComingOfAge : Unit
 gllProof
   GermanLegalLean.HGB.RegisteredMerchant.Examples.deletion_requires_the_matching_application_and_continued_small_trade : Unit
 gllProof
@@ -2406,13 +2413,19 @@ gllProof
 gllProof
   GermanLegalLean.HGB.SilentPartnershipSharing.Examples.undetermined_shares_use_the_appropriate_fraction_for_each_side : Unit
 gllProof
-  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.civil_claim_needs_direct_impact_and_is_independent_of_register_enforcement : Unit
+  GermanLegalLean.HGB.SilentPartnershipTermination.Examples.creditor_notification_requires_recent_failed_enforcement_and_durable_attachment : Unit
 gllProof
-  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.independent_damages_can_remain_without_a_cessation_claim : Unit
+  GermanLegalLean.HGB.SilentPartnershipTermination.Examples.death_of_silent_partner_alone_does_not_dissolve_existing_partnership : Unit
 gllProof
-  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.penalty_requires_effective_notice_resolution_of_objection_and_later_misuse : Unit
+  GermanLegalLean.HGB.SilentPartnershipTermination.Examples.essential_culpable_breach_or_impossibility_allows_immediate_termination : Unit
 gllProof
-  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.register_court_may_proceed_against_firm_use_without_entitlement : Unit
+  GermanLegalLean.HGB.SilentPartnershipTermination.Examples.fiscal_end_can_differ_from_calendar_and_must_elapse_for_dissolution : Unit
+gllProof
+  GermanLegalLean.HGB.SilentPartnershipTermination.Examples.maturity_notice_uses_knowledge_window_exceptions_and_workday_rule : Unit
+gllProof
+  GermanLegalLean.HGB.SilentPartnershipTermination.Examples.ordinary_notice_requires_partner_indefinite_term_receipt_and_six_months : Unit
+gllProof
+  GermanLegalLean.HGB.SilentPartnershipTermination.Examples.untimely_notice_damages_and_mandatory_rights_are_separate_consequences : Unit
 'GermanLegalLean.HGB.RegisteredMerchant.Assessment.commercialBusiness' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.RegisteredMerchant.Assessment.deletionAvailable' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.RegisteredMerchant.Assessment.merchant' depends on axioms: [propext, Quot.sound]
@@ -2531,6 +2544,49 @@ gllProof
 'GermanLegalLean.HGB.SilentPartnershipSharing.Terms.effectiveFraction' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.SilentPartnershipSharing.Terms.mayExcludeLoss' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.SilentPartnershipSharing.Terms.profitExclusionIneffective' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipTermination.DeathReview.noDissolutionByDeath' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipTermination.Examples.creditor_notification_requires_recent_failed_enforcement_and_durable_attachment' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipTermination.Examples.death_of_silent_partner_alone_does_not_dissolve_existing_partnership' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipTermination.Examples.essential_culpable_breach_or_impossibility_allows_immediate_termination' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipTermination.Examples.fiscal_end_can_differ_from_calendar_and_must_elapse_for_dissolution' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipTermination.Examples.maturity_notice_uses_knowledge_window_exceptions_and_workday_rule' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipTermination.Examples.ordinary_notice_requires_partner_indefinite_term_receipt_and_six_months' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipTermination.Examples.untimely_notice_damages_and_mandatory_rights_are_separate_consequences' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipTermination.Notice.byPartner' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipTermination.Notice.creditorDissolution' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipTermination.Notice.creditorTermination' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipTermination.Notice.damagesForImproperTiming' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipTermination.Notice.forImportantGround' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipTermination.Notice.immediateForImportantGround' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipTermination.Notice.ordinaryDissolution' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipTermination.Notice.ordinaryTermination' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipTermination.Notice.restrictionIneffective' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipTermination.Notice.scope' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipTermination.Notice.whenComingOfAge' depends on axioms: [propext, Quot.sound]
+gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PenaltyReview.mayImpose : Unit
+gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.cessation : Unit
+gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.damagesPreserved : Unit
+gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.ProhibitionOrder.mayProceed : Unit
+gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.Use.unlawful : Unit
+gllProof
+  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.civil_claim_needs_direct_impact_and_is_independent_of_register_enforcement : Unit
+gllProof
+  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.independent_damages_can_remain_without_a_cessation_claim : Unit
+gllProof
+  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.penalty_requires_effective_notice_resolution_of_objection_and_later_misuse : Unit
+gllProof
+  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.register_court_may_proceed_against_firm_use_without_entitlement : Unit
 'GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.civil_claim_needs_direct_impact_and_is_independent_of_register_enforcement' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.independent_damages_can_remain_without_a_cessation_claim' depends on axioms: [propext,

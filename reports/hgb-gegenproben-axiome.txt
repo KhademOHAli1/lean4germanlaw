@@ -348,3 +348,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_two_hundred_thirty_three_right_and_clauses_are_assessed_against_the_business_owner' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_two_hundred_thirty_four_term_for_life_keeps_termination_for_important_ground' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_two_hundred_thirty_four_creditor_needs_attachment_on_the_required_title' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_two_hundred_thirty_four_timing_of_dissolution_and_death_are_separate' depends on axioms: [propext,
+ Quot.sound]

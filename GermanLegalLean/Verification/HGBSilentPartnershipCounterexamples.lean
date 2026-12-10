@@ -1,3 +1,4 @@
+import GermanLegalLean.Statutes.HGB.SilentPartnershipTerminationCases
 import GermanLegalLean.Statutes.HGB.SilentPartnershipInformationCases
 import GermanLegalLean.Statutes.HGB.SilentPartnershipAnnualCases
 import GermanLegalLean.Statutes.HGB.SilentPartnershipSharingCases
@@ -89,5 +90,31 @@ theorem section_two_hundred_thirty_three_right_and_clauses_are_assessed_against_
 #print axioms section_two_hundred_thirty_three_right_and_clauses_are_assessed_against_the_business_owner
 
 end SilentPartnershipInformation
+
+section SilentPartnershipTermination
+
+open SilentPartnershipTermination.Examples
+
+theorem section_two_hundred_thirty_four_term_for_life_keeps_termination_for_important_ground :
+    (notice.ordinaryTermination .forLife prescribedEnd .yes).established false ∧
+    (notice.immediateForImportantGround .forLife grossBreach).established ∧
+    (notice.damagesForImproperTiming justifiedTiming).established false := by decide
+
+theorem section_two_hundred_thirty_four_creditor_needs_attachment_on_the_required_title :
+    (privateNotice.creditorTermination creditor prescribedEnd).established ∧
+    (privateNotice.creditorTermination noRelevantAttachment prescribedEnd).established false ∧
+    (privateNotice.creditorTermination provisionalTitle prescribedEnd).established false := by decide
+
+theorem section_two_hundred_thirty_four_timing_of_dissolution_and_death_are_separate :
+    (pastEndNotice.ordinaryDissolution .indefinite prescribedEnd .yes).established ∧
+    ({ privateNotice with participation := afterFiscalEnd }.creditorDissolution creditor prescribedEnd).established ∧
+    alreadyEnded.noDissolutionByDeath.established false ∧
+    !disputedDeathClause.noDissolutionByDeath.established := by decide
+
+#print axioms section_two_hundred_thirty_four_term_for_life_keeps_termination_for_important_ground
+#print axioms section_two_hundred_thirty_four_creditor_needs_attachment_on_the_required_title
+#print axioms section_two_hundred_thirty_four_timing_of_dissolution_and_death_are_separate
+
+end SilentPartnershipTermination
 
 end GermanLegalLean.HGB.Verification

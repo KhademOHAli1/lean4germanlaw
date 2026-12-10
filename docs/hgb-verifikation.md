@@ -145,6 +145,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 233 wendet § 166 HGB auf die stille Gesellschaft an. Das Paket prüft die Abschrift des Jahresabschlusses, die Einsicht in zugehörige Geschäftsunterlagen, die für Mitgliedschaftsrechte erforderliche Auskunft sowie die Wirksamkeit vertraglicher Einschränkungen. Der Inhaber des Handelsgeschäfts ist Anspruchsgegner. [Quellenakte](../sources/hgb-packages/silent-partnership-information.json) · [BT-Drs. 19/27635, S. 259](../sources/originals/bt-drs-19-27635/1927635.pdf#page=259)
 
+§ 234 prüft anhand von §§ 132 und 133 HGB die ordentliche und außerordentliche Kündigung durch Gesellschafter, die Kündigung durch Privatgläubiger des stillen Gesellschafters und den Fortbestand beim Tod des stillen Gesellschafters. Die Fälle unterscheiden Kündigungserklärung, Fristablauf zum Geschäftsjahresende, Schadensersatz wegen Kündigung zur Unzeit und vertragliche Einschränkungen. [Quellenakte](../sources/hgb-packages/silent-partnership-termination.json) · [BT-Drs. 19/27635, S. 259–260](../sources/originals/bt-drs-19-27635/1927635.pdf#page=259)
+
 ## Aufrufe
 
 ```bash

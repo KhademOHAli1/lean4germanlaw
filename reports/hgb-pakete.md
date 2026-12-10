@@ -2,16 +2,16 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-64 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 404 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 64 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 64 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+65 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 407 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 65 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 65 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 245 Beweisterme und 714 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1686 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 252 Beweisterme und 726 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1718 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 404 der 404 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 407 der 407 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
-| 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 4 | 70 |
+| 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 5 | 69 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
 | 5 · Seehandel | 144 | 0 | 144 |
@@ -3298,6 +3298,66 @@ Für 404 der 404 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-silent-partnership-sharing-terms-open` | Der Inhalt des Gesellschaftsvertrags ist ungeklärt. | — | 0 | 3 |
 | `hgb-silent-partnership-sharing-partnership-open` | Ob überhaupt ein stilles Gesellschaftsverhältnis besteht, ist ungeklärt. | — | 1 | 2 |
 | `hgb-silent-partnership-sharing-same-person` | Der Inhaber ist zugleich als einziger stiller Gesellschafter bezeichnet. | — | 3 | 0 |
+
+## Kündigung und Tod des stillen Gesellschafters nach § 234 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/silent-partnership-termination.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/SilentPartnershipTerminationCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 234 | 3 | 3 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Dauer, Wirksamkeit und Zugang der Erklärung, passendes Geschäftsjahresende und die konkrete Parteirolle werden festgestellt. Vertragliche Abweichungen und ein Übergang zwischen Fassungen werden gesondert beurteilt.
+- Die Regeln unterscheiden Zulässigkeit, Fristlosigkeit, Ablauf der Kündigungsfrist und Ersatz wegen Kündigung zur Unzeit. Der konkrete Zeitpunkt der Wirkung in sonstigen außerordentlichen Fällen und die Abrechnung nach § 235 HGB sind gesondert zu prüfen.
+- Der wichtige Grund, die Anwendbarkeit des Sonderkündigungsrechts bei Volljährigkeit im konkreten Beteiligungsverhältnis, der Erklärungsort und die örtlich einschlägigen Feiertage werden als Tatsachen oder rechtliche Prämissen erfasst.
+- Bei der Kündigung eines Privatgläubigers werden Bestand, Rang und Umfang der Pfändung, der maßgebliche Titelstatus und die Wirksamkeit der konkreten Vollstreckungsschritte vorausgesetzt.
+- Der Tod des Geschäftsinhabers, Erbfolge, weitere Auflösungsgründe und die Wirksamkeit von Todesfallklauseln bedürfen eigenständiger Feststellungen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 132 (§ 132 Abs. 1 bis 6 HGB, ordentliche und außerordentliche Kündigung durch Gesellschafter und weitere Rechtsfolgen), § 133 (§ 133 HGB, Voraussetzungen und Kündigungsfrist des Privatgläubigers), § 230 (§ 230 Abs. 1 HGB, Parteien der stillen Gesellschaft). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 112 (§ 112 Abs. 1 BGB, Ermächtigung zum selbständigen Betrieb eines Erwerbsgeschäfts), § 130 (§ 130 Abs. 1 Satz 1 BGB, Zugang der Kündigungserklärung unter Abwesenden), § 187 (§ 187 Abs. 1 BGB, Beginn der ereignisabhängigen Frist), § 188 (§ 188 Abs. 2 und 3 BGB, Ende der Monatsfrist und Monatsende bei fehlendem Kalendertag), § 193 (§ 193 BGB, Erklärungsfrist und nächster Werktag). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 19/27635, Entwurf eines Gesetzes zur Modernisierung des Personengesellschaftsrechts, S. 244–245, 259–260. [Archiv](../sources/originals/bt-drs-19-27635/1927635.pdf) · [Bundestag](https://dserver.bundestag.de/btd/19/276/1927635.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-silent-partnership-termination-ordinary-partner-notice` | Der stille Gesellschafter kündigt die auf unbestimmte Zeit eingegangene Gesellschaft rechtzeitig. | Die Kündigung eines Gesellschafters ist für die stille Gesellschaft statthaft · Die ordentliche Kündigung hält die gesetzlichen Voraussetzungen zum Geschäftsjahresende ein · Der Tod des stillen Gesellschafters löst die Gesellschaft nicht auf | 7 | 0 |
+| `hgb-silent-partnership-termination-ordinary-owner-notice` | Die Inhaberin des Handelsgeschäfts kündigt rechtzeitig und zum Ende des Geschäftsjahres. | Die Kündigung eines Gesellschafters ist für die stille Gesellschaft statthaft · Die ordentliche Kündigung hält die gesetzlichen Voraussetzungen zum Geschäftsjahresende ein · Der Tod des stillen Gesellschafters löst die Gesellschaft nicht auf | 7 | 0 |
+| `hgb-silent-partnership-termination-notice-too-late` | Nach dem Zugang verbleiben weniger als sechs Monate bis zum Geschäftsjahresende. | Der Tod des stillen Gesellschafters löst die Gesellschaft nicht auf | 9 | 0 |
+| `hgb-silent-partnership-termination-fixed-term` | Ein Gesellschafter versucht, die befristete Gesellschaft ohne besonderen Kündigungsgrund zu kündigen. | Der Tod des stillen Gesellschafters löst die Gesellschaft nicht auf | 9 | 0 |
+| `hgb-silent-partnership-termination-for-life` | Eine auf Lebenszeit eingegangene Gesellschaft soll allein auf Grundlage der ordentlichen Regelung gekündigt werden. | Der Tod des stillen Gesellschafters löst die Gesellschaft nicht auf | 9 | 0 |
+| `hgb-silent-partnership-termination-wrong-recipient` | Die Erklärung geht bei einer nicht empfangsberechtigten Person ein. | Der Tod des stillen Gesellschafters löst die Gesellschaft nicht auf | 9 | 0 |
+| `hgb-silent-partnership-termination-no-delivery` | Die Erklärung wurde abgesandt, ist aber nicht zugegangen. | Der Tod des stillen Gesellschafters löst die Gesellschaft nicht auf | 9 | 0 |
+| `hgb-silent-partnership-termination-delivery-open` | Ob die Erklärung rechtzeitig zugegangen ist, bleibt offen. | Der Tod des stillen Gesellschafters löst die Gesellschaft nicht auf | 6 | 3 |
+| `hgb-silent-partnership-termination-non-calendar-fiscal-year` | Das vereinbarte Geschäftsjahr endet am 30. September. Der Zugang erfolgte am 31. März. | Die Kündigung eines Gesellschafters ist für die stille Gesellschaft statthaft · Die ordentliche Kündigung hält die gesetzlichen Voraussetzungen zum Geschäftsjahresende ein · Die stille Gesellschaft ist durch die ordentliche Kündigung zum Geschäftsjahresende aufgelöst · Der volljährig gewordene Gesellschafter kann entsprechend § 132 Abs. 4 HGB kündigen · Der Tod des stillen Gesellschafters löst die Gesellschaft nicht auf | 5 | 0 |
+| `hgb-silent-partnership-termination-wrong-year-end` | Der genannte Kalendertag ist nicht das maßgebliche Geschäftsjahresende. | Der Tod des stillen Gesellschafters löst die Gesellschaft nicht auf | 9 | 0 |
+| `hgb-silent-partnership-termination-fiscal-year-elapsed` | Die wirksame Kündigung hat die stille Gesellschaft zum bereits abgelaufenen Geschäftsjahresende aufgelöst. | Die Kündigung eines Gesellschafters ist für die stille Gesellschaft statthaft · Die ordentliche Kündigung hält die gesetzlichen Voraussetzungen zum Geschäftsjahresende ein · Die stille Gesellschaft ist durch die ordentliche Kündigung zum Geschäftsjahresende aufgelöst · Der Tod des stillen Gesellschafters löst die Gesellschaft nicht auf | 6 | 0 |
+| `hgb-silent-partnership-termination-gross-breach` | Ein anderer Gesellschafter verletzt eine wesentliche Vertragspflicht grob fahrlässig. | Die Kündigung eines Gesellschafters ist für die stille Gesellschaft statthaft · Die Kündigung ist ohne Einhaltung einer Frist aus wichtigem Grund zulässig · Der Tod des stillen Gesellschafters löst die Gesellschaft nicht auf | 7 | 0 |
+| `hgb-silent-partnership-termination-simple-negligence` | Eine wesentliche Pflichtverletzung beruht ausschließlich auf einfacher Fahrlässigkeit. Ein weiterer Grund fehlt. | Der Tod des stillen Gesellschafters löst die Gesellschaft nicht auf | 9 | 0 |
+| `hgb-silent-partnership-termination-impossible-duty` | Die Erfüllung einer wesentlichen gesellschaftsvertraglichen Pflicht des anderen Gesellschafters ist unmöglich. | Die Kündigung eines Gesellschafters ist für die stille Gesellschaft statthaft · Die ordentliche Kündigung hält die gesetzlichen Voraussetzungen zum Geschäftsjahresende ein · Die Kündigung ist ohne Einhaltung einer Frist aus wichtigem Grund zulässig · Der Tod des stillen Gesellschafters löst die Gesellschaft nicht auf | 6 | 0 |
+| `hgb-silent-partnership-termination-important-ground-open` | Ob die Erfüllung der wesentlichen Verpflichtung unmöglich geworden ist, steht noch nicht fest. | Der Tod des stillen Gesellschafters löst die Gesellschaft nicht auf | 7 | 2 |
+| `hgb-silent-partnership-termination-coming-of-age` | Der volljährig gewordene Gesellschafter kündigt nach Kenntnis seiner Stellung innerhalb der Dreimonatsfrist. | Die Kündigung eines Gesellschafters ist für die stille Gesellschaft statthaft · Die ordentliche Kündigung hält die gesetzlichen Voraussetzungen zum Geschäftsjahresende ein · Der volljährig gewordene Gesellschafter kann entsprechend § 132 Abs. 4 HGB kündigen · Der Tod des stillen Gesellschafters löst die Gesellschaft nicht auf | 6 | 0 |
+| `hgb-silent-partnership-termination-coming-of-age-extended` | Die Frist endet rechnerisch an einem Samstag. Die Erklärung geht am folgenden maßgeblichen Werktag ein. | Die Kündigung eines Gesellschafters ist für die stille Gesellschaft statthaft · Die ordentliche Kündigung hält die gesetzlichen Voraussetzungen zum Geschäftsjahresende ein · Der volljährig gewordene Gesellschafter kann entsprechend § 132 Abs. 4 HGB kündigen · Der Tod des stillen Gesellschafters löst die Gesellschaft nicht auf | 6 | 0 |
+| `hgb-silent-partnership-termination-minor-authorisation` | Der Gesellschafter war hinsichtlich des Gegenstands der Gesellschaft zur selbständigen Betätigung ermächtigt. | Die Kündigung eines Gesellschafters ist für die stille Gesellschaft statthaft · Die ordentliche Kündigung hält die gesetzlichen Voraussetzungen zum Geschäftsjahresende ein · Der Tod des stillen Gesellschafters löst die Gesellschaft nicht auf | 7 | 0 |
+| `hgb-silent-partnership-termination-maturity-open` | Das Datum des Eintritts der Volljährigkeit ist nicht festgestellt. | Der Tod des stillen Gesellschafters löst die Gesellschaft nicht auf | 7 | 2 |
+| `hgb-silent-partnership-termination-untimely-damages` | Die wirksame Kündigung erfolgt ohne Rechtfertigung zur Unzeit und verursacht einen Schaden. | Die Kündigung eines Gesellschafters ist für die stille Gesellschaft statthaft · Die ordentliche Kündigung hält die gesetzlichen Voraussetzungen zum Geschäftsjahresende ein · Der Kündigende schuldet Ersatz des durch die Kündigung zur Unzeit entstandenen Schadens · Der Tod des stillen Gesellschafters löst die Gesellschaft nicht auf | 6 | 0 |
+| `hgb-silent-partnership-termination-no-untimely-damages` | Eine unzeitige Kündigung verursacht keinen Schaden. | Die Kündigung eines Gesellschafters ist für die stille Gesellschaft statthaft · Die ordentliche Kündigung hält die gesetzlichen Voraussetzungen zum Geschäftsjahresende ein · Der Tod des stillen Gesellschafters löst die Gesellschaft nicht auf | 7 | 0 |
+| `hgb-silent-partnership-termination-contractual-restriction` | Der Gesellschaftsvertrag schließt das Recht auf Kündigung aus wichtigem Grund aus. | Die Kündigung eines Gesellschafters ist für die stille Gesellschaft statthaft · Die ordentliche Kündigung hält die gesetzlichen Voraussetzungen zum Geschäftsjahresende ein · Die gesellschaftsvertragliche Beschränkung des besonderen Kündigungsrechts ist unwirksam · Der Tod des stillen Gesellschafters löst die Gesellschaft nicht auf | 6 | 0 |
+| `hgb-silent-partnership-termination-qualified-creditor` | Der Privatgläubiger kündigt rechtzeitig nach der erfolglosen Vollstreckung und Pfändung auf dauerhafter Titelgrundlage. | Der Privatgläubiger des stillen Gesellschafters kann unter den gesetzlichen Voraussetzungen kündigen · Der Tod des stillen Gesellschafters löst die Gesellschaft nicht auf | 8 | 0 |
+| `hgb-silent-partnership-termination-provisional-title` | Die Pfändung beruht auf einem nur vorläufig vollstreckbaren Titel. | Der Tod des stillen Gesellschafters löst die Gesellschaft nicht auf | 9 | 0 |
+| `hgb-silent-partnership-termination-enforcement-too-old` | Zwischen erfolglosem Vollstreckungsversuch und maßgeblicher Pfändung liegen mehr als sechs Monate. | Der Tod des stillen Gesellschafters löst die Gesellschaft nicht auf | 9 | 0 |
+| `hgb-silent-partnership-termination-debt-of-owner` | Der Privatgläubiger ist nur Gläubiger der Geschäftsinhaberin. | Der Tod des stillen Gesellschafters löst die Gesellschaft nicht auf | 9 | 0 |
+| `hgb-silent-partnership-termination-pending-attachment` | Die Pfändung lag bei Zugang der Kündigung noch nicht auf hinreichender Grundlage vor. | Der Tod des stillen Gesellschafters löst die Gesellschaft nicht auf | 9 | 0 |
+| `hgb-silent-partnership-termination-enforcement-disputed` | Die erfolglose Mobiliarvollstreckung ist streitig. | Der Tod des stillen Gesellschafters löst die Gesellschaft nicht auf | 8 | 1 |
+| `hgb-silent-partnership-termination-death-of-silent-partner` | Der stille Gesellschafter verstirbt bei bestehender Gesellschaft ohne wirksame Auflösungsklausel. | Die Kündigung eines Gesellschafters ist für die stille Gesellschaft statthaft · Die ordentliche Kündigung hält die gesetzlichen Voraussetzungen zum Geschäftsjahresende ein · Der Tod des stillen Gesellschafters löst die Gesellschaft nicht auf | 7 | 0 |
+| `hgb-silent-partnership-termination-death-of-business-owner` | Verstorben ist die Inhaberin des Handelsgeschäfts. | Die Kündigung eines Gesellschafters ist für die stille Gesellschaft statthaft · Die ordentliche Kündigung hält die gesetzlichen Voraussetzungen zum Geschäftsjahresende ein | 8 | 0 |
+| `hgb-silent-partnership-termination-death-with-clause` | Eine wirksame Vertragsklausel ordnet die Auflösung für den Tod des stillen Gesellschafters an. | Die Kündigung eines Gesellschafters ist für die stille Gesellschaft statthaft · Die ordentliche Kündigung hält die gesetzlichen Voraussetzungen zum Geschäftsjahresende ein | 8 | 0 |
+| `hgb-silent-partnership-termination-death-clause-open` | Ob die Klausel die Auflösung für diesen Todesfall wirksam vorsieht, ist streitig. | Die Kündigung eines Gesellschafters ist für die stille Gesellschaft statthaft · Die ordentliche Kündigung hält die gesetzlichen Voraussetzungen zum Geschäftsjahresende ein | 7 | 1 |
 
 ## Vermögenseinlage und Außenwirkung der stillen Gesellschaft nach § 230 HGB
 
