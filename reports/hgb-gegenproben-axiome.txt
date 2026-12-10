@@ -346,3 +346,6 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.Employee64.absence_of_an_entitlement_excludes_both_rules' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.hgb74a_additional_promise_is_not_substitution' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.hgb74a_subject_hardship_independent_of_place' depends on axioms: [propext, Quot.sound]

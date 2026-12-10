@@ -63,6 +63,7 @@ import GermanLegalLean.Statutes.HGB.EmployeeNoncompeteCases
 import GermanLegalLean.Statutes.HGB.EmployeeCompetitionRemediesCases
 import GermanLegalLean.Statutes.HGB.EmployeeProtectionCases
 import GermanLegalLean.Statutes.HGB.EmployeeSalaryDateCases
+import GermanLegalLean.Statutes.HGB.EmployeeNoncompeteLimitsCases
 
 namespace GermanLegalLean.HGB
 
@@ -88,6 +89,7 @@ def packages : List BGB.Package :=
    EmployeeNoncompete.package,
    EmployeeCompetitionRemedies.package,
    EmployeeProtection.package,
-   EmployeeSalaryDate.package]
+   EmployeeSalaryDate.package,
+   EmployeeNoncompeteLimits.package]
 
 end GermanLegalLean.HGB

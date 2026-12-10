@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-65 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 410 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 65 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 65 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+66 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 417 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 66 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 66 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 243 Beweisterme und 708 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1658 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 247 Beweisterme und 715 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1667 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 410 der 410 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 417 der 417 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 65 | 48 |
+| 1 · Handelsstand | 113 | 66 | 47 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -1356,6 +1356,35 @@ Für 410 der 410 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-employee-competition-helper` | Die Hilfstätigkeit hat keinen Wettbewerbsbezug. | — | 3 | 0 |
 | `hgb-employee-competition-consent` | Der Prinzipal hat vorab wirksam eingewilligt. | — | 3 | 0 |
 | `hgb-employee-competition-knowledge-disputed` | Kenntnis des Prinzipals bei der Einstellung ist streitig. | — | 1 | 2 |
+
+## Reichweite und Nichtigkeit nach § 74a HGB
+
+[Quellenzuordnung](../sources/hgb-packages/employee-noncompete-limits.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/EmployeeNoncompeteLimitsCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 74a | 7 | 7 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Jeder Durchlauf bewertet den untersuchten Teil der örtlichen, zeitlichen und gegenständlichen Reichweite. Ob eine Tätigkeit das Interesse gefährdet und welche Belastung angesichts der Entschädigung unbillig ist, erfordert rechtliche Würdigung.
+- Die Nichtigkeit wegen Sittenwidrigkeit setzt eine externe Würdigung nach § 138 BGB voraus.
+
+### Gelesene Quellen für externe Prämissen
+
+- BGB § 2 (§ 2 BGB), § 138 (§ 138 Abs. 1 BGB). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-employee-noncompete-limits-protected-last-day` | Eine interessengefährdende Tätigkeit fällt auf den letzten zulässigen Tag. | Der Prinzipal kann die konkrete Tätigkeit nach §§ 74 und 74a beschränken | 7 | 0 |
+| `hgb-employee-noncompete-limits-other-activity` | Eine andere Tätigkeit berührt das schutzwürdige Interesse nicht. | Die untersuchte Tätigkeit ist mangels Schutzinteresses freigegeben | 7 | 0 |
+| `hgb-employee-noncompete-limits-excessive-place` | Die räumliche Reichweite erschwert das Fortkommen trotz der Entschädigung unbillig. | Die Beschränkung ist im geprüften Umfang unbillig | 7 | 0 |
+| `hgb-employee-noncompete-limits-after-cap` | Die Tätigkeit fällt auf den ersten Tag nach der Zweijahresgrenze. | Die konkrete Tätigkeit liegt jenseits der Höchstdauer | 7 | 0 |
+| `hgb-employee-noncompete-limits-minor` | Bei Abschluss war die Gehilfin siebzehn. | Minderjährigkeit bei Abschluss macht das Verbot nichtig | 7 | 0 |
+| `hgb-employee-noncompete-limits-assurance` | Der Prinzipal ließ sich eine dem Ehrenwort gleichartige Versicherung geben. | Ein Ehrenwort oder eine gleichartige Versicherung macht das Verbot nichtig | 7 | 0 |
+| `hgb-employee-noncompete-limits-third-party` | Ein Elternteil übernimmt die Verpflichtung an Stelle der Gehilfin. | Die Übernahme an Stelle des Gehilfen macht die Vereinbarung nichtig | 7 | 0 |
+| `hgb-employee-noncompete-limits-independently-immoral` | Die gesonderte Würdigung ergibt einen Verstoß gegen die guten Sitten. | Sittenwidrigkeit begründet selbständig Nichtigkeit | 7 | 0 |
+| `hgb-employee-noncompete-limits-interest-age-open` | Schutzinteresse und Alter bei Abschluss sind ungeklärt. | — | 5 | 3 |
 
 ## Form und Pflichtentschädigung des Wettbewerbsverbots nach § 74 HGB
 

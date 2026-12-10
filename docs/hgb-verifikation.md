@@ -145,6 +145,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 64 HGB bestimmt für zustehendes Monatsgehalt den Zahlungstermin aus dem konkreten Kalendermonat und dem örtlichen Feiertagskalender. Eine spätere Abrede lässt die gesetzliche Fälligkeit bestehen. Fälle prüfen den Schaltfebruar, einen Ostersonntag mit anschließendem Feiertag und eine frühere Zahlungsvereinbarung. [Quellenakte](../sources/hgb-packages/employee-salary-date.json)
 
+§ 74a prüft die Reichweite für eine bezeichnete Tätigkeit und einen konkreten Tag. Die Beispiele prüfen die kalendarische Zweijahresgrenze, Teilunverbindlichkeit, die Nichtigkeitsgründe bei Abschluss und die zusätzliche Sittenwidrigkeitskontrolle. [Quellenakte](../sources/hgb-packages/employee-noncompete-limits.json)
+
 ## Aufrufe
 
 ```bash
