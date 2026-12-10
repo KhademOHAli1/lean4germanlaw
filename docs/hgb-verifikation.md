@@ -139,6 +139,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 373 prüft die Hinterlegung und den Selbsthilfeverkauf bei Annahmeverzug des Käufers. Das Paket unterscheidet den Verkauf im Wege öffentlicher Versteigerung und den freihändigen Verkauf zum laufenden Preis, die Androhung und die Benachrichtigungen sowie die gesetzlichen Ausnahmen. Der Bezug zu einem Handelsgewerbe und die Vermutung nach § 344 werden als beleggebundene Anschlussvoraussetzungen erfasst. Die Fallberichte verorten Befunde wiederverwendeter BGB-Regeln anhand der in der Quellenakte eingebundenen BGB-Fassung. [Quellenakte](../sources/hgb-packages/commercial-self-help-sale.json)
 
+§ 374 hält die Rechte des Verkäufers nach dem BGB neben der handelsrechtlichen Selbsthilfe fest. Die Fälle prüfen die fortbestehenden Ansprüche und die Wirkung eines Verkaufs anhand ihrer eigenen Voraussetzungen. [Quellenakte](../sources/hgb-packages/buyer-default-civil-remedies.json)
+
 ## Aufrufe
 
 ```bash

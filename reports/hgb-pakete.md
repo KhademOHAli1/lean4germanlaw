@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-61 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 400 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 61 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 61 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+62 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 401 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 62 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 62 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 236 Beweisterme und 714 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1646 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 239 Beweisterme und 718 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1662 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 400 der 400 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 401 der 401 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 1 | 149 |
+| 4 · Handelsgeschäfte | 150 | 2 | 148 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -160,6 +160,45 @@ Für 400 der 400 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-business-letters-no-threat` | Der Festsetzung ging keine wirksame Androhung voraus. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 5 | 0 |
 | `hgb-business-letters-wrong-coercive-court` | Das Zwangsgeld soll von einem anderen Gericht als dem Registergericht festgesetzt werden. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 5 | 0 |
 | `hgb-business-letters-coercion-premature` | Die Festsetzung ergeht vor Ablauf der in der Androhung bestimmten Frist. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 5 | 0 |
+
+## Bürgerlichrechtliche Befugnisse bei Annahmeverzug nach § 374 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/buyer-default-civil-remedies.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/BuyerDefaultCivilRemediesCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 374 | 1 | 1 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- § 374 HGB wahrt eine bereits nach eigener bürgerlichrechtlicher Grundlage bestehende Befugnis. Das Modell prüft ihre Zuordnung zu Kauf, Leistungsgegenstand, beteiligten Personen und maßgeblichem Zeitpunkt.
+- Neben der typisierten Hinterlegung, den beiden Formen des bürgerlichrechtlichen Selbsthilfeverkaufs und dem Ersatz notwendiger Mehraufwendungen kann ein gesondert belegter BGB-Tatbestand angebunden werden. Für andere Befugnisse wird die einschlägige BGB-Prüfung als fallbezogener Beleg übergeben.
+- Beim Selbsthilfeverkauf wird die Veräußerungsbefugnis geprüft. Die Abwicklung über die Erlöshinterlegung, Kosten und weitere Wirkungen des bereits vollzogenen Verkaufs bleiben im einschlägigen BGB-Paket.
+- Die Anwendung anderer zivilrechtlicher Befugnisse außerhalb des Handelskaufs und außerhalb des geprüften Annahmeverzugs folgt ihren eigenen Rechtsgrundlagen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 343 (Abs. 1 Handelsgeschäft), § 344 (Abs. 1 Vermutung), § 345 (Einseitiges Handelsgeschäft), § 381 (Abs. 1 Wertpapiere), § 373 (Abs. 1 und 2, Eigenständigkeit der handelsrechtlichen Befugnisse). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 293 (Eintritt des Annahmeverzugs), § 294 (Angebot, Leistungsfähigkeit und weitere Voraussetzungen des konkreten Annahmeverzugs), § 295 (Angebot, Leistungsfähigkeit und weitere Voraussetzungen des konkreten Annahmeverzugs), § 296 (Angebot, Leistungsfähigkeit und weitere Voraussetzungen des konkreten Annahmeverzugs), § 297 (Angebot, Leistungsfähigkeit und weitere Voraussetzungen des konkreten Annahmeverzugs), § 298 (Angebot, Leistungsfähigkeit und weitere Voraussetzungen des konkreten Annahmeverzugs), § 299 (Angebot, Leistungsfähigkeit und weitere Voraussetzungen des konkreten Annahmeverzugs), § 300 (Abs. 1, Haftung während des Annahmeverzugs), § 304 (Ersatz erforderlicher Mehraufwendungen), § 372 (Satz 1, Hinterlegung), § 383 (Abs. 1 bis 3, zivilrechtlicher Selbsthilfeverkauf), § 384 (Abs. 1, Androhung), § 385 (Freihändiger Verkauf). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-buyer-default-civil-remedies-expense-preserved-without-hgb-sale` | Der Verkäufer verlangt notwendige zusätzliche Aufbewahrungskosten; ein Selbsthilfeverkauf nach § 373 HGB scheidet mangels Androhung aus. | Die nach dem BGB geprüfte Befugnis des Verkäufers bleibt bei Annahmeverzug unberührt | 0 | 0 |
+| `hgb-buyer-default-civil-remedies-ordinary-costs` | Die geltend gemachten Lagerkosten wären ohnehin angefallen. | — | 1 | 0 |
+| `hgb-buyer-default-civil-remedies-expense-evidence-open` | Ob die geltend gemachte Aufbewahrung notwendige Mehrkosten verursachte, lässt sich noch nicht beurteilen. | — | 0 | 1 |
+| `hgb-buyer-default-civil-remedies-foreign-expense` | Die Kostenprüfung betrifft einen anderen Kauf. | — | 1 | 0 |
+| `hgb-buyer-default-civil-remedies-buyer-not-in-default` | Der Käufer ist zum maßgeblichen Zeitpunkt nicht im Annahmeverzug. | — | 1 | 0 |
+| `hgb-buyer-default-civil-remedies-buyer-default-open` | Ob sich der Käufer zum maßgeblichen Zeitpunkt im Annahmeverzug befand, ist ungeklärt. | — | 0 | 1 |
+| `hgb-buyer-default-civil-remedies-outside-commercial-sale` | Das Geschäft gehört für keine Partei zum Betrieb eines Handelsgewerbes. | — | 1 | 0 |
+| `hgb-buyer-default-civil-remedies-deposit-preserved` | Der Verkäufer hinterlegt die geschuldeten Wertpapiere bei der dazu bestimmten öffentlichen Stelle. | Die nach dem BGB geprüfte Befugnis des Verkäufers bleibt bei Annahmeverzug unberührt | 0 | 0 |
+| `hgb-buyer-default-civil-remedies-unqualified-deposit-office` | Die Stelle, bei der der Verkäufer die Wertpapiere hinterlegt, ist dafür nicht bestimmt. | — | 1 | 0 |
+| `hgb-buyer-default-civil-remedies-civil-sale-preserved` | Der Verkäufer kann die nicht hinterlegungsfähige Ware zum Marktpreis nach dem BGB freihändig verkaufen lassen. | Die nach dem BGB geprüfte Befugnis des Verkäufers bleibt bei Annahmeverzug unberührt | 0 | 0 |
+| `hgb-buyer-default-civil-remedies-civil-sale-deposit-possible` | Für die nach dem BGB prüfbare Selbsthilfeveräußerung steht die Hinterlegungsfähigkeit der Sache fest. | — | 1 | 0 |
+| `hgb-buyer-default-civil-remedies-civil-auction-preserved` | Die nicht hinterlegungsfähige Ware kann nach Androhung, öffentlicher Bekanntmachung und richtiger Versteigererbestellung versteigert werden. | Die nach dem BGB geprüfte Befugnis des Verkäufers bleibt bei Annahmeverzug unberührt | 0 | 0 |
+| `hgb-buyer-default-civil-remedies-civil-auction-no-publication` | Die nach dem BGB notwendige öffentliche Bekanntmachung fehlt. | — | 1 | 0 |
+| `hgb-buyer-default-civil-remedies-other-civil-power` | Die fallbezogen geprüfte Haftungserleichterung des § 300 Abs. 1 BGB bleibt bestehen. | Die nach dem BGB geprüfte Befugnis des Verkäufers bleibt bei Annahmeverzug unberührt | 0 | 0 |
+| `hgb-buyer-default-civil-remedies-missing-civil-basis` | Die Rechtsgrundlage der geltend gemachten bürgerlichrechtlichen Befugnis fehlt. | — | 0 | 1 |
+| `hgb-buyer-default-civil-remedies-civil-power-at-other-time` | Die Prüfung der bürgerlichrechtlichen Befugnis bezieht sich auf einen früheren Zeitpunkt. | — | 1 | 0 |
 
 ## Zeichnung und Vollmachtszusätze nach § 57 HGB
 

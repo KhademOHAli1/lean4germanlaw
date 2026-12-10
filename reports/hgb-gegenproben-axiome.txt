@@ -334,3 +334,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_three_seventy_three_notice_damage_does_not_negate_sale_authority' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_seventy_four_keeps_the_necessary_expense_despite_a_failed_hgb_route' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_seventy_four_does_not_replace_independent_requirements_for_civil_sale' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_seventy_four_cannot_transfer_civil_power_between_transactions' depends on axioms: [propext,
+ Quot.sound]
