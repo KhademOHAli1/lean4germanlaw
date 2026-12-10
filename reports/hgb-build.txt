@@ -214,3 +214,7 @@ Prüfdatum 2026-12-10. § 403 HGB. Der inkrementelle Prüflauf bestätigt 81 Nor
 Prüfdatum 2026-12-10. § 404 HGB. Der inkrementelle Prüflauf bestätigt 82 Normpakete, 294 Lean-Nachweise, 1890 ausgeführte Fälle und 209 gesonderte Gegenproben. Alle 2 inventarisierten Aussagen dieses Paragraphen haben gestützte und widerlegte Fallbefunde. Das Paket enthält 8 Fälle und 2 Gegenproben.
 
 Prüfdatum 2026-12-10. § 405 HGB. Der inkrementelle Prüflauf bestätigt 83 Normpakete, 297 Lean-Nachweise, 1905 ausgeführte Fälle und 211 gesonderte Gegenproben. Alle 3 inventarisierten Aussagen dieses Paragraphen haben gestützte und widerlegte Fallbefunde. Das Paket enthält 15 Fälle und 2 Gegenproben.
+
+Prüfdatum 2026-12-10. § 406 HGB. Der inkrementelle Prüflauf bestätigt 84 Normpakete, 300 Lean-Nachweise, 1924 ausgeführte Fälle und 213 gesonderte Gegenproben. Alle 3 inventarisierten Aussagen dieses Paragraphen haben gestützte und widerlegte Fallbefunde. Das Paket enthält 19 Fälle und 2 Gegenproben.
+
+Prüfdatum 2026-12-10. Abschnitt Kommissionsgeschäft (040030). Der Neuaufbau mit `python3 scripts/verify_hgb.py --clean --section 040030` bestätigt die Abdeckung aller 24 Paragraphen. Die acht automatisch erzeugten Berichte sind bytegleich zum inkrementellen Prüflauf.

@@ -420,3 +420,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_405_communication_of_other_person_cannot_cut_off_self_entry' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_406_incidental_merchant_can_transact_but_own_account_is_excluded' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_406_individual_production_does_not_suffice_without_material_procurement' depends on axioms: [propext,
+ Quot.sound]

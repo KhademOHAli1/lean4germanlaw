@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-83 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 461 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 83 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 83 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+84 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 464 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 84 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 84 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 297 Beweisterme und 794 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1905 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 300 Beweisterme und 798 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1924 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 461 der 461 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 464 der 464 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 23 | 127 |
+| 4 · Handelsgeschäfte | 150 | 24 | 126 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -1681,6 +1681,51 @@ Für 461 der 461 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commission-405-wrong-commission` | Der Zugang betrifft einen anderen Kommissionsauftrag. | Die Anzeige gilt als Erklärung der Ausführung durch ein Drittgeschäft für Rechnung des Kommittenten · Die Abrede über eine spätere Erklärung der Ausführungsart ist nach § 405 Abs. 2 nichtig | 1 | 0 |
 | `hgb-commission-405-receipt-disputed` | Der Zugang des Widerrufs ist streitig. | Die Anzeige gilt als Erklärung der Ausführung durch ein Drittgeschäft für Rechnung des Kommittenten · Die Abrede über eine spätere Erklärung der Ausführungsart ist nach § 405 Abs. 2 nichtig | 0 | 1 |
 | `hgb-commission-405-dispatch-time-open` | Es ist offen, wann die Ausführungsanzeige zur Absendung abgegeben wurde. | Die Anzeige gilt als Erklärung der Ausführung durch ein Drittgeschäft für Rechnung des Kommittenten · Die Abrede über eine spätere Erklärung der Ausführungsart ist nach § 405 Abs. 2 nichtig | 0 | 1 |
+
+## Uneigentliche Kommission, Gelegenheitskommission und Werklieferung nach § 406 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commission-406.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/Commission406Cases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 406 | 3 | 3 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Kaufmannsstatus, betriebliche Zuordnung, Handeln für fremde Rechnung und Vertragsgegenstand sind fallbezogen nachzuweisen. Das Modell zieht aus einer Bezeichnung im Vertrag oder in der Abrechnung allein keine Schlussfolgerung.
+- § 406 bestimmt den Anwendungsbereich oder die Gleichstellung mit Einkaufs- und Verkaufskommission. Tatbestandsmerkmale der jeweils anzuwendenden Einzelregel und Spezialvorschriften werden gesondert geprüft.
+- Die Rechtsprechungsstelle grenzt ein Festpreisgeschäft auf eigene Rechnung von einer Gelegenheitskommission ab. Wertpapieraufsichtsrecht und Anlageberatung sind nicht Gegenstand der Prüfung.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 1 (§ 1 Abs. 1 HGB, Grundbegriff des Kaufmanns), § 343 (§ 343 Abs. 1 HGB, Zuordnung zum Betrieb), § 383 (§ 383 Abs. 1 HGB, typische gewerbsmäßige Kommission). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 650 (§ 650 Abs. 1 BGB, Kaufrecht und Sonderregeln für nicht vertretbare bewegliche Sachen). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- BGH, Urteil vom 16. Oktober 2012, XI ZR 367/11, BGH, Urteil vom 16. Oktober 2012, XI ZR 367/11, Rn. 38, Rn. 38: Selbständiges Handelsgeschäft für eigene Rechnung und Gelegenheitskommission. [Archiv](../sources/originals/bgh-xi-zr-367-11/XI_ZR_367-11.pdf) · [Gericht](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XI_ZS/2011/XI_ZR_367-11.pdf?__blob=publicationFile&v=1)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commission-406-professional-other-transaction` | Ein Kommissionär übernimmt einen Mietvertrag im eigenen Namen für fremde Rechnung als Teil seines Handelsgewerbes. | Das im Betrieb übernommene andere Geschäft des Kommissionärs unterliegt dem Kommissionsabschnitt | 2 | 0 |
+| `hgb-commission-406-transaction-kind-open` | Es ist noch ungeklärt, ob der gewerbsmäßige Kommissionär ein Geschäft anderer Art übernommen hat. | — | 2 | 1 |
+| `hgb-commission-406-professional-usual-sale` | Ein gewerbsmäßiger Verkaufskommissionär übernimmt eine Verkaufskommission nach § 383. | — | 3 | 0 |
+| `hgb-commission-406-merchant-one-off-sale` | Ein Kaufmann übernimmt eine einzelne Verkaufskommission im Betrieb seines Handelsgewerbes. | Das im Betrieb übernommene Geschäft des Gelegenheitskommissionärs unterliegt dem Kommissionsabschnitt | 2 | 0 |
+| `hgb-commission-406-merchant-other-transaction` | Ein Kaufmann übernimmt als Gelegenheitskommissionär einen im Betrieb anfallenden Mietvertrag. | Das im Betrieb übernommene Geschäft des Gelegenheitskommissionärs unterliegt dem Kommissionsabschnitt | 2 | 0 |
+| `hgb-commission-406-private-activity` | Ein Kaufmann übernimmt das Geschäft ausschließlich in seinem privaten Bereich. | — | 3 | 0 |
+| `hgb-commission-406-professional-private-activity` | Ein Kommissionär übernimmt den Mietvertrag außerhalb seines Handelsgewerbes. | — | 3 | 0 |
+| `hgb-commission-406-own-account-fixed-price` | Ein Händler verkauft zum Festpreis auf eigene Rechnung. | — | 3 | 0 |
+| `hgb-commission-406-economic-account-disputed` | Die Zuordnung der wirtschaftlichen Rechnung ist streitig. | — | 2 | 1 |
+| `hgb-commission-406-merchant-status-open` | Die Kaufmannseigenschaft eines gelegentlich Handelnden ist noch ungeklärt. | — | 2 | 1 |
+| `hgb-commission-406-express-agency` | Der Vertreter schließt den Vertrag im Namen des Auftraggebers. | — | 3 | 0 |
+| `hgb-commission-406-custom-manufactured-movable` | Der Unternehmer soll eine passgenaue bewegliche Sondermaschine aus selbst zu beschaffendem Material liefern. | Das im Betrieb übernommene Geschäft des Gelegenheitskommissionärs unterliegt dem Kommissionsabschnitt · Der Lieferauftrag ist einer Einkaufskommission oder Verkaufskommission gleichgestellt | 1 | 0 |
+| `hgb-commission-406-small-professional-commission` | Ein nicht eingetragener Kleingewerbetrieb übernimmt die Sonderanfertigung im Rahmen seiner gewerbsmäßigen Kommissionstätigkeit. | Der Lieferauftrag ist einer Einkaufskommission oder Verkaufskommission gleichgestellt | 2 | 0 |
+| `hgb-commission-406-fungible-product` | Die herzustellende und zu liefernde Ware ist vertretbar. | Das im Betrieb übernommene Geschäft des Gelegenheitskommissionärs unterliegt dem Kommissionsabschnitt | 2 | 0 |
+| `hgb-commission-406-property` | Gegenstand ist ein Bauwerk als Bestandteil eines Grundstücks. | Das im Betrieb übernommene Geschäft des Gelegenheitskommissionärs unterliegt dem Kommissionsabschnitt | 2 | 0 |
+| `hgb-commission-406-already-produced` | Die Sondermaschine steht fertig zur Lieferung bereit. | Das im Betrieb übernommene Geschäft des Gelegenheitskommissionärs unterliegt dem Kommissionsabschnitt | 2 | 0 |
+| `hgb-commission-406-materials-by-customer` | Das Material wird vom Besteller gestellt. | Das im Betrieb übernommene Geschäft des Gelegenheitskommissionärs unterliegt dem Kommissionsabschnitt | 2 | 0 |
+| `hgb-commission-406-materials-open` | Wer das Material beschaffen muss, steht noch nicht fest. | Das im Betrieb übernommene Geschäft des Gelegenheitskommissionärs unterliegt dem Kommissionsabschnitt | 1 | 1 |
+| `hgb-commission-406-private-agent` | Eine Person ohne Kaufmannseigenschaft und ohne gewerbsmäßige Kommission übernimmt einen einzelnen Auftrag. | — | 3 | 0 |
 
 ## Beleihung und Verordnungsermächtigungen nach § 9a HGB
 

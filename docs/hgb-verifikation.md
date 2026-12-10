@@ -183,6 +183,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 405 unterscheidet die schweigende Ausführungsanzeige, eine Klausel zur Erklärung an einem späteren Tag und den rechtzeitig vor der Absendung zugegangenen Widerruf. [Quellenakte](../sources/hgb-packages/commission-405.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission405Counterexamples.lean)
 
+§ 406 prüft die gewerbsmäßige Kommission anderer Geschäfte, die kaufmännische Gelegenheitskommission und die Einordnung der Herstellung nicht vertretbarer beweglicher Sachen aus zu beschaffendem Stoff. [Quellenakte](../sources/hgb-packages/commission-406.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission406Counterexamples.lean)
+
 ## Aufrufe
 
 ```bash
