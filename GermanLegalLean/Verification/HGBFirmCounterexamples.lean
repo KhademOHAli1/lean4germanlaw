@@ -14,6 +14,7 @@ import GermanLegalLean.Statutes.HGB.LocalFirmDistinctionCases
 import GermanLegalLean.Statutes.HGB.FirmRegisterChangesCases
 import GermanLegalLean.Statutes.HGB.InsolvencyRegisterCases
 import GermanLegalLean.Statutes.HGB.LegalEntityRegistrationCases
+import GermanLegalLean.Statutes.HGB.LegalEntityRegisterChangesCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -347,5 +348,25 @@ theorem section_thirty_three_an_appointment_for_another_filing_does_not_complete
 #print axioms section_thirty_three_an_appointment_for_another_filing_does_not_complete_this_filing
 
 end LegalEntityRegistration
+
+section LegalEntityRegisterChanges
+
+open LegalEntityRegisterChanges
+open LegalEntityRegisterChanges.Examples
+
+theorem section_thirty_four_reference_does_not_replace_changed_register_details :
+    (document.suffices charter).established ∧ (document.suffices charterWithRegisterChange).established false := by decide
+
+theorem section_thirty_four_board_no_longer_files_after_first_liquidators_application :
+    (boardAfter.correctOrgan ordinary).established false ∧ (liquidatorsAfter.correctOrgan ordinary).established := by decide
+
+theorem section_thirty_four_dissolution_by_insolvency_uses_the_special_route :
+    insolvencyDissolution.requiresDissolutionFiling.established false ∧ insolvency.insolvencyEntry.established := by decide
+
+#print axioms section_thirty_four_reference_does_not_replace_changed_register_details
+#print axioms section_thirty_four_board_no_longer_files_after_first_liquidators_application
+#print axioms section_thirty_four_dissolution_by_insolvency_uses_the_special_route
+
+end LegalEntityRegisterChanges
 
 end GermanLegalLean.HGB.Verification

@@ -1179,6 +1179,18 @@
             "In § 24 Abs. 1 werden nach den Wörtern",
             "von Gesellschaftern enthält"
           ]
+        },
+        {
+          "pdfPage": 3,
+          "pinpoint": "Art. 3 Nr. 17 HRefG, § 34 HGB, BGBl. I 1998 S. 1475",
+          "usedBy": [
+            "hgb.34.1.1.report-changed-registered-facts-or-charter",
+            "hgb.34.2.1.reference-documents-for-other-charter-amendments"
+          ],
+          "excerpts": [
+            "In § 34 Abs. 1 und 2",
+            "§ 33 Abs. 2 Satz 2 und 3"
+          ]
         }
       ]
     },
@@ -1346,6 +1358,17 @@
             "Vertretungsmacht die Vorstandsmitglieder haben",
             "die Mitglieder des Vorstandes und ihre Vertretungsmacht",
             "gilt die Bestimmung des § 37a entsprechend"
+          ]
+        },
+        {
+          "pdfPage": 10,
+          "pinpoint": "Art. 1 Nr. 4 ERJuKoG, § 34 Abs. 1 HGB, BGBl. I 2001 S. 3422",
+          "usedBy": [
+            "hgb.34.1.1.report-liquidators-their-authority-and-changes"
+          ],
+          "excerpts": [
+            "In § 34 Abs. 1 werden die Wörter",
+            "ihre Vertretungsmacht, jeder Wechsel der Liquidatoren"
           ]
         }
       ]

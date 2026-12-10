@@ -246,3 +246,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_thirty_three_an_appointment_for_another_filing_does_not_complete_this_filing' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirty_four_reference_does_not_replace_changed_register_details' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirty_four_board_no_longer_files_after_first_liquidators_application' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirty_four_dissolution_by_insolvency_uses_the_special_route' depends on axioms: [propext,
+ Quot.sound]

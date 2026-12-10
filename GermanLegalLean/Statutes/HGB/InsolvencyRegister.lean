@@ -3,7 +3,7 @@ import GermanLegalLean.Statutes.HGB.CommercialRegisterPublication
 
 namespace GermanLegalLean.HGB.InsolvencyRegister
 
-open BGB.AvoidanceGrounds (Observation)
+open BGB.AvoidanceGrounds (Moment Observation)
 
 abbrev openingSource := "hgb.32.1.1.register-opening-ex-officio"
 abbrev reversalSource := "hgb.32.1.2.1.register-reversal-of-opening"
@@ -58,6 +58,12 @@ structure Decision where
   legallyEffective : Evidence
   deriving Repr
 
+def Decision.recordableAt (d : Decision) (atTime : Moment) : Guard := .all [
+  d.event.covered,
+  d.effective.seen atTime "Die insolvenzgerichtliche Entscheidung ist wirksam geworden" [d.event.source],
+  .fact "Die insolvenzgerichtliche Entscheidung für diese Registertatsache ist rechtswirksam"
+    d.legallyEffective [d.event.source]]
+
 structure DebtorReview where
   firm : CommercialFirm.Assessment
   proceeding : String
@@ -75,10 +81,7 @@ def DebtorReview.scope (r : DebtorReview) (source : String) : Guard := .all [
 
 def DebtorReview.recordExOfficio (r : DebtorReview) : Guard := .all [
   r.scope r.decision.event.source,
-  r.decision.event.covered,
-  r.decision.effective.seen r.firm.operation.atTime "Die insolvenzgerichtliche Entscheidung ist wirksam geworden" [r.decision.event.source],
-  .fact "Die insolvenzgerichtliche Entscheidung für diese Registertatsache ist rechtswirksam"
-    r.decision.legallyEffective [r.decision.event.source]]
+  r.decision.recordableAt r.firm.operation.atTime]
 
 def DebtorReview.excludesPublicity (r : DebtorReview) : Guard :=
   .all [r.scope publicitySource, r.decision.event.covered]

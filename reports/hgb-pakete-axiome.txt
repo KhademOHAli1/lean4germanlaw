@@ -1503,6 +1503,15 @@ gllRule GermanLegalLean.HGB.InsolvencyRegister.DebtorReview.recordExOfficio : Un
 gllRule GermanLegalLean.HGB.InsolvencyRegister.DebtorReview.scope : Unit
 gllRule GermanLegalLean.HGB.InsolvencyRegister.DisposalRestriction.qualifies : Unit
 gllRule GermanLegalLean.HGB.InsolvencyRegister.Event.covered : Unit
+gllRule GermanLegalLean.HGB.LegalEntityRegisterChanges.DocumentReference.suffices : Unit
+gllRule GermanLegalLean.HGB.LegalEntityRegisterChanges.RegisterEntry.particularsChanged : Unit
+gllRule GermanLegalLean.HGB.LegalEntityRegisterChanges.Review.insolvencyCase : Unit
+gllRule GermanLegalLean.HGB.LegalEntityRegisterChanges.Review.insolvencyEntry : Unit
+gllRule GermanLegalLean.HGB.LegalEntityRegisterChanges.Review.judicialAppointmentEntry : Unit
+gllRule GermanLegalLean.HGB.LegalEntityRegisterChanges.Review.requiresDissolutionFiling : Unit
+gllRule GermanLegalLean.HGB.LegalEntityRegisterChanges.Review.requiresFactsFiling : Unit
+gllRule GermanLegalLean.HGB.LegalEntityRegisterChanges.Review.requiresLiquidatorFiling : Unit
+gllRule GermanLegalLean.HGB.LegalEntityRegisterChanges.UpdateApplication.correctOrgan : Unit
 gllRule GermanLegalLean.HGB.LegalEntityRegistration.Application.allBoardMembersFile : Unit
 gllRule GermanLegalLean.HGB.LegalEntityRegistration.Application.attachmentsCorrect : Unit
 gllRule GermanLegalLean.HGB.LegalEntityRegistration.Application.authorityDeclared : Unit
@@ -1524,19 +1533,6 @@ gllRule GermanLegalLean.HGB.LocalFirmDistinction.LandDesignation.applies : Unit
 gllRule GermanLegalLean.HGB.LocalFirmDistinction.Review.distinctFromAllLocalEntries : Unit
 gllRule GermanLegalLean.HGB.LocalFirmDistinction.TerritorialRelation.expands : Unit
 gllRule GermanLegalLean.HGB.LocalFirmDistinction.TerritorialRelation.sameLocality : Unit
-gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.Admission.formedPartnership : Unit
-gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.ContraryTerms.opposable : Unit
-gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.FormerMerchant.limitedPartnerLiabilityPreserved : Unit
-gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.FormerMerchant.managementDoesNotBar : Unit
-gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.FormerMerchant.released : Unit
-gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.FormerMerchant.requirements : Unit
-gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.FormerMerchant.starts : Unit
-gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.FormerMerchant.window : Unit
-gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.PartnerRole.inPartnership : Unit
-gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.PartnershipRegistration.matches : Unit
-gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.TermsEvidence.opposable : Unit
-gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.deemedTransferredToPartnership : Unit
-gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.liableFor : Unit
 gllProof
   GermanLegalLean.HGB.ForeignStockCompanyBranch.Examples.closure_and_partnership_require_their_specific_corresponding_application : Unit
 gllProof
@@ -1584,6 +1580,14 @@ gllProof
 gllProof
   GermanLegalLean.HGB.InsolvencyRegister.Examples.self_administration_termination_and_supervision_are_covered_by_the_catalogue : Unit
 gllProof
+  GermanLegalLean.HGB.LegalEntityRegisterChanges.Examples.admissible_reporting_depends_on_actual_register_changes_and_dissolution_cause : Unit
+gllProof
+  GermanLegalLean.HGB.LegalEntityRegisterChanges.Examples.board_and_liquidators_are_selected_by_the_timing_of_first_liquidators_filing : Unit
+gllProof
+  GermanLegalLean.HGB.LegalEntityRegisterChanges.Examples.cross_reference_suffices_only_for_a_filed_charter_amendment_outside_register_particulars : Unit
+gllProof
+  GermanLegalLean.HGB.LegalEntityRegisterChanges.Examples.judicial_appointments_and_insolvency_follow_their_ex_officio_routes : Unit
+gllProof
   GermanLegalLean.HGB.LegalEntityRegistration.Examples.all_directors_apply_even_where_one_can_represent_the_entity_alone : Unit
 gllProof
   GermanLegalLean.HGB.LegalEntityRegistration.Examples.branch_registration_uses_valid_board_representation_and_letter_scope_is_corresponding : Unit
@@ -1599,18 +1603,6 @@ gllProof
   GermanLegalLean.HGB.LocalFirmDistinction.Examples.land_designation_covers_only_the_specified_neighbours_while_in_force : Unit
 gllProof
   GermanLegalLean.HGB.LocalFirmDistinction.Examples.namesake_addition_requires_same_given_names_and_an_effective_distinction : Unit
-gllProof
-  GermanLegalLean.HGB.PartnershipAdmissionLiability.Examples.an_agreement_against_the_third_party_requires_publication_or_partner_notice : Unit
-gllProof
-  GermanLegalLean.HGB.PartnershipAdmissionLiability.Examples.management_in_either_statutory_capacity_leaves_the_limitation_available : Unit
-gllProof
-  GermanLegalLean.HGB.PartnershipAdmissionLiability.Examples.relief_from_former_ownership_liability_leaves_independent_limited_partner_liability : Unit
-gllProof
-  GermanLegalLean.HGB.PartnershipAdmissionLiability.Examples.the_former_holder_must_become_limited_and_the_partnership_registration_starts_the_period : Unit
-gllProof
-  GermanLegalLean.HGB.PartnershipAdmissionLiability.Examples.the_partnership_assumes_eligible_business_debts_independently_of_the_name : Unit
-gllProof
-  GermanLegalLean.HGB.PartnershipAdmissionLiability.Examples.the_receivable_fiction_benefits_the_partnership_against_the_right_debtor : Unit
 'GermanLegalLean.HGB.ForeignStockCompanyBranch.ArticlesAmendment.boardFiling' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.ForeignStockCompanyBranch.ArticlesAmendment.completeTextCertified' depends on axioms: [propext,
  Quot.sound]
@@ -1765,6 +1757,26 @@ gllProof
  Quot.sound]
 'GermanLegalLean.HGB.InsolvencyRegister.Examples.self_administration_termination_and_supervision_are_covered_by_the_catalogue' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.LegalEntityRegisterChanges.DocumentReference.suffices' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.LegalEntityRegisterChanges.Examples.admissible_reporting_depends_on_actual_register_changes_and_dissolution_cause' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.LegalEntityRegisterChanges.Examples.board_and_liquidators_are_selected_by_the_timing_of_first_liquidators_filing' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.LegalEntityRegisterChanges.Examples.cross_reference_suffices_only_for_a_filed_charter_amendment_outside_register_particulars' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.LegalEntityRegisterChanges.Examples.judicial_appointments_and_insolvency_follow_their_ex_officio_routes' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.LegalEntityRegisterChanges.RegisterEntry.particularsChanged' does not depend on any axioms
+'GermanLegalLean.HGB.LegalEntityRegisterChanges.Review.insolvencyCase' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.LegalEntityRegisterChanges.Review.insolvencyEntry' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.LegalEntityRegisterChanges.Review.judicialAppointmentEntry' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.LegalEntityRegisterChanges.Review.requiresDissolutionFiling' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.LegalEntityRegisterChanges.Review.requiresFactsFiling' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.LegalEntityRegisterChanges.Review.requiresLiquidatorFiling' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.LegalEntityRegisterChanges.UpdateApplication.correctOrgan' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.LegalEntityRegistration.Application.allBoardMembersFile' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.LegalEntityRegistration.Application.attachmentsCorrect' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.LegalEntityRegistration.Application.authorityDeclared' depends on axioms: [propext, Quot.sound]
@@ -1803,35 +1815,19 @@ gllProof
 'GermanLegalLean.HGB.LocalFirmDistinction.Review.distinctFromAllLocalEntries' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.LocalFirmDistinction.TerritorialRelation.expands' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.LocalFirmDistinction.TerritorialRelation.sameLocality' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.PartnershipAdmissionLiability.Admission.formedPartnership' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.PartnershipAdmissionLiability.ContraryTerms.opposable' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.PartnershipAdmissionLiability.Examples.an_agreement_against_the_third_party_requires_publication_or_partner_notice' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.PartnershipAdmissionLiability.Examples.management_in_either_statutory_capacity_leaves_the_limitation_available' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.PartnershipAdmissionLiability.Examples.relief_from_former_ownership_liability_leaves_independent_limited_partner_liability' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.PartnershipAdmissionLiability.Examples.the_former_holder_must_become_limited_and_the_partnership_registration_starts_the_period' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.PartnershipAdmissionLiability.Examples.the_partnership_assumes_eligible_business_debts_independently_of_the_name' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.PartnershipAdmissionLiability.Examples.the_receivable_fiction_benefits_the_partnership_against_the_right_debtor' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.PartnershipAdmissionLiability.FormerMerchant.limitedPartnerLiabilityPreserved' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.PartnershipAdmissionLiability.FormerMerchant.managementDoesNotBar' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.PartnershipAdmissionLiability.FormerMerchant.released' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.PartnershipAdmissionLiability.FormerMerchant.requirements' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.PartnershipAdmissionLiability.FormerMerchant.starts' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.PartnershipAdmissionLiability.FormerMerchant.window' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.PartnershipAdmissionLiability.PartnerRole.inPartnership' does not depend on any axioms
-'GermanLegalLean.HGB.PartnershipAdmissionLiability.PartnershipRegistration.matches' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.PartnershipAdmissionLiability.TermsEvidence.opposable' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.PartnershipAdmissionLiability.deemedTransferredToPartnership' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.PartnershipAdmissionLiability.liableFor' depends on axioms: [propext, Quot.sound]
+gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.Admission.formedPartnership : Unit
+gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.ContraryTerms.opposable : Unit
+gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.FormerMerchant.limitedPartnerLiabilityPreserved : Unit
+gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.FormerMerchant.managementDoesNotBar : Unit
+gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.FormerMerchant.released : Unit
+gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.FormerMerchant.requirements : Unit
+gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.FormerMerchant.starts : Unit
+gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.FormerMerchant.window : Unit
+gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.PartnerRole.inPartnership : Unit
+gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.PartnershipRegistration.matches : Unit
+gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.TermsEvidence.opposable : Unit
+gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.deemedTransferredToPartnership : Unit
+gllRule GermanLegalLean.HGB.PartnershipAdmissionLiability.liableFor : Unit
 gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.Address.delivery : Unit
 gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.AlternativeAddress.delivery : Unit
 gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.GeneralServiceAlternative.independentBailiffReceipt : Unit
@@ -1872,6 +1868,18 @@ gllRule GermanLegalLean.HGB.RegistrationByJudgment.ProhibitionObjection.prohibit
 gllRule GermanLegalLean.HGB.RegistrationByJudgment.RevocationApplication.correctlyRecorded : Unit
 gllRule GermanLegalLean.HGB.RegistrationByJudgment.RevocationApplication.recordRequired : Unit
 gllProof
+  GermanLegalLean.HGB.PartnershipAdmissionLiability.Examples.an_agreement_against_the_third_party_requires_publication_or_partner_notice : Unit
+gllProof
+  GermanLegalLean.HGB.PartnershipAdmissionLiability.Examples.management_in_either_statutory_capacity_leaves_the_limitation_available : Unit
+gllProof
+  GermanLegalLean.HGB.PartnershipAdmissionLiability.Examples.relief_from_former_ownership_liability_leaves_independent_limited_partner_liability : Unit
+gllProof
+  GermanLegalLean.HGB.PartnershipAdmissionLiability.Examples.the_former_holder_must_become_limited_and_the_partnership_registration_starts_the_period : Unit
+gllProof
+  GermanLegalLean.HGB.PartnershipAdmissionLiability.Examples.the_partnership_assumes_eligible_business_debts_independently_of_the_name : Unit
+gllProof
+  GermanLegalLean.HGB.PartnershipAdmissionLiability.Examples.the_receivable_fiction_benefits_the_partnership_against_the_right_debtor : Unit
+gllProof
   GermanLegalLean.HGB.PublicServiceOnCompanies.Examples.civil_service_routes_remain_available_for_the_same_declaration : Unit
 gllProof
   GermanLegalLean.HGB.PublicServiceOnCompanies.Examples.court_approval_public_notice_and_the_month_boundary_form_one_procedure : Unit
@@ -1901,6 +1909,35 @@ gllProof
   GermanLegalLean.HGB.RegistrationByJudgment.Examples.later_reversal_is_noted_on_request_for_the_existing_entry : Unit
 gllProof
   GermanLegalLean.HGB.RegistrationByJudgment.Examples.only_a_qualifying_ruling_on_the_same_matter_substitutes_for_the_missing_party : Unit
+'GermanLegalLean.HGB.PartnershipAdmissionLiability.Admission.formedPartnership' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.PartnershipAdmissionLiability.ContraryTerms.opposable' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.PartnershipAdmissionLiability.Examples.an_agreement_against_the_third_party_requires_publication_or_partner_notice' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.PartnershipAdmissionLiability.Examples.management_in_either_statutory_capacity_leaves_the_limitation_available' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.PartnershipAdmissionLiability.Examples.relief_from_former_ownership_liability_leaves_independent_limited_partner_liability' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.PartnershipAdmissionLiability.Examples.the_former_holder_must_become_limited_and_the_partnership_registration_starts_the_period' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.PartnershipAdmissionLiability.Examples.the_partnership_assumes_eligible_business_debts_independently_of_the_name' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.PartnershipAdmissionLiability.Examples.the_receivable_fiction_benefits_the_partnership_against_the_right_debtor' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.PartnershipAdmissionLiability.FormerMerchant.limitedPartnerLiabilityPreserved' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.PartnershipAdmissionLiability.FormerMerchant.managementDoesNotBar' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.PartnershipAdmissionLiability.FormerMerchant.released' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.PartnershipAdmissionLiability.FormerMerchant.requirements' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.PartnershipAdmissionLiability.FormerMerchant.starts' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.PartnershipAdmissionLiability.FormerMerchant.window' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.PartnershipAdmissionLiability.PartnerRole.inPartnership' does not depend on any axioms
+'GermanLegalLean.HGB.PartnershipAdmissionLiability.PartnershipRegistration.matches' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.PartnershipAdmissionLiability.TermsEvidence.opposable' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.PartnershipAdmissionLiability.deemedTransferredToPartnership' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.PartnershipAdmissionLiability.liableFor' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.PublicServiceOnCompanies.Address.delivery' does not depend on any axioms
 'GermanLegalLean.HGB.PublicServiceOnCompanies.AlternativeAddress.delivery' does not depend on any axioms
 'GermanLegalLean.HGB.PublicServiceOnCompanies.Examples.civil_service_routes_remain_available_for_the_same_declaration' depends on axioms: [propext,

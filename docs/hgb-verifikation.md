@@ -101,6 +101,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 33 prüft die Anmeldung durch sämtliche Vorstandsmitglieder, die Satzung und Bestellungsurkunden, die Vertretungsmacht und die vollständigen Registerangaben. Für die Zweigniederlassung verwendet die Prüfung § 13 und prüft das Handeln durch den vertretungsbefugten Vorstand. Die entsprechende Geltung von § 37a wird aus der Eintragungspflicht kraft Gewerbebetriebs hergeleitet. [Quellenakte](../sources/hgb-packages/legal-entity-registration.json) · [BGBl. I 2001 S. 3422](../sources/originals/bgbl-2001-i-66-s3422/bgbl1_2001_66.pdf) · [BT-Drs. 14/6855](../sources/originals/bt-drs-14-6855/1406855.pdf)
 
+§ 34 prüft Änderungen der Registerangaben und der Satzung, die Auflösung sowie Angaben zu Liquidatoren. Fälle unterscheiden die Bezugnahme auf eingereichte Änderungsurkunden, den Wechsel des zuständigen Anmeldeorgans und die Eintragung gerichtlicher Bestellungen von Amts wegen. Insolvenzentscheidungen verwenden denselben Entscheidungskatalog wie § 32. [Quellenakte](../sources/hgb-packages/legal-entity-register-changes.json) · [BGBl. I 1998 S. 1474](../sources/originals/bgbl-1998-i-38-s1474/bgbl1_1998_38.pdf) · [BGBl. I 2001 S. 3422](../sources/originals/bgbl-2001-i-66-s3422/bgbl1_2001_66.pdf)
+
 ## Aufrufe
 
 ```bash

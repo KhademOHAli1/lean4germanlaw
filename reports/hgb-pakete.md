@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-45 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 340 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 45 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 45 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+46 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 347 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 46 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 46 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 175 Beweisterme und 575 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1286 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 179 Beweisterme und 584 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1312 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 340 der 340 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 347 der 347 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 45 | 69 |
+| 1 · Handelsstand | 114 | 46 | 68 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -2157,6 +2157,57 @@ Für 340 der 340 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-insolvency-register-false-opening-entry` | Die Registerangabe betrifft eine angebliche Eröffnung, die Entscheidung ist tatsächlich unwirksam. | § 15 HGB ist für diese Insolvenzregistertatsache ausgeschlossen | 6 | 0 |
 | `hgb-insolvency-register-not-a-merchant` | Der Schuldner ist kein Kaufmann. | — | 7 | 0 |
 | `hgb-insolvency-register-effect-unresolved` | Die rechtliche Wirksamkeit des Eröffnungsbeschlusses steht noch nicht fest. | § 15 HGB ist für diese Insolvenzregistertatsache ausgeschlossen | 5 | 1 |
+
+## Änderungsanmeldungen und Eintragungen juristischer Personen nach § 34 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/legal-entity-register-changes.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/LegalEntityRegisterChangesCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 34 | 7 | 7 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die wirksame Änderung, Auflösung oder Bestellung und die tatsächliche Organvertretung werden als Beweistatsachen festgestellt.
+- Die Organprüfung unterscheidet den maßgeblichen Eintragszeitpunkt und die erste Liquidatorenanmeldung. Die materielle Berechtigung der handelnden Personen und die elektronische Form werden gesondert geprüft.
+- Die Bezugnahme wird anhand der zugeordneten eingereichten Urkunde geprüft. Das Paket führt keine automatische Auslegung von Satzungsänderungen oder elektronischen Registerakten durch.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 12 (§ 12 Abs. 1 Satz 1 HGB, elektronische öffentlich beglaubigte Anmeldung), § 32 (§ 32 Abs. 1 und 2 HGB, Insolvenzeintragung von Amts wegen und Ausschluss der Publizität), § 33 (§ 33 Abs. 2 Satz 2 und 3 HGB, zwingende Registerangaben). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 14/6855, S. 19. [Archiv](../sources/originals/bt-drs-14-6855/1406855.pdf) · [Bundestag](https://dserver.bundestag.de/btd/14/068/1406855.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-legal-entity-register-changes-changed-firm` | Die juristische Person führt eine wirksam geänderte Firma. | Die Änderung der Registertatsache oder Satzung ist anzumelden · Das zur Anmeldung zuständige Organ hat formgerecht angemeldet | 6 | 0 |
+| `hgb-legal-entity-register-changes-board-reordered` | Die Registerangaben sind gleich, die Vorstandsmitglieder stehen in anderer Reihenfolge. | — | 8 | 0 |
+| `hgb-legal-entity-register-changes-duration-changed` | Eine besondere satzungsmäßige Bestimmung über die Zeitdauer ist geändert. | Die Änderung der Registertatsache oder Satzung ist anzumelden · Das zur Anmeldung zuständige Organ hat formgerecht angemeldet | 6 | 0 |
+| `hgb-legal-entity-register-changes-different-entity` | Die vermeintliche Registeränderung betrifft eine andere juristische Person. | — | 8 | 0 |
+| `hgb-legal-entity-register-changes-charter-reference` | Eine sonstige Satzungsänderung wird mittels Bezugnahme auf die eingereichte Änderungsurkunde eingetragen. | Die Änderung der Registertatsache oder Satzung ist anzumelden · Für die Eintragung genügt die Bezugnahme auf die eingereichte Änderungsurkunde · Das zur Anmeldung zuständige Organ hat formgerecht angemeldet | 5 | 0 |
+| `hgb-legal-entity-register-changes-charter-changes-register-particulars` | Die Satzungsänderung betrifft eine einzutragende Angabe nach § 33 Absatz 2. | Die Änderung der Registertatsache oder Satzung ist anzumelden · Das zur Anmeldung zuständige Organ hat formgerecht angemeldet | 6 | 0 |
+| `hgb-legal-entity-register-changes-charter-effect-open` | Ob die Satzungsänderung eine einzutragende Angabe betrifft, ist ungeklärt. | Die Änderung der Registertatsache oder Satzung ist anzumelden · Das zur Anmeldung zuständige Organ hat formgerecht angemeldet | 5 | 1 |
+| `hgb-legal-entity-register-changes-wrong-document` | Der Verweis führt zu einer Urkunde über eine andere Satzungsänderung. | Die Änderung der Registertatsache oder Satzung ist anzumelden · Das zur Anmeldung zuständige Organ hat formgerecht angemeldet | 6 | 0 |
+| `hgb-legal-entity-register-changes-no-document` | Die bezeichnete Urkunde hat das Registergericht noch nicht erhalten. | Die Änderung der Registertatsache oder Satzung ist anzumelden · Das zur Anmeldung zuständige Organ hat formgerecht angemeldet | 6 | 0 |
+| `hgb-legal-entity-register-changes-ordinary-dissolution` | Die juristische Person wird außerhalb einer Verfahrenseröffnung aufgelöst. | Die Auflösung der juristischen Person ist anzumelden · Das zur Anmeldung zuständige Organ hat formgerecht angemeldet | 6 | 0 |
+| `hgb-legal-entity-register-changes-dissolved-by-opening` | Die Auflösung ist Folge der Insolvenzeröffnung. | — | 8 | 0 |
+| `hgb-legal-entity-register-changes-liquidators` | Die Personen der ersten Liquidatoren sind festgestellt. | Die Angaben zu Liquidatoren oder deren Änderung sind anzumelden · Das zur Anmeldung zuständige Organ hat formgerecht angemeldet | 6 | 0 |
+| `hgb-legal-entity-register-changes-initial-liquidators-authority` | Die Vertretungsmacht der Liquidatoren ist erstmals festzustellen. | Die Angaben zu Liquidatoren oder deren Änderung sind anzumelden · Das zur Anmeldung zuständige Organ hat formgerecht angemeldet | 6 | 0 |
+| `hgb-legal-entity-register-changes-liquidator-replaced` | Ein Liquidator wird ersetzt. | Die Angaben zu Liquidatoren oder deren Änderung sind anzumelden · Das zur Anmeldung zuständige Organ hat formgerecht angemeldet | 6 | 0 |
+| `hgb-legal-entity-register-changes-liquidator-authority-changed` | Die Vertretungsmacht eines Liquidators ändert sich. | Die Angaben zu Liquidatoren oder deren Änderung sind anzumelden · Das zur Anmeldung zuständige Organ hat formgerecht angemeldet | 6 | 0 |
+| `hgb-legal-entity-register-changes-board-files-after-liquidators` | Die Eintragung ist nach Anmeldung der ersten Liquidatoren vorgesehen, der Vorstand meldet an. | Die Änderung der Registertatsache oder Satzung ist anzumelden | 7 | 0 |
+| `hgb-legal-entity-register-changes-liquidators-file-after-their-appointment` | Die Liquidatoren melden für eine Eintragung nach Anmeldung der ersten Liquidatoren an. | Die Änderung der Registertatsache oder Satzung ist anzumelden · Das zur Anmeldung zuständige Organ hat formgerecht angemeldet | 6 | 0 |
+| `hgb-legal-entity-register-changes-liquidators-file-too-soon` | Die Liquidatoren melden vor Anmeldung der ersten Liquidatoren an. | Die Änderung der Registertatsache oder Satzung ist anzumelden | 7 | 0 |
+| `hgb-legal-entity-register-changes-stage-open` | Der Anmeldezeitpunkt der ersten Liquidatoren ist ungeklärt. | Die Änderung der Registertatsache oder Satzung ist anzumelden | 6 | 1 |
+| `hgb-legal-entity-register-changes-ordinary-signature` | Die Erklärung des zuständigen Organs trägt nur eine einfache Unterschrift. | Die Änderung der Registertatsache oder Satzung ist anzumelden | 7 | 0 |
+| `hgb-legal-entity-register-changes-judicial-board` | Das Gericht bestellt ein Vorstandsmitglied. | Die gerichtliche Bestellung ist von Amts wegen einzutragen | 7 | 0 |
+| `hgb-legal-entity-register-changes-judicial-liquidator` | Das Gericht bestellt einen Liquidator. | Die gerichtliche Bestellung ist von Amts wegen einzutragen | 7 | 0 |
+| `hgb-legal-entity-register-changes-other-court-appointment` | Das Gericht bestellt eine Person für eine andere Aufgabe. | — | 8 | 0 |
+| `hgb-legal-entity-register-changes-insolvency-opening` | Das Insolvenzgericht eröffnet das Insolvenzverfahren über das Vermögen der juristischen Person. | § 32 HGB ist auf die bestimmte Insolvenzregistertatsache anwendbar · Die Insolvenzentscheidung ist von Amts wegen einzutragen | 6 | 0 |
+| `hgb-legal-entity-register-changes-other-debtors-insolvency` | Der Eröffnungsbeschluss betrifft einen anderen Schuldner. | — | 8 | 0 |
+| `hgb-legal-entity-register-changes-false-insolvency-entry` | Die behauptete Eröffnungsentscheidung ist unwirksam. | § 32 HGB ist auf die bestimmte Insolvenzregistertatsache anwendbar | 7 | 0 |
 
 ## Anmeldung und Eintragung juristischer Personen nach § 33 HGB
 

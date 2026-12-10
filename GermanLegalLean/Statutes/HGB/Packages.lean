@@ -43,6 +43,7 @@ import GermanLegalLean.Statutes.HGB.LocalFirmDistinctionCases
 import GermanLegalLean.Statutes.HGB.FirmRegisterChangesCases
 import GermanLegalLean.Statutes.HGB.InsolvencyRegisterCases
 import GermanLegalLean.Statutes.HGB.LegalEntityRegistrationCases
+import GermanLegalLean.Statutes.HGB.LegalEntityRegisterChangesCases
 
 namespace GermanLegalLean.HGB
 
@@ -62,6 +63,6 @@ def packages : List BGB.Package :=
    PublicServiceOnCompanies.package, RegistrationByJudgment.package, CommercialFirm.package, FirmNameCriteria.package, FirmLegalForm.package,
    FirmContinuationOnNameChange.package, FirmContinuationOnAcquisition.package, FirmTransferWithBusiness.package,
    FirmContinuationOnPartnerChange.package, AcquirerLiabilityOnFirmContinuation.package,
-   FormerHolderAfterLiability.package, HeirBusinessLiability.package, PartnershipAdmissionLiability.package, InitialFirmRegistration.package, LocalFirmDistinction.package, FirmRegisterChanges.package, InsolvencyRegister.package, LegalEntityRegistration.package]
+   FormerHolderAfterLiability.package, HeirBusinessLiability.package, PartnershipAdmissionLiability.package, InitialFirmRegistration.package, LocalFirmDistinction.package, FirmRegisterChanges.package, InsolvencyRegister.package, LegalEntityRegistration.package, LegalEntityRegisterChanges.package]
 
 end GermanLegalLean.HGB
