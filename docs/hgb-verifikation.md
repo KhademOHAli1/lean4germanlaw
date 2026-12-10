@@ -143,6 +143,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 375 prüft Bestimmungspflicht und Käuferverzug, den Zugang der Ersatzbestimmung mit angemessener Frist sowie die eigenständigen Voraussetzungen für Schadensersatz und Rücktritt nach dem BGB. Vertragsauslegung, Fristangemessenheit und zusätzliche BGB-Voraussetzungen bleiben fallbezogene Belege. [Quellenakte](../sources/hgb-packages/specification-purchase.json) · [BT-Drs. 14/6040, S. 280](../sources/originals/bt-drs-14-6040/1406040.pdf#page=280)
 
+§ 376 prüft die Folgen eines relativen Fixhandelskaufs. Die Fälle erfassen Rücktritt, die Fortsetzung durch sofortige Anzeige, Schadensersatz anhand des laufenden Preises und die Berücksichtigung eines konkreten Deckungsgeschäfts. Sie prüfen außerdem das Mitbieten nach § 373 Abs. 4 und die Nachricht an den Schuldner. [Quellenakte](../sources/hgb-packages/fixed-commercial-sale.json) · [OLG Bamberg, 3 U 68/20](../sources/originals/olg-bamberg-3-u-68-20/beckrs-2021-3523.pdf)
+
 ## Aufrufe
 
 ```bash

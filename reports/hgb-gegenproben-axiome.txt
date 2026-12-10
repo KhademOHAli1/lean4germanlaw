@@ -346,3 +346,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_three_seventy_five_missing_joint_notice_prevents_binding_replacement' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_seventy_six_missed_term_can_allow_withdrawal_without_damages' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_seventy_six_wrong_market_quote_does_not_exclude_a_proper_cover' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_seventy_six_auction_purchase_does_not_trigger_bidding_cross_reference' depends on axioms: [propext,
+ Quot.sound]
