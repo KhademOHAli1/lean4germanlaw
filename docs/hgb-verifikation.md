@@ -193,6 +193,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 369 HGB prüft das kaufmännische Zurückbehaltungsrecht an beweglichen Sachen und Wertpapieren für fällige Forderungen aus beiderseitigen Handelsgeschäften. Erfasst sind fortbestehender Besitz und Verfügung mittels Traditionspapier, rückübertragungspflichtiges Eigentum des Gläubigers, die Wirkung gegenüber Dritten, entgegenstehende Anweisungen oder Pflichten und die Abwendung durch taugliche Sicherheit. [Quellenakte](../sources/hgb-packages/commercial-retention.json)
 
+§ 371 HGB behandelt das Befriedigungsrecht aus dem zurückbehaltenen Gegenstand und den Vorrang gegenüber einem gebundenen Drittrecht. Das Paket prüft die Wartewoche beim Pfandverkauf, den rechtzeitig erlangten vollstreckbaren Titel gegen den maßgeblichen Eigentümer oder Schuldner sowie die örtlichen Gerichtsstände für die Gestattungsklage. [Quellenakte](../sources/hgb-packages/commercial-retention-satisfaction.json)
+
 ## Aufrufe
 
 ```bash

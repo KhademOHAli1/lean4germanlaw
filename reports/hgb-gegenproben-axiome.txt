@@ -454,3 +454,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_369_defences_against_the_debtor_do_not_make_the_debtor_a_third_party' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_371_expiry_of_the_week_cannot_replace_the_title' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_371_a_title_for_another_asset_does_not_entitle_sale_of_this_asset' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_371_branch_location_is_irrelevant_to_an_action_on_a_different_subject' depends on axioms: [propext,
+ Quot.sound]
