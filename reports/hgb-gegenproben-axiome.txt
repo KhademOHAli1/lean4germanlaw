@@ -276,3 +276,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_forty_nine_third_party_plot_outcome_depends_on_governing_interpretation' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_fifty_internal_value_limit_cannot_replace_special_land_authority' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_fifty_branch_identity_changes_the_result_only_if_firm_is_distinct' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_fifty_collusion_keeps_the_internal_limit_ineffective_but_bars_binding' depends on axioms: [propext,
+ Quot.sound]

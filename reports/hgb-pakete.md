@@ -2,16 +2,16 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-50 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 361 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 50 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 50 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+51 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 365 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 51 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 51 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 193 Beweisterme und 617 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1410 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 197 Beweisterme und 628 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1433 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 361 der 361 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 365 der 365 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 50 | 64 |
-| 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
+| 1 · Handelsstand | 113 | 51 | 62 |
+| 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
 | 5 · Seehandel | 144 | 0 | 144 |
@@ -2470,6 +2470,54 @@ Für 361 der 361 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-procuration-grant-owner-in-list` | Die gemeinsam zu bestellende Gruppe bezeichnet den Inhaber selbst als Prokuristen. | Die erklärende Person ist zur Prokuraerteilung befugt | 3 | 0 |
 | `hgb-procuration-grant-grantee-ineligible` | Die bestellten Personen erfüllen eine gesetzliche Voraussetzung für die Bestellung nicht. | Die erklärende Person ist zur Prokuraerteilung befugt | 3 | 0 |
 | `hgb-procuration-grant-mode-unresolved` | Ob die Erklärung Einzel- oder Gesamtprokura erteilt, bleibt offen. | Die erklärende Person ist zur Prokuraerteilung befugt | 0 | 3 |
+
+## Interne Beschränkungen und Niederlassungsprokura nach § 50 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/procuration-limits.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/ProcurationLimitsCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 50 | 4 | 4 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Prüfung ermittelt den materiellen Umfang der Prokura und prüft Kollusion oder evidenten Missbrauch getrennt. Ob eine materiell wirksame Niederlassungsbeschränkung nach § 15 HGB einem Dritten entgegengehalten werden kann, ist ein eigener registerrechtlicher Schritt.
+- Der Niederlassungscharakter, der tatsächliche Firmengebrauch und der Aussagegehalt eines Firmenzusatzes werden anhand des Sachverhalts festgestellt. Das Modell entscheidet keinen firmenrechtlichen Namensstreit.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 48 (§ 48 Abs. 2 HGB, Gesamtprokura), § 49 (§ 49 Abs. 1 und 2 HGB, gesetzlicher Umfang und Grundstücksvorbehalt), § 13 (§ 13 Abs. 1 HGB, Zusatz bei Zweigniederlassung), § 15 (§ 15 Abs. 1 HGB, gesonderte Registerwirkung). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- BVerwG, Beschluss vom 10. Januar 2008 – 6 P 4.07, 6 P 4.07, Rn. 36, Grenzen der Außenwirkung, Rn. 39, Wertgrenze für das Einzelgeschäft. [Archiv](../sources/originals/bverwg-6-p-4-07/100108B6P4.07.0.pdf) · [Gericht](https://www.bverwg.de/entscheidungen/pdf/100108B6P4.07.0.pdf)
+- BGH, Urteil vom 9. Januar 2024 – II ZR 220/22, Entscheidungsabdruck DNotI, ECLI:DE:BGH:2024:090124UIIZR220.22.0, Rn. 35–36, objektive Evidenz und Rückfrage. [Archiv](../sources/originals/bgh-ii-zr-220-22/II_ZR_220-22.pdf) · [Gericht](https://www.dnoti.de/download/?cHash=07c3c83de185b71291fd72cb21c879ba&tx_dnotionlineplusapi_download%5Bnodeid%5D=6831a95c-1093-4968-b5aa-d96775b93ceb)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-procuration-limits-transaction-type` | Eine Liefervertragsweisung betrifft nur eine Geschäftsart. | Die Beschränkung ist dem Dritten gegenüber unwirksam · Der gesetzlich genannte Weisungstyp beschränkt die Prokura gegenüber Dritten nicht · Die Prokura umfasst die Handlung im Außenverhältnis · Das Geschäft bindet den Inhaber im geprüften Umfang | 2 | 0 |
+| `hgb-procuration-limits-specific-transaction` | Einzelne bezeichnete Verträge sind intern verboten. | Die Beschränkung ist dem Dritten gegenüber unwirksam · Der gesetzlich genannte Weisungstyp beschränkt die Prokura gegenüber Dritten nicht · Die Prokura umfasst die Handlung im Außenverhältnis · Das Geschäft bindet den Inhaber im geprüften Umfang | 2 | 0 |
+| `hgb-procuration-limits-circumstances` | Intern ist eine Zustimmung für Geschäfte oberhalb einer Wertgrenze vorgesehen. | Die Beschränkung ist dem Dritten gegenüber unwirksam · Der gesetzlich genannte Weisungstyp beschränkt die Prokura gegenüber Dritten nicht · Die Prokura umfasst die Handlung im Außenverhältnis · Das Geschäft bindet den Inhaber im geprüften Umfang | 2 | 0 |
+| `hgb-procuration-limits-time` | Der weiterhin bestellte Prokurist soll intern nur vormittags handeln. | Die Beschränkung ist dem Dritten gegenüber unwirksam · Der gesetzlich genannte Weisungstyp beschränkt die Prokura gegenüber Dritten nicht · Die Prokura umfasst die Handlung im Außenverhältnis · Das Geschäft bindet den Inhaber im geprüften Umfang | 2 | 0 |
+| `hgb-procuration-limits-places` | Der Prokurist soll nur in bestimmten Städten auftreten. | Die Beschränkung ist dem Dritten gegenüber unwirksam · Der gesetzlich genannte Weisungstyp beschränkt die Prokura gegenüber Dritten nicht · Die Prokura umfasst die Handlung im Außenverhältnis · Das Geschäft bindet den Inhaber im geprüften Umfang | 2 | 0 |
+| `hgb-procuration-limits-other-instruction` | Eine interne Weisung fällt außerhalb der aufgezählten Beispiele. | Die Beschränkung ist dem Dritten gegenüber unwirksam · Die Prokura umfasst die Handlung im Außenverhältnis · Das Geschäft bindet den Inhaber im geprüften Umfang | 3 | 0 |
+| `hgb-procuration-limits-not-a-third-party` | Die Regel wird im Innenverhältnis zum Geschäftsherrn aufgerufen. | — | 6 | 0 |
+| `hgb-procuration-limits-land-power-absent` | Die Grundstücksveräußerung überschreitet schon den Umfang nach § 49 HGB. | — | 6 | 0 |
+| `hgb-procuration-limits-other-firm` | Die bezeichnete Niederlassung führt eine eigenständig unterscheidbare Firma. | Eine nach außen grundsätzlich wirksame Niederlassungsbeschränkung liegt vor | 5 | 0 |
+| `hgb-procuration-limits-same-firm` | Beide Niederlassungen führen dieselbe Firma ohne kennzeichnenden Zusatz. | Die Beschränkung ist dem Dritten gegenüber unwirksam · Die Prokura umfasst die Handlung im Außenverhältnis · Das Geschäft bindet den Inhaber im geprüften Umfang | 3 | 0 |
+| `hgb-procuration-limits-outside-assigned-branch` | Eine wirksame Niederlassungsprokura trifft auf ein Geschäft für einen anderen Betriebsteil. | Eine nach außen grundsätzlich wirksame Niederlassungsbeschränkung liegt vor · Der Firmenzusatz kennzeichnet die Zweigniederlassung | 4 | 0 |
+| `hgb-procuration-limits-assigned-branch` | Das Geschäft betrifft die von der Niederlassungsprokura erfasste Zweigniederlassung. | Eine nach außen grundsätzlich wirksame Niederlassungsbeschränkung liegt vor · Der Firmenzusatz kennzeichnet die Zweigniederlassung · Die Prokura umfasst die Handlung im Außenverhältnis · Das Geschäft bindet den Inhaber im geprüften Umfang | 2 | 0 |
+| `hgb-procuration-limits-decorative-suffix` | Der tatsächlich verwendete Zusatz kennzeichnet die Filiale nicht als Zweigniederlassung. | Die Beschränkung ist dem Dritten gegenüber unwirksam · Die Prokura umfasst die Handlung im Außenverhältnis · Das Geschäft bindet den Inhaber im geprüften Umfang | 3 | 0 |
+| `hgb-procuration-limits-suffix-not-used` | Ein vorgesehener Zusatz ist der tatsächlich geführten Firma nicht beigefügt. | Die Beschränkung ist dem Dritten gegenüber unwirksam · Die Prokura umfasst die Handlung im Außenverhältnis · Das Geschäft bindet den Inhaber im geprüften Umfang | 3 | 0 |
+| `hgb-procuration-limits-unproved-branch` | Der Niederlassungscharakter des Betriebsteils ist offen. | Der Firmenzusatz kennzeichnet die Zweigniederlassung | 1 | 4 |
+| `hgb-procuration-limits-office-list-open` | Die Vollständigkeit des Niederlassungsvergleichs ist offen. | Der Firmenzusatz kennzeichnet die Zweigniederlassung | 1 | 4 |
+| `hgb-procuration-limits-other-company` | Die Vergleichsniederlassung gehört einem anderen Inhaber. | Die Beschränkung ist dem Dritten gegenüber unwirksam · Der Firmenzusatz kennzeichnet die Zweigniederlassung · Die Prokura umfasst die Handlung im Außenverhältnis · Das Geschäft bindet den Inhaber im geprüften Umfang | 2 | 0 |
+| `hgb-procuration-limits-implicit-only` | Eine ausdrückliche Niederlassungsbeschränkung wurde nicht erklärt. | Die Beschränkung ist dem Dritten gegenüber unwirksam · Der Firmenzusatz kennzeichnet die Zweigniederlassung · Die Prokura umfasst die Handlung im Außenverhältnis · Das Geschäft bindet den Inhaber im geprüften Umfang | 2 | 0 |
+| `hgb-procuration-limits-sole-office` | Eine weitere Niederlassung existiert nicht. | Die Beschränkung ist dem Dritten gegenüber unwirksam · Der Firmenzusatz kennzeichnet die Zweigniederlassung · Die Prokura umfasst die Handlung im Außenverhältnis · Das Geschäft bindet den Inhaber im geprüften Umfang | 2 | 0 |
+| `hgb-procuration-limits-collusion` | Prokurist und Geschäftsgegner wirken zum Nachteil des Inhabers zusammen. | Die Beschränkung ist dem Dritten gegenüber unwirksam · Der gesetzlich genannte Weisungstyp beschränkt die Prokura gegenüber Dritten nicht · Die Prokura umfasst die Handlung im Außenverhältnis | 3 | 0 |
+| `hgb-procuration-limits-evident-abuse` | Dem Dritten drängt sich ein bewusster Treueverstoß des Prokuristen auf. | Die Beschränkung ist dem Dritten gegenüber unwirksam · Der gesetzlich genannte Weisungstyp beschränkt die Prokura gegenüber Dritten nicht · Die Prokura umfasst die Handlung im Außenverhältnis | 3 | 0 |
+| `hgb-procuration-limits-knowledge-alone` | Die innere Weisung ist bekannt. Ein bewusster Missbrauch ist ausgeschlossen. | Die Beschränkung ist dem Dritten gegenüber unwirksam · Der gesetzlich genannte Weisungstyp beschränkt die Prokura gegenüber Dritten nicht · Die Prokura umfasst die Handlung im Außenverhältnis · Das Geschäft bindet den Inhaber im geprüften Umfang | 2 | 0 |
+| `hgb-procuration-limits-abuse-open` | Die Evidenz des behaupteten Missbrauchs ist ungeklärt. | Die Beschränkung ist dem Dritten gegenüber unwirksam · Der gesetzlich genannte Weisungstyp beschränkt die Prokura gegenüber Dritten nicht · Die Prokura umfasst die Handlung im Außenverhältnis | 2 | 1 |
 
 ## Umfang der Prokura und besondere Grundstücksbefugnis nach § 49 HGB
 

@@ -113,6 +113,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 49 prüft den sachlichen Umfang der Prokura bei gerichtlichen und außergerichtlichen Geschäften sowie die besondere Befugnis zur Veräußerung oder Belastung von Grundstücken. Fälle prüfen Grundstück, Geschäft, Vertretungsbefugte und zeitliche Wirksamkeit der Ermächtigung. Für Fremdgrundstücke sind die Auslegungen des KG und des OLG Hamm getrennt ausführbar. [Quellenakte](../sources/hgb-packages/procuration-scope.json) · [KG, 1 W 26/21](../sources/originals/kg-1-w-26-21/1_W_26-21.pdf) · [OLG Hamm, I-15 Wx 117/11](https://nrwe.justiz.nrw.de/olgs/hamm/j2011/I_15_Wx_117_11beschluss20111013.html)
 
+§ 50 prüft die Außenwirkung interner Weisungen, ausdrücklich beschränkte Niederlassungsprokura und den tatsächlich geführten Niederlassungszusatz. Fälle zu Kollusion und evidentem Missbrauch unterscheiden den Umfang der Vertretungsmacht von der Bindung des Geschäftsherrn. [Quellenakte](../sources/hgb-packages/procuration-limits.json) · [BVerwG, 6 P 4.07](../sources/originals/bverwg-6-p-4-07/100108B6P4.07.0.pdf)
+
 ## Aufrufe
 
 ```bash

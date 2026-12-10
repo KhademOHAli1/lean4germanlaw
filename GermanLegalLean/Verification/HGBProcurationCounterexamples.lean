@@ -1,5 +1,6 @@
 import GermanLegalLean.Statutes.HGB.ProcurationGrantCases
 import GermanLegalLean.Statutes.HGB.ProcurationScopeCases
+import GermanLegalLean.Statutes.HGB.ProcurationLimitsCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -44,5 +45,26 @@ theorem section_forty_nine_third_party_plot_outcome_depends_on_governing_interpr
 #print axioms section_forty_nine_third_party_plot_outcome_depends_on_governing_interpretation
 
 end ProcurationScope
+
+section ProcurationLimits
+
+open ProcurationLimits.Examples
+
+theorem section_fifty_internal_value_limit_cannot_replace_special_land_authority :
+    (instructed .circumstances).externalAuthority.established ∧
+    unauthorisedLand.externalAuthority.established false := by decide
+
+theorem section_fifty_branch_identity_changes_the_result_only_if_firm_is_distinct :
+    outside.externalAuthority.established false ∧ inside.externalAuthority.established ∧
+    sameFirm.externalAuthority.established := by decide
+
+theorem section_fifty_collusion_keeps_the_internal_limit_ineffective_but_bars_binding :
+    collusive.ineffectiveAgainstThirdParty.established ∧ collusive.bindsPrincipal.established false := by decide
+
+#print axioms section_fifty_internal_value_limit_cannot_replace_special_land_authority
+#print axioms section_fifty_branch_identity_changes_the_result_only_if_firm_is_distinct
+#print axioms section_fifty_collusion_keeps_the_internal_limit_ineffective_but_bars_binding
+
+end ProcurationLimits
 
 end GermanLegalLean.HGB.Verification

@@ -42,6 +42,7 @@ COURT_DECISION_PDF = (
     r"|https://www\.dnoti\.de/download/\?cHash=[0-9a-f]{32}"
     r"&tx_dnotionlineplusapi_download%5Bnodeid%5D=[0-9a-f-]{36}"
     r"(?:&tx_dnotionlineplusapi_download%5Bpreview%5D=1)?"
+    r"|https://www\.bverwg\.de/entscheidungen/pdf/[0-9]{6}B[A-Z0-9.]+\.pdf"
     r"|https://www\.gesetze-bayern\.de/Content/Pdf/Y-300-Z-BECKRS-B-[0-9]{4}-N-[0-9]+\?all=False)"
 )
 
@@ -280,7 +281,7 @@ def report_rows(coverage):
             if chapter["book"] != book:
                 continue
             for entry in chapter["provisions"]:
-                if entry["text"]:
+                if entry["status"] in {"complete", "partial", "pending"}:
                     yield Row(0, entry["xmlDocumentId"], "section", int(book) // 10, entry["label"],
                               entry["paragraph"], chapter["code"], entry["title"], entry["text"],
                               "\n".join(entry["footnotes"]), entry["status"], "text")
@@ -371,6 +372,8 @@ def verify(source, root, packages, coverage, clean):
         audit_log, audit = audit_packages(packages, scratch)
         countercheck_log = audit_counterchecks(source, scratch)
         report = make_report(source, list(report_rows(coverage)), {}, packages, audit, runs)
+        if report["summary"]["paragraphsWithSourceText"] != coverage["provisionsWithText"]:
+            raise ValueError("Die Zahl der Paragraphen im Paketbericht stimmt nicht mit dem HGB-Inventar überein.")
         candidate, _ = load_archive(source["comparison"])
         candidate_path = scratch / "candidate.xml"
         candidate_path.write_bytes(candidate)
