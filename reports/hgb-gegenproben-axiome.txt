@@ -392,3 +392,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.hgb75_full_offer_covers_duration_and_uses_section74b_for_matching_basis' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.employee_75h_refusal_requires_receipt_by_this_third_party' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.employee_75h_late_receipt_depends_on_the_appropriate_period' depends on axioms: [propext,
+ Quot.sound]

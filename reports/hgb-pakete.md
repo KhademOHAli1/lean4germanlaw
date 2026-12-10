@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-77 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 453 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 77 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 77 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+78 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 458 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 78 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 78 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 280 Beweisterme und 765 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1789 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 285 Beweisterme und 775 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1810 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 453 der 453 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 458 der 458 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 77 | 36 |
+| 1 · Handelsstand | 113 | 78 | 35 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -1487,6 +1487,56 @@ Für 453 der 453 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-employee-competition-helper` | Die Hilfstätigkeit hat keinen Wettbewerbsbezug. | — | 3 | 0 |
 | `hgb-employee-competition-consent` | Der Prinzipal hat vorab wirksam eingewilligt. | — | 3 | 0 |
 | `hgb-employee-competition-knowledge-disputed` | Kenntnis des Prinzipals bei der Einstellung ist streitig. | — | 1 | 2 |
+
+## Genehmigungsfiktion bei vollmachtlosem Abschluss nach § 75h HGB
+
+[Quellenzuordnung](../sources/hgb-packages/employee-contract-ratification.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/EmployeeContractRatificationCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 75h | 5 | 5 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Geprüft wird die auf § 75h gestützte Genehmigungsfiktion. Ob zunächst echte oder zurechenbare Vertretungsmacht vorlag und ob eine ausdrückliche Genehmigung oder andere Wirksamkeitsgründe greifen, ist gesondert festzustellen.
+- Die Eingaben benennen den ersten vollständigen Zugang der Benachrichtigung und eine gegebenenfalls fristwahrende Ablehnung. Ob die übermittelten Einzelheiten entscheidungserheblich sind, wird am konkreten Vertrag beurteilt.
+- Der reguläre Rechenpfad setzt den festgestellten Zweiwochenfall voraus. Ein nach Umständen des Einzelfalls, Feiertagslage oder einem untertägigen Zugang anders liegendes Fristende ist gesondert zu beurteilen. Das Modell rechnet mit einem letzten vollen Kalendertag.
+
+### Gelesene Quellen für externe Prämissen
+
+- BGB § 121 (§ 121 Abs. 1 Satz 1 BGB, unverzüglich), § 177 (§ 177 Abs. 1 BGB, Genehmigungsgrundsatz), § 187 (§ 187 Abs. 1 BGB, Ereignisfrist), § 188 (§ 188 Abs. 2 BGB, Ende der Wochenfrist). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 1/3856, Entwurf eines Gesetzes zur Änderung des Handelsgesetzbuches (Recht der Handelsvertreter), S. 44–45. [Archiv](../sources/originals/bt-drs-1-3856/0103856.pdf) · [Bundestag](https://dserver.bundestag.de/btd/01/038/0103856.pdf)
+
+### Veröffentlichte Rechtsprechung
+
+- BGH, Urteil vom 21. Dezember 2005 – VIII ZR 88/05, BGH, Urteil vom 21. Dezember 2005 – VIII ZR 88/05, Rn. 9, Voraussetzungen der Genehmigungsfiktion, Rn. 11, maßgebliche Handlung im Außendienst, Rn. 14, Vermittlung und Abschluss, Rn. 17, gewöhnliche Geschäfte, Rn. 20, wesentliche Vertragsangaben und formfreie Benachrichtigung, Rn. 22, angemessene Überlegungsfrist und Zugang der Ablehnung. [Archiv](../sources/originals/bgh-viii-zr-88-05/VIII-ZR-88-05.pdf) · [Gericht](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/VIII_ZS/2005/VIII_ZR__88-05.pdf?__blob=publicationFile&v=1)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-employee-contract-ratification-mixed-role` | Die auch im Innendienst eingesetzte Gehilfin handelt im Rahmen ihres Vermittlungsauftrags im Außendienst. | Der unbefugte Geschäftsabschluss fällt in den Vermittlungsfall · Der Dritte kannte den Vollmachtsmangel beim Abschluss nicht · Der Prinzipal ist wirksam über Abschluss und wesentlichen Inhalt benachrichtigt · Das Geschäft gilt nach ergebnislosem Ablauf der Überlegungsfrist als genehmigt | 1 | 0 |
+| `hgb-employee-contract-ratification-inside` | Die Vermittlerin handelte bei diesem Geschäft für den Innendienst. | — | 5 | 0 |
+| `hgb-employee-contract-ratification-unusual` | Das abgeschlossene Geschäft ist wegen seines Risikos für den Betrieb außergewöhnlich. | — | 5 | 0 |
+| `hgb-employee-contract-ratification-known` | Der Dritte kennt den Vollmachtsmangel beim Abschluss. | Der unbefugte Geschäftsabschluss fällt in den Vermittlungsfall · Der Prinzipal ist wirksam über Abschluss und wesentlichen Inhalt benachrichtigt | 3 | 0 |
+| `hgb-employee-contract-ratification-knowledge-open` | Ob der Dritte den Vollmachtsmangel kannte, ist ungeklärt. | Der unbefugte Geschäftsabschluss fällt in den Vermittlungsfall · Der Prinzipal ist wirksam über Abschluss und wesentlichen Inhalt benachrichtigt | 1 | 2 |
+| `hgb-employee-contract-ratification-notice-by-employee` | Die Gehilfin informiert den Prinzipal vollständig über den Abschluss. | Der unbefugte Geschäftsabschluss fällt in den Vermittlungsfall · Der Dritte kannte den Vollmachtsmangel beim Abschluss nicht · Der Prinzipal ist wirksam über Abschluss und wesentlichen Inhalt benachrichtigt · Das Geschäft gilt nach ergebnislosem Ablauf der Überlegungsfrist als genehmigt | 1 | 0 |
+| `hgb-employee-contract-ratification-wrong-sender` | Nur ein unbeteiligter Dritter informiert den Prinzipal. | Der unbefugte Geschäftsabschluss fällt in den Vermittlungsfall · Der Dritte kannte den Vollmachtsmangel beim Abschluss nicht | 3 | 0 |
+| `hgb-employee-contract-ratification-insufficient-notice` | Die Mitteilung verschweigt eine für die Entscheidung wesentliche Sonderabrede. | Der unbefugte Geschäftsabschluss fällt in den Vermittlungsfall · Der Dritte kannte den Vollmachtsmangel beim Abschluss nicht | 3 | 0 |
+| `hgb-employee-contract-ratification-different-notice` | Die vollständige Mitteilung betrifft einen anderen Auftrag. | Der unbefugte Geschäftsabschluss fällt in den Vermittlungsfall · Der Dritte kannte den Vollmachtsmangel beim Abschluss nicht | 3 | 0 |
+| `hgb-employee-contract-ratification-future-notice` | Am Prüfzeitpunkt hat der Prinzipal die Mitteilung noch nicht erhalten. | Der unbefugte Geschäftsabschluss fällt in den Vermittlungsfall · Der Dritte kannte den Vollmachtsmangel beim Abschluss nicht | 3 | 0 |
+| `hgb-employee-contract-ratification-wrong-recipient` | Eine eindeutige Ablehnung erreicht nur die eigene Angestellte. | Der unbefugte Geschäftsabschluss fällt in den Vermittlungsfall · Der Dritte kannte den Vollmachtsmangel beim Abschluss nicht · Der Prinzipal ist wirksam über Abschluss und wesentlichen Inhalt benachrichtigt · Das Geschäft gilt nach ergebnislosem Ablauf der Überlegungsfrist als genehmigt | 1 | 0 |
+| `hgb-employee-contract-ratification-timely-refusal` | Am letzten Tag erreicht die eindeutige Ablehnung den Vertragspartner. | Der unbefugte Geschäftsabschluss fällt in den Vermittlungsfall · Der Dritte kannte den Vollmachtsmangel beim Abschluss nicht · Der Prinzipal ist wirksam über Abschluss und wesentlichen Inhalt benachrichtigt | 2 | 0 |
+| `hgb-employee-contract-ratification-running-window` | Am Nachmittag des letzten Fristtags ist noch keine Ablehnung zugegangen. | Der unbefugte Geschäftsabschluss fällt in den Vermittlungsfall · Der Dritte kannte den Vollmachtsmangel beim Abschluss nicht · Der Prinzipal ist wirksam über Abschluss und wesentlichen Inhalt benachrichtigt | 2 | 0 |
+| `hgb-employee-contract-ratification-late-refusal` | Die Ablehnung erreicht den Dritten erst am Tag nach Fristablauf. | Der unbefugte Geschäftsabschluss fällt in den Vermittlungsfall · Der Dritte kannte den Vollmachtsmangel beim Abschluss nicht · Der Prinzipal ist wirksam über Abschluss und wesentlichen Inhalt benachrichtigt · Das Geschäft gilt nach ergebnislosem Ablauf der Überlegungsfrist als genehmigt | 1 | 0 |
+| `hgb-employee-contract-ratification-individual-window` | Nach Einzelfallwürdigung genügt beim konkreten Geschäft eine über zwei Wochen hinausgehende Überlegungsfrist. | Der unbefugte Geschäftsabschluss fällt in den Vermittlungsfall · Der Dritte kannte den Vollmachtsmangel beim Abschluss nicht · Der Prinzipal ist wirksam über Abschluss und wesentlichen Inhalt benachrichtigt | 2 | 0 |
+| `hgb-employee-contract-ratification-open-window` | Die angemessene Dauer der Überlegungsfrist ist ungeklärt. | Der unbefugte Geschäftsabschluss fällt in den Vermittlungsfall · Der Dritte kannte den Vollmachtsmangel beim Abschluss nicht · Der Prinzipal ist wirksam über Abschluss und wesentlichen Inhalt benachrichtigt | 1 | 1 |
+| `hgb-employee-contract-ratification-open-refusal` | Der Zugang einer rechtzeitigen Ablehnung ist streitig. | Der unbefugte Geschäftsabschluss fällt in den Vermittlungsfall · Der Dritte kannte den Vollmachtsmangel beim Abschluss nicht · Der Prinzipal ist wirksam über Abschluss und wesentlichen Inhalt benachrichtigt | 1 | 1 |
+| `hgb-employee-contract-ratification-closer-exceeded` | Die Abschlussgehilfin überschreitet ihre interne Vollmacht für ein gewöhnliches Geschäft. | Der Dritte kannte den Vollmachtsmangel beim Abschluss nicht · Der Prinzipal ist wirksam über Abschluss und wesentlichen Inhalt benachrichtigt · Das Geschäft gilt nach ergebnislosem Ablauf der Überlegungsfrist als genehmigt · Die Genehmigungsfiktion greift beim Überschreiten der Abschlussvollmacht | 1 | 0 |
+| `hgb-employee-contract-ratification-closer-authorized` | Die Abschlussvollmacht erfasst das Geschäft. | — | 5 | 0 |
+| `hgb-employee-contract-ratification-closer-known` | Der Dritte kennt die Überschreitung der Abschlussvollmacht. | Der Prinzipal ist wirksam über Abschluss und wesentlichen Inhalt benachrichtigt | 4 | 0 |
+| `hgb-employee-contract-ratification-wrong-name` | Die Gehilfin schließt in eigenem Namen ab. | — | 5 | 0 |
 
 ## Einseitig zwingende Wettbewerbsregeln nach § 75d HGB
 

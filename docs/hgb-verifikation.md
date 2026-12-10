@@ -137,19 +137,23 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 60 prüft das Wettbewerbsverbot im bestehenden Dienstverhältnis und den Umfang einer bei Einstellung vermuteten Einwilligung. Die Fälle unterscheiden Wettbewerbsgeschäfte, Vorbereitung und Hilfstätigkeiten. [BAG, 10 AZR 8/19, Rn. 54](../sources/originals/bag-10-azr-8-19/10-AZR-8-19.pdf#page=18) [Quellenakte](../sources/hgb-packages/employee-competition.json)
 
-§ 74 prüft Schriftform, Übergabe der unterzeichneten Urkunde sowie die Entschädigungszusage und deren Mindesthöhe für jedes Verbotsjahr. Die Fallproben unterscheiden fehlende Zusage, Unterdeckung und ausgebliebene Übergabe. [BAG, 10 AZR 448/15](../sources/originals/bag-10-azr-448-15/10-AZR-448-15.pdf) · [BAG, 8 AZR 498/20](../sources/originals/bag-8-azr-498-20/8-AZR-498-20.pdf) [Quellenakte](../sources/hgb-packages/employee-noncompete.json)
-
 § 61 HGB knüpft an den nach § 60 ermittelten Wettbewerbsverstoß an. Das Paket trennt Schadensersatz, Eintritt ins Eigengeschäft, Herausgabe und Abtretung. Für Einzelgeschäfte berechnet es die beiden regulären Verjährungsfristen nach Kalender einschließlich Monatsverkürzung und örtlichem Werktag. [Quellenakte](../sources/hgb-packages/employee-competition-remedies.json)
 
 § 62 HGB unterscheidet den Schutz im Betrieb von den zusätzlichen Pflichten bei Aufnahme in den Haushalt. Die Prüfung ordnet gesundheitliche und immaterielle Schutzinteressen der konkreten Maßnahme zu, prüft den Verweis auf §§ 842–846 BGB und berücksichtigt die Unwirksamkeit vertraglicher Vorabbeschränkungen. [Quellenakte](../sources/hgb-packages/employee-protection.json)
 
 § 64 HGB bestimmt für zustehendes Monatsgehalt den Zahlungstermin aus dem konkreten Kalendermonat und dem örtlichen Feiertagskalender. Eine spätere Abrede lässt die gesetzliche Fälligkeit bestehen. Fälle prüfen den Schaltfebruar, einen Ostersonntag mit anschließendem Feiertag und eine frühere Zahlungsvereinbarung. [Quellenakte](../sources/hgb-packages/employee-salary-date.json)
 
+§ 65 prüft die geschäftsbezogene Provisionsabrede und die genaue Reichweite des Verweises auf § 87 Abs. 1 und 3 sowie §§ 87a bis 87c. Die Fälle unterscheiden den Abschluss während und nach dem Dienstverhältnis sowie gesonderte Umsatzprämien. [BAG, 8 AZR 67/15, Rn. 77–78](../sources/originals/bag-8-azr-67-15/8-AZR-67-15.pdf) [Quellenakte](../sources/hgb-packages/employee-commission.json)
+
+§ 74 prüft Schriftform, Übergabe der unterzeichneten Urkunde sowie die Entschädigungszusage und deren Mindesthöhe für jedes Verbotsjahr. Die Fallproben unterscheiden fehlende Zusage, Unterdeckung und ausgebliebene Übergabe. [BAG, 10 AZR 448/15](../sources/originals/bag-10-azr-448-15/10-AZR-448-15.pdf) · [BAG, 8 AZR 498/20](../sources/originals/bag-8-azr-498-20/8-AZR-498-20.pdf) [Quellenakte](../sources/hgb-packages/employee-noncompete.json)
+
 § 74a prüft die Reichweite für eine bezeichnete Tätigkeit und einen konkreten Tag. Die Beispiele prüfen die kalendarische Zweijahresgrenze, Teilunverbindlichkeit, die Nichtigkeitsgründe bei Abschluss und die zusätzliche Sittenwidrigkeitskontrolle. [Quellenakte](../sources/hgb-packages/employee-noncompete-limits.json)
 
 § 74b ermittelt den Monatsendtermin und berechnet die Bemessungsgrundlage aus festen Bezügen, Provisionen und anderen wechselnden Vergütungen. Der exakte Bruch berücksichtigt die Laufzeit der bei Beendigung maßgeblichen Vergütungsregel und schließt besonderen dienstbedingten Auslagenersatz aus. [Quellenakte](../sources/hgb-packages/employee-compensation-basis.json)
 
 § 74c ermittelt den Abzug für tatsächlichen und böswillig unterlassenen anderweitigen Arbeitserwerb. Die Fälle prüfen beide Schwellen, den erzwungenen Wohnsitzwechsel, die Dauer der Strafverbüßung und das Auskunftsverlangen des Prinzipals. [BAG, 10 AZR 340/18](../sources/originals/bag-10-azr-340-18/10-AZR-340-18.pdf) [Quellenakte](../sources/hgb-packages/employee-compensation-offset.json)
+
+§ 75 prüft die schriftliche und fristgerechte Lossagung nach Kündigung. Die Fälle unterscheiden den erheblichen persönlichen Anlass und die bei der Kündigung erklärte volle Leistungszusage. Absatz 3 gilt in seiner Neufassung seit dem 1. Januar 2025. [BGBl. 2024 I Nr. 323](../sources/originals/bgbl-2024-i-323/regelungstext.pdf) · [BAG, 10 AZR 260/14, Rn. 12–15](../sources/originals/bag-10-azr-260-14/10-AZR-260-14.pdf) [Quellenakte](../sources/hgb-packages/employee-noncompete-termination.json)
 
 § 75a verknüpft den schriftlichen Verzicht des Prinzipals mit dem Zugang vor Dienstende. Für die Entschädigung prüft das Modell das vollständige Kalenderjahr einschließlich des Fristendes bei Zugang am Schalttag. [Quellenakte](../sources/hgb-packages/employee-covenant-waiver.json)
 
@@ -161,13 +165,13 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 75g nutzt die Handlungstypen des § 55 Abs. 4 für den Außendienstvermittler und das bestehende Modell der Beschränkungen einer Handlungsvollmacht. Die Fälle unterscheiden Mängelerklärung, Zurverfügungstellung, Beweissicherung und Geschäftsabschluss. Eine Beschränkung muss die geprüfte Handlung treffen und dem Dritten bekannt oder erkennbar sein. [Quellenakte](../sources/hgb-packages/employee-mediation-authority.json)
 
+§ 75h prüft die Genehmigungsfiktion nach einem vollmachtlosen Abschluss durch den Vermittlungs- oder Abschlussgehilfen. Die Fälle prüfen gemischten Außendienst, wesentliche Vertragsangaben, tatsächliche Kenntnis des Vollmachtsmangels und den Zugang der Ablehnung innerhalb der angemessenen Überlegungsfrist. [BGH, VIII ZR 88/05](../sources/originals/bgh-viii-zr-88-05/VIII-ZR-88-05.pdf) [Quellenakte](../sources/hgb-packages/employee-contract-ratification.json)
+
 § 82a verknüpft die unentgeltliche kaufmännische Ausbildung mit dem Entgeltbezug der einzelnen Wettbewerbsregel. Die Fallproben unterscheiden ausstehende Zahlung und fehlenden Anspruch anhand der §§ 17 und 26 BBiG. [Quellenakte](../sources/hgb-packages/commercial-trainee-covenant.json)
 
 § 83 prüft den Charakter der Dienste im Handelsgewerbe und den Bestand eines Arbeitsverhältnisses. An einer angestellten Lageristin zeigen die Fälle, wie § 110 GewO die Wettbewerbsregeln des HGB in Bezug nimmt. [BAG, 4 ABR 16/22, Rn. 31 und 33](../sources/originals/bag-4-abr-16-22/4-ABR-16-22.pdf) [Quellenakte](../sources/hgb-packages/noncommercial-employee.json)
 
-§ 65 prüft die geschäftsbezogene Provisionsabrede und die genaue Reichweite des Verweises auf § 87 Abs. 1 und 3 sowie §§ 87a bis 87c. Die Fälle unterscheiden den Abschluss während und nach dem Dienstverhältnis sowie gesonderte Umsatzprämien. [BAG, 8 AZR 67/15, Rn. 77–78](../sources/originals/bag-8-azr-67-15/8-AZR-67-15.pdf) [Quellenakte](../sources/hgb-packages/employee-commission.json)
-
-§ 75 prüft die schriftliche und fristgerechte Lossagung nach Kündigung. Die Fälle unterscheiden den erheblichen persönlichen Anlass und die bei der Kündigung erklärte volle Leistungszusage. Absatz 3 gilt in seiner Neufassung seit dem 1. Januar 2025. [BGBl. 2024 I Nr. 323](../sources/originals/bgbl-2024-i-323/regelungstext.pdf) · [BAG, 10 AZR 260/14, Rn. 12–15](../sources/originals/bag-10-azr-260-14/10-AZR-260-14.pdf) [Quellenakte](../sources/hgb-packages/employee-noncompete-termination.json)
+Die Inventur führt weggefallene Normen (§§ 63, 73, 75b und 75e) sowie weggefallene Bereiche (§§ 66–72 und 76–82) mit ihrem Status. [Abschnittsinventar](../reports/hgb-inventar.md)
 
 ## Aufrufe
 
