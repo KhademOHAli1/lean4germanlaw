@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-66 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 415 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 66 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 66 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+67 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 416 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 67 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 67 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 249 Beweisterme und 723 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1688 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 251 Beweisterme und 726 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1698 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 415 der 415 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 416 der 416 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 6 | 144 |
+| 4 · Handelsgeschäfte | 150 | 7 | 143 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -1082,6 +1082,36 @@ Für 415 der 415 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commission-388-sale-report-missing` | Der Notverkauf war zulässig, sein Vollzug wurde gleichwohl nicht mitgeteilt. | Der Kommissionär hat die Rechte gegen den Beförderer gewahrt · Der Kommissionär hat den feststellbaren Ablieferungszustand gesichert · Der Kommittent wurde unverzüglich vom Ablieferungszustand benachrichtigt · Der Notverkauf ist nach §§ 388 Abs. 2 und 373 HGB zulässig | 2 | 0 |
 | `hgb-commission-388-sale-report-disputed` | Ob der Kommittent unverzüglich vom vollzogenen Verkauf erfuhr, ist streitig. | Der Kommissionär hat die Rechte gegen den Beförderer gewahrt · Der Kommissionär hat den feststellbaren Ablieferungszustand gesichert · Der Kommittent wurde unverzüglich vom Ablieferungszustand benachrichtigt · Der Notverkauf ist nach §§ 388 Abs. 2 und 373 HGB zulässig | 1 | 1 |
 | `hgb-commission-388-auction-details-missing` | Die Androhung erfolgt, aber die näheren gesetzlichen Angaben zur Versteigerung fehlen. | Der Kommissionär hat die Rechte gegen den Beförderer gewahrt · Der Kommissionär hat den feststellbaren Ablieferungszustand gesichert · Der Kommittent wurde unverzüglich vom Ablieferungszustand benachrichtigt · Der Notverkauf ist nach §§ 388 Abs. 2 und 373 HGB zulässig | 2 | 0 |
+
+## Unterlassene Verfügung des Kommittenten und Verkäuferrechte nach § 389 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commission-389.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/Commission389Cases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 389 | 1 | 1 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die konkrete Pflicht zur Verfügung und ihre Erfüllungsreife werden als rechtlich eingeordnete Falltatsachen vorausgesetzt.
+- Die Prüfung des geplanten Verkaufs erfasst Androhung und Verkaufsform. Gebote, Abrechnung, nachträgliche Nachrichten und Ansprüche aus verspäteter Benachrichtigung sind gesonderte Schritte nach § 373 Abs. 3–5 HGB.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 383 (Begriff und Parteien der Kommission), § 373 (Verkäuferrechte bei Annahmeverzug einschließlich Hinterlegung, Selbsthilfeverkauf und Benachrichtigung). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commission-389-directions-omitted` | Der Kommittent lässt die fällige Verfügung zum Gut aus. Hinterlegung und angedrohte Versteigerung werden geprüft. | Dem Kommissionär stehen die Verkäuferrechte nach § 373 HGB zu · Das Gut kann auf Gefahr und Kosten des Kommittenten sicher hinterlegt werden · Der vorgesehene Selbsthilfeverkauf ist nach § 373 HGB zulässig | 0 | 0 |
+| `hgb-commission-389-directions-issued` | Der Kommittent hat rechtzeitig über dieses Gut verfügt. | — | 3 | 0 |
+| `hgb-commission-389-no-duty` | Für dieses Gut musste der Kommittent noch keine Verfügung treffen. | — | 3 | 0 |
+| `hgb-commission-389-duty-disputed` | Die Pflicht zur Verfügung ist streitig. | — | 0 | 3 |
+| `hgb-commission-389-another-lot` | Die unterlassene Verfügung betrifft ein anderes Gut. | — | 3 | 0 |
+| `hgb-commission-389-insecure-deposit` | Der vorgesehene Lagerplatz ist nicht sicher. | Dem Kommissionär stehen die Verkäuferrechte nach § 373 HGB zu · Der vorgesehene Selbsthilfeverkauf ist nach § 373 HGB zulässig | 1 | 0 |
+| `hgb-commission-389-auction-unannounced` | Die angekündigte Maßnahme wäre eine Versteigerung ohne vorherige Androhung oder Ausnahmegrund. | Dem Kommissionär stehen die Verkäuferrechte nach § 373 HGB zu · Das Gut kann auf Gefahr und Kosten des Kommittenten sicher hinterlegt werden | 1 | 0 |
+| `hgb-commission-389-urgent-auction` | Bei drohendem Verderb und Gefahr im Verzug kann ohne vorherige Androhung versteigert werden. | Dem Kommissionär stehen die Verkäuferrechte nach § 373 HGB zu · Das Gut kann auf Gefahr und Kosten des Kommittenten sicher hinterlegt werden · Der vorgesehene Selbsthilfeverkauf ist nach § 373 HGB zulässig | 0 | 0 |
+| `hgb-commission-389-authorised-market-sale` | Ein ermächtigter Handelsmakler soll das Gut zum laufenden Marktpreis freihändig verkaufen. | Dem Kommissionär stehen die Verkäuferrechte nach § 373 HGB zu · Das Gut kann auf Gefahr und Kosten des Kommittenten sicher hinterlegt werden · Der vorgesehene Selbsthilfeverkauf ist nach § 373 HGB zulässig | 0 | 0 |
+| `hgb-commission-389-private-sale-without-market-price` | Das freihändig anzubietende Gut hat keinen Börsen- oder Marktpreis. | Dem Kommissionär stehen die Verkäuferrechte nach § 373 HGB zu · Das Gut kann auf Gefahr und Kosten des Kommittenten sicher hinterlegt werden | 1 | 0 |
 
 ## Beleihung und Verordnungsermächtigungen nach § 9a HGB
 

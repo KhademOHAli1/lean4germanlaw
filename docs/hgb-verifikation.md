@@ -149,6 +149,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 388 prüft die Rechte gegen den Beförderer, Beweissicherung, Nachricht, verursachten Schaden und die Voraussetzungen und Mitteilungen zum Notverkauf nach § 373 HGB. [Quellenakte](../sources/hgb-packages/commission-388.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission388Counterexamples.lean)
 
+§ 389 verweist bei pflichtwidrig ausbleibender Verfügung auf sichere Hinterlegung und Selbsthilfeverkauf nach § 373 HGB. [Quellenakte](../sources/hgb-packages/commission-389.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission389Counterexamples.lean)
+
 ## Aufrufe
 
 ```bash

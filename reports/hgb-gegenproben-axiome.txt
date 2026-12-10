@@ -352,3 +352,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.commission388_later_depreciation_does_not_per_se_dispense_with_warning' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.commission_389_each_warning_exception_requires_its_own_facts' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.commission_389_merchant_authority_cannot_substitute_for_principal_omission' depends on axioms: [propext,
+ Quot.sound]
