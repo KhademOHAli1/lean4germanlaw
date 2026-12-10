@@ -145,6 +145,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 376 prüft die Folgen eines relativen Fixhandelskaufs. Die Fälle erfassen Rücktritt, die Fortsetzung durch sofortige Anzeige, Schadensersatz anhand des laufenden Preises und die Berücksichtigung eines konkreten Deckungsgeschäfts. Sie prüfen außerdem das Mitbieten nach § 373 Abs. 4 und die Nachricht an den Schuldner. [Quellenakte](../sources/hgb-packages/fixed-commercial-sale.json) · [OLG Bamberg, 3 U 68/20](../sources/originals/olg-bamberg-3-u-68-20/beckrs-2021-3523.pdf)
 
+§ 377 prüft für eine bestimmte Lieferung und einen bestimmten Mangel die zumutbare Untersuchung, die rechtzeitige Mängelanzeige und die Genehmigungsfiktion. Die Fälle unterscheiden offene und verdeckte Mängel, rechtzeitige Absendung und Zugang sowie die Ausnahme für das arglistige Verschweigen des konkreten Mangels. [Quellenakte](../sources/hgb-packages/defect-notice.json) · [BGH, VIII ZR 246/16](../sources/originals/bgh-viii-zr-246-16/KORE300012018.html) · [BGH, VIII ZR 74/12](../sources/originals/bgh-viii-zr-74-12/KORE310182013.html) · [OLG Köln, 3 U 129/19](../sources/originals/olg-koeln-3-u-129-19/3_U_129_19_Beschluss_20200218.html)
+
 ## Aufrufe
 
 ```bash

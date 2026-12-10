@@ -352,3 +352,11 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_three_seventy_six_auction_purchase_does_not_trigger_bidding_cross_reference' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.DefectNotice.section_377_timely_dispatch_and_foreseeable_delay_do_not_equate_to_loss' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.DefectNotice.section_377_latent_defect_requires_discovery_before_deemed_approval' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.DefectNotice.section_377_seller_cannot_use_approval_to_protect_specific_fraud' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.DefectNotice.section_377_one_commercial_party_does_not_trigger_inspection' depends on axioms: [propext,
+ Quot.sound]

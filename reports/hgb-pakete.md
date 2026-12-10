@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-64 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 416 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 64 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 64 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+65 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 424 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 65 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 65 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 251 Beweisterme und 744 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1731 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 256 Beweisterme und 761 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1757 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 416 der 416 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 424 der 424 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 4 | 146 |
+| 4 · Handelsgeschäfte | 150 | 5 | 145 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -1184,6 +1184,61 @@ Für 416 der 416 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-company-register-deposit-certification` | Elektronische Beglaubigung wird für eine nur hinterlegte Unterlage beantragt. | — | 3 | 0 |
 | `hgb-company-register-section-nine-c` | Das Ersuchen fällt unter den gesetzlich geregelten Austausch über Disqualifikationen. | Der nach § 9c qualifizierte Informationsaustausch gehört zur Registerführung | 0 | 0 |
 | `hgb-company-register-other-exchange` | Das Ersuchen fällt außerhalb des Informationsaustauschs nach § 9c. | — | 1 | 0 |
+
+## Untersuchung, Mängelanzeige und Genehmigungsfiktion nach § 377 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/defect-notice.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/DefectNoticeCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 377 | 8 | 8 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Beurteilt wird die gesetzliche Rügeregel für einen konkreten Kauf, eine selbständig prüfbare Lieferung und einen bestimmten Mangel. Wirksame Sonderabreden, Handelsbräuche und ein Verzicht auf die Berufung auf eine verspätete Rüge sind als gesonderte Anschlussfragen zu prüfen.
+- Die Grenzen der zumutbaren Untersuchung, der Mangel, die konkreten Fristenden und die Empfangsberechtigung sind festzustellende Prämissen. Das Modell verwendet keine starre Tagesfrist.
+- Fristgerechte Absendung und Zugang werden nach der Rechtsprechung des BGH, Urteil vom 13. Mai 1987 – VIII ZR 137/86, getrennt geprüft. Andere Folgen einer Zugangsvereitelung oder einer Rüge schon vor der Ablieferung werden gesondert beurteilt.
+- Das Paket beurteilt die handelsrechtliche Genehmigungsfolge und die Berufung auf sie. Die Voraussetzungen einzelner kaufrechtlicher Rechte und der Lieferantenregress bleiben ihren jeweiligen Normen zugeordnet.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 343 (§ 343 Abs. 1 HGB, Geschäftsbezug), § 344 (§ 344 Abs. 1 HGB, Zuordnungsvermutung bei Rechtsgeschäften eines Kaufmanns), § 345 (§ 345 HGB, Vorbehalt der Regelung für beiderseitige Handelsgeschäfte), § 381 (§ 381 HGB, Erstreckung auf Wertpapiere und bestimmte Lieferverträge), § 55 (§ 55 Abs. 4 HGB, Empfangsermächtigung). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 434 (§ 434 Abs. 1 BGB, Sachmangel nach dem anwendbaren Kaufrecht), § 445a (§ 445a Abs. 4 BGB, Rückgriff und Fortgeltung des § 377 HGB). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- BGH, Urteil vom 6. Dezember 2017 – VIII ZR 246/16, VIII ZR 246/16, Rn. 25, Grenzen der zumutbaren Untersuchung, Rn. 40, konkrete und rechtzeitige Anzeige ohne eigenständiges Untersuchungserfordernis. [Archiv](../sources/originals/bgh-viii-zr-246-16/KORE300012018.html) · [Gericht](https://kvasir.legal/dec/bund/KORE300012018)
+- BGH, Urteil vom 5. Dezember 2012 – VIII ZR 74/12, VIII ZR 74/12, Rn. 32, Zugang der handelsrechtlichen Anzeige und Verweis auf VIII ZR 137/86, Rn. 33, rechtliche Genehmigungsfiktion bei Verletzung der Obliegenheit. [Archiv](../sources/originals/bgh-viii-zr-74-12/KORE310182013.html) · [Gericht](https://kvasir.legal/dec/bund/KORE310182013)
+- OLG Köln, Beschluss vom 18. Februar 2020 – 3 U 129/19, 3 U 129/19, Rn. 13, Arglist der Verkäuferin, Rn. 15, fehlende Zurechnung fremder Arglist. [Archiv](../sources/originals/olg-koeln-3-u-129-19/3_U_129_19_Beschluss_20200218.html) · [Gericht](https://nrwe.justiz.nrw.de/olgs/koeln/j2020/3_U_129_19_Beschluss_20200218.html)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-defect-notice-later-delivery-of-timely-notice` | Die hinreichend bestimmte Rüge wird fristgerecht abgesandt und erreicht die Verkäuferin nach Fristablauf. | Die Untersuchung ist nach Ablieferung im ordnungsmäßigen Geschäftsgang geboten · Die gebotene Untersuchung wurde angemessen und unverzüglich vorgenommen · Der durch ordnungsmäßige Untersuchung erkennbare Mangel ist unverzüglich anzuzeigen · Die Rüge wahrt die Rechte wegen rechtzeitiger Absendung und wirksamem Zugang | 5 | 0 |
+| `hgb-defect-notice-apparent-no-notice` | Der Mangel war bei ordnungsmäßiger Prüfung erkennbar. Nach Ablauf der Rügefrist fehlt eine Anzeige. | Die Untersuchung ist nach Ablieferung im ordnungsmäßigen Geschäftsgang geboten · Die gebotene Untersuchung wurde angemessen und unverzüglich vorgenommen · Der durch ordnungsmäßige Untersuchung erkennbare Mangel ist unverzüglich anzuzeigen · Die Ware gilt hinsichtlich des erkennbaren Mangels als genehmigt | 5 | 0 |
+| `hgb-defect-notice-lost-notice` | Der rechtzeitig abgesandte Brief erreicht die Verkäuferin nachweislich nicht. | Die Untersuchung ist nach Ablieferung im ordnungsmäßigen Geschäftsgang geboten · Die gebotene Untersuchung wurde angemessen und unverzüglich vorgenommen · Der durch ordnungsmäßige Untersuchung erkennbare Mangel ist unverzüglich anzuzeigen · Die Ware gilt hinsichtlich des erkennbaren Mangels als genehmigt | 5 | 0 |
+| `hgb-defect-notice-receipt-open` | Die Absendung ist rechtzeitig belegt. Der Zugang der Rüge ist noch offen. | Die Untersuchung ist nach Ablieferung im ordnungsmäßigen Geschäftsgang geboten · Die gebotene Untersuchung wurde angemessen und unverzüglich vorgenommen · Der durch ordnungsmäßige Untersuchung erkennbare Mangel ist unverzüglich anzuzeigen | 4 | 2 |
+| `hgb-defect-notice-late-notice` | Die bestimmte Rüge wird nach dem maßgeblichen Zeitpunkt abgesandt. | Die Untersuchung ist nach Ablieferung im ordnungsmäßigen Geschäftsgang geboten · Die gebotene Untersuchung wurde angemessen und unverzüglich vorgenommen · Der durch ordnungsmäßige Untersuchung erkennbare Mangel ist unverzüglich anzuzeigen · Die Ware gilt hinsichtlich des erkennbaren Mangels als genehmigt | 5 | 0 |
+| `hgb-defect-notice-vague-notice` | Die Mitteilung enthält keine hinreichend bestimmte Beanstandung für die Verkäuferin. | Die Untersuchung ist nach Ablieferung im ordnungsmäßigen Geschäftsgang geboten · Die gebotene Untersuchung wurde angemessen und unverzüglich vorgenommen · Der durch ordnungsmäßige Untersuchung erkennbare Mangel ist unverzüglich anzuzeigen · Die Ware gilt hinsichtlich des erkennbaren Mangels als genehmigt | 5 | 0 |
+| `hgb-defect-notice-wrong-lot` | Die Anzeige betrifft ausschließlich eine andere Lieferung. | Die Untersuchung ist nach Ablieferung im ordnungsmäßigen Geschäftsgang geboten · Die gebotene Untersuchung wurde angemessen und unverzüglich vorgenommen · Der durch ordnungsmäßige Untersuchung erkennbare Mangel ist unverzüglich anzuzeigen · Die Ware gilt hinsichtlich des erkennbaren Mangels als genehmigt | 5 | 0 |
+| `hgb-defect-notice-wrong-defect` | Die Anzeige betrifft ausschließlich einen anderen Mangel derselben Lieferung. | Die Untersuchung ist nach Ablieferung im ordnungsmäßigen Geschäftsgang geboten · Die gebotene Untersuchung wurde angemessen und unverzüglich vorgenommen · Der durch ordnungsmäßige Untersuchung erkennbare Mangel ist unverzüglich anzuzeigen · Die Ware gilt hinsichtlich des erkennbaren Mangels als genehmigt | 5 | 0 |
+| `hgb-defect-notice-wrong-recipient` | Die Anzeige erreicht eine Person ohne Empfangsberechtigung. | Die Untersuchung ist nach Ablieferung im ordnungsmäßigen Geschäftsgang geboten · Die gebotene Untersuchung wurde angemessen und unverzüglich vorgenommen · Der durch ordnungsmäßige Untersuchung erkennbare Mangel ist unverzüglich anzuzeigen · Die Ware gilt hinsichtlich des erkennbaren Mangels als genehmigt | 5 | 0 |
+| `hgb-defect-notice-initial-window-open` | Die Rügefrist für den erkennbaren Mangel läuft noch. | Die Untersuchung ist nach Ablieferung im ordnungsmäßigen Geschäftsgang geboten · Die gebotene Untersuchung wurde angemessen und unverzüglich vorgenommen · Der durch ordnungsmäßige Untersuchung erkennbare Mangel ist unverzüglich anzuzeigen | 6 | 0 |
+| `hgb-defect-notice-no-delivery` | Die Ware ist noch nicht zur Untersuchung in den Machtbereich des Käufers gelangt. | — | 9 | 0 |
+| `hgb-defect-notice-incomplete-delivery` | Ein zur Untersuchung notwendiger Teil derselben unvollständig abgelieferten Partie fehlt. | — | 9 | 0 |
+| `hgb-defect-notice-only-one-merchant` | Der Kauf ist nur für den Käufer Handelsgeschäft. | — | 9 | 0 |
+| `hgb-defect-notice-merchant-purpose-open` | Die Geschäftsbezogenheit auf Seiten der Verkäuferin ist ungeklärt. | — | 4 | 5 |
+| `hgb-defect-notice-inspection-feasibility-open` | Ob eine Untersuchung nach dem ordnungsmäßigen Geschäftsgang tunlich war, ist ungeklärt. | — | 1 | 8 |
+| `hgb-defect-notice-valid-departure` | Eine für gerade diesen Fall wirksame Abrede schließt die gesetzliche Rügeregel aus. | — | 9 | 0 |
+| `hgb-defect-notice-inspection-not-feasible` | Die Untersuchung war im ordnungsmäßigen Geschäftsgang nicht tunlich. | Die Genehmigungsfiktion für erkennbare Mängel greift wegen Nichterkennbarkeit nicht ein · Die Entdeckung des zuvor nicht erkennbaren Mangels löst die Rügeobliegenheit aus · Die Rüge wahrt die Rechte wegen rechtzeitiger Absendung und wirksamem Zugang | 6 | 0 |
+| `hgb-defect-notice-improper-inspection` | Die vorgenommene Untersuchung blieb hinter den zumutbaren Maßnahmen zurück. | Die Untersuchung ist nach Ablieferung im ordnungsmäßigen Geschäftsgang geboten · Der durch ordnungsmäßige Untersuchung erkennbare Mangel ist unverzüglich anzuzeigen · Die Ware gilt hinsichtlich des erkennbaren Mangels als genehmigt | 6 | 0 |
+| `hgb-defect-notice-hidden-discovered-no-notice` | Der nicht erkennbare Mangel wird später entdeckt. Seine Rügefrist ist ohne Anzeige abgelaufen. | Die Untersuchung ist nach Ablieferung im ordnungsmäßigen Geschäftsgang geboten · Die gebotene Untersuchung wurde angemessen und unverzüglich vorgenommen · Die Genehmigungsfiktion für erkennbare Mängel greift wegen Nichterkennbarkeit nicht ein · Die Entdeckung des zuvor nicht erkennbaren Mangels löst die Rügeobliegenheit aus · Die Ware gilt hinsichtlich des später entdeckten Mangels als genehmigt | 4 | 0 |
+| `hgb-defect-notice-hidden-not-discovered` | Der nicht erkennbare Mangel ist noch nicht entdeckt. | Die Untersuchung ist nach Ablieferung im ordnungsmäßigen Geschäftsgang geboten · Die gebotene Untersuchung wurde angemessen und unverzüglich vorgenommen · Die Genehmigungsfiktion für erkennbare Mängel greift wegen Nichterkennbarkeit nicht ein | 6 | 0 |
+| `hgb-defect-notice-hidden-timely-notice` | Der Käufer sendet die zutreffende Anzeige rechtzeitig nach der Entdeckung ab. | Die Untersuchung ist nach Ablieferung im ordnungsmäßigen Geschäftsgang geboten · Die gebotene Untersuchung wurde angemessen und unverzüglich vorgenommen · Die Genehmigungsfiktion für erkennbare Mängel greift wegen Nichterkennbarkeit nicht ein · Die Entdeckung des zuvor nicht erkennbaren Mangels löst die Rügeobliegenheit aus · Die Rüge wahrt die Rechte wegen rechtzeitiger Absendung und wirksamem Zugang | 4 | 0 |
+| `hgb-defect-notice-hidden-late-notice` | Die Rüge wird erst nach der maßgeblichen Frist ab Entdeckung abgesandt. | Die Untersuchung ist nach Ablieferung im ordnungsmäßigen Geschäftsgang geboten · Die gebotene Untersuchung wurde angemessen und unverzüglich vorgenommen · Die Genehmigungsfiktion für erkennbare Mängel greift wegen Nichterkennbarkeit nicht ein · Die Entdeckung des zuvor nicht erkennbaren Mangels löst die Rügeobliegenheit aus · Die Ware gilt hinsichtlich des später entdeckten Mangels als genehmigt | 4 | 0 |
+| `hgb-defect-notice-fraud` | Die Verkäuferin hat den offenbarungspflichtigen Mangel arglistig verschwiegen. | Die Untersuchung ist nach Ablieferung im ordnungsmäßigen Geschäftsgang geboten · Die gebotene Untersuchung wurde angemessen und unverzüglich vorgenommen · Der durch ordnungsmäßige Untersuchung erkennbare Mangel ist unverzüglich anzuzeigen · Das arglistige Verschweigen sperrt die Berufung auf § 377 HGB | 5 | 0 |
+| `hgb-defect-notice-fraud-other-defect` | Das arglistige Verschweigen betrifft einen anderen Mangel. | Die Untersuchung ist nach Ablieferung im ordnungsmäßigen Geschäftsgang geboten · Die gebotene Untersuchung wurde angemessen und unverzüglich vorgenommen · Der durch ordnungsmäßige Untersuchung erkennbare Mangel ist unverzüglich anzuzeigen · Die Ware gilt hinsichtlich des erkennbaren Mangels als genehmigt | 5 | 0 |
+| `hgb-defect-notice-knowledge-alone` | Die Verkäuferin kannte den Mangel. Ein arglistiges Verschweigen ist widerlegt. | Die Untersuchung ist nach Ablieferung im ordnungsmäßigen Geschäftsgang geboten · Die gebotene Untersuchung wurde angemessen und unverzüglich vorgenommen · Der durch ordnungsmäßige Untersuchung erkennbare Mangel ist unverzüglich anzuzeigen · Die Ware gilt hinsichtlich des erkennbaren Mangels als genehmigt | 5 | 0 |
+| `hgb-defect-notice-concealed-hidden-defect` | Die Verkäuferin hat den später entdeckten Mangel arglistig verschwiegen. | Die Untersuchung ist nach Ablieferung im ordnungsmäßigen Geschäftsgang geboten · Die gebotene Untersuchung wurde angemessen und unverzüglich vorgenommen · Die Genehmigungsfiktion für erkennbare Mängel greift wegen Nichterkennbarkeit nicht ein · Die Entdeckung des zuvor nicht erkennbaren Mangels löst die Rügeobliegenheit aus · Das arglistige Verschweigen sperrt die Berufung auf § 377 HGB | 4 | 0 |
 
 ## BRIS-Ersuchen über disqualifizierte Personen nach § 9c HGB
 
