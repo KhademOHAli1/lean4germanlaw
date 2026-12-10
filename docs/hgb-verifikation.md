@@ -143,6 +143,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 345 prüft die Erstreckung der Handelsgeschäftsvorschriften auf beide Teile desselben Rechtsgeschäfts. Die Fälle unterscheiden den allgemeinen Anwendungsbereich von Vorschriften für beiderseitige Handelsgeschäfte oder für die betroffene kaufmännische Partei. [Quellenakte](../sources/hgb-packages/commercial-transaction-effects.json)
 
+§ 346 HGB berücksichtigt nachgewiesenen Handelsbrauch für Handlungen und Unterlassungen unter Kaufleuten. Maßgebliche Verkehrskreise, gefestigte Übung und vorrangige Regeln bleiben gesonderte Eingaben. [Quellenakte](../sources/hgb-packages/trade-usage.json)
+
 ## Aufrufe
 
 ```bash

@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-63 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 394 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 63 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 63 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+64 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 395 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 64 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 64 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 236 Beweisterme und 701 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1654 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 239 Beweisterme und 704 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1665 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 394 der 394 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 395 der 395 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 3 | 147 |
+| 4 · Handelsgeschäfte | 150 | 4 | 146 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -3282,6 +3282,42 @@ Für 394 der 394 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-shop-authority-cashier-notice` | Ein deutliches Schild verlangt Zahlung an der Kasse. Der Kunde musste das erkennen. | — | 3 | 0 |
 | `hgb-shop-authority-known-lack-of-authority` | Der Käufer weiß, dass der Mitarbeiter für den Verkauf keine Vollmacht hat. | — | 3 | 0 |
 | `hgb-shop-authority-knowledge-open` | Ob der Kunde die interne Einschränkung tatsächlich kannte, bleibt offen. | — | 1 | 2 |
+
+## Handelsbrauch nach § 346 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/trade-usage.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/TradeUsageCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 346 | 1 | 1 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Der tatsächliche Bestand, die zeitliche, räumliche und personelle Reichweite sowie der Inhalt des Handelsbrauchs sind nachzuweisende Eingaben.
+- Das Modell liefert eine Auslegungsvoraussetzung. Es bestimmt nicht selbst die rechtliche Bedeutung des einzelnen Vorgangs und behandelt die AGB-Kontrolle oder die Ausdehnung von Verkehrssitten auf Nichtkaufleute nicht.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 343 (§ 343 Abs. 1 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 133 (§ 133 BGB), § 157 (§ 157 BGB). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- BGH, Urteil vom 6. Dezember 2017 – VIII ZR 246/16, VIII ZR 246/16, Rn. 30 der archivierten Wiedergabe. [Archiv](../sources/originals/bgh-viii-zr-246-16/kvasir.html) · [Gericht](https://kvasir.legal/dec/bund/KORE300012018)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-trade-usage-positive-conduct` | Zwei Kaufleute verwenden im Handel eine gefestigte Übung bei der Abnahme. | Der einschlägige Handelsbrauch ist nach § 346 HGB zu berücksichtigen | 0 | 0 |
+| `hgb-trade-usage-omission` | Zwei Kaufleute bemessen die Bedeutung einer unterlassenen Versandmeldung nach einer gefestigten Übung. | Der einschlägige Handelsbrauch ist nach § 346 HGB zu berücksichtigen | 0 | 0 |
+| `hgb-trade-usage-private-party` | Bei einem Kaufmann betrifft der Vorgang den privaten Bereich. | — | 1 | 0 |
+| `hgb-trade-usage-non-merchant` | Der andere Beteiligte besitzt keine Kaufmannseigenschaft. | — | 1 | 0 |
+| `hgb-trade-usage-one-party` | Interne Vorgänge betreffen nur denselben Unternehmensträger. | — | 1 | 0 |
+| `hgb-trade-usage-individual-agreement` | Eine vorrangige Individualabrede bestimmt den Vorgang abweichend. | — | 1 | 0 |
+| `hgb-trade-usage-mandatory-law` | Für den geprüften Vorgang geht zwingendes Gesetzesrecht vor. | — | 1 | 0 |
+| `hgb-trade-usage-contract-only` | Die Praxis beruht ausschließlich auf den Vertragsbestimmungen der beteiligten Firmen. | — | 1 | 0 |
+| `hgb-trade-usage-different-market` | Die Praxis ist nur in einem anderen Verkehrskreis gefestigt. | — | 1 | 0 |
+| `hgb-trade-usage-uniformity-disputed` | Die Einheitlichkeit der Verkehrsübung ist zwischen den Parteien weiter streitig. | — | 0 | 1 |
+| `hgb-trade-usage-conduct-open` | Die auszulegende Handlung oder Unterlassung ist noch ungeklärt. | — | 0 | 1 |
 
 ## Registerverfahren und privatrechtliche Ansprüche bei unbefugtem Firmengebrauch nach § 37 HGB
 

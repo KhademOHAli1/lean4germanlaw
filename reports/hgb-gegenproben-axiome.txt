@@ -340,3 +340,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_three_hundred_forty_five_bilateral_rule_keeps_its_own_requirement' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_346_practice_must_cover_the_conduct_in_the_relevant_period' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_346_established_practice_cannot_settle_disputed_precedence' depends on axioms: [propext,
+ Quot.sound]

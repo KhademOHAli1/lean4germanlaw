@@ -2326,6 +2326,9 @@ gllRule GermanLegalLean.HGB.ShopAuthority.Review.apparentReceiptAuthority : Unit
 gllRule GermanLegalLean.HGB.ShopAuthority.Review.apparentSaleAuthority : Unit
 gllRule GermanLegalLean.HGB.ShopAuthority.Review.relianceAllowed : Unit
 gllRule GermanLegalLean.HGB.ShopAuthority.Review.scope : Unit
+gllRule GermanLegalLean.HGB.TradeUsage.Review.appliesToConduct : Unit
+gllRule GermanLegalLean.HGB.TradeUsage.Review.takesAccountOfUsage : Unit
+gllRule GermanLegalLean.HGB.TradeUsage.Usage.establishedInTrade : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PenaltyReview.mayImpose : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.cessation : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.damagesPreserved : Unit
@@ -2365,6 +2368,10 @@ gllProof
   GermanLegalLean.HGB.ShopAuthority.Examples.customary_receipts_cover_payments_goods_and_related_declarations : Unit
 gllProof GermanLegalLean.HGB.ShopAuthority.Examples.customary_sales_require_qualifying_premises_and_owner_assent : Unit
 gllProof GermanLegalLean.HGB.ShopAuthority.Examples.knowledge_or_chargeable_ignorance_defeats_apparent_authority : Unit
+gllProof GermanLegalLean.HGB.TradeUsage.Examples.practice_guides_acts_and_omissions_between_merchants : Unit
+gllProof
+  GermanLegalLean.HGB.TradeUsage.Examples.practice_requires_relevant_traffic_and_cannot_override_agreement_or_mandatory_law : Unit
+gllProof GermanLegalLean.HGB.TradeUsage.Examples.unresolved_practice_or_conduct_leaves_the_result_open : Unit
 gllProof
   GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.civil_claim_needs_direct_impact_and_is_independent_of_register_enforcement : Unit
 gllProof
@@ -2465,6 +2472,15 @@ gllProof
 'GermanLegalLean.HGB.ShopAuthority.Review.apparentSaleAuthority' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.ShopAuthority.Review.relianceAllowed' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.ShopAuthority.Review.scope' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.TradeUsage.Examples.practice_guides_acts_and_omissions_between_merchants' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.TradeUsage.Examples.practice_requires_relevant_traffic_and_cannot_override_agreement_or_mandatory_law' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.TradeUsage.Examples.unresolved_practice_or_conduct_leaves_the_result_open' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.TradeUsage.Review.appliesToConduct' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.TradeUsage.Review.takesAccountOfUsage' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.TradeUsage.Usage.establishedInTrade' does not depend on any axioms
 'GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.civil_claim_needs_direct_impact_and_is_independent_of_register_enforcement' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.independent_damages_can_remain_without_a_cessation_claim' depends on axioms: [propext,

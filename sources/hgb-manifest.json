@@ -21,7 +21,8 @@
     "GermanLegalLean/Verification/HGBRegisterFineCounterexamples.lean",
     "GermanLegalLean/Verification/HGBTransactions343Checks.lean",
     "GermanLegalLean/Verification/HGBTransactions344Checks.lean",
-    "GermanLegalLean/Verification/HGBTransactions345Checks.lean"
+    "GermanLegalLean/Verification/HGBTransactions345Checks.lean",
+    "GermanLegalLean/Verification/HGBTransactions346Checks.lean"
   ],
   "comparison": {
     "id": "hgb-gii-xml-20261209-215502",
