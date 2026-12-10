@@ -139,6 +139,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 343 bestimmt, wann ein Rechtsgeschäft oder geschäftsähnlicher Vorgang für die einzelne Partei zum Handelsgewerbe gehört. Die Fälle prüfen Kaufmannseigenschaft und Betriebsbezug gesondert und unterscheiden feststehende von offenen Tatsachen. [Quellenakte](../sources/hgb-packages/commercial-transaction.json) · [BGH, IX ZR 144/10, Rn. 21](https://kvasir.legal/dec/bund/KORE303532011#rd_21)
 
+§ 344 prüft die Betriebsvermutung bei Rechtsgeschäften von Kaufleuten und die Zeichnung von Schuldscheinen. Die Fälle prüfen den Urkundeninhalt, die Kenntnis des Gläubigers und den gesonderten Anwendungsbereich des BGB-Verbraucherrechts. [Quellenakte](../sources/hgb-packages/commercial-transaction-presumptions.json) · [BGH, VIII ZR 187/20, Rn. 48](https://kvasir.legal/dec/bund/KORE312742021#rd_48) · [BGH, IX ZR 83/96](https://dejure.org/1997,1210)
+
 ## Aufrufe
 
 ```bash

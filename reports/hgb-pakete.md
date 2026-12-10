@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-61 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 390 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 61 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 61 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+62 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 392 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 62 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 62 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 232 Beweisterme und 692 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1627 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 234 Beweisterme und 695 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1641 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 390 der 390 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 392 der 392 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 1 | 149 |
+| 4 · Handelsgeschäfte | 150 | 2 | 148 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -873,6 +873,46 @@ Für 390 der 390 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commercial-register-reference-only` | Das angebotene Verzeichnis enthält einen Hinweis auf das amtliche Handelsregister. Der Hinweis ist als Quellenverweis eingeordnet. | — | 2 | 0 |
 | `hgb-commercial-register-undistributed` | Eine nicht in den Verkehr gebrachte interne Datensammlung trägt die Bezeichnung. | — | 2 | 0 |
 | `hgb-commercial-register-other-collection-record` | Der Nachweis zum Inverkehrbringen betrifft eine andere Sammlung. | — | 1 | 1 |
+
+## Vermutung des Betriebsbezugs bei Rechtsgeschäften und Schuldscheinen nach § 344 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-transaction-presumptions.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialTransactionPresumptionsCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 344 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Fälle behandeln die festgestellte Kaufmannseigenschaft und das maßgebliche Beweisergebnis als getrennte Voraussetzungen.
+- Ob eine Urkunde einen geschäftsfremden Zweck erkennen lässt oder der Gläubiger den unstreitigen Sachverhalt kannte, ist anhand der konkreten Beweise zu beurteilen.
+- § 344 wird für die Einordnung nach §§ 13 und 14 BGB nicht angewendet.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 343 (§ 343 Abs. 1 HGB, Geschäftsbezug). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 13 (§ 13 BGB, Verbraucher), § 14 (§ 14 Abs. 1 BGB, Unternehmer). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- BGH, Urteil vom 10. November 2021 – VIII ZR 187/20, VIII ZR 187/20, Rn. 48, keine Vermutung bei Einordnung nach §§ 13 und 14 BGB. [Archiv](../sources/originals/bgh-viii-zr-187-20/kvasir.html) · [Gericht](https://kvasir.legal/dec/bund/KORE312742021)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commercial-transaction-presumptions-ordinary-doubt` | Ein Rechtsgeschäft des Kaufmanns kann keinem Bereich eindeutig zugeordnet werden. | Die Betriebszugehörigkeit des Rechtsgeschäfts wird vermutet · Die Betriebszugehörigkeit ist für die handelsrechtliche Prüfung festgestellt | 1 | 0 |
+| `hgb-commercial-transaction-presumptions-consumer-question` | Der Einzelkaufmann kauft ein Fahrzeug. Geprüft wird seine Einordnung als Verbraucher nach dem BGB. | — | 3 | 0 |
+| `hgb-commercial-transaction-presumptions-private-deal-proved` | Das konkrete Rechtsgeschäft gehört erwiesenermaßen zur privaten Sphäre. | — | 3 | 0 |
+| `hgb-commercial-transaction-presumptions-business-deal-proved` | Der Betriebsbezug ist unabhängig von der Vermutung festgestellt. | Die Betriebszugehörigkeit ist für die handelsrechtliche Prüfung festgestellt | 2 | 0 |
+| `hgb-commercial-transaction-presumptions-not-a-merchant` | Der Handelnde ist kein Kaufmann. | — | 3 | 0 |
+| `hgb-commercial-transaction-presumptions-other-business-act` | Der Vorgang ist eine geschäftsähnliche Handlung. | — | 2 | 1 |
+| `hgb-commercial-transaction-presumptions-in-doubt-status-open` | Ob nach Beweiserhebung relevante Zweifel verbleiben, ist ungeklärt. | — | 1 | 2 |
+| `hgb-commercial-transaction-presumptions-signed-debt-instrument` | Die vom Kaufmann unterzeichnete Urkunde dient dem Nachweis seiner Schuld. | Die betriebliche Zeichnung des Schuldscheins wird vermutet · Die Betriebszugehörigkeit ist für die handelsrechtliche Prüfung festgestellt | 1 | 0 |
+| `hgb-commercial-transaction-presumptions-contrary-on-face` | Die unterschriebene Urkunde weist die private Veranlassung aus. | — | 2 | 1 |
+| `hgb-commercial-transaction-presumptions-known-private` | Die private Zeichnung ist unstreitig und dem Gläubiger bekannt. | — | 2 | 1 |
+| `hgb-commercial-transaction-presumptions-other-signer` | Eine andere Person hat die Schuldurkunde gezeichnet. | — | 2 | 1 |
+| `hgb-commercial-transaction-presumptions-another-instrument` | Die Urkunde betrifft einen anderen Vorgang. | — | 2 | 1 |
+| `hgb-commercial-transaction-presumptions-face-open` | Ob die Urkunde den außerbetrieblichen Charakter ausweist, bleibt ungeklärt. | — | 1 | 2 |
+| `hgb-commercial-transaction-presumptions-not-debt-evidence` | Das unterzeichnete Schriftstück dient dem Nachweis einer anderen Tatsache. | — | 2 | 1 |
 
 ## Handelsgeschäft und Betriebsbezug nach § 343 HGB
 
