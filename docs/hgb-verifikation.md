@@ -159,6 +159,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 89 HGB. Friststufen, Monatsendtermin, Mindest- und Gleichlauffristen sowie beiderseitige Fortsetzung werden am Zugangsdatum berechnet. [Quellenakte](../sources/hgb-packages/agent-ordinary-notice.json)
 
+§ 89a HGB. Die beiderseitige außerordentliche Kündigung, ihr zwingender Charakter und der durch die Aufhebung entstandene Schaden werden getrennt geprüft. [Quellenakte](../sources/hgb-packages/agent-extraordinary-termination.json)
+
 ## Aufrufe
 
 ```bash

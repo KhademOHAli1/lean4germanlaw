@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-71 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 459 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 71 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 71 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+72 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 462 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 72 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 72 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 294 Beweisterme und 752 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1812 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 297 Beweisterme und 755 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1824 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 459 der 459 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 462 der 462 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 71 | 42 |
+| 1 · Handelsstand | 113 | 72 | 41 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -379,6 +379,38 @@ Für 459 der 459 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-agent-duties-waive-efforts` | Eine Vertragsklausel soll die Pflicht zur Vermittlungsbemühung ausschließen. | Die vertragsgemäßen Bemühungen sind belegt · Die Tätigkeit wahrt das Interesse des Unternehmers · Eine geschuldete erforderliche Nachricht ist dem Unternehmer zugegangen · Die einzelne Geschäftsvermittlung oder der Abschluss wurde unverzüglich mitgeteilt · Der Handelsvertreter hat die Sorgfalt eines ordentlichen Kaufmanns gewahrt · Die abweichende Vereinbarung ist nach Absatz 4 unwirksam | 0 | 0 |
 | `hgb-agent-duties-care-clause` | Die Abrede betrifft ausschließlich Absatz 3. | Die vertragsgemäßen Bemühungen sind belegt · Die Tätigkeit wahrt das Interesse des Unternehmers · Eine geschuldete erforderliche Nachricht ist dem Unternehmer zugegangen · Die einzelne Geschäftsvermittlung oder der Abschluss wurde unverzüglich mitgeteilt · Der Handelsvertreter hat die Sorgfalt eines ordentlichen Kaufmanns gewahrt | 1 | 0 |
 | `hgb-agent-duties-no-relationship` | Es liegt nur ein Einzelauftrag vor. | — | 6 | 0 |
+
+## Kündigung aus wichtigem Grund nach § 89a HGB
+
+[Quellenzuordnung](../sources/hgb-packages/agent-extraordinary-termination.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialAgentExtraordinaryTerminationCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 89a | 3 | 3 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Einzelfallabwägung, Zumutbarkeit, Abmahnung oder Entbehrlichkeit und Rechtzeitigkeit bedürfen konkreter Tatsachenfeststellung. Eine starre Zweiwochenfrist wird für § 89a HGB nicht angesetzt.
+- Der Nachweis des Aufhebungsschadens wird dem Grunde nach geprüft. Hypothetischer Verdienst, ersparte Aufwendungen, Schadenzeitraum und Schadensminderung bleiben der Bezifferung vorbehalten.
+
+### Gelesene Quellen für externe Prämissen
+
+- BGB § 314 (§ 314 Abs. 1 Satz 2 BGB, Interessenabwägung). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-agent-extraordinary-termination-agent` | Die Vertreterin kündigt aus einem vom Unternehmer zu vertretenden wichtigen Grund. | Der Vertrag kann aus wichtigem Grund fristlos gekündigt werden · Der Gegner schuldet Ersatz des Aufhebungsschadens | 1 | 0 |
+| `hgb-agent-extraordinary-termination-principal` | Beim Unternehmer sind die Voraussetzungen spiegelbildlich erfüllt. | Der Vertrag kann aus wichtigem Grund fristlos gekündigt werden · Der Gegner schuldet Ersatz des Aufhebungsschadens | 1 | 0 |
+| `hgb-agent-extraordinary-termination-outsider` | Ein Dritter versucht den Vertrag zu kündigen. | — | 3 | 0 |
+| `hgb-agent-extraordinary-termination-bar` | Der Vertrag enthält einen Ausschluss des außerordentlichen Kündigungsrechts. | Der Vertrag kann aus wichtigem Grund fristlos gekündigt werden · Die Einschränkung des außerordentlichen Kündigungsrechts ist unwirksam · Der Gegner schuldet Ersatz des Aufhebungsschadens | 0 | 0 |
+| `hgb-agent-extraordinary-termination-tolerable` | Der Vorfall macht eine Fortsetzung bis zum regulären Ende zumutbar. | — | 3 | 0 |
+| `hgb-agent-extraordinary-termination-noWarning` | Eine im Einzelfall gebotene Abmahnung fehlt. | — | 3 | 0 |
+| `hgb-agent-extraordinary-termination-delay` | Das Kündigungsrecht ist wegen unangemessenen Zuwartens nicht mehr rechtzeitig ausgeübt. | — | 3 | 0 |
+| `hgb-agent-extraordinary-termination-faultless` | Ein wichtiger Grund liegt vor, ein Vertretenmüssen des Gegners fehlt. | Der Vertrag kann aus wichtigem Grund fristlos gekündigt werden | 2 | 0 |
+| `hgb-agent-extraordinary-termination-unrelated` | Ein fremder Anlass verursacht die Vertragsbeendigung. | Der Vertrag kann aus wichtigem Grund fristlos gekündigt werden | 2 | 0 |
+| `hgb-agent-extraordinary-termination-noLoss` | Ein Schaden gerade aus dem vorzeitigen Ende fehlt. | Der Vertrag kann aus wichtigem Grund fristlos gekündigt werden | 2 | 0 |
+| `hgb-agent-extraordinary-termination-noDeclaration` | Die Kündigung ging dem anderen Teil noch nicht zu. | Der Vertrag kann aus wichtigem Grund fristlos gekündigt werden | 2 | 0 |
+| `hgb-agent-extraordinary-termination-unresolved` | Der erhebliche Sachverhalt ist ungeklärt. | — | 1 | 2 |
 
 ## Ersatz regelmäßiger Aufwendungen nach § 87d HGB
 

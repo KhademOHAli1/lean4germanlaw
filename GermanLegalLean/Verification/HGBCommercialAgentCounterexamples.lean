@@ -10,6 +10,7 @@ import GermanLegalLean.Statutes.HGB.AgentCommissionAccountsCases
 import GermanLegalLean.Statutes.HGB.AgentOrdinaryExpensesCases
 import GermanLegalLean.Statutes.HGB.AgentRetentionCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentOrdinaryNoticeCases
+import GermanLegalLean.Statutes.HGB.CommercialAgentExtraordinaryTerminationCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -253,3 +254,21 @@ theorem parity_operates_only_against_principal :
 #print axioms parity_operates_only_against_principal
 
 end GermanLegalLean.HGB.CommercialAgentOrdinaryNotice.Counterchecks
+
+namespace GermanLegalLean.HGB.CommercialAgentExtraordinaryTermination.Counterchecks
+
+open Examples
+set_option maxHeartbeats 600000
+set_option maxRecDepth 8192
+
+theorem ground_and_culpability_are_distinct :
+    faultless.mayTerminateWithoutNotice.established ∧ faultless.terminationLossPayable.established false := by decide
+
+#print axioms ground_and_culpability_are_distinct
+
+theorem contract_clause_does_not_supply_cause :
+    ({ tolerable with restrictiveAgreement := .yes }).restrictionIneffective.established ∧ tolerable.mayTerminateWithoutNotice.established false := by decide
+
+#print axioms contract_clause_does_not_supply_cause
+
+end GermanLegalLean.HGB.CommercialAgentExtraordinaryTermination.Counterchecks

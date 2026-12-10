@@ -365,3 +365,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.CommercialAgentOrdinaryNotice.Counterchecks.parity_operates_only_against_principal' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.CommercialAgentExtraordinaryTermination.Counterchecks.ground_and_culpability_are_distinct' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.CommercialAgentExtraordinaryTermination.Counterchecks.contract_clause_does_not_supply_cause' depends on axioms: [propext,
+ Quot.sound]
