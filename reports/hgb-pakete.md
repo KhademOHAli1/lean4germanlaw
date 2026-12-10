@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-53 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 370 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 53 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 53 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+54 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 373 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 54 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 54 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 203 Beweisterme und 639 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1472 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 207 Beweisterme und 647 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1493 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 370 der 370 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 373 der 373 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 53 | 60 |
+| 1 · Handelsstand | 113 | 54 | 59 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -2565,6 +2565,52 @@ Für 370 der 370 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-procuration-limits-evident-abuse` | Dem Dritten drängt sich ein bewusster Treueverstoß des Prokuristen auf. | Die Beschränkung ist dem Dritten gegenüber unwirksam · Der gesetzlich genannte Weisungstyp beschränkt die Prokura gegenüber Dritten nicht · Die Prokura umfasst die Handlung im Außenverhältnis | 3 | 0 |
 | `hgb-procuration-limits-knowledge-alone` | Die innere Weisung ist bekannt. Ein bewusster Missbrauch ist ausgeschlossen. | Die Beschränkung ist dem Dritten gegenüber unwirksam · Der gesetzlich genannte Weisungstyp beschränkt die Prokura gegenüber Dritten nicht · Die Prokura umfasst die Handlung im Außenverhältnis · Das Geschäft bindet den Inhaber im geprüften Umfang | 2 | 0 |
 | `hgb-procuration-limits-abuse-open` | Die Evidenz des behaupteten Missbrauchs ist ungeklärt. | Die Beschränkung ist dem Dritten gegenüber unwirksam · Der gesetzlich genannte Weisungstyp beschränkt die Prokura gegenüber Dritten nicht · Die Prokura umfasst die Handlung im Außenverhältnis | 2 | 1 |
+
+## Anmeldung der Erteilung, Gesamtprokura und Erlöschen nach § 53 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/procuration-registration.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/ProcurationRegistrationCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 53 | 3 | 3 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Zuständigkeit des konkreten Registergerichts, das einschlägige Registerblatt, der Inhaber zum Anmeldezeitpunkt und die Anmeldebefugnis werden als Tatsachen zugrunde gelegt.
+- Formnachweise für eine besondere Anmeldevollmacht oder Rechtsnachfolge sind nach § 12 Abs. 1 HGB gesondert zu prüfen.
+- Der Rechtsschein einer früheren Erteilung muss zur konkreten Prokura und zum Geschäftsverkehr passen. Die umstrittene sekundäre Unrichtigkeit bei fehlender Voreintragung bleibt bei ungeklärter Rechtsscheingrundlage offen. Weitere Wirkungen richtiger oder unrichtiger Eintragungen richten sich nach § 15 Abs. 2 und 3 HGB.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 12 (§ 12 Abs. 1 HGB, elektronische Anmeldung und öffentliche Beglaubigung), § 48 (§ 48 Abs. 1 HGB, materielle Erteilung), § 52 (§ 52 Abs. 1 und 3 HGB, jederzeitiger Widerruf und Fortbestand beim Tod des Geschäftsinhabers), § 15 (§ 15 Abs. 1 und 2 HGB, Wirkung unterlassener oder erfolgter Offenlegung). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- BAG, Urteil vom 25. September 2014 – 2 AZR 567/13, 2 AZR 567/13, Rn. 21, Publizitätswirkung der eingetragenen Prokura, Rn. 22, eingetragene Gesamtprokura. [Archiv](../sources/originals/bag-2-azr-567-13/2-AZR-567-13.pdf) · [Gericht](https://www.bundesarbeitsgericht.de/wp-content/uploads/2021/01/2-AZR-567-13.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-procuration-registration-grant` | Die wirksam erteilte Einzelprokura wird öffentlich beglaubigt und elektronisch angemeldet. | Die Erteilung der Prokura ist zur Eintragung anzumelden · Die Erteilung ist formgerecht für das richtige Registerblatt angemeldet | 5 | 0 |
+| `hgb-procuration-registration-invalid-grant` | Die Anmeldung betrifft eine Person, der keine Prokura erteilt wurde. | — | 7 | 0 |
+| `hgb-procuration-registration-premature-grant-application` | Die Anmeldung der Erteilung geht vor der wirksamen Erteilung ein. | Die Erteilung der Prokura ist zur Eintragung anzumelden | 6 | 0 |
+| `hgb-procuration-registration-wrong-sheet` | Die Anmeldung betrifft das unzutreffende Registerblatt. | Die Erteilung der Prokura ist zur Eintragung anzumelden | 6 | 0 |
+| `hgb-procuration-registration-wrong-grant` | Die Anmeldung bezeichnet eine andere Prokura. | Die Erteilung der Prokura ist zur Eintragung anzumelden | 6 | 0 |
+| `hgb-procuration-registration-wrong-person` | Die Anmeldung nennt einen anderen Prokuristen. | Die Erteilung der Prokura ist zur Eintragung anzumelden | 6 | 0 |
+| `hgb-procuration-registration-wrong-holder` | Die Anmeldung wird für einen anderen Geschäftsinhaber abgegeben. | Die Erteilung der Prokura ist zur Eintragung anzumelden | 6 | 0 |
+| `hgb-procuration-registration-wrong-court` | Die elektronische Anmeldung geht einem unzuständigen Gericht zu. | Die Erteilung der Prokura ist zur Eintragung anzumelden | 6 | 0 |
+| `hgb-procuration-registration-by-representative` | Die befugte Vertreterin meldet die Prokura für den Inhaber an. | Die Erteilung der Prokura ist zur Eintragung anzumelden · Die Erteilung ist formgerecht für das richtige Registerblatt angemeldet | 5 | 0 |
+| `hgb-procuration-registration-unauthorised` | Die anmeldende Person ist hierzu nicht befugt. | Die Erteilung der Prokura ist zur Eintragung anzumelden | 6 | 0 |
+| `hgb-procuration-registration-paper` | Die Anmeldung erfolgt lediglich auf Papier. | Die Erteilung der Prokura ist zur Eintragung anzumelden | 6 | 0 |
+| `hgb-procuration-registration-collective` | Die formgerechte Anmeldung weist die Gesamtprokura ausdrücklich aus. | Die Erteilung der Prokura ist zur Eintragung anzumelden · Die Erteilung ist formgerecht für das richtige Registerblatt angemeldet · Die gemeinschaftliche Bestellung ist mit anzumelden · Die Anmeldung weist die Gesamtprokura aus | 3 | 0 |
+| `hgb-procuration-registration-missing-mode` | Der Prokurist wird angemeldet. Die erteilte Gesamtprokura fehlt in der Anmeldung. | Die Erteilung der Prokura ist zur Eintragung anzumelden · Die Erteilung ist formgerecht für das richtige Registerblatt angemeldet · Die gemeinschaftliche Bestellung ist mit anzumelden | 4 | 0 |
+| `hgb-procuration-registration-extinction` | Der Inhaber meldet den bereits wirksam gewordenen Widerruf formgerecht an. | Die Erteilung der Prokura ist zur Eintragung anzumelden · Das materielle Erlöschen der Prokura ist zur Eintragung anzumelden · Die Anmeldung des Erlöschens erfüllt die Anmeldevoraussetzungen · Die fehlende Kundgabe des Erlöschens kann dem Dritten im konkreten Geschäft nicht entgegengehalten werden | 3 | 0 |
+| `hgb-procuration-registration-premature-extinction-application` | Die als erfolgt bezeichnete Beendigung liegt bei Einreichung noch in der Zukunft. | Die Erteilung der Prokura ist zur Eintragung anzumelden · Das materielle Erlöschen der Prokura ist zur Eintragung anzumelden · Die fehlende Kundgabe des Erlöschens kann dem Dritten im konkreten Geschäft nicht entgegengehalten werden | 4 | 0 |
+| `hgb-procuration-registration-unauthenticated-extinction` | Der Widerruf war wirksam. Die Anmeldung trägt lediglich eine einfache Unterschrift. | Die Erteilung der Prokura ist zur Eintragung anzumelden · Das materielle Erlöschen der Prokura ist zur Eintragung anzumelden · Die fehlende Kundgabe des Erlöschens kann dem Dritten im konkreten Geschäft nicht entgegengehalten werden | 4 | 0 |
+| `hgb-procuration-registration-principal-death` | Nach dem Tod des Geschäftsinhabers besteht die Prokura trotz einer Erlöschensanmeldung fort. | Die Erteilung der Prokura ist zur Eintragung anzumelden | 6 | 0 |
+| `hgb-procuration-registration-procurist-death` | Der Tod der Prokuristin und das daraus folgende Erlöschen sind belegt. | Die Erteilung der Prokura ist zur Eintragung anzumelden · Das materielle Erlöschen der Prokura ist zur Eintragung anzumelden · Die Anmeldung des Erlöschens erfüllt die Anmeldevoraussetzungen · Die fehlende Kundgabe des Erlöschens kann dem Dritten im konkreten Geschäft nicht entgegengehalten werden | 3 | 0 |
+| `hgb-procuration-registration-known-omission` | Der Geschäftsgegner kennt das noch nicht offengelegte Erlöschen. | Die Erteilung der Prokura ist zur Eintragung anzumelden · Die Erteilung ist formgerecht für das richtige Registerblatt angemeldet · Das materielle Erlöschen der Prokura ist zur Eintragung anzumelden | 4 | 0 |
+| `hgb-procuration-registration-collusion` | Der frühere Prokurist und der Geschäftsgegner wirken bewusst zum Nachteil des Vertretenen zusammen. | Die Erteilung der Prokura ist zur Eintragung anzumelden · Die Erteilung ist formgerecht für das richtige Registerblatt angemeldet · Das materielle Erlöschen der Prokura ist zur Eintragung anzumelden | 4 | 0 |
+| `hgb-procuration-registration-prior-disclosure-open` | Die Rechtsscheingrundlage der früheren Erteilung ist ungeklärt. | Die Erteilung der Prokura ist zur Eintragung anzumelden · Die Erteilung ist formgerecht für das richtige Registerblatt angemeldet · Das materielle Erlöschen der Prokura ist zur Eintragung anzumelden | 3 | 1 |
 
 ## Umfang der Prokura und besondere Grundstücksbefugnis nach § 49 HGB
 

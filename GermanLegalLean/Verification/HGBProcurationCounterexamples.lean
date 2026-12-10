@@ -3,6 +3,7 @@ import GermanLegalLean.Statutes.HGB.ProcurationScopeCases
 import GermanLegalLean.Statutes.HGB.ProcurationLimitsCases
 import GermanLegalLean.Statutes.HGB.ProcuristSigningCases
 import GermanLegalLean.Statutes.HGB.ProcurationLifecycleCases
+import GermanLegalLean.Statutes.HGB.ProcurationRegistrationCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -105,5 +106,27 @@ theorem section_fifty_two_transfer_requires_procuration_at_attempt :
 #print axioms section_fifty_two_transfer_requires_procuration_at_attempt
 
 end ProcurationLifecycle
+
+section ProcurationRegistration
+
+open ProcurationRegistration.Examples
+
+theorem section_fifty_three_valid_grant_does_not_depend_on_valid_filing :
+    active.grantDuty.established ∧ (paper.reportsGrant active).established false ∧
+    (byRepresentative.reportsGrant active).established ∧ (wrongHolder.reportsGrant active).established false := by decide
+
+theorem section_fifty_three_collective_form_cannot_be_omitted_from_filing :
+    collective.collectiveDuty.established ∧ (grantApplication.reportsCollectiveGrant collective).established false ∧
+    (collectiveApplication.reportsCollectiveGrant collective).established := by decide
+
+theorem section_fifty_three_filing_and_opposability_are_distinct_from_extinction :
+    extinct.extinctionDuty.established ∧ (unsigned.reportsExtinction extinct).established false ∧
+    (goodFaith.protected extinct).established ∧ (knew.protected extinct).established false := by decide
+
+#print axioms section_fifty_three_valid_grant_does_not_depend_on_valid_filing
+#print axioms section_fifty_three_collective_form_cannot_be_omitted_from_filing
+#print axioms section_fifty_three_filing_and_opposability_are_distinct_from_extinction
+
+end ProcurationRegistration
 
 end GermanLegalLean.HGB.Verification

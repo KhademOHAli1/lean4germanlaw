@@ -119,6 +119,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 52 prüft Widerruf, fortbestehende Vergütung, Unübertragbarkeit und den Fortbestand beim Tod des Geschäftsinhabers. Die Fälle unterscheiden Abgabe und Zugang der Widerrufserklärung sowie den Tod des Geschäftsinhabers und einen eigenständigen Erlöschensgrund. [Quellenakte](../sources/hgb-packages/procuration-lifecycle.json)
 
+§ 53 prüft die Anmeldung von Erteilung, Gesamtprokura und Erlöschen unter Wiederverwendung des § 12 HGB. Die Fälle unterscheiden elektronische Anmeldung, materiellen Bestand und den Schutz des Geschäftsgegners nach § 15 HGB. [Quellenakte](../sources/hgb-packages/procuration-registration.json) · [BAG, 2 AZR 567/13](../sources/originals/bag-2-azr-567-13/2-AZR-567-13.pdf)
+
 ## Aufrufe
 
 ```bash

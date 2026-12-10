@@ -292,3 +292,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_fifty_two_transfer_requires_procuration_at_attempt' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_fifty_three_valid_grant_does_not_depend_on_valid_filing' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_fifty_three_collective_form_cannot_be_omitted_from_filing' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_fifty_three_filing_and_opposability_are_distinct_from_extinction' depends on axioms: [propext,
+ Quot.sound]
