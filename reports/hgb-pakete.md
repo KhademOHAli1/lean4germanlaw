@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-79 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 453 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 79 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 79 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+80 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 454 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 80 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 80 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 286 Beweisterme und 782 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1859 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 288 Beweisterme und 784 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1872 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 453 der 453 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 454 der 454 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 19 | 131 |
+| 4 · Handelsgeschäfte | 150 | 20 | 130 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -1553,6 +1553,39 @@ Für 453 der 453 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commission-401-trade-unrelated` | Das Geschäft wurde im Rahmen eines anderen Auftrags abgeschlossen. | Der sorgfaltsgemäß erreichbare günstigere Preis wurde dem Kommittenten gewahrt | 1 | 0 |
 | `hgb-commission-401-different-goods` | Das Dritthandelsgeschäft betrifft ein anderes Warenlos. | Der sorgfaltsgemäß erreichbare günstigere Preis wurde dem Kommittenten gewahrt | 1 | 0 |
 | `hgb-commission-401-trade-time-open` | Der Abschlusszeitpunkt des ansonsten passenden Drittgeschäfts ist unbekannt. | Der sorgfaltsgemäß erreichbare günstigere Preis wurde dem Kommittenten gewahrt | 0 | 1 |
+
+## Zwingender Schutz vor nachteiliger Preisabrede nach § 402 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commission-402.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/Commission402Cases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 402 | 1 | 1 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Prüfregel erfasst die Sperrwirkung des § 402 für eine konkrete Abrede. Auslegung, mögliche Teilnichtigkeit weiterer Vertragsbestandteile und die Wirksamkeit nach anderen Vorschriften werden gesondert beurteilt.
+- Die Fallprämisse zum konkreten Nachteil ersetzt keine eigenständige Preisberechnung nach §§ 400 und 401. § 400 Abs. 1 gehört nicht zum Verweisungskatalog.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 400 (§ 400 Abs. 2 bis 5 HGB, Schutzregelungen für die Abrechnung), § 401 (§ 401 Abs. 1 HGB, erreichbarer günstigerer Preis). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commission-402-accounting` | Die Abrede nimmt dem Kommittenten den gesetzlichen Nachweis zur Einhaltung des Marktpreises. | § 402 HGB steht der vereinbarten nachteiligen Abweichung entgegen | 0 | 0 |
+| `hgb-commission-402-closing-price` | Ein Nachteil gegenüber dem Börsenschlusskurs soll vertraglich erlaubt sein. | § 402 HGB steht der vereinbarten nachteiligen Abweichung entgegen | 0 | 0 |
+| `hgb-commission-402-specified-rate` | Der vereinbarte Ausführungskurs soll nachteilig durch einen anderen Kurs ersetzt werden. | § 402 HGB steht der vereinbarten nachteiligen Abweichung entgegen | 0 | 0 |
+| `hgb-commission-402-official-price` | Die Abrede gestattet einen ungünstigeren als den amtlich festgestellten Preis. | § 402 HGB steht der vereinbarten nachteiligen Abweichung entgegen | 0 | 0 |
+| `hgb-commission-402-attainable-price` | Der nach pflichtmäßiger Sorgfalt erreichbare Preisvorteil soll beim Kommissionär verbleiben. | § 402 HGB steht der vereinbarten nachteiligen Abweichung entgegen | 0 | 0 |
+| `hgb-commission-402-earlier-market-trade` | Die Vereinbarung lässt eine für den Kommittenten ungünstigere Abrechnung zu als das frühere Marktgeschäft. | § 402 HGB steht der vereinbarten nachteiligen Abweichung entgegen | 0 | 0 |
+| `hgb-commission-402-no-self-entry` | Der Kommittent schließt den Selbsteintritt nach § 400 Abs. 1 aus. | — | 1 | 0 |
+| `hgb-commission-402-different-protection` | Die Abrede betrifft den Zeitpunkt der Erklärung über die Ausführungsart nach § 405. | — | 1 | 0 |
+| `hgb-commission-402-principal-benefits` | Die Abweichung verbessert den gesetzlichen Preismaßstab zugunsten des Kommittenten. | — | 1 | 0 |
+| `hgb-commission-402-disputed-detriment` | Eine Benachteiligung des Kommittenten ist streitig. | — | 0 | 1 |
+| `hgb-commission-402-no-deviation` | Die Preisabrede wiederholt den gesetzlichen Maßstab für dieses Geschäft. | — | 1 | 0 |
+| `hgb-commission-402-unilateral-proposal` | Ein Vertragsvorschlag mit nachteiligem Preis ist noch nicht angenommen. | — | 1 | 0 |
+| `hgb-commission-402-uncertain-scope` | Welche Schutzregel die Abrede ändert, ist ungeklärt. | — | 0 | 1 |
 
 ## Beleihung und Verordnungsermächtigungen nach § 9a HGB
 

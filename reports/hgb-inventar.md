@@ -24,7 +24,7 @@ Geprüfter Normenstand `hgb-gii-xml-20261204-215503` mit 814 XML-Datensätzen un
 | `030050` | Privates Rechnungslegungsgremium; Rechnungslegungsbeirat | 2 | 0 | 0 | 2 |
 | `040010` | Allgemeine Vorschriften | 30 | 0 | 0 | 30 |
 | `040020` | Handelskauf | 8 | 0 | 0 | 8 |
-| `040030` | Kommissionsgeschäft | 24 | 19 | 0 | 5 |
+| `040030` | Kommissionsgeschäft | 24 | 20 | 0 | 4 |
 | `040040` | Frachtgeschäft | 57 | 0 | 0 | 57 |
 | `040050` | Speditionsgeschäft | 14 | 0 | 0 | 14 |
 | `040060` | Lagergeschäft | 17 | 0 | 0 | 17 |

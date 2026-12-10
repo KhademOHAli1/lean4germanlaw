@@ -404,3 +404,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_401_actual_dispatch_cutoff_and_exact_market_identification' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_402_late_market_protection_and_self_entry_authority_differ' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_402_unsettled_target_is_not_a_validity_determination' depends on axioms: [propext,
+ Quot.sound]

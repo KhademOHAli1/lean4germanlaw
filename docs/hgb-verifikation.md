@@ -175,6 +175,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 401 vergleicht den bei kaufmännischer Sorgfalt erzielbaren Preis mit dem abgerechneten Preis. Für ein vorausgegangenes Marktgeschäft prüft das Paket Abschluss und tatsächliche Absendung. [Quellenakte](../sources/hgb-packages/commission-401.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission401Counterexamples.lean)
 
+§ 402 prüft Abweichungen zum Nachteil des Kommittenten für § 400 Abs. 2 bis 5 und § 401. [Quellenakte](../sources/hgb-packages/commission-402.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission402Counterexamples.lean)
+
 ## Aufrufe
 
 ```bash
