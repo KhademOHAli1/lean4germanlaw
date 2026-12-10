@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-61 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 394 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 61 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 61 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+62 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 400 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 62 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 62 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 232 Beweisterme und 687 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1602 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 238 Beweisterme und 693 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1621 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 394 der 394 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 400 der 400 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 61 | 52 |
+| 1 · Handelsstand | 113 | 62 | 51 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -110,6 +110,40 @@ Für 394 der 394 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-agent-contract-record-outsider` | Ein Dritter verlangt eine Vertragsurkunde für sich. | — | 3 | 0 |
 | `hgb-agent-contract-record-not-concluded` | Die Parteien verhandeln noch, ein Vertrag kam nicht zustande. | — | 3 | 0 |
 | `hgb-agent-contract-record-disputed-agreement` | Der behauptete Vertragsschluss ist streitig. | — | 1 | 2 |
+
+## Bemühungs-, Interessen- und Mitteilungspflichten nach § 86 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/agent-duties.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialAgentDutiesCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 86 | 6 | 6 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Bemühen, Interessenwahrung, Sorgfalt, Nachrichtenbedarf und schuldhaftes Zögern werden anhand der tatsächlichen Umstände beurteilt. Die Prüfung bezieht sich jeweils auf ein bestimmtes Ereignis und erhebt keine allgemeine Vollständigkeitsvermutung.
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-agent-duties-successful` | Der Vertreter bemüht sich pflichtgemäß und meldet den konkreten Abschluss ohne schuldhaftes Zögern. | Die vertragsgemäßen Bemühungen sind belegt · Die Tätigkeit wahrt das Interesse des Unternehmers · Eine geschuldete erforderliche Nachricht ist dem Unternehmer zugegangen · Die einzelne Geschäftsvermittlung oder der Abschluss wurde unverzüglich mitgeteilt · Der Handelsvertreter hat die Sorgfalt eines ordentlichen Kaufmanns gewahrt | 1 | 0 |
+| `hgb-agent-duties-no-deal` | Trotz hinreichender Bemühungen kommt kein Geschäft zustande. | Die vertragsgemäßen Bemühungen sind belegt · Die Tätigkeit wahrt das Interesse des Unternehmers · Der Handelsvertreter hat die Sorgfalt eines ordentlichen Kaufmanns gewahrt | 3 | 0 |
+| `hgb-agent-duties-inactive` | Die vertraglich erforderliche Akquise unterbleibt. | Die Tätigkeit wahrt das Interesse des Unternehmers · Eine geschuldete erforderliche Nachricht ist dem Unternehmer zugegangen · Die einzelne Geschäftsvermittlung oder der Abschluss wurde unverzüglich mitgeteilt · Der Handelsvertreter hat die Sorgfalt eines ordentlichen Kaufmanns gewahrt | 2 | 0 |
+| `hgb-agent-duties-conflict` | Der Vertreter bevorzugt sein eigenes Interesse zulasten des Prinzipals. | Die vertragsgemäßen Bemühungen sind belegt · Eine geschuldete erforderliche Nachricht ist dem Unternehmer zugegangen · Die einzelne Geschäftsvermittlung oder der Abschluss wurde unverzüglich mitgeteilt · Der Handelsvertreter hat die Sorgfalt eines ordentlichen Kaufmanns gewahrt | 2 | 0 |
+| `hgb-agent-duties-market-news` | Ein erforderlicher Marktbericht geht dem Prinzipal zu. | Die vertragsgemäßen Bemühungen sind belegt · Die Tätigkeit wahrt das Interesse des Unternehmers · Eine geschuldete erforderliche Nachricht ist dem Unternehmer zugegangen · Der Handelsvertreter hat die Sorgfalt eines ordentlichen Kaufmanns gewahrt | 2 | 0 |
+| `hgb-agent-duties-not-necessary` | Die sonstige Nachricht ist für den Unternehmer unerheblich. | Die vertragsgemäßen Bemühungen sind belegt · Die Tätigkeit wahrt das Interesse des Unternehmers · Der Handelsvertreter hat die Sorgfalt eines ordentlichen Kaufmanns gewahrt | 3 | 0 |
+| `hgb-agent-duties-wrong-recipient` | Die Mitteilung wird an einen anderen Unternehmer gerichtet. | Die vertragsgemäßen Bemühungen sind belegt · Die Tätigkeit wahrt das Interesse des Unternehmers · Der Handelsvertreter hat die Sorgfalt eines ordentlichen Kaufmanns gewahrt | 3 | 0 |
+| `hgb-agent-duties-no-report` | Eine Geschäftsmitteilung ist nicht zugegangen. | Die vertragsgemäßen Bemühungen sind belegt · Die Tätigkeit wahrt das Interesse des Unternehmers · Der Handelsvertreter hat die Sorgfalt eines ordentlichen Kaufmanns gewahrt | 3 | 0 |
+| `hgb-agent-duties-mediation` | Die konkrete Geschäftsvermittlung wird rechtzeitig mitgeteilt. | Die vertragsgemäßen Bemühungen sind belegt · Die Tätigkeit wahrt das Interesse des Unternehmers · Eine geschuldete erforderliche Nachricht ist dem Unternehmer zugegangen · Die einzelne Geschäftsvermittlung oder der Abschluss wurde unverzüglich mitgeteilt · Der Handelsvertreter hat die Sorgfalt eines ordentlichen Kaufmanns gewahrt | 1 | 0 |
+| `hgb-agent-duties-too-late` | Der Vertreter meldet das Geschäft schuldhaft verspätet. | Die vertragsgemäßen Bemühungen sind belegt · Die Tätigkeit wahrt das Interesse des Unternehmers · Eine geschuldete erforderliche Nachricht ist dem Unternehmer zugegangen · Der Handelsvertreter hat die Sorgfalt eines ordentlichen Kaufmanns gewahrt | 2 | 0 |
+| `hgb-agent-duties-before-event` | Eine Voranfrage vor dem Abschluss dokumentiert keine Mitteilung über den erfolgten Abschluss. | Die vertragsgemäßen Bemühungen sind belegt · Die Tätigkeit wahrt das Interesse des Unternehmers · Der Handelsvertreter hat die Sorgfalt eines ordentlichen Kaufmanns gewahrt | 3 | 0 |
+| `hgb-agent-duties-wrong-subject` | Die Nachricht betrifft einen anderen Abschluss. | Die vertragsgemäßen Bemühungen sind belegt · Die Tätigkeit wahrt das Interesse des Unternehmers · Der Handelsvertreter hat die Sorgfalt eines ordentlichen Kaufmanns gewahrt | 3 | 0 |
+| `hgb-agent-duties-date-open` | Der Zugang der Nachricht ist ungeklärt. | Die vertragsgemäßen Bemühungen sind belegt · Die Tätigkeit wahrt das Interesse des Unternehmers · Der Handelsvertreter hat die Sorgfalt eines ordentlichen Kaufmanns gewahrt | 1 | 2 |
+| `hgb-agent-duties-careless` | Der Vertreter verletzt den kaufmännischen Sorgfaltsmaßstab. | Die vertragsgemäßen Bemühungen sind belegt · Die Tätigkeit wahrt das Interesse des Unternehmers · Eine geschuldete erforderliche Nachricht ist dem Unternehmer zugegangen · Die einzelne Geschäftsvermittlung oder der Abschluss wurde unverzüglich mitgeteilt | 2 | 0 |
+| `hgb-agent-duties-care-open` | Ob die konkreten Maßnahmen ausreichend sorgfältig waren, ist offen. | Die vertragsgemäßen Bemühungen sind belegt · Die Tätigkeit wahrt das Interesse des Unternehmers · Eine geschuldete erforderliche Nachricht ist dem Unternehmer zugegangen · Die einzelne Geschäftsvermittlung oder der Abschluss wurde unverzüglich mitgeteilt | 1 | 1 |
+| `hgb-agent-duties-waive-reports` | Eine Klausel soll den Vertreter von den notwendigen Nachrichten befreien. | Die vertragsgemäßen Bemühungen sind belegt · Die Tätigkeit wahrt das Interesse des Unternehmers · Eine geschuldete erforderliche Nachricht ist dem Unternehmer zugegangen · Die einzelne Geschäftsvermittlung oder der Abschluss wurde unverzüglich mitgeteilt · Der Handelsvertreter hat die Sorgfalt eines ordentlichen Kaufmanns gewahrt · Die abweichende Vereinbarung ist nach Absatz 4 unwirksam | 0 | 0 |
+| `hgb-agent-duties-waive-efforts` | Eine Vertragsklausel soll die Pflicht zur Vermittlungsbemühung ausschließen. | Die vertragsgemäßen Bemühungen sind belegt · Die Tätigkeit wahrt das Interesse des Unternehmers · Eine geschuldete erforderliche Nachricht ist dem Unternehmer zugegangen · Die einzelne Geschäftsvermittlung oder der Abschluss wurde unverzüglich mitgeteilt · Der Handelsvertreter hat die Sorgfalt eines ordentlichen Kaufmanns gewahrt · Die abweichende Vereinbarung ist nach Absatz 4 unwirksam | 0 | 0 |
+| `hgb-agent-duties-care-clause` | Die Abrede betrifft ausschließlich Absatz 3. | Die vertragsgemäßen Bemühungen sind belegt · Die Tätigkeit wahrt das Interesse des Unternehmers · Eine geschuldete erforderliche Nachricht ist dem Unternehmer zugegangen · Die einzelne Geschäftsvermittlung oder der Abschluss wurde unverzüglich mitgeteilt · Der Handelsvertreter hat die Sorgfalt eines ordentlichen Kaufmanns gewahrt | 1 | 0 |
+| `hgb-agent-duties-no-relationship` | Es liegt nur ein Einzelauftrag vor. | — | 6 | 0 |
 
 ## Land- und Forstwirtschaft und Nebengewerbe nach § 3 HGB
 

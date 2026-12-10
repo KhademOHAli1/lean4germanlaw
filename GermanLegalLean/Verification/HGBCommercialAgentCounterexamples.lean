@@ -1,5 +1,6 @@
 import GermanLegalLean.Statutes.HGB.CommercialAgentStatusCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentContractRecordCases
+import GermanLegalLean.Statutes.HGB.CommercialAgentDutiesCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -38,5 +39,25 @@ theorem section_85_waiver_does_not_cure_wrong_signature :
 #print axioms section_85_waiver_does_not_cure_wrong_signature
 
 end CommercialAgentContractRecord
+
+end GermanLegalLean.HGB.Verification
+
+namespace GermanLegalLean.HGB.Verification
+
+section CommercialAgentDuties
+
+open CommercialAgentDuties.Examples
+
+theorem section_86_subsequent_but_late_notice :
+    tooLate.necessaryInformationGiven.established ∧ tooLate.promptDealReport.established false := by decide
+
+#print axioms section_86_subsequent_but_late_notice
+
+theorem section_86_appropriate_efforts_without_deal :
+    noDeal.effortComplies.established ∧ noDeal.promptDealReport.established false := by decide
+
+#print axioms section_86_appropriate_efforts_without_deal
+
+end CommercialAgentDuties
 
 end GermanLegalLean.HGB.Verification

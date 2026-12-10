@@ -137,6 +137,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 85 erfasst die unterschriebene Dokumentation des ursprünglichen Vertrags und seiner Nachträge sowie den zwingenden Anspruch beider Seiten. [Quellenakte](../sources/hgb-packages/agent-contract-record.json)
 
+§ 86 prüft die Bemühungs- und Interessenpflicht, erforderliche Nachrichten und die unverzügliche Mitteilung einzelner Geschäfte sowie die zwingenden Pflichten nach Absätzen 1 und 2. [Quellenakte](../sources/hgb-packages/agent-duties.json)
+
 ## Aufrufe
 
 ```bash

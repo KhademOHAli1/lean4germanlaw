@@ -329,3 +329,5 @@
 'GermanLegalLean.HGB.Verification.section_85_missing_record_preserves_demand' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.Verification.section_85_waiver_does_not_cure_wrong_signature' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_86_subsequent_but_late_notice' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.Verification.section_86_appropriate_efforts_without_deal' depends on axioms: [propext, Quot.sound]
