@@ -2333,6 +2333,24 @@ gllRule GermanLegalLean.HGB.StorageContract.Review.mustStore : Unit
 gllRule GermanLegalLean.HGB.StorageContract.Review.specialSmallTradeExtension : Unit
 gllRule GermanLegalLean.HGB.StorageContract.excludesExtension : Unit
 gllRule GermanLegalLean.HGB.StorageContract.generalCommercialTransactionProvision : Unit
+gllRule GermanLegalLean.HGB.StorageDepositorDuties.Loss.appliesGround : Unit
+gllRule GermanLegalLean.HGB.StorageDepositorDuties.Loss.causalBreach : Unit
+gllRule GermanLegalLean.HGB.StorageDepositorDuties.Loss.consumerLiability : Unit
+gllRule GermanLegalLean.HGB.StorageDepositorDuties.Loss.contributionAdjustment : Unit
+gllRule GermanLegalLean.HGB.StorageDepositorDuties.Loss.ground : Unit
+gllRule GermanLegalLean.HGB.StorageDepositorDuties.Loss.hasWarehouseContribution : Unit
+gllRule GermanLegalLean.HGB.StorageDepositorDuties.Loss.passesContributionThreshold : Unit
+gllRule GermanLegalLean.HGB.StorageDepositorDuties.Loss.passesFaultThreshold : Unit
+gllRule GermanLegalLean.HGB.StorageDepositorDuties.Loss.recoverable : Unit
+gllRule GermanLegalLean.HGB.StorageDepositorDuties.Loss.recoverableFractionOfCent : Unit
+gllRule GermanLegalLean.HGB.StorageDepositorDuties.Requirement.met : Unit
+gllRule GermanLegalLean.HGB.StorageDepositorDuties.Review.consumerWasAdvised : Unit
+gllRule GermanLegalLean.HGB.StorageDepositorDuties.Review.preparedByDepositor : Unit
+gllRule GermanLegalLean.HGB.StorageDepositorDuties.Review.preparedByWarehouse : Unit
+gllRule GermanLegalLean.HGB.StorageDepositorDuties.Review.properConsumerNotice : Unit
+gllRule GermanLegalLean.HGB.StorageDepositorDuties.Review.properDetailedNotice : Unit
+gllRule GermanLegalLean.HGB.StorageDepositorDuties.Review.requiredConsumerNotice : Unit
+gllRule GermanLegalLean.HGB.StorageDepositorDuties.Review.requiredDetailedNotice : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PenaltyReview.mayImpose : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.cessation : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.damagesPreserved : Unit
@@ -2359,6 +2377,14 @@ gllProof GermanLegalLean.HGB.ShopAuthority.Examples.knowledge_or_chargeable_igno
 gllProof GermanLegalLean.HGB.StorageContract.Examples.contract_creates_mutual_duties_within_business_scope : Unit
 gllProof GermanLegalLean.HGB.StorageContract.Examples.exceptions_are_specific_to_the_special_extension : Unit
 gllProof GermanLegalLean.HGB.StorageContract.Examples.small_trade_extension_requires_no_active_registration : Unit
+gllProof
+  GermanLegalLean.HGB.StorageDepositorDuties.Examples.commercial_notice_requires_text_form_timeliness_and_needed_precautions : Unit
+gllProof
+  GermanLegalLean.HGB.StorageDepositorDuties.Examples.liability_accounts_for_contribution_and_consumer_fault : Unit
+gllProof
+  GermanLegalLean.HGB.StorageDepositorDuties.Examples.only_listed_causal_failures_support_section_468_compensation : Unit
+gllProof
+  GermanLegalLean.HGB.StorageDepositorDuties.Examples.role_determines_preparation_and_consumer_warning_duties : Unit
 gllProof
   GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.civil_claim_needs_direct_impact_and_is_independent_of_register_enforcement : Unit
 gllProof
@@ -2435,6 +2461,32 @@ gllProof
 'GermanLegalLean.HGB.StorageContract.Review.specialSmallTradeExtension' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.StorageContract.excludesExtension' does not depend on any axioms
 'GermanLegalLean.HGB.StorageContract.generalCommercialTransactionProvision' does not depend on any axioms
+'GermanLegalLean.HGB.StorageDepositorDuties.Examples.commercial_notice_requires_text_form_timeliness_and_needed_precautions' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StorageDepositorDuties.Examples.liability_accounts_for_contribution_and_consumer_fault' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StorageDepositorDuties.Examples.only_listed_causal_failures_support_section_468_compensation' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StorageDepositorDuties.Examples.role_determines_preparation_and_consumer_warning_duties' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StorageDepositorDuties.Loss.appliesGround' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageDepositorDuties.Loss.causalBreach' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageDepositorDuties.Loss.consumerLiability' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageDepositorDuties.Loss.contributionAdjustment' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageDepositorDuties.Loss.ground' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageDepositorDuties.Loss.hasWarehouseContribution' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageDepositorDuties.Loss.passesContributionThreshold' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageDepositorDuties.Loss.passesFaultThreshold' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageDepositorDuties.Loss.recoverable' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageDepositorDuties.Loss.recoverableFractionOfCent' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageDepositorDuties.Requirement.met' does not depend on any axioms
+'GermanLegalLean.HGB.StorageDepositorDuties.Review.consumerWasAdvised' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageDepositorDuties.Review.preparedByDepositor' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageDepositorDuties.Review.preparedByWarehouse' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageDepositorDuties.Review.properConsumerNotice' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageDepositorDuties.Review.properDetailedNotice' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageDepositorDuties.Review.requiredConsumerNotice' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageDepositorDuties.Review.requiredDetailedNotice' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.civil_claim_needs_direct_impact_and_is_independent_of_register_enforcement' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.independent_damages_can_remain_without_a_cessation_claim' depends on axioms: [propext,

@@ -332,3 +332,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.unregistered_small_business_has_only_the_specified_supplementary_route' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.oral_hazard_notice_turns_on_the_role_at_contract_formation' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.consumer_fault_is_required_even_when_warehouse_duty_was_discharged' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.causal_packaging_loss_and_the_warehouses_contribution_are_independent' depends on axioms: [propext,
+ Quot.sound]

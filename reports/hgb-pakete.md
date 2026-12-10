@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-61 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 394 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 61 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 61 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+62 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 404 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 62 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 62 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 232 Beweisterme und 697 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1627 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 236 Beweisterme und 715 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1646 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 394 der 394 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 404 der 404 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 1 | 149 |
+| 4 · Handelsgeschäfte | 150 | 2 | 148 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -3208,6 +3208,51 @@ Für 394 der 394 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-storage-contract-provision-349-excluded` | Der Lagerhalter beruft sich auf § 349 HGB in einem nicht eingetragenen Kleingewerbe. | Der Lagerhalter ist zur Lagerung und Aufbewahrung verpflichtet · Der Einlagerer schuldet die vereinbarte Vergütung · Die Lagerung gehört zum Gewerbebetrieb des Lagerhalters · Die geprüfte Norm ist von der besonderen Ergänzungsregel ausgenommen | 1 | 0 |
 | `hgb-storage-contract-provision-350-excluded` | Der Lagerhalter beruft sich auf § 350 HGB in einem nicht eingetragenen Kleingewerbe. | Der Lagerhalter ist zur Lagerung und Aufbewahrung verpflichtet · Der Einlagerer schuldet die vereinbarte Vergütung · Die Lagerung gehört zum Gewerbebetrieb des Lagerhalters · Die geprüfte Norm ist von der besonderen Ergänzungsregel ausgenommen | 1 | 0 |
 | `hgb-storage-contract-different-chapter` | Die geprüfte Vorschrift gehört nicht zum Ersten Abschnitt. | Der Lagerhalter ist zur Lagerung und Aufbewahrung verpflichtet · Der Einlagerer schuldet die vereinbarte Vergütung · Die Lagerung gehört zum Gewerbebetrieb des Lagerhalters | 2 | 0 |
+
+## Gefahrgut, Behandlungspflichten und Einlagererhaftung nach § 468 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/storage-depositor-duties.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/StorageDepositorDutiesCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 468 | 10 | 10 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Gefährlichkeit, Form, rechtzeitige Mitteilung und die im Einzelfall erforderlichen Maßnahmen und Papiere werden aus belegten Tatsachen bestimmt.
+- Ein Aufwand oder Schaden wird als einzelne bezifferte und kausal zugeordnete Position geprüft. Für eine quotenabhängige Berechnung ist der festgestellte Schadensbeitrag des Lagerhalters in Basispunkten eingegeben.
+- Bei Verbraucherverträgen gilt die in der geltenden Fassung des Absatzes 4 angeordnete Verschuldenshaftung unabhängig von der Belehrung. Die Ersatzfähigkeit einer Position aufgrund allgemeiner Anspruchsgrundlagen ist gesondert zu prüfen.
+
+### Gelesene Quellen für externe Prämissen
+
+- BGB § 13 (§ 13 BGB), § 126b (§ 126b BGB). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+- HGB § 414 (§ 414 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 13/8445, Entwurf eines Transportrechtsreformgesetzes, S. 117–119. [Archiv](../sources/originals/bt-drs-13-8445/1308445.pdf) · [Bundestag](https://dserver.bundestag.de/btd/13/084/1308445.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-storage-depositor-duties-professional` | Der gewerblich handelnde Einlagerer warnt rechtzeitig und erfüllt die erforderlichen Vorbereitungen. | Die Mitteilung über gefährliches Gut genügt den gewerblichen Anforderungen · Der Einlagerer erfüllt die auf ihn entfallenden Vorbereitungs- und Auskunftspflichten | 8 | 0 |
+| `hgb-storage-depositor-duties-packaging-loss` | Eine unzureichende Verpackung aus dem Pflichtenkreis des Einlagerers verursacht einen Schaden. | Die Mitteilung über gefährliches Gut genügt den gewerblichen Anforderungen · Der Lagerhalter kann Ersatz wegen ungenügender Verpackung oder Kennzeichnung verlangen | 8 | 0 |
+| `hgb-storage-depositor-duties-oral-professional` | Der beruflich handelnde Einlagerer meldet die genaue Gefahr lediglich mündlich. Das Defizit verursacht Aufwendungen. | Der Einlagerer erfüllt die auf ihn entfallenden Vorbereitungs- und Auskunftspflichten · Der Lagerhalter kann Ersatz wegen unterlassener gebotener Gefahrmitteilung verlangen | 8 | 0 |
+| `hgb-storage-depositor-duties-precautions-missing` | Der Einlagerer meldet die konkrete Gefahr in Textform, nennt die erforderlichen Vorsichtsmaßnahmen aber nicht. | Der Einlagerer erfüllt die auf ihn entfallenden Vorbereitungs- und Auskunftspflichten · Der Lagerhalter kann Ersatz wegen unterlassener gebotener Gefahrmitteilung verlangen | 8 | 0 |
+| `hgb-storage-depositor-duties-precautions-unnecessary` | Neben der konkreten Gefahr sind keine besonderen Vorsichtsmaßnahmen mitzuteilen. | Die Mitteilung über gefährliches Gut genügt den gewerblichen Anforderungen · Der Einlagerer erfüllt die auf ihn entfallenden Vorbereitungs- und Auskunftspflichten | 8 | 0 |
+| `hgb-storage-depositor-duties-consumer-verbal` | Der Verbraucher warnt allgemein und mündlich. Der Lagerhalter verpackt, kennzeichnet und belehrt ihn. | Der Lagerhalter erfüllt die Verpackungs- und Kennzeichnungspflicht gegenüber dem Verbraucher · Der Verbraucher hat den Lagerhalter allgemein über die Gefahr unterrichtet · Der Lagerhalter hat den Verbraucher über seine Pflicht und die einschlägigen Verwaltungsvorschriften unterrichtet | 7 | 0 |
+| `hgb-storage-depositor-duties-warehouse-missing-packaging` | Der Lagerhalter sorgt bei der Verbrauchereinlagerung nicht für die erforderliche Verpackung. | Der Verbraucher hat den Lagerhalter allgemein über die Gefahr unterrichtet · Der Lagerhalter hat den Verbraucher über seine Pflicht und die einschlägigen Verwaltungsvorschriften unterrichtet | 8 | 0 |
+| `hgb-storage-depositor-duties-warehouse-missing-advice` | Der Lagerhalter weist den Verbraucher nicht auf die zu beachtenden amtlichen Vorschriften hin. | Der Lagerhalter erfüllt die Verpackungs- und Kennzeichnungspflicht gegenüber dem Verbraucher · Der Verbraucher hat den Lagerhalter allgemein über die Gefahr unterrichtet | 8 | 0 |
+| `hgb-storage-depositor-duties-official-paperwork-loss` | Eine geschuldete Unterlage für die amtliche Behandlung fehlt und verursacht Kosten. | Die Mitteilung über gefährliches Gut genügt den gewerblichen Anforderungen · Der Lagerhalter kann Ersatz wegen Mängeln erforderlicher amtlicher Unterlagen oder Auskünfte verlangen | 8 | 0 |
+| `hgb-storage-depositor-duties-internal-document-only` | Das fehlende Dokument gehört nur zu internen Aufzeichnungen und war für die amtliche Behandlung nicht erforderlich. | Die Mitteilung über gefährliches Gut genügt den gewerblichen Anforderungen · Der Einlagerer erfüllt die auf ihn entfallenden Vorbereitungs- und Auskunftspflichten | 8 | 0 |
+| `hgb-storage-depositor-duties-safe-goods` | Die Ware gibt keinen Anlass zu einer Gefahrmitteilung. | Der Einlagerer erfüllt die auf ihn entfallenden Vorbereitungs- und Auskunftspflichten | 9 | 0 |
+| `hgb-storage-depositor-duties-consumer-status-open` | Der Zweck des Vertrags und damit die Verbrauchereigenschaft sind ungeklärt. | — | 4 | 6 |
+| `hgb-storage-depositor-duties-unrelated-loss` | Die unterlassene Mitteilung war für die entstandenen Kosten nachweislich unerheblich. | Der Einlagerer erfüllt die auf ihn entfallenden Vorbereitungs- und Auskunftspflichten | 9 | 0 |
+| `hgb-storage-depositor-duties-warehouse-quarter` | Dem Verhalten des Lagerhalters ist ein Viertel des Schadens zuzurechnen. | Die Mitteilung über gefährliches Gut genügt den gewerblichen Anforderungen · Der Lagerhalter kann Ersatz wegen ungenügender Verpackung oder Kennzeichnung verlangen · Eine Mitverursachung durch den Lagerhalter beeinflusst Grund oder Umfang des Ersatzes | 7 | 0 |
+| `hgb-storage-depositor-duties-warehouse-full` | Der Schaden geht vollständig auf das Verhalten des Lagerhalters zurück. | Die Mitteilung über gefährliches Gut genügt den gewerblichen Anforderungen · Eine Mitverursachung durch den Lagerhalter beeinflusst Grund oder Umfang des Ersatzes | 8 | 0 |
+| `hgb-storage-depositor-duties-contribution-open` | Der eigene Schadensbeitrag des Lagerhalters bleibt ungeklärt. | Die Mitteilung über gefährliches Gut genügt den gewerblichen Anforderungen | 7 | 2 |
+| `hgb-storage-depositor-duties-consumer-fault` | Der Verbraucher unterlässt schuldhaft eine gebotene allgemeine Warnung. | Der Lagerhalter erfüllt die Verpackungs- und Kennzeichnungspflicht gegenüber dem Verbraucher · Der Lagerhalter hat den Verbraucher über seine Pflicht und die einschlägigen Verwaltungsvorschriften unterrichtet · Der Lagerhalter kann Ersatz wegen unterlassener gebotener Gefahrmitteilung verlangen · Der Verbraucher haftet wegen eines von ihm zu vertretenden Fehlers | 6 | 0 |
+| `hgb-storage-depositor-duties-consumer-no-fault` | Der Verbraucher hat die unterlassene Warnung nicht zu vertreten. | Der Lagerhalter erfüllt die Verpackungs- und Kennzeichnungspflicht gegenüber dem Verbraucher · Der Lagerhalter hat den Verbraucher über seine Pflicht und die einschlägigen Verwaltungsvorschriften unterrichtet | 8 | 0 |
+| `hgb-storage-depositor-duties-consumer-fault-open` | Die Vorwerfbarkeit der unterbliebenen Warnung ist streitig. | Der Lagerhalter erfüllt die Verpackungs- und Kennzeichnungspflicht gegenüber dem Verbraucher · Der Lagerhalter hat den Verbraucher über seine Pflicht und die einschlägigen Verwaltungsvorschriften unterrichtet | 6 | 2 |
 
 ## Registerverfahren und privatrechtliche Ansprüche bei unbefugtem Firmengebrauch nach § 37 HGB
 

@@ -137,6 +137,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 467 prüft Lagerungs- und Vergütungspflichten, die Einordnung als Lagergeschäft eines Gewerbebetriebs und die ergänzende Anwendung allgemeiner Handelsgeschäftsregeln auf nicht eingetragene Kleingewerbe. Die §§ 348–350 bleiben von dieser besonderen Erweiterung ausgenommen. [BT-Drs. 13/8445, S. 116–117](../sources/originals/bt-drs-13-8445/1308445.pdf#page=116) [Quellenakte](../sources/hgb-packages/storage-contract.json)
 
+§ 468 prüft Gefahrmitteilung, Verpackung, Kennzeichnung und Unterlagen bei gewerblichen und privaten Einlagerern. Die Ersatzprüfung berücksichtigt Kausalität, Mitverursachung des Lagerhalters und die Verschuldensschwelle für Verbraucher. [Quellenakte](../sources/hgb-packages/storage-depositor-duties.json)
+
 ## Aufrufe
 
 ```bash

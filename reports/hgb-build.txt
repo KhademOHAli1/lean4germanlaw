@@ -170,3 +170,5 @@ Prüfdatum 2026-12-10. § 58 HGB und Abschluss des Abschnitts Prokura und Handlu
 Prüfdatum 2026-12-10. § 104a HGB und Abschluss des Abschnitts Bußgeldvorschriften. Der inkrementelle Prüflauf und der Neuaufbau mit --clean --section 010090 bestätigen einen vollständig modellierten Paragraphen im Abschnitt, 60 Normpakete, 229 Lean-Nachweise, 1614 ausgeführte Fälle und 165 gesonderte Gegenproben. Alle drei inventarisierten Aussagen des § 104a haben gestützte und widerlegte Fallbefunde. Die Prüfung umfasst 33 neue Fälle und drei neue Gegenproben. Alle acht generierten Berichte wurden bytegleich reproduziert.
 
 Prüfdatum 2026-12-10. § 467 HGB. Der inkrementelle Prüflauf bestätigt 61 Normpakete, 232 Lean-Nachweise, 1627 ausgeführte Fälle und 167 gesonderte Gegenproben. Alle inventarisierten Aussagen haben gestützte und widerlegte Fallbefunde. Das Paket enthält offene Fallbefunde.
+
+Prüfdatum 2026-12-10. § 468 HGB. Der inkrementelle Prüflauf bestätigt 62 Normpakete, 236 Lean-Nachweise, 1646 ausgeführte Fälle und 170 gesonderte Gegenproben. Alle inventarisierten Aussagen haben gestützte und widerlegte Fallbefunde. Das Paket enthält offene Fallbefunde.
