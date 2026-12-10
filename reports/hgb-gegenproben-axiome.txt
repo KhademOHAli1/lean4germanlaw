@@ -392,3 +392,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_398_documentary_control_can_replace_possession_despite_own_property' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_399_applies_without_control_over_goods_but_needs_receivable' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_399_running_account_evidence_does_not_replace_maturity' depends on axioms: [propext,
+ Quot.sound]

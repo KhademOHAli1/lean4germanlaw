@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-76 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 444 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 76 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 76 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+77 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 445 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 77 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 77 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 274 Beweisterme und 765 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1810 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 276 Beweisterme und 766 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1821 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 444 der 444 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 445 der 445 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 16 | 134 |
+| 4 · Handelsgeschäfte | 150 | 17 | 133 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -1439,6 +1439,39 @@ Für 444 der 444 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commission-398-control-lost` | Der Kommissionär besitzt das eigene Gut nicht mehr und kann auch nicht mittels eines Dokuments darüber verfügen. | — | 1 | 0 |
 | `hgb-commission-398-wrong-claim-category` | Der Kommissionär verfolgt eine ungesicherte Forderung gegen den Kommittenten. | — | 1 | 0 |
 | `hgb-commission-398-running-account-own-goods` | Die zu deckende Forderung gegen den Kommittenten stammt aus laufender Rechnung in Kommissionsgeschäften. | Der Kommissionär kann sich nach Maßgabe der Pfandverwertung aus dem Gut befriedigen | 0 | 0 |
+
+## Befriedigungsvorrang aus Forderungen des Ausführungsgeschäfts nach § 399 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commission-399.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/Commission399Cases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 399 | 1 | 1 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Das Modell verwendet die Einordnung nach § 383 HGB. Die entsprechende Anwendung auf weitere Geschäfte oder Werkgegenstände ist Gegenstand des § 406.
+- Festgestellt werden Fälligkeit der Sicherungsforderung und die Einziehbarkeit der konkreten Ausführungsforderung. Die Befriedigung ist auf den erforderlichen Betrag beschränkt; die Betragsabrechnung ist Gegenstand der Einzelfallprüfung.
+- Abtretung und mögliche Einwendungen eines Drittschuldners bleiben getrennt zu prüfen. Das Modell entscheidet keinen Rang gegenüber anderen Gläubigern als den Gläubigern des Kommittenten und keine Insolvenzfolge.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 392 (§ 392 Abs. 1 HGB, Forderungsgeltendmachung durch Kommittent erst nach Abtretung), § 397 (§ 397 Sätze 1 und 2 HGB, gedeckte Forderungskategorien). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 1228 (§ 1228 Abs. 2 BGB, Fälligkeit der gedeckten Forderung), § 1282 (§ 1282 Abs. 1 BGB, Begrenzung der Einziehung auf die Befriedigung). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commission-399-priority-before-principal` | Der Kommittent und der Kommissionär beanspruchen dieselbe Forderung aus dem Ausführungsgeschäft. | Der Kommissionär darf sich für die gesicherte Forderung vorrangig aus der Ausführungsforderung befriedigen | 0 | 0 |
+| `hgb-commission-399-priority-before-principal-creditor` | Ein Gläubiger des Kommittenten beansprucht die Forderung aus dem Ausführungsgeschäft. | Der Kommissionär darf sich für die gesicherte Forderung vorrangig aus der Ausführungsforderung befriedigen | 0 | 0 |
+| `hgb-commission-399-running-account-secured` | Der Kommissionär beansprucht Befriedigung für eine Forderung aus laufender Rechnung in Kommissionsgeschäften. | Der Kommissionär darf sich für die gesicherte Forderung vorrangig aus der Ausführungsforderung befriedigen | 0 | 0 |
+| `hgb-commission-399-creditor-of-agent` | Ein Gläubiger des Kommissionärs beansprucht die Ausführungsforderung. | — | 1 | 0 |
+| `hgb-commission-399-different-business` | Die Forderung des Dritten beruht auf einer anderen Kommission. | — | 1 | 0 |
+| `hgb-commission-399-own-account-business` | Das Geschäft, aus dem die Forderung folgt, ist für eigene Rechnung des Kommissionärs geschlossen. | — | 1 | 0 |
+| `hgb-commission-399-collectibility-unresolved` | Ob die Ausführungsforderung zur Befriedigung verfügbar ist, steht noch nicht fest. | — | 0 | 1 |
+| `hgb-commission-399-receivable-no-longer-available` | Die Forderung aus dem Ausführungsgeschäft steht zur Befriedigung nicht mehr zur Verfügung. | — | 1 | 0 |
+| `hgb-commission-399-own-claim-not-due` | Die gesicherte Forderung des Kommissionärs ist noch nicht fällig. | — | 1 | 0 |
+| `hgb-commission-399-cannot-collect` | Der Kommissionär ist für die konkrete Ausführungsforderung nicht einziehungsbefugt. | — | 1 | 0 |
+| `hgb-commission-399-not-a-secured-claim` | Die zu deckende Provision betrifft ein anderes Gut außerhalb einer laufenden Rechnung. | — | 1 | 0 |
 
 ## Beleihung und Verordnungsermächtigungen nach § 9a HGB
 

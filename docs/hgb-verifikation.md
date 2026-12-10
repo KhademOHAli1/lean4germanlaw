@@ -169,6 +169,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 398 prüft die Befriedigung aus dem Gut im Eigentum des Kommissionärs anhand der für § 397 maßgeblichen Sicherungsvoraussetzungen. [Quellenakte](../sources/hgb-packages/commission-398.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission398Counterexamples.lean)
 
+§ 399 prüft die vorzugsweise Befriedigung aus Forderungen des Ausführungsgeschäfts gegenüber dem Kommittenten und den bezeichneten Gläubigern. [Quellenakte](../sources/hgb-packages/commission-399.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission399Counterexamples.lean)
+
 ## Aufrufe
 
 ```bash
