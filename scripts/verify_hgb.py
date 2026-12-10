@@ -124,6 +124,7 @@ def load_packages(source, root):
         package_claims = {claim["id"] for section in package_sections for claim in section["statements"]}
         verify_pdf_passages(package.get("euSources", []), EU_OFFICIAL_PDF, package_claims)
         verify_case_law_sources(package.get("caseLawSources", []), package_claims)
+        verify_interpretive_sources(package)
         packages.append(package)
     if not packages:
         raise ValueError("Keine HGB-Normpakete gefunden.")

@@ -123,6 +123,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 54 unterscheidet Betriebs-, Art- und Einzelermächtigung, die gesetzlichen Ausnahmegeschäfte und sonstige Beschränkungen, die dem Geschäftsgegner bekannt waren oder bekannt sein mussten. [Quellenakte](../sources/hgb-packages/commercial-authority.json) · [LAG Hamm, 9 Sa 555/06](../sources/originals/lag-hamm-9-sa-555-06/9-Sa-555-06.pdf)
 
+§ 55 prüft Abschlussvollmacht für Handelsvertreter und auswärts tätige Handlungsgehilfen, Vollmachten zur Vertragsänderung und zum Inkasso sowie den gesetzlichen Empfang von Mängelerklärungen und die Befugnis zur Beweissicherung. [Quellenakte](../sources/hgb-packages/field-commercial-authority.json) · [BT-Drs. 1/3856, S. 43–44](../sources/originals/bt-drs-1-3856/0103856.pdf#page=43)
+
 ## Aufrufe
 
 ```bash

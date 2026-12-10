@@ -5,6 +5,7 @@ import GermanLegalLean.Statutes.HGB.ProcuristSigningCases
 import GermanLegalLean.Statutes.HGB.ProcurationLifecycleCases
 import GermanLegalLean.Statutes.HGB.ProcurationRegistrationCases
 import GermanLegalLean.Statutes.HGB.CommercialAuthorityCases
+import GermanLegalLean.Statutes.HGB.FieldCommercialAuthorityCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -152,5 +153,27 @@ theorem section_fifty_four_hidden_limit_does_not_bind_diligent_third_party :
 #print axioms section_fifty_four_hidden_limit_does_not_bind_diligent_third_party
 
 end CommercialAuthority
+
+section FieldCommercialAuthority
+
+open FieldCommercialAuthority.Examples
+
+theorem section_fifty_five_closing_power_does_not_extend_existing_payment_period :
+    paymentPeriod.closingPowerInsufficient.established ∧ paymentPeriod.mayAmend.established false ∧
+    authorisedExtension.mayAmend.established := by decide
+
+theorem section_fifty_five_defect_reception_does_not_imply_collection_power :
+    goods.mayReceiveNotice.established ∧ collection.mayCollect.established false ∧
+    authorisedCollection.mayCollect.established := by decide
+
+theorem section_fifty_five_evidence_right_belongs_to_principal :
+    preservation.mayPreserveEvidence.established ∧ noRight.mayPreserveEvidence.established false ∧
+    someoneElsesContract.mayReceiveNotice.established false := by decide
+
+#print axioms section_fifty_five_closing_power_does_not_extend_existing_payment_period
+#print axioms section_fifty_five_defect_reception_does_not_imply_collection_power
+#print axioms section_fifty_five_evidence_right_belongs_to_principal
+
+end FieldCommercialAuthority
 
 end GermanLegalLean.HGB.Verification

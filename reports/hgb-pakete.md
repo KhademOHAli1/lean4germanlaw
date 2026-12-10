@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-55 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 376 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 55 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 55 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+56 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 381 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 56 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 56 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 210 Beweisterme und 656 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1520 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 215 Beweisterme und 665 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1542 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 376 der 376 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 381 der 381 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 55 | 58 |
+| 1 · Handelsstand | 113 | 56 | 57 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -1440,6 +1440,54 @@ Für 376 der 376 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-european-register-received-amendment` | Die Änderung der Rechnungslegung einer EU-Gesellschaft mit Inlandsniederlassung geht über BRIS ein. | Unternehmensregister bestätigt den Eingang über BRIS | 2 | 0 |
 | `hgb-european-register-not-received-through-bris` | Die ausländische Rechnungslegungsänderung ist nicht über BRIS eingegangen. | — | 3 | 0 |
 | `hgb-european-register-company-law-unresolved` | Das Recht der ausländischen Gesellschaft ist streitig oder unbekannt. | — | 2 | 1 |
+
+## Abschluss, Änderung, Inkasso und Empfang nach § 55 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/field-commercial-authority.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/FieldCommercialAuthorityCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 55 | 5 | 5 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die unmittelbare Anwendung des § 55 HGB bei einem Handelsgewerbe und einer fortbestehenden Abschlussvollmacht ist modelliert.
+- Die Erstreckung nach § 91 HGB auf Nichtkaufleute und die selbständige Empfangs- und Beweissicherungsbefugnis vermittelnder Handelsvertreter gehören zum gesonderten § 91 HGB.
+- Frist und materielle Anforderungen einer Mängelrüge, die Erfüllungswirkung der Zahlung und die prozessualen Zulässigkeitsvoraussetzungen der Beweissicherung sind gesondert zu prüfen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 54 (§ 54 Abs. 1–3 HGB, Umfang der Handlungsvollmacht), § 84 (§ 84 Abs. 1 HGB, Handelsvertreter), § 91 (§ 91 Abs. 1–2 HGB, gesonderter Anwendungsbereich bei Handelsvertretern). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 167 (§ 167 Abs. 1 BGB, Erteilung der Zusatzvollmacht). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 1/3856, Entwurf eines Gesetzes zur Änderung des Handelsgesetzbuches (Recht der Handelsvertreter), S. 43–44, 44. [Archiv](../sources/originals/bt-drs-1-3856/0103856.pdf) · [Bundestag](https://dserver.bundestag.de/btd/01/038/0103856.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-field-commercial-authority-commercial-agent` | Der Handelsvertreter schließt ein gewöhnliches Geschäft im Namen des Prinzipals ab. | § 54 HGB gilt für die bezeichnete Abschlussvollmacht · Die Person kann das Geschäft im Namen des Prinzipals abschließen | 5 | 0 |
+| `hgb-field-commercial-authority-outside-employee` | Der hierzu betraute Handlungsgehilfe schließt das Geschäft außerhalb des Betriebs ab. | § 54 HGB gilt für die bezeichnete Abschlussvollmacht · Die Person kann das Geschäft im Namen des Prinzipals abschließen | 5 | 0 |
+| `hgb-field-commercial-authority-inside-only-employee` | Der Handlungsgehilfe ist nicht mit Abschlüssen außerhalb des Betriebs betraut. | — | 7 | 0 |
+| `hgb-field-commercial-authority-mediation-only` | Der Handelsvertreter ist für diesen Vorgang nur mit der Vermittlung betraut. | — | 7 | 0 |
+| `hgb-field-commercial-authority-role-open` | Die Stellung der vertretenden Person lässt sich noch nicht feststellen. | — | 5 | 2 |
+| `hgb-field-commercial-authority-unusual-sale` | Der typische Aufgabenbereich des Handelsvertreters erfasst das ungewöhnliche Geschäft nicht. | § 54 HGB gilt für die bezeichnete Abschlussvollmacht | 6 | 0 |
+| `hgb-field-commercial-authority-amendment` | Der Vertreter hat nur Abschlussvollmacht und will einen bereits abgeschlossenen Vertrag ändern. | § 54 HGB gilt für die bezeichnete Abschlussvollmacht · Die Abschlussvollmacht allein reicht für die nachträgliche Vertragsänderung nicht aus | 5 | 0 |
+| `hgb-field-commercial-authority-deferred-payment` | Der Vertreter will nachträglich ohne besondere Vollmacht Zahlungsaufschub gewähren. | § 54 HGB gilt für die bezeichnete Abschlussvollmacht · Die Abschlussvollmacht allein reicht für die nachträgliche Vertragsänderung nicht aus | 5 | 0 |
+| `hgb-field-commercial-authority-authorised-amendment` | Der Prinzipal hat eine gesonderte Vollmacht für die konkrete Vertragsänderung erteilt. | § 54 HGB gilt für die bezeichnete Abschlussvollmacht · Die Abschlussvollmacht allein reicht für die nachträgliche Vertragsänderung nicht aus · Die Person ist gesondert zur Änderung bevollmächtigt | 4 | 0 |
+| `hgb-field-commercial-authority-different-contract` | Die vorgelegte Änderungsvollmacht erfasst einen anderen Vertrag. | § 54 HGB gilt für die bezeichnete Abschlussvollmacht · Die Abschlussvollmacht allein reicht für die nachträgliche Vertragsänderung nicht aus | 5 | 0 |
+| `hgb-field-commercial-authority-authorised-deferment` | Die gesonderte Vollmacht erlaubt, für diesen Vertrag nachträglich eine Zahlungsfrist zu gewähren. | § 54 HGB gilt für die bezeichnete Abschlussvollmacht · Die Abschlussvollmacht allein reicht für die nachträgliche Vertragsänderung nicht aus · Die Person ist gesondert zur Änderung bevollmächtigt | 4 | 0 |
+| `hgb-field-commercial-authority-payment-without-collection-power` | Der Gehilfe soll den Preis ohne Inkassovollmacht entgegennehmen. | § 54 HGB gilt für die bezeichnete Abschlussvollmacht | 6 | 0 |
+| `hgb-field-commercial-authority-payment-with-collection-power` | Der Gehilfe nimmt die Zahlung mit gültiger Inkassovollmacht entgegen. | § 54 HGB gilt für die bezeichnete Abschlussvollmacht · Die Person ist zur Annahme der Zahlung bevollmächtigt | 5 | 0 |
+| `hgb-field-commercial-authority-expired-collection-power` | Die ursprünglich erteilte Inkassovollmacht ist erloschen. | § 54 HGB gilt für die bezeichnete Abschlussvollmacht | 6 | 0 |
+| `hgb-field-commercial-authority-defect-notice` | Der Käufer zeigt dem Handelsvertreter einen Mangel der Ware an. | § 54 HGB gilt für die bezeichnete Abschlussvollmacht · Die Person gilt für diese Erklärung als empfangsbevollmächtigt | 5 | 0 |
+| `hgb-field-commercial-authority-goods-at-disposal` | Der Käufer erklärt dem Handlungsgehilfen, dass er die mangelhafte Ware zur Verfügung stellt. | § 54 HGB gilt für die bezeichnete Abschlussvollmacht · Die Person gilt für diese Erklärung als empfangsbevollmächtigt | 5 | 0 |
+| `hgb-field-commercial-authority-reservation-of-rights` | Die Kundin behält mit einer ähnlichen Erklärung ihre Rechte wegen mangelhafter Leistung vor. | § 54 HGB gilt für die bezeichnete Abschlussvollmacht · Die Person gilt für diese Erklärung als empfangsbevollmächtigt | 5 | 0 |
+| `hgb-field-commercial-authority-unrelated-notice` | Die Erklärung bezieht sich nicht auf Rechte wegen einer Schlechtleistung. | § 54 HGB gilt für die bezeichnete Abschlussvollmacht | 6 | 0 |
+| `hgb-field-commercial-authority-contract-of-another-principal` | Die Mängelanzeige gilt einem Vertrag eines anderen Unternehmers. | § 54 HGB gilt für die bezeichnete Abschlussvollmacht | 6 | 0 |
+| `hgb-field-commercial-authority-evidence-preservation` | Der Vertreter macht ein bestehendes Recht des Prinzipals auf Beweissicherung geltend. | § 54 HGB gilt für die bezeichnete Abschlussvollmacht · Die Person kann das Recht des Prinzipals auf Beweissicherung geltend machen | 5 | 0 |
+| `hgb-field-commercial-authority-no-right-to-preserve-evidence` | Dem Prinzipal steht das geltend gemachte Recht auf Beweissicherung nicht zu. | § 54 HGB gilt für die bezeichnete Abschlussvollmacht | 6 | 0 |
+| `hgb-field-commercial-authority-evidence-right-open` | Das Recht des Unternehmers auf Beweissicherung ist ungeklärt. | § 54 HGB gilt für die bezeichnete Abschlussvollmacht | 5 | 1 |
 
 ## Firmenfortführung bei Betriebsübernahme nach § 22 HGB
 
