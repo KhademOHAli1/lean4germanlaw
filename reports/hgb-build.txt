@@ -80,3 +80,7 @@ Für alle 21 inventarisierten Aussagen des § 13f sind gestützte und widerlegte
 Inländische Zweigniederlassungen ausländischer Gesellschaften mit beschränkter Haftung
 Prüfdatum 2026-12-10. § 13g HGB. Der saubere Neuaufbau mit python3 scripts/verify_hgb.py --clean bestätigt 24 Normpakete, 94 Lean-Nachweise, 695 ausgeführte Fälle und 64 gesonderte Gegenproben. Acht erzeugte Berichte stimmen mit dem vorangegangenen Lauf bytegleich überein.
 Für alle 19 inventarisierten Aussagen des § 13g sind gestützte und widerlegte Folgenbefunde dokumentiert. Die Prüfung umfasst 47 neue Fälle und drei neue Gegenproben. Der Fassungsvergleich weist weiterhin keine Änderung der Einzelparagraphen aus.
+
+Inländische Verlegung einer Hauptniederlassung oder eines Sitzes
+Prüfdatum 2026-12-10. § 13h HGB. Der saubere Neuaufbau mit python3 scripts/verify_hgb.py --clean bestätigt 25 Normpakete, 98 Lean-Nachweise, 739 ausgeführte Fälle und 67 gesonderte Gegenproben. Acht erzeugte Berichte stimmen mit dem vorangegangenen Lauf bytegleich überein.
+Für alle zehn inventarisierten Aussagen des § 13h sind gestützte und widerlegte Folgenbefunde dokumentiert. Die Prüfung umfasst 44 neue Fälle und drei neue Gegenproben. Die ausgewerteten Textauszüge aus dem Bundesgesetzblatt zum MoPeG und dem Entscheidungsabdruck des Kammergerichts lassen sich bytegleich aus den archivierten PDFs erzeugen. Der Fassungsvergleich weist weiterhin keine Änderung der Einzelparagraphen aus.

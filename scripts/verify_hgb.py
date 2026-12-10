@@ -27,13 +27,18 @@ HISTORICAL_GAZETTE_PDF = (
     r"(?:https://www\.bundesgerichtshof\.de/SharedDocs/Downloads/DE/Bibliothek/"
     r"Gesetzesmaterialien/[a-zA-Z0-9_/-]+/bgbl[0-9a-z]+\.pdf"
     r"(?:\?__blob=publicationFile(?:&v=[0-9]+)?)?"
-    r"|https://media\.offenegesetze\.de/bgbl1/(?:2014/bgbl1_2014_63|2017/bgbl1_2017_49|2021/bgbl1_2021_52|2022/bgbl1_2022_26|2008/bgbl1_2008_48|1993/bgbl1_1993_39)\.pdf)"
+    r"|https://media\.offenegesetze\.de/bgbl1/(?:2014/bgbl1_2014_63|2017/bgbl1_2017_49|2021/bgbl1_2021_52|2022/bgbl1_2022_26|2008/bgbl1_2008_48|1993/bgbl1_1993_39)\.pdf"
+    r"|https://www\.bmjv\.de/SharedDocs/Downloads/DE/Gesetzgebung/BGBl/Bgbl_MoPeG\.pdf"
+    r"\?__blob=publicationFile&v=3)"
 )
 
 
-BGH_DECISION_PDF = (
-    r"https://www\.bundesgerichtshof\.de/SharedDocs/Entscheidungen/DE/Zivilsenate/"
+COURT_DECISION_PDF = (
+    r"(?:https://www\.bundesgerichtshof\.de/SharedDocs/Entscheidungen/DE/Zivilsenate/"
     r"[A-Z0-9_]+/[0-9]{4}/[A-Z0-9_-]+\.pdf\?__blob=publicationFile(?:&v=[0-9]+)?"
+    r"|https://www\.dnoti\.de/download/\?cHash=[0-9a-f]{32}"
+    r"&tx_dnotionlineplusapi_download%5Bnodeid%5D=[0-9a-f-]{36}"
+    r"&tx_dnotionlineplusapi_download%5Bpreview%5D=1)"
 )
 
 
@@ -121,7 +126,7 @@ def load_packages(source, root):
 def verify_case_law_sources(publications, statement_ids):
     for publication in require_list(publications, "Rechtsprechung"):
         if publication.get("mediaType") != "text/html":
-            verify_pdf_passages([publication], BGH_DECISION_PDF, statement_ids)
+            verify_pdf_passages([publication], COURT_DECISION_PDF, statement_ids)
             continue
         official = r"https://nrwe\.justiz\.nrw\.de/olgs/[a-z]+/j[0-9]{4}/[A-Z0-9a-z_]+\.html"
         path = archived_package_source(publication, ".html", official)
@@ -154,7 +159,7 @@ def verify_pdf_passages(publications, official_url, statement_ids):
         transcript = path.read_bytes()
         if sha256(transcript) != publication["textSha256"]:
             raise ValueError(f"Abweichender Textauszug für {publication['id']}.")
-        pages = [" ".join(re.sub(r"(?<=\w)-\s*\n(?=\w)", "", page).split())
+        pages = [" ".join(re.sub(r"(?<=\w)[-\u00ad]\s*\n(?=\w)", "", page).split())
                  for page in transcript.decode("utf-8").rstrip("\f\n").split("\f")]
         locations = require_list(publication["locations"], f"Fundstellen zu {publication['id']}")
         if not locations:

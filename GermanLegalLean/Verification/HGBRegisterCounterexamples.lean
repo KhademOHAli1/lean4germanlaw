@@ -16,6 +16,7 @@ import GermanLegalLean.Statutes.HGB.ForeignCompanyBranchRegistrationCases
 import GermanLegalLean.Statutes.HGB.ForeignCapitalCompanyBranchCases
 import GermanLegalLean.Statutes.HGB.ForeignStockCompanyBranchCases
 import GermanLegalLean.Statutes.HGB.ForeignLimitedCompanyBranchCases
+import GermanLegalLean.Statutes.HGB.DomesticSeatRelocationCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -567,5 +568,36 @@ theorem section_thirteen_g_proof_of_liquidator_appointment_is_specific_to_person
 #print axioms section_thirteen_g_proof_of_liquidator_appointment_is_specific_to_person_changes
 
 end ForeignLimitedCompanyBranch
+
+section DomesticSeatRelocation
+
+open DomesticSeatRelocation
+open DomesticSeatRelocation.Examples
+
+theorem section_thirteen_h_a_formal_filing_defect_cannot_be_cured_by_a_valid_substantive_move :
+    let prematureNotice := { forwarding with application := formerRepresentative }
+    let otherwiseValid := { hearing with notice := prematureNotice }
+    formerRepresentative.atPreviousCourt.established ∧ formerRepresentative.formallyValid.established false ∧
+    prematureNotice.required.established false ∧ otherwiseValid.permitsEntry.established false := by decide
+
+theorem section_thirteen_h_local_firm_conflicts_reach_other_registers_in_the_same_municipality :
+    let sameMunicipality := { establishedCompany with town := "Ortsteil" }
+    let localConflict := { hearing with names := { names with comparisons := [sameMunicipality] } }
+    let unrelatedRegister := { sameMunicipality with registry := .other }
+    let outsideRule := { localConflict with names := { names with comparisons := [unrelatedRegister] } }
+    localConflict.permitsEntry.established false ∧ outsideRule.permitsEntry.established := by decide
+
+theorem section_thirteen_h_notice_must_match_the_actual_entry_and_reach_the_old_register_first :
+    let sentFromWrongCourt := { returned with sentBy := oldPlace.court }
+    let wrongSheet := { oldUpdate with newSheetReferenced := "HRA 555" }
+    let notArrived := { oldUpdate with notice := { returned with received := .absent } }
+    oldUpdate.complies.established ∧ sentFromWrongCourt.complies.established false ∧
+    wrongSheet.complies.established false ∧ notArrived.complies.established false := by decide
+
+#print axioms section_thirteen_h_a_formal_filing_defect_cannot_be_cured_by_a_valid_substantive_move
+#print axioms section_thirteen_h_local_firm_conflicts_reach_other_registers_in_the_same_municipality
+#print axioms section_thirteen_h_notice_must_match_the_actual_entry_and_reach_the_old_register_first
+
+end DomesticSeatRelocation
 
 end GermanLegalLean.HGB.Verification

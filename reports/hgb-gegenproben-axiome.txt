@@ -126,3 +126,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_thirteen_g_proof_of_liquidator_appointment_is_specific_to_person_changes' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirteen_h_a_formal_filing_defect_cannot_be_cured_by_a_valid_substantive_move' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirteen_h_local_firm_conflicts_reach_other_registers_in_the_same_municipality' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirteen_h_notice_must_match_the_actual_entry_and_reach_the_old_register_first' depends on axioms: [propext,
+ Quot.sound]

@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-24 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 242 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 24 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 24 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+25 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 252 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 25 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 25 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 94 Beweisterme und 339 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 695 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 98 Beweisterme und 359 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 739 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 242 der 242 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 252 der 252 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 24 | 90 |
+| 1 · Handelsstand | 114 | 25 | 89 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -736,6 +736,80 @@ Für 242 der 242 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-domestic-branch-actual-closure` | Die bisher eingetragene Zweigniederlassung wurde aufgehoben. | Die Veränderung ist bei demselben zuständigen Gericht anzumelden · Die Veränderung ist auf demselben Hauptregisterblatt einzutragen | 0 | 0 |
 | `hgb-domestic-branch-unrelated-closure` | Die Aufhebung betrifft eine andere Zweigniederlassung. | — | 2 | 0 |
 | `hgb-domestic-branch-planned-closure` | Die Aufhebung soll künftig erfolgen. | — | 2 | 0 |
+
+## Inländische Verlegung einer Hauptniederlassung oder eines Sitzes nach § 13h HGB
+
+[Quellenzuordnung](../sources/hgb-packages/domestic-seat-relocation.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/DomesticSeatRelocationCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 13h | 10 | 10 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Geprüft wird die archivierte Fassung mit dem seit 1. Januar 2024 in § 30 HGB berücksichtigten Gesellschaftsregister.
+- Die formelle Prüfung einschließlich Anmeldebefugnis erfolgt vor der Weitergabe beim bisherigen Registergericht. Das zuständige Gericht beurteilt die materiellen Anforderungen anhand der ausgewiesenen Rechtsform und des konkret dokumentierten Verlegungsgrundes.
+- Das Verfahren betrifft die inländische Hauptniederlassung oder den inländischen Sitz. Satzungssitzverlegungen einer AG folgen § 45 AktG. Die entsprechende Anwendung auf Zweigniederlassungen ist ein gesonderter Anwendungsfall.
+- Die deutliche Unterscheidbarkeit bei ähnlichen Firmen, die Vollständigkeit des örtlichen Registerbestands und eine konkrete landesrechtliche Gleichstellung sind gerichtliche Fallbefunde.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 12 (§ 12 Abs. 1 Satz 1 HGB), § 30 (§ 30 Abs. 1, 2 und 4 HGB), § 31 (§ 31 Abs. 1 HGB), § 105 (§ 105 Abs. 3 HGB), § 106 (§ 106 Abs. 6 und 7 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- GmbHG § 4a (§ 4a GmbHG), § 54 (§ 54 Abs. 1 und 3 GmbHG), § 78 (§ 78 GmbHG). [Archiv](../sources/originals/gmbhg-gii-xml-20261202215516/gmbhg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/gmbhg/xml.zip)
+- BGB § 706 (§ 706 BGB). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+- AktG § 45 (§ 45 Abs. 1 bis 3 AktG). [Archiv](../sources/originals/aktg-gii-xml-20261202-215523/aktg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/aktg/xml.zip)
+- HRV § 20 (§ 20 HRV), § 22 (§ 22 Abs. 1 HRV). [Archiv](../sources/originals/hdlregvfg-gii-xml-20260506180030/hdlregvfg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hdlregvfg/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- KG, Beschluss vom 9. Mai 2023 – 22 W 15/23 (Entscheidungsabdruck DNotI), KG, Beschluss vom 9. Mai 2023 – 22 W 15/23 (Entscheidungsabdruck DNotI), Rn. 9–12, formelle Prüfung durch das abgebende Registergericht. [Archiv](../sources/originals/kg-22-w-15-23/hgb-kg-22-w-15-23.pdf) · [Gericht](https://www.dnoti.de/download/?cHash=7dd46fca9f3b2e648d24afcdabe2a403&tx_dnotionlineplusapi_download%5Bnodeid%5D=7592d447-c31e-459d-a18f-216dfe6d0b63&tx_dnotionlineplusapi_download%5Bpreview%5D=1)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-seat-relocation-previous-court` | Der Einzelkaufmann meldet den Umzug beim Gericht der bisherigen Hauptniederlassung an. | Die Anmeldung ist beim bisherigen Gericht eingegangen · Die Anmeldung beim bisherigen Gericht ist formgerecht und befugt erfolgt | 0 | 0 |
+| `hgb-seat-relocation-new-court-first` | Die Anmeldung geht zuerst beim Gericht des neuen Orts ein. | — | 2 | 0 |
+| `hgb-seat-relocation-unauthorised-applicant` | Die Anmeldung beim bisherigen Gericht geht von einer nicht befugten Person ein. | Die Anmeldung ist beim bisherigen Gericht eingegangen | 1 | 0 |
+| `hgb-seat-relocation-paper-only` | Die Anmeldung wird bloß in Papierform vorgelegt. | Die Anmeldung ist beim bisherigen Gericht eingegangen | 1 | 0 |
+| `hgb-seat-relocation-legal-person` | Die Anmeldung betrifft die Verlegung der Hauptniederlassung einer juristischen Person. | Die Anmeldung ist beim bisherigen Gericht eingegangen · Die Anmeldung beim bisherigen Gericht ist formgerecht und befugt erfolgt | 0 | 0 |
+| `hgb-seat-relocation-trading-partnership` | Eine Handelsgesellschaft meldet die Verlegung ihres Sitzes an. | Die Anmeldung ist beim bisherigen Gericht eingegangen · Die Anmeldung beim bisherigen Gericht ist formgerecht und befugt erfolgt | 0 | 0 |
+| `hgb-seat-relocation-address-only` | Die Geschäftsanschrift ändert sich am bisherigen Ort, ohne dass Hauptniederlassung oder Sitz verlegt werden. | — | 2 | 0 |
+| `hgb-seat-relocation-outbound` | Das Unternehmen zieht aus Deutschland weg. | — | 2 | 0 |
+| `hgb-seat-relocation-ag-seat` | Die inländische AG meldet eine Sitzverlegung an, für die § 45 AktG die Verfahrensregeln enthält. | — | 2 | 0 |
+| `hgb-seat-relocation-prompt-transfer` | Das bisherige Registergericht sendet die Verlegungsmitteilung mit vollständigen Unterlagen ohne schuldhaftes Zögern. | Das bisherige Gericht hat dem neuen Gericht unverzüglich von Amts wegen mitgeteilt · Eintragungen und aufbewahrte Urkunden sind vollständig mitgeteilt | 0 | 0 |
+| `hgb-seat-relocation-delay` | Die Verlegungsmitteilung wird schuldhaft verspätet versandt. | Eintragungen und aufbewahrte Urkunden sind vollständig mitgeteilt | 1 | 0 |
+| `hgb-seat-relocation-private-delivery` | Der Antragsteller hat die Nachricht selbst an das neue Gericht geschickt. | — | 2 | 0 |
+| `hgb-seat-relocation-wrong-new-court` | Die Mitteilung geht an ein anderes Registergericht. | — | 2 | 0 |
+| `hgb-seat-relocation-missing-document` | Eine im bisherigen Register aufbewahrte Urkunde fehlt. | Das bisherige Gericht hat dem neuen Gericht unverzüglich von Amts wegen mitgeteilt | 1 | 0 |
+| `hgb-seat-relocation-omitted-register-entry` | Eine bisherige Eintragung wird bei der Übermittlung ausgelassen. | Das bisherige Gericht hat dem neuen Gericht unverzüglich von Amts wegen mitgeteilt | 1 | 0 |
+| `hgb-seat-relocation-inventory-open` | Die tatsächliche Vollständigkeit des bisherigen Registerbestands ist ungeklärt. | Das bisherige Gericht hat dem neuen Gericht unverzüglich von Amts wegen mitgeteilt | 0 | 1 |
+| `hgb-seat-relocation-formal-defect` | Die nicht befugte Person hat die Verlegung beim bisherigen Gericht angemeldet. | — | 2 | 0 |
+| `hgb-seat-relocation-new-court-review` | Das neu zuständige Gericht prüft die ordnungsgemäße Verlegung und die Firmenunterscheidbarkeit. | Das neue Gericht nimmt die Verlegungsprüfung vor · Verlegung und örtliche Firmenunterscheidbarkeit sind ordnungsgemäß | 0 | 0 |
+| `hgb-seat-relocation-old-court-material-review` | Das bisherige Gericht nimmt nach Bezirkswechsel die materielle Prüfung anstelle des neuen Gerichts vor. | — | 2 | 0 |
+| `hgb-seat-relocation-material-defect` | Die Verlegung erweist sich materiell als nicht ordnungsgemäß. | Das neue Gericht nimmt die Verlegungsprüfung vor | 1 | 0 |
+| `hgb-seat-relocation-company-registry-conflict` | Eine Firma im örtlichen Gesellschaftsregister ist identisch. | Das neue Gericht nimmt die Verlegungsprüfung vor | 1 | 0 |
+| `hgb-seat-relocation-distant-firm` | Die identische Firma liegt in einer anderen Gemeinde ohne Gleichstellungsregelung. | Das neue Gericht nimmt die Verlegungsprüfung vor · Verlegung und örtliche Firmenunterscheidbarkeit sind ordnungsgemäß | 0 | 0 |
+| `hgb-seat-relocation-equivalent-municipalities` | Eine Landesregel stellt den Nachbarort für diese Prüfung gleich. | Das neue Gericht nimmt die Verlegungsprüfung vor | 1 | 0 |
+| `hgb-seat-relocation-distinctive-addition` | Der namensgleiche Einzelkaufmann wählt einen deutlich unterscheidenden Zusatz. | Das neue Gericht nimmt die Verlegungsprüfung vor · Verlegung und örtliche Firmenunterscheidbarkeit sind ordnungsgemäß | 0 | 0 |
+| `hgb-seat-relocation-inadequate-addition` | Bei Namensgleichheit fehlt der erforderliche unterscheidende Zusatz. | Das neue Gericht nimmt die Verlegungsprüfung vor | 1 | 0 |
+| `hgb-seat-relocation-names-open` | Die Vollständigkeit der örtlichen Registerrecherche ist noch ungeklärt. | Das neue Gericht nimmt die Verlegungsprüfung vor | 0 | 1 |
+| `hgb-seat-relocation-registered` | Das neue Gericht trägt die Verlegung ein und übernimmt die mitgeteilten Eintragungen. | Die Verlegung ist auf dem richtigen neuen Registerblatt eingetragen · Die mitgeteilten Eintragungen sind ohne nochmalige Sachprüfung übernommen | 0 | 0 |
+| `hgb-seat-relocation-no-entry` | Die Verlegung wurde geprüft, aber noch nicht im neuen Gericht eingetragen. | — | 2 | 0 |
+| `hgb-seat-relocation-unidentified-sheet` | Ein neues Registerblatt ist für die Eintragung nicht nachgewiesen. | — | 2 | 0 |
+| `hgb-seat-relocation-old-entries-reexamined` | Das neue Gericht trägt die Verlegung ein, prüft aber die übernommenen Altangaben erneut. | Die Verlegung ist auf dem richtigen neuen Registerblatt eingetragen | 1 | 0 |
+| `hgb-seat-relocation-old-entry-omitted` | Eine mitgeteilte bisherige Eintragung fehlt im neuen Blatt. | Die Verlegung ist auf dem richtigen neuen Registerblatt eingetragen | 1 | 0 |
+| `hgb-seat-relocation-return-received` | Das neue Gericht teilt dem bisherigen Gericht die konkrete Eintragung mit. | Die Eintragung ist dem zuständigen bisherigen Gericht mitgeteilt | 0 | 0 |
+| `hgb-seat-relocation-wrong-return` | Die Nachricht verweist auf eine andere Eintragung. | — | 1 | 0 |
+| `hgb-seat-relocation-return-before-entry` | Die Rücknachricht wurde vor der Eintragung versandt. | — | 1 | 0 |
+| `hgb-seat-relocation-old-sheet-updated` | Das alte Gericht vermerkt die Verlegung nach Zugang von Amts wegen und die Blätter sind wechselseitig verknüpft. | Die erforderlichen Eintragungen im bisherigen Register sind veranlasst | 0 | 0 |
+| `hgb-seat-relocation-early-old-update` | Das alte Gericht ändert sein Blatt vor Eingang der Nachricht. | — | 1 | 0 |
+| `hgb-seat-relocation-without-official-update` | Der Vermerk wurde nicht von Amts wegen veranlasst. | — | 1 | 0 |
+| `hgb-seat-relocation-unlinked-registers` | Die beiden Registerblätter verweisen nicht wechselseitig aufeinander. | — | 1 | 0 |
+| `hgb-seat-relocation-old-sheet-open` | Das bisherige Blatt bleibt bei erfolgter Verlegung als offen gekennzeichnet. | — | 1 | 0 |
+| `hgb-seat-relocation-local-review` | Der neue Ort liegt im selben Bezirk. Die Verlegung und die Firmenunterscheidbarkeit sind ordnungsgemäß. | Die Prüfung des bisherigen Gerichts trägt die Eintragung | 0 | 0 |
+| `hgb-seat-relocation-local-material-defect` | Die Verlegung im Bezirk weist einen materiellen Mangel auf. | — | 1 | 0 |
+| `hgb-seat-relocation-local-name-conflict` | Am neuen Ort innerhalb des Bezirks besteht eine identische eingetragene Firma. | — | 1 | 0 |
+| `hgb-seat-relocation-local-entry` | Dasselbe Gericht trägt die Verlegung auf dem bisherigen Blatt ein. | Die Verlegung ist im bisherigen Register eingetragen | 0 | 0 |
+| `hgb-seat-relocation-local-entry-wrong-sheet` | Die Verlegung innerhalb des Gerichtsbezirks wurde auf einem anderen Registerblatt vermerkt. | — | 1 | 0 |
 
 ## Sammelstelle und Übermittlung für ESAP nach § 9d HGB
 

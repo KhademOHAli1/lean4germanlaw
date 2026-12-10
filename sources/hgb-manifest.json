@@ -853,6 +853,16 @@
             "Änderungen des Gesellschaftsvertrages der ausländischen Gesellschaft sind durch die Geschäftsführer",
             "Für die Aufhebung einer Zweigniederlassung gelten die Vorschriften über ihre Errichtung sinngemäß"
           ]
+        },
+        {
+          "pdfPage": 5,
+          "pinpoint": "Art. 1 Nr. 3 des Gesetzes zur Durchführung der Elften gesellschaftsrechtlichen Richtlinie, Umnummerierung zu § 13h HGB",
+          "usedBy": [
+            "hgb.13h.1.1.file-with-previous-court"
+          ],
+          "excerpts": [
+            "bisherige § 13c wird § 13h"
+          ]
         }
       ]
     },
@@ -886,6 +896,43 @@
           "excerpts": [
             "an das Registergericht weitergeleitet werden",
             "Dieses Gesetz tritt am Tag nach der Verkündung in Kraft"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bgbl-2021-i-53-s3436",
+      "url": "https://www.bmjv.de/SharedDocs/Downloads/DE/Gesetzgebung/BGBl/Bgbl_MoPeG.pdf?__blob=publicationFile&v=3",
+      "citation": "BGBl. I 2021 S. 3436, Gesetz zur Modernisierung des Personengesellschaftsrechts",
+      "path": "sources/originals/bgbl-2021-i-53-s3436/hgb-mopeg-bgbl.pdf",
+      "retrievedAt": "2026-12-10T11:42:30+00:00",
+      "sha256": "30740e34f5d90af8280b68c1473958443b6ce010727c38dec7b28116c864b5f5",
+      "extraction": "pdftotext -raw",
+      "textPath": "sources/extracts/bgbl-2021-i-53-s3436.txt",
+      "textSha256": "1bcae67633773956dc55a2738fce983c505adab476da4b47ae01f217b29cbf23",
+      "locations": [
+        {
+          "pdfPage": 22,
+          "pinpoint": "Art. 51 Nr. 2 MoPeG, § 30 Abs. 1 HGB, BGBl. I 2021 S. 3457",
+          "usedBy": [
+            "hgb.13h.2.3.new-court-checks-substantive-move-and-name",
+            "hgb.13h.3.1.same-court-checks-move-and-name"
+          ],
+          "excerpts": [
+            "In § 30 Absatz 1 werden die Wörter",
+            "Gesellschafts-, Partnerschafts- oder Vereinsregister"
+          ]
+        },
+        {
+          "pdfPage": 47,
+          "pinpoint": "Art. 137 MoPeG, allgemeines Inkrafttreten, BGBl. I 2021 S. 3482",
+          "usedBy": [
+            "hgb.13h.1.1.file-with-previous-court",
+            "hgb.13h.2.3.new-court-checks-substantive-move-and-name",
+            "hgb.13h.3.1.same-court-checks-move-and-name"
+          ],
+          "excerpts": [
+            "1. Januar 2024 in Kraft"
           ]
         }
       ]
