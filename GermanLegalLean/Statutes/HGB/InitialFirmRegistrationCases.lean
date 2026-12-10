@@ -24,11 +24,21 @@ def foreignAddress : InitialRegistration :=
 def addressOpen : InitialRegistration :=
   { merchant with establishment := { merchant.establishment with domesticAddress := .unknown } }
 
+private def atCourt (application : CommercialRegisterFiling.RegisterApplication) (court : String) :
+    CommercialRegisterFiling.RegisterApplication :=
+  let register := application.filing.register
+  { application with filing := { application.filing with
+      register := { register with collection := { register.collection with keeper := court } } } }
+
 def standard : Filing :=
   ⟨merchant.firm.operation.business,merchant.establishment.competentCourt,merchant.firm.name,
-    merchant.establishment.place,merchant.establishment.address,CommercialRegisterFiling.Examples.standard⟩
+    merchant.establishment.place,merchant.establishment.address,
+    atCourt CommercialRegisterFiling.Examples.standard merchant.establishment.competentCourt⟩
 
 def wrongCourt : Filing := { standard with court := "Amtsgericht Dresden" }
+def routedElsewhere : Filing :=
+  { standard with application := atCourt standard.application wrongCourt.court }
+
 def legalName : Filing := { standard with firm := merchant.firm.operation.business.operator }
 def missingFirm : Filing := { standard with firm := "" }
 def missingPlace : Filing := { standard with place := "" }
@@ -39,9 +49,9 @@ def wrongAddress : Filing := { standard with address := "Nordstraße 2, 04105 Le
 def differentBusiness : Filing :=
   { standard with business := { standard.business with id := "Anderes Handelsgeschäft" } }
 
-def paper : Filing := { standard with application := CommercialRegisterFiling.Examples.writtenOnly }
-def unsigned : Filing := { standard with application := CommercialRegisterFiling.Examples.ordinarySignature }
-def video : Filing := { standard with application := CommercialRegisterFiling.Examples.video }
+def paper : Filing := { standard with application := atCourt CommercialRegisterFiling.Examples.writtenOnly standard.court }
+def unsigned : Filing := { standard with application := atCourt CommercialRegisterFiling.Examples.ordinarySignature standard.court }
+def video : Filing := { standard with application := atCourt CommercialRegisterFiling.Examples.video standard.court }
 def later : Filing :=
   let app := standard.application
   { standard with application := { app with filing := { app.filing with acted := .occurred ⟨date("2026-12-11"),0⟩ } } }
@@ -56,7 +66,8 @@ theorem statutory_duty_depends_on_merchant_status_independently_of_the_applicati
 
 theorem competent_court_is_for_the_identified_establishment :
     (standard.correctCourt merchant).established ∧ (wrongCourt.correctCourt merchant).established false ∧
-    (differentBusiness.correctCourt merchant).established false := by decide
+    (differentBusiness.correctCourt merchant).established false ∧
+    (routedElsewhere.correctCourt merchant).established false := by decide
 
 theorem reports_the_firm_place_and_exact_domestic_address_separately :
     (standard.correctFirm merchant).established ∧ (standard.correctPlace merchant).established ∧

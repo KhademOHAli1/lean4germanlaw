@@ -106,6 +106,15 @@ def RegisterApplication.authenticated (a : RegisterApplication) : Guard := .all 
   a.filing.scope publicFormSource,
   a.publicForm.meets a.filing publicFormSource]
 
+def RegisterApplication.authenticatedReceiptAt (a : RegisterApplication)
+    (assessment : Assessment) (court : String) : Guard :=
+  let application := { a with filing := { a.filing with assessment := assessment } }
+  .all [
+    .check "Der elektronische Eingang ist dem zuständigen Registergericht zugeordnet"
+      (!court.isEmpty && application.filing.register.collection.keeper == court),
+    application.electronic,
+    application.authenticated]
+
 def RegisterApplication.videoAuthenticated (a : RegisterApplication) : Guard := .all [
   a.filing.electronic videoSource,
   match a.publicForm with

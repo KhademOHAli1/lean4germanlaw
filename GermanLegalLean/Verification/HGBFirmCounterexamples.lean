@@ -11,6 +11,7 @@ import GermanLegalLean.Statutes.HGB.HeirBusinessLiabilityCases
 import GermanLegalLean.Statutes.HGB.PartnershipAdmissionLiabilityCases
 import GermanLegalLean.Statutes.HGB.InitialFirmRegistrationCases
 import GermanLegalLean.Statutes.HGB.LocalFirmDistinctionCases
+import GermanLegalLean.Statutes.HGB.FirmRegisterChangesCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -284,5 +285,25 @@ theorem section_thirty_only_an_effective_land_designation_extends_the_comparison
 #print axioms section_thirty_only_an_effective_land_designation_extends_the_comparison
 
 end LocalFirmDistinction
+
+section FirmRegisterChanges
+
+open FirmRegisterChanges
+open FirmRegisterChanges.Examples
+
+theorem section_thirty_one_address_change_does_not_imply_a_new_place :
+    (addressOnly.changeDuty .domesticAddress).established ∧ (addressOnly.changeDuty .place).established false := by decide
+
+theorem section_thirty_one_failed_coercion_does_not_allow_entry_over_pending_objection :
+    (extinct.exOfficioCessation result).established ∧ (objectionPending.canEnter extinct result).established false := by decide
+
+theorem initial_firm_registration_must_reach_the_court_designated_in_the_application :
+    (InitialFirmRegistration.Examples.routedElsewhere.fulfilled InitialFirmRegistration.Examples.merchant).established false := by decide
+
+#print axioms section_thirty_one_address_change_does_not_imply_a_new_place
+#print axioms section_thirty_one_failed_coercion_does_not_allow_entry_over_pending_objection
+#print axioms initial_firm_registration_must_reach_the_court_designated_in_the_application
+
+end FirmRegisterChanges
 
 end GermanLegalLean.HGB.Verification

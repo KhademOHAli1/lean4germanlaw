@@ -700,7 +700,8 @@
             "hgb.13.2.1.record-branch-on-primary-sheet",
             "hgb.13d.2.1.branch-location-and-domestic-address",
             "hgb.13d.3.1.corresponding-head-office-rules",
-            "hgb.29.1.application-states-the-domestic-business-address"
+            "hgb.29.1.application-states-the-domestic-business-address",
+            "hgb.31.1.1.report-domestic-address-change"
           ],
           "excerpts": [
             "Dieses Gesetz tritt am ersten Tag des auf die Verkündung folgenden Kalendermonats in Kraft",
@@ -802,6 +803,17 @@
           "excerpts": [
             "In § 29 werden die Wörter",
             "den Ort und die inländische Geschäftsanschrift"
+          ]
+        },
+        {
+          "pdfPage": 17,
+          "pinpoint": "Art. 3 Nr. 8 MoMiG, § 31 HGB, BGBl. I 2008 S. 2033",
+          "usedBy": [
+            "hgb.31.1.1.report-domestic-address-change"
+          ],
+          "excerpts": [
+            "In § 31 Abs. 1",
+            "sowie die Änderung der inländischen Geschäftsanschrift"
           ]
         }
       ]
@@ -1052,6 +1064,16 @@
           ],
           "excerpts": [
             "1. September 2009 in Kraft"
+          ]
+        },
+        {
+          "pdfPage": 69,
+          "pinpoint": "Art. 1 FGG-RG, § 393 FamFG, BGBl. I 2008 S. 2653",
+          "usedBy": [
+            "hgb.31.2.2.court-records-cessation-if-coercion-unavailable"
+          ],
+          "excerpts": [
+            "Das Erlöschen einer Firma ist gemäß § 31 Abs. 2"
           ]
         }
       ]

@@ -95,6 +95,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 30 prüft die örtliche Unterscheidbarkeit gegenüber fortbestehenden Voreintragungen in den fünf gesetzlich bestimmten Registern. Gesonderte Fälle prüfen Zusätze bei gleichnamigen Kaufleuten und Zweigniederlassungen sowie wirksame Landesbestimmungen über benachbarte Orte oder Gemeinden. Eine unvollständige Registersuche kann das Ergebnis offenlassen. [Quellenakte](../sources/hgb-packages/local-firm-distinction.json) · [BGBl. I 2021 S. 3436](../sources/originals/bgbl-2021-i-53-s3436/hgb-mopeg-bgbl.pdf) · [BGH, II ZB 21/17](../sources/originals/bgh-ii-zb-21-17/II_ZB_21-17.pdf)
 
+§ 31 prüft Änderungen der Firma, der Inhaber, des Niederlassungsorts und der inländischen Geschäftsanschrift sowie die Anmeldung des Erlöschens. Die Fälle unterscheiden den fehlgeschlagenen Zwangsweg nach § 14 und die gesonderte Eintragungsreife nach § 393 FamFG. Die Formprüfung ordnet den elektronischen Eingang in §§ 29 und 31 dem zuständigen Gericht zu. [Quellenakte](../sources/hgb-packages/firm-register-changes.json) · [BGBl. I 2008 S. 2026](../sources/originals/bgbl-2008-i-48-s2026/bgbl1_2008_48.pdf) · [BGBl. I 2008 S. 2586](../sources/originals/bgbl-2008-i-61-s2586/hgb-famfg-2008-bgbl.pdf)
+
 ## Aufrufe
 
 ```bash

@@ -41,7 +41,8 @@ def Filing.relatesTo (f : Filing) (r : InitialRegistration) : Guard :=
 def Filing.correctCourt (f : Filing) (r : InitialRegistration) : Guard := .all [
   f.relatesTo r,
   .check "Das Empfangsgericht ist für den Bezirk der Handelsniederlassung zuständig"
-    (!r.establishment.competentCourt.isEmpty && f.court == r.establishment.competentCourt)]
+    (!r.establishment.competentCourt.isEmpty && f.court == r.establishment.competentCourt &&
+      f.application.filing.register.collection.keeper == f.court)]
 
 def Filing.correctFirm (f : Filing) (r : InitialRegistration) : Guard := .all [
   f.relatesTo r,
@@ -63,10 +64,9 @@ def Filing.fulfilled (f : Filing) (r : InitialRegistration) : Guard :=
   let operation := r.firm.operation
   let assessment : CompanyRegister.Assessment :=
     ⟨operation.business.operator,operation.atTime,operation.pinnedVersionApplies⟩
-  let application := { f.application with filing := { f.application.filing with assessment := assessment } }
   .all [
     r.duty,
     f.correctCourt r, f.correctFirm r, f.correctPlace r, f.correctAddress r,
-    application.electronic, application.authenticated]
+    f.application.authenticatedReceiptAt assessment r.establishment.competentCourt]
 
 end GermanLegalLean.HGB.InitialFirmRegistration

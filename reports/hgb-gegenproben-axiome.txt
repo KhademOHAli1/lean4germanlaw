@@ -230,3 +230,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_thirty_only_an_effective_land_designation_extends_the_comparison' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirty_one_address_change_does_not_imply_a_new_place' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirty_one_failed_coercion_does_not_allow_entry_over_pending_objection' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.initial_firm_registration_must_reach_the_court_designated_in_the_application' depends on axioms: [propext,
+ Quot.sound]

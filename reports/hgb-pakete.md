@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-42 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 320 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 42 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 42 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+43 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 326 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 43 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 43 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 163 Beweisterme und 554 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1220 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 167 Beweisterme und 560 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1243 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 320 der 320 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 326 der 326 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 42 | 72 |
+| 1 · Handelsstand | 114 | 43 | 71 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -1577,6 +1577,55 @@ Für 320 der 320 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-firm-name-false-claim-among-true-statements` | Eine neben einer wahren Angabe verwendete zweite Angabe ist ersichtlich wesentlich irreführend. | Die Gesamtfirma enthält eine wesentlich irreführende Angabe · Die Eignung zur wesentlichen Irreführung wird im Registerverfahren berücksichtigt | 0 | 0 |
 | `hgb-firm-name-claim-in-another-name` | Die irreführende Angabe betrifft nachweislich eine andere Firma. | — | 2 | 0 |
 | `hgb-firm-name-institute-in-full-context` | Der Zusatz zu Institut vermittelt bei der Gesamtbezeichnung keine wissenschaftliche oder öffentlich beaufsichtigte Tätigkeit. | — | 2 | 0 |
+
+## Änderung und Erlöschen der Handelsfirma nach § 31 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/firm-register-changes.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/FirmRegisterChangesCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 31 | 6 | 6 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die wirksame Änderung oder Beendigung der konkreten Firma und die zuständigen Personen und Gerichte werden als Sachverhaltsprämissen erfasst.
+- Die Pflicht und die formgerechte Anmeldung werden je Registerangabe geprüft. Gerichtliche Abgaben bei einer Verlegung folgen § 13h HGB.
+- Die Nichterzwingbarkeit der Anmeldung und die Wirksamkeit der Benachrichtigung oder Bekanntmachung sind beweisbedürftige Verfahrensprämissen. Das Paket prüft die Voraussetzungen der amtswegigen Eintragung einschließlich des Widerspruchsstands.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 12 (§ 12 Abs. 1 Satz 1 HGB, Form und Übermittlung der Anmeldung), § 13h (§ 13h Abs. 1 HGB, Verlegung beim bisherigen Registergericht), § 14 (§ 14 Satz 1 HGB, Registerzwang für Anmeldung), § 29 (§ 29 HGB, Anmeldung der Firma und ihrer Angaben). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- FamFG § 388 (§ 388 Abs. 1 FamFG, Aufforderung und Zwangsgeldandrohung), § 393 (§ 393 Abs. 1, 2 und 5 FamFG, Benachrichtigung, Bekanntmachung und Widerspruch). [Archiv](../sources/originals/famfg-gii-xml-20261207-215506/famfg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/famfg/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 16/6140, S. 49. [Archiv](../sources/originals/bt-drs-16-6140/1606140.pdf) · [Bundestag](https://dserver.bundestag.de/btd/16/061/1606140.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-firm-register-changes-all-changes-filed` | Firma, Inhaber, Ort und inländische Geschäftsanschrift haben sich geändert und sind vollständig angemeldet. | Die Änderung der Registerangabe ist anzumelden · Die richtige Änderung wurde formgerecht angemeldet | 4 | 0 |
+| `hgb-firm-register-changes-unchanged` | Die Angaben sind inhaltlich unverändert. | — | 12 | 0 |
+| `hgb-firm-register-changes-address-only` | Die Niederlassung wechselt ihre Hausanschrift innerhalb desselben Ortes. | Die Änderung der Registerangabe ist anzumelden | 11 | 0 |
+| `hgb-firm-register-changes-foreign-address` | Die angeblich geänderte inländische Anschrift liegt im Ausland. | Die Änderung der Registerangabe ist anzumelden · Die richtige Änderung wurde formgerecht angemeldet | 6 | 0 |
+| `hgb-firm-register-changes-future-change` | Die angemeldete Änderung wird erst nach dem Stichtag wirksam. | — | 12 | 0 |
+| `hgb-firm-register-changes-unresolved-change` | Ob überhaupt ein Fall der Änderung oder des Erlöschens vorliegt, ist ungeklärt. | — | 5 | 7 |
+| `hgb-firm-register-changes-disputed-effect` | Die rechtliche Wirksamkeit der Änderung ist bestritten. | — | 4 | 8 |
+| `hgb-firm-register-changes-name-only-filed` | Bei mehreren Änderungen wird nur die neue Firma angemeldet. | Die Änderung der Registerangabe ist anzumelden · Die richtige Änderung wurde formgerecht angemeldet | 7 | 0 |
+| `hgb-firm-register-changes-conflicting-submissions` | Die Anmeldung gibt zwei widersprüchliche neue Niederlassungsorte an. | Die Änderung der Registerangabe ist anzumelden · Die richtige Änderung wurde formgerecht angemeldet | 5 | 0 |
+| `hgb-firm-register-changes-wrong-register-sheet` | Die Anmeldung bezeichnet ein anderes Registerblatt. | Die Änderung der Registerangabe ist anzumelden | 8 | 0 |
+| `hgb-firm-register-changes-unauthorised-applicant` | Die Anmeldung geht auf eine nicht zur Anmeldung berechtigte Person zurück. | Die Änderung der Registerangabe ist anzumelden | 8 | 0 |
+| `hgb-firm-register-changes-paper-only` | Das Registergericht erhält die Anmeldung nur auf Papier. | Die Änderung der Registerangabe ist anzumelden | 8 | 0 |
+| `hgb-firm-register-changes-extinction-reported` | Das Erlöschen der Firma wird formgerecht gemeldet, der Zwangsweg war noch möglich. | Das Erlöschen der Firma ist anzumelden · Das Erlöschen der Firma wurde formgerecht angemeldet | 10 | 0 |
+| `hgb-firm-register-changes-extinction-not-reported` | Die Firma ist erloschen, ihre Anmeldung kann von den Verpflichteten noch erzwungen werden. | Das Erlöschen der Firma ist anzumelden | 11 | 0 |
+| `hgb-firm-register-changes-coercion-failed` | Die den Verpflichteten obliegende Anmeldung lässt sich im Zwangsverfahren nicht erlangen. | Das Erlöschen der Firma ist anzumelden · Das Registergericht muss das Erlöschen der eingetragenen Firma von Amts wegen eintragen · Die Voraussetzungen des Löschungsverfahrens für den Registervollzug sind erfüllt | 9 | 0 |
+| `hgb-firm-register-changes-objection-deadline-open` | Die Anmeldung ist nicht erzwingbar, die Widerspruchsfrist ist noch offen. | Das Erlöschen der Firma ist anzumelden · Das Registergericht muss das Erlöschen der eingetragenen Firma von Amts wegen eintragen | 10 | 0 |
+| `hgb-firm-register-changes-objection-pending` | Ein Widerspruch gegen die Löschung ist anhängig. | Das Erlöschen der Firma ist anzumelden · Das Registergericht muss das Erlöschen der eingetragenen Firma von Amts wegen eintragen | 10 | 0 |
+| `hgb-firm-register-changes-objection-final-rejection` | Die Zurückweisung des erhobenen Widerspruchs ist rechtskräftig. | Das Erlöschen der Firma ist anzumelden · Das Registergericht muss das Erlöschen der eingetragenen Firma von Amts wegen eintragen · Die Voraussetzungen des Löschungsverfahrens für den Registervollzug sind erfüllt | 9 | 0 |
+| `hgb-firm-register-changes-coercion-open` | Die Erfolgsaussicht des Verfahrens nach § 14 HGB ist noch ungeklärt. | Das Erlöschen der Firma ist anzumelden | 9 | 2 |
+| `hgb-firm-register-changes-coercion-different-sheet` | Der Nachweis zum Scheitern des Zwangsverfahrens gehört zu einem anderen Registerblatt. | Das Erlöschen der Firma ist anzumelden | 11 | 0 |
+| `hgb-firm-register-changes-already-deleted` | Das Erlöschen wurde bereits im Handelsregister eingetragen. | Das Erlöschen der Firma ist anzumelden | 11 | 0 |
+| `hgb-firm-register-changes-firm-never-registered` | Das Erlöschen betrifft eine Firma ohne vorherige Registereintragung. | Das Erlöschen der Firma ist anzumelden | 11 | 0 |
+| `hgb-firm-register-changes-extinction-open` | Die rechtliche Wirksamkeit des behaupteten Erlöschens ist offen. | — | 9 | 3 |
 
 ## Bindung der Handelsfirma an das Handelsgeschäft nach § 23 HGB
 
