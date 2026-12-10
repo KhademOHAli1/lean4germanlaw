@@ -165,6 +165,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 356 HGB prüft die fortbestehende Befriedigung aus einer Sicherheit oder gegen einen Gesamtschuldner in Höhe der Deckung von Einzelforderung und Guthaben. [Quellenakte](../sources/hgb-packages/current-account-securities.json)
 
+§ 357 HGB prüft, welche nach der Pfändung entstandenen Schuldposten gegenüber dem Pfändungsgläubiger berücksichtigt werden. [Quellenakte](../sources/hgb-packages/current-account-attachment.json)
+
 ## Aufrufe
 
 ```bash

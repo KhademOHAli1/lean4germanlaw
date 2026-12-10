@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-74 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 423 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 74 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 74 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+75 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 425 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 75 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 75 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 271 Beweisterme und 748 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1783 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 274 Beweisterme und 750 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1794 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 423 der 423 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 425 der 425 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 14 | 136 |
+| 4 · Handelsgeschäfte | 150 | 15 | 135 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -1437,6 +1437,38 @@ Für 423 der 423 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-company-register-deposit-certification` | Elektronische Beglaubigung wird für eine nur hinterlegte Unterlage beantragt. | — | 3 | 0 |
 | `hgb-company-register-section-nine-c` | Das Ersuchen fällt unter den gesetzlich geregelten Austausch über Disqualifikationen. | Der nach § 9c qualifizierte Informationsaustausch gehört zur Registerführung | 0 | 0 |
 | `hgb-company-register-other-exchange` | Das Ersuchen fällt außerhalb des Informationsaustauschs nach § 9c. | — | 1 | 0 |
+
+## Pfändung des Kontokorrentüberschusses nach § 357 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/current-account-attachment.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CurrentAccountAttachmentCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 357 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die wirksame Pfändung und Überweisung des konkreten Überschussanspruchs sowie der Entstehungsgrund des Schuldpostens werden für den jeweiligen Vollstreckungsvorgang geprüft.
+- Modelliert wird die Abrechnungswirkung gegenüber dem Vollstreckungsgläubiger. Rang, Verfahren, Rechtsbehelfe und die Reichweite einer Pfändung künftiger Überschüsse bleiben gesonderte Prüfungen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 355 (§ 355 Abs. 1 HGB, Überschuss aus laufender Rechnung). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- ZPO § 829 (§ 829 Abs. 3 ZPO, Wirkung der Zustellung), § 835 (§ 835 Abs. 1 und 3 ZPO, Überweisung und ihre Wirkung). [Archiv](../sources/originals/zpo-gii-xml-20261130-215505/zpo.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/zpo/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-current-account-attachment-new-debit` | Ein Schuldposten beruht auf einem nach Zustellung der Pfändung geschlossenen Neugeschäft. | Der neue Schuldposten bleibt gegenüber dem Pfändungsgläubiger außer Rechnung | 1 | 0 |
+| `hgb-current-account-attachment-earlier-right` | Das nach Pfändung vorgenommene Geschäft beruht auf einem schon zuvor bestehenden Recht. | Ein vorbestehendes Recht oder eine vorbestehende Drittschuldnerpflicht nimmt dem Geschäft den Charakter eines neuen Geschäfts | 1 | 0 |
+| `hgb-current-account-attachment-earlier-third-party-duty` | Das Geschäft erfüllt eine Verpflichtung des Drittschuldners aus der Zeit vor der Pfändung. | Ein vorbestehendes Recht oder eine vorbestehende Drittschuldnerpflicht nimmt dem Geschäft den Charakter eines neuen Geschäfts | 1 | 0 |
+| `hgb-current-account-attachment-earlier-basis-open` | Eine vorbestehende Verpflichtung steht im Raum, ist aber noch ungeklärt. | — | 0 | 2 |
+| `hgb-current-account-attachment-same-instant` | Geschäft und Schuldposten entstehen mit Zustellung der Pfändung. | — | 2 | 0 |
+| `hgb-current-account-attachment-earlier-transaction` | Das Geschäft wurde schon vor der Pfändung vorgenommen. Der Posten entsteht erst danach. | — | 2 | 0 |
+| `hgb-current-account-attachment-credit` | Die nach Pfändung vorgenommene Buchung wirkt zugunsten des Vollstreckungsschuldners. | — | 2 | 0 |
+| `hgb-current-account-attachment-no-transfer` | Der Saldoanspruch ist gepfändet, aber noch nicht überwiesen. | — | 2 | 0 |
+| `hgb-current-account-attachment-other-account` | Die Pfändung und Überweisung erfasst einen anderen Saldoanspruch. | — | 2 | 0 |
+| `hgb-current-account-attachment-service-disputed` | Die Parteien streiten über die Zustellung der Pfändung an den Drittschuldner. | — | 1 | 1 |
+| `hgb-current-account-attachment-no-debit-yet` | Das neue Geschäft wurde vorgenommen. Ein Schuldposten ist daraus noch nicht entstanden. | — | 2 | 0 |
 
 ## Sicherheiten und Gesamtschuld im Kontokorrent nach § 356 HGB
 

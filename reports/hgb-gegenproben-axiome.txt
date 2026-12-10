@@ -384,3 +384,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_356_a_small_security_cap_does_not_alter_joint_debtor_liability' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_357_a_known_prior_right_suffices_with_a_disputed_duty' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_357_the_transaction_served_as_basis_for_the_specific_debit' depends on axioms: [propext,
+ Quot.sound]
