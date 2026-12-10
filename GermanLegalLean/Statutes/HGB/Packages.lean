@@ -68,6 +68,7 @@ import GermanLegalLean.Statutes.HGB.StorageDurationCases
 import GermanLegalLean.Statutes.HGB.StorageExpensesCases
 import GermanLegalLean.Statutes.HGB.StorageLiabilityCases
 import GermanLegalLean.Statutes.HGB.StorageLimitationCases
+import GermanLegalLean.Statutes.HGB.StorageLienCases
 
 namespace GermanLegalLean.HGB
 
@@ -87,6 +88,6 @@ def packages : List BGB.Package :=
    PublicServiceOnCompanies.package, RegistrationByJudgment.package, CommercialFirm.package, FirmNameCriteria.package, FirmLegalForm.package,
    FirmContinuationOnNameChange.package, FirmContinuationOnAcquisition.package, FirmTransferWithBusiness.package,
    FirmContinuationOnPartnerChange.package, AcquirerLiabilityOnFirmContinuation.package,
-   FormerHolderAfterLiability.package, HeirBusinessLiability.package, PartnershipAdmissionLiability.package, InitialFirmRegistration.package, LocalFirmDistinction.package, FirmRegisterChanges.package, InsolvencyRegister.package, LegalEntityRegistration.package, LegalEntityRegisterChanges.package, UnauthorisedFirmUse.package, BusinessLetters.package, ProcurationGrant.package, ProcurationScope.package, ProcurationLimits.package, ProcuristSigning.package, ProcurationLifecycle.package, ProcurationRegistration.package, CommercialAuthority.package, FieldCommercialAuthority.package, ShopAuthority.package, CommercialAgentSigning.package, CommercialAuthorityTransfer.package, CompanyRegisterFine.package, StorageContract.package, StorageDepositorDuties.package, StoragePooling.package, StorageGoodsReceipt.package, StorageGoodsPreservation.package, StorageInsurance.package, StorageDuration.package, StorageExpenses.package, StorageLiability.package, StorageLimitation.package]
+   FormerHolderAfterLiability.package, HeirBusinessLiability.package, PartnershipAdmissionLiability.package, InitialFirmRegistration.package, LocalFirmDistinction.package, FirmRegisterChanges.package, InsolvencyRegister.package, LegalEntityRegistration.package, LegalEntityRegisterChanges.package, UnauthorisedFirmUse.package, BusinessLetters.package, ProcurationGrant.package, ProcurationScope.package, ProcurationLimits.package, ProcuristSigning.package, ProcurationLifecycle.package, ProcurationRegistration.package, CommercialAuthority.package, FieldCommercialAuthority.package, ShopAuthority.package, CommercialAgentSigning.package, CommercialAuthorityTransfer.package, CompanyRegisterFine.package, StorageContract.package, StorageDepositorDuties.package, StoragePooling.package, StorageGoodsReceipt.package, StorageGoodsPreservation.package, StorageInsurance.package, StorageDuration.package, StorageExpenses.package, StorageLiability.package, StorageLimitation.package, StorageLien.package]
 
 end GermanLegalLean.HGB

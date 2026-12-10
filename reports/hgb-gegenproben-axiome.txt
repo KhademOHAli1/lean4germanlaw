@@ -372,3 +372,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.Storage475a.qualified_fault_survives_the_expiry_of_the_ordinary_year' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.Storage475b.third_party_consent_only_secures_current_contract' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.Storage475b.a_title_without_control_does_not_preserve_lien' depends on axioms: [propext,
+ Quot.sound]

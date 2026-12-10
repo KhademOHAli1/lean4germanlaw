@@ -2575,6 +2575,12 @@ gllRule GermanLegalLean.HGB.StorageInsurance.Review.mayPlaceWithThirdParty : Uni
 gllRule GermanLegalLean.HGB.StorageLiability.Review.liable : Unit
 gllRule GermanLegalLean.HGB.StorageLiability.Review.liableDuringAuthorizedThirdPartyStorage : Unit
 gllRule GermanLegalLean.HGB.StorageLiability.Review.withinCustody : Unit
+gllRule GermanLegalLean.HGB.StorageLien.Review.endorsedHolderAllowsEnforcement : Unit
+gllRule GermanLegalLean.HGB.StorageLien.Review.lienPersists : Unit
+gllRule GermanLegalLean.HGB.StorageLien.Review.lienReachesAccessory : Unit
+gllRule GermanLegalLean.HGB.StorageLien.Review.possession : Unit
+gllRule GermanLegalLean.HGB.StorageLien.Review.securesCurrentClaim : Unit
+gllRule GermanLegalLean.HGB.StorageLien.Review.securesOtherClaim : Unit
 gllRule GermanLegalLean.HGB.StorageLimitation.Assertion.episode : Unit
 gllRule GermanLegalLean.HGB.StorageLimitation.Assertion.relevant : Unit
 gllRule GermanLegalLean.HGB.StorageLimitation.OrdinaryStart.day : Unit
@@ -2608,6 +2614,13 @@ gllProof GermanLegalLean.HGB.StorageInsurance.Examples.third_party_requires_prio
 gllProof
   GermanLegalLean.HGB.StorageLiability.Examples.authorization_neither_discharges_keeper_nor_removes_standard_of_care : Unit
 gllProof GermanLegalLean.HGB.StorageLiability.Examples.loss_or_damage_must_arise_in_custody_and_be_avoidable : Unit
+gllProof GermanLegalLean.HGB.StorageLien.Examples.accessory_lien_depends_on_goods_and_underlying_lien : Unit
+gllProof GermanLegalLean.HGB.StorageLien.Examples.current_contract_requires_owner_consent_if_owned_by_third_party : Unit
+gllProof
+  GermanLegalLean.HGB.StorageLien.Examples.endorsed_holder_can_be_charged_only_known_or_discernible_remuneration_and_cost : Unit
+gllProof
+  GermanLegalLean.HGB.StorageLien.Examples.other_contract_needs_eligible_type_same_debtor_and_undisputed_debt : Unit
+gllProof GermanLegalLean.HGB.StorageLien.Examples.title_sustains_lien_only_with_continued_control : Unit
 gllProof GermanLegalLean.HGB.StorageLimitation.Examples.anchor_and_fault_select_calendar_duration : Unit
 gllProof GermanLegalLean.HGB.StorageLimitation.Examples.loss_requires_notice_to_correct_recipient : Unit
 gllProof GermanLegalLean.HGB.StorageLimitation.Examples.only_individually_bargained_change_for_loss : Unit
@@ -2651,6 +2664,22 @@ gllProof
 'GermanLegalLean.HGB.StorageLiability.Review.liableDuringAuthorizedThirdPartyStorage' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.StorageLiability.Review.withinCustody' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageLien.Examples.accessory_lien_depends_on_goods_and_underlying_lien' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StorageLien.Examples.current_contract_requires_owner_consent_if_owned_by_third_party' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StorageLien.Examples.endorsed_holder_can_be_charged_only_known_or_discernible_remuneration_and_cost' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StorageLien.Examples.other_contract_needs_eligible_type_same_debtor_and_undisputed_debt' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StorageLien.Examples.title_sustains_lien_only_with_continued_control' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StorageLien.Review.endorsedHolderAllowsEnforcement' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageLien.Review.lienPersists' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageLien.Review.lienReachesAccessory' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageLien.Review.possession' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageLien.Review.securesCurrentClaim' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageLien.Review.securesOtherClaim' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.StorageLimitation.Assertion.episode' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.StorageLimitation.Assertion.relevant' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.StorageLimitation.Examples.anchor_and_fault_select_calendar_duration' depends on axioms: [propext,

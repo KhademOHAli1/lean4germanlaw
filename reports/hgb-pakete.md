@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-70 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 427 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 70 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 70 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+71 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 432 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 71 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 71 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 261 Beweisterme und 770 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1754 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 266 Beweisterme und 776 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1773 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 427 der 427 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 432 der 432 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 10 | 140 |
+| 4 · Handelsgeschäfte | 150 | 11 | 139 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -3483,6 +3483,51 @@ Für 427 der 427 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-storage-liability-other-customer` | Die gestattete Drittlagerung betrifft einen anderen Einlagerer. | Der Lagerhalter haftet für diesen Obhutsschaden | 1 | 0 |
 | `hgb-storage-liability-unauthorized-outsourcing` | Der Lagerhalter hat ohne ausdrückliche Gestattung ausgelagert. | Der Lagerhalter haftet für diesen Obhutsschaden | 1 | 0 |
 | `hgb-storage-liability-unavoidable-third-party-loss` | Der Dritte konnte den eingetretenen Schaden auch bei kaufmännischer Sorgfalt nicht abwenden. | — | 2 | 0 |
+
+## Pfandrecht des Lagerhalters nach § 475b HGB
+
+[Quellenzuordnung](../sources/hgb-packages/storage-lien.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/StorageLienCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 475b | 5 | 5 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Der Bestand der konkreten Forderung, die Eigentumslage und der Besitz sind bestimmt zu ermitteln. Die Pfandverwertung und der Rang konkurrierender dinglicher Rechte sind gesonderte Prüfungen.
+- Eine bekannte Zustimmung des dritten Eigentümers wird nur für die Sicherung aus dem konkreten Lagervertrag verwendet.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 475d (§ 475d Abs. 3 HGB, Legitimation durch den Lagerschein), § 475g (§ 475g HGB, Traditionswirkung bei Begebung oder Übertragung). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 1253 (§ 1253 Abs. 1 BGB, Erlöschen durch Rückgabe), § 1257 (§ 1257 BGB, gesetzliches Pfandrecht). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- Entwurf eines Gesetzes zur Neuregelung des Fracht-, Speditions- und Lagerrechts, S. 123. [Archiv](../sources/originals/bt-drs-13-8445/1308445.pdf) · [Bundestag](https://dserver.bundestag.de/btd/13/084/1308445.pdf)
+- Entwurf eines Gesetzes zur Reform des Seehandelsrechts, S. 61. [Archiv](../sources/originals/bt-drs-17-10309/1710309.pdf) · [Bundestag](https://dserver.bundestag.de/btd/17/103/1710309.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-storage-lien-current-contract` | Das eingelagerte Gut gehört dem Einlagerer und sichert eine Forderung aus dem Lagervertrag. | Das Pfandrecht sichert diese Forderung aus dem Lagervertrag · Das Pfandrecht erstreckt sich auf den bezeichneten Begleitgegenstand · Das Pfandrecht besteht aufgrund des fortdauernden Besitzes fort | 2 | 0 |
+| `hgb-storage-lien-consenting-owner` | Ein dritter Eigentümer hat dieser Lagerung zugestimmt. | Das Pfandrecht sichert diese Forderung aus dem Lagervertrag · Das Pfandrecht erstreckt sich auf den bezeichneten Begleitgegenstand · Das Pfandrecht besteht aufgrund des fortdauernden Besitzes fort | 2 | 0 |
+| `hgb-storage-lien-nonconsenting-owner` | Der Eigentümer hat dieser Lagerung nicht zugestimmt. | — | 5 | 0 |
+| `hgb-storage-lien-owner-open` | Eigentum und Zustimmung stehen noch nicht fest. | — | 2 | 3 |
+| `hgb-storage-lien-undisputed-freight` | Der Einlagerer schuldet unbestrittene Fracht aus einem anderen Vertrag. | Das Pfandrecht sichert die unbestrittene Forderung aus dem anderen Vertrag · Das Pfandrecht erstreckt sich auf den bezeichneten Begleitgegenstand · Das Pfandrecht besteht aufgrund des fortdauernden Besitzes fort | 2 | 0 |
+| `hgb-storage-lien-disputed-freight` | Die Frachtforderung aus dem anderen Vertrag ist bestritten. | — | 5 | 0 |
+| `hgb-storage-lien-unrelated-contract` | Die Forderung stammt aus einem anderen, gesetzlich nicht genannten Vertrag. | — | 5 | 0 |
+| `hgb-storage-lien-other-customer` | Der weitere Vertrag wurde mit einer anderen Person geschlossen. | — | 5 | 0 |
+| `hgb-storage-lien-third-party-goods` | Der andere Vertrag begründet eine Frachtforderung. Das Gut gehört einem Dritten. | — | 5 | 0 |
+| `hgb-storage-lien-accompanying-papers` | Das bezeichnete Papier begleitet das pfandbelastete Gut. | Das Pfandrecht sichert diese Forderung aus dem Lagervertrag · Das Pfandrecht erstreckt sich auf den bezeichneten Begleitgegenstand · Das Pfandrecht besteht aufgrund des fortdauernden Besitzes fort | 2 | 0 |
+| `hgb-storage-lien-foreign-asset` | Die angeführte Versicherung betrifft anderes Gut. | Das Pfandrecht sichert diese Forderung aus dem Lagervertrag · Das Pfandrecht besteht aufgrund des fortdauernden Besitzes fort | 3 | 0 |
+| `hgb-storage-lien-control-by-receipt` | Der Lagerhalter kann mit dem Lagerschein weiterhin über das Gut verfügen. | Das Pfandrecht sichert diese Forderung aus dem Lagervertrag · Das Pfandrecht erstreckt sich auf den bezeichneten Begleitgegenstand · Das Pfandrecht besteht aufgrund des fortdauernden Besitzes fort | 2 | 0 |
+| `hgb-storage-lien-lost-possession` | Der Lagerhalter kann weder unmittelbar noch mithilfe eines Dokuments über das Gut verfügen. | — | 5 | 0 |
+| `hgb-storage-lien-bare-title` | Das Papier vermittelt dem Lagerhalter keine Verfügungsmacht mehr. | — | 5 | 0 |
+| `hgb-storage-lien-visible-remuneration` | Die Vergütung steht im indossierten Orderlagerschein. | Das Pfandrecht sichert diese Forderung aus dem Lagervertrag · Das Pfandrecht erstreckt sich auf den bezeichneten Begleitgegenstand · Das Pfandrecht kann dem legitimierten Erwerber des indossierten Orderlagerscheins entgegengehalten werden · Das Pfandrecht besteht aufgrund des fortdauernden Besitzes fort | 1 | 0 |
+| `hgb-storage-lien-known-at-acquisition` | Die Vergütung steht nicht im Schein, war dem Erwerber aber bei Erwerb bekannt. | Das Pfandrecht sichert diese Forderung aus dem Lagervertrag · Das Pfandrecht erstreckt sich auf den bezeichneten Begleitgegenstand · Das Pfandrecht kann dem legitimierten Erwerber des indossierten Orderlagerscheins entgegengehalten werden · Das Pfandrecht besteht aufgrund des fortdauernden Besitzes fort | 1 | 0 |
+| `hgb-storage-lien-grossly-negligent-ignorance` | Der legitimierte Erwerber hat bei Erwerb die Vergütung grob fahrlässig übersehen. | Das Pfandrecht sichert diese Forderung aus dem Lagervertrag · Das Pfandrecht erstreckt sich auf den bezeichneten Begleitgegenstand · Das Pfandrecht kann dem legitimierten Erwerber des indossierten Orderlagerscheins entgegengehalten werden · Das Pfandrecht besteht aufgrund des fortdauernden Besitzes fort | 1 | 0 |
+| `hgb-storage-lien-innocent-endorsee` | Die Vergütung war dem Erwerber weder ersichtlich noch bekannt oder grob fahrlässig unbekannt. | Das Pfandrecht sichert diese Forderung aus dem Lagervertrag · Das Pfandrecht erstreckt sich auf den bezeichneten Begleitgegenstand · Das Pfandrecht besteht aufgrund des fortdauernden Besitzes fort | 2 | 0 |
+| `hgb-storage-lien-other-claim-endorsee` | Die Forderung ist weder Vergütung noch Aufwendungsersatz. | Das Pfandrecht sichert diese Forderung aus dem Lagervertrag · Das Pfandrecht erstreckt sich auf den bezeichneten Begleitgegenstand · Das Pfandrecht besteht aufgrund des fortdauernden Besitzes fort | 2 | 0 |
 
 ## Verjährung von Ansprüchen aus der Lagerung nach § 475a HGB
 

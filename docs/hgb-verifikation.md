@@ -155,6 +155,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 475a wendet § 439 entsprechend auf Lageransprüche an, einschließlich Regel- und Dreijahresfrist, Rückgriff, Textform und Hemmung. Beim Totalverlust hängt der Fristbeginn von der Verlustanzeige an den richtigen Empfänger ab. [Quellenakte](../sources/hgb-packages/storage-limitation.json)
 
+§ 475b erfasst gesicherte Forderungen aus dem Lagervertrag und anderen genannten Verträgen, Versicherungsforderungen und Begleitpapiere, den Schutz nach Indossament und den Fortbestand bei Besitz oder Verfügungsbefugnis. [Quellenakte](../sources/hgb-packages/storage-lien.json)
+
 ## Aufrufe
 
 ```bash
