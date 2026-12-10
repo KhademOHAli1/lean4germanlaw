@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-9 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 47 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 9 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 9 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+10 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 63 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 10 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 10 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 28 Beweisterme und 67 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 117 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 34 Beweisterme und 87 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 156 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 47 der 47 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 63 der 63 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 9 | 105 |
+| 1 · Handelsstand | 114 | 10 | 104 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -79,6 +79,75 @@ Für 47 der 47 modellierten Paketaussagen enthalten die ausdrücklich zugeordnet
 | `hgb-companies-classification-open` | Die Stellung als Handelsgesellschaft ist festgestellt. Die gesonderte gesetzliche Einordnung bleibt offen. | Die kaufmännischen Vorschriften gelten für diese Handelsgesellschaft | 0 | 1 |
 | `hgb-companies-dependent-classification` | Die vorgelegte Einordnung gilt nachweislich nur abhängig von der ausgeübten Tätigkeit. | Die kaufmännischen Vorschriften gelten für diese Handelsgesellschaft | 1 | 0 |
 | `hgb-companies-no-company` | Die Einordnung als Handelsgesellschaft ist ausdrücklich widerlegt. | — | 1 | 1 |
+
+## Einsicht, Abschrift und Bescheinigung nach § 9 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-register-access.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialRegisterAccessCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 9 | 16 | 16 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Aussagen zum Registerzugang beziehen sich auf das Registerblatt und die einsehbaren Dokumente. Zulässige Inhalte eines konkreten Registerordners richten sich auch nach HRV und § 12 HGB.
+- Die Zulässigkeit des einzelnen Abrufs wird anhand der zugehörigen Registerblätter geprüft. Eine gebündelte Anfrage für mehrere Unterlagen desselben Rechtsträgers ist ein Einzelabruf im Sinne des dokumentierten Auslegungsmaßstabs.
+- Die Zehnjahresgrenze knüpft an den Antragszeitpunkt an. Wenn Vorwärts- und Rückvergleich am Schalttagsrand auseinanderfallen, verlangt die Prüfung einen gesonderten Rechtsbefund zur Einordnung der Grenzsekunde.
+- Die Modellierung prüft Zuständigkeit, Vorlage und Übermittlungsweg. Formangaben der HRV, Antragsregistrierung nach § 13 Abs. 4 URV, Vorgaben für Vertrauensdienste nach der Verordnung (EU) Nr. 910/2014 und registerdatenschutzrechtliche Ansprüche sind gesondert anzuwenden.
+- Die zuständige Stelle des anderen Landes sowie die Existenz und Rechtswirkung landesrechtlicher Verordnungen oder der einzelnen Vereinbarungen müssen für den konkreten Vorgang festgestellt werden.
+
+### Gelesene Quellen für externe Prämissen
+
+- HRV § 9 (§ 9 Abs. 1 Satz 1 und 2 und Abs. 2 HRV), § 10 (§ 10 Abs. 2 HRV), § 29 (§ 29 Abs. 1 Nr. 1 und 2 HRV), § 30 (§ 30 Abs. 4 HRV), § 30a (§ 30a Abs. 1 bis 5 HRV), § 31 (§ 31 HRV), § 52 (§ 52 Satz 2 und 3 HRV). [Archiv](../sources/originals/hdlregvfg-gii-xml-20260506180030/hdlregvfg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hdlregvfg/xml.zip)
+- HGB § 8b (§ 8b Abs. 2 HGB), § 12 (§ 12 Abs. 1 Satz 5 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- URV § 13 (§ 13 Abs. 1 bis 4 URV), § 18 (§ 18 URV). [Archiv](../sources/originals/urv-gii-xml-20241010214011/urv.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/urv/xml.zip)
+- EGHGB Art 88 (Art. 88 Abs. 2 EGHGB). [Archiv](../sources/originals/hgbeg-gii-xml-20261109215504/hgbeg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgbeg/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 19/30523, Beschlussempfehlung und Bericht zum DiRUG, S. 100. [Archiv](../sources/originals/bt-drs-19-30523/1930523.pdf) · [Bundestag](https://dserver.bundestag.de/btd/19/305/1930523.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-register-access-entry` | Einzelabruf einer Eintragung zu Informationszwecken. | Der einzelne Informationsabruf ist gestattet | 0 | 0 |
+| `hgb-register-access-document` | Einzelabruf eines öffentlich zugänglichen eingereichten Dokuments. | Der einzelne Informationsabruf ist gestattet | 0 | 0 |
+| `hgb-register-access-same-sheet-bundle` | Zwei einsehbare Dokumente zu demselben Registerblatt werden zusammen abgerufen. | Der einzelne Informationsabruf ist gestattet | 0 | 0 |
+| `hgb-register-access-restricted-document` | Das eingereichte Schriftstück fällt außerhalb der unbeschränkten Registereinsicht. | — | 1 | 0 |
+| `hgb-register-access-bulk` | Ein gemeinsamer Abruf umfasst Daten zu zwei verschiedenen Registerblättern. | — | 1 | 0 |
+| `hgb-register-access-purpose-open` | Der Informationszweck ist noch ungeklärt. | — | 0 | 1 |
+| `hgb-register-access-assigned-state` | Die Landesjustizverwaltung des zuständigen Landes handelt in gesetzlicher Zuständigkeit. | Landesjustizverwaltung bestimmt das System und wickelt das Abrufverfahren im Rahmen ihrer Zuständigkeit ab | 0 | 0 |
+| `hgb-register-access-foreign-state` | Die Landesjustizverwaltung eines anderen Landes beruft sich ohne Sonderregelung auf die Zuständigkeit. | — | 1 | 0 |
+| `hgb-register-access-government-ordinance` | Landesregierung erlässt abweichende Zuständigkeitsverordnung. | Die abweichende Zuständigkeitsregel ist von der Ermächtigung erfasst | 0 | 1 |
+| `hgb-register-access-delegated-ordinance` | Landesjustizverwaltung erlässt Verordnung nach rechtzeitiger Übertragung. | Die abweichende Zuständigkeitsregel ist von der Ermächtigung erfasst · Die Übertragung trägt den Erlass der Zuständigkeitsverordnung | 0 | 0 |
+| `hgb-register-access-late-delegation` | Die übertragende Verordnung wird erst nach Erlass wirksam. | — | 2 | 0 |
+| `hgb-register-access-central-system` | Zwei Länder bestimmen ein gemeinsames zentrales Abrufsystem. | Die beteiligten Länder können das zentrale System länderübergreifend bestimmen | 0 | 0 |
+| `hgb-register-access-same-state-twice` | Die Teilnehmerliste enthält nur dasselbe Land zweimal. | — | 1 | 0 |
+| `hgb-register-access-other-state-processing` | Vereinbarung mit der zuständigen Stelle eines anderen Landes über die Abwicklung. | Die Vereinbarung kann die bezeichneten Abwicklungsaufgaben übertragen | 0 | 0 |
+| `hgb-register-access-same-state-processing` | Als anderes Land ist das übertragende Land selbst angegeben. | — | 1 | 0 |
+| `hgb-register-access-company-register-processing` | Vereinbarung mit dem zuständigen Betreiber des Unternehmensregisters. | Die Vereinbarung kann die bezeichneten Abwicklungsaufgaben übertragen | 0 | 0 |
+| `hgb-register-access-just-under-ten` | Beim Antrag fehlen bis zum zehnten Jahrestag der Einreichung noch eine Sekunde. | Elektronische Übermittlung des Papierdokuments kann verlangt werden · Abschrift des nur in Papierform vorliegenden Schriftstücks kann verlangt werden · Abschrift ist von der Geschäftsstelle zu beglaubigen | 2 | 0 |
+| `hgb-register-access-exactly-ten` | Das nur in Papierform vorhandene Schriftstück wurde genau zehn Jahre vor Antragstellung eingereicht. | Abschrift des nur in Papierform vorliegenden Schriftstücks kann verlangt werden · Abschrift ist von der Geschäftsstelle zu beglaubigen | 3 | 0 |
+| `hgb-register-access-already-digital` | Die Unterlage liegt bereits elektronisch vor. | Ausdruck des bezeichneten Registerinhalts kann verlangt werden · Ausdruck ist als amtlicher Ausdruck zu fertigen | 3 | 0 |
+| `hgb-register-access-filing-date-open` | Das Einreichungsdatum lässt sich bisher nicht feststellen. | — | 2 | 3 |
+| `hgb-register-access-leap-boundary-open` | Beim Schalttagsrand führen Vorwärts- und Rückvergleich zu unterschiedlichen Ergebnissen. Die rechtliche Einordnung bleibt offen. | Abschrift des nur in Papierform vorliegenden Schriftstücks kann verlangt werden · Abschrift ist von der Geschäftsstelle zu beglaubigen | 2 | 1 |
+| `hgb-register-access-official-print` | Ausdruck der bezeichneten Eintragung ohne Beglaubigungsverzicht. | Ausdruck des bezeichneten Registerinhalts kann verlangt werden · Ausdruck ist als amtlicher Ausdruck zu fertigen | 3 | 0 |
+| `hgb-register-access-print-waived` | Ausdruck mit ausdrücklichem Beglaubigungsverzicht. | Ausdruck des bezeichneten Registerinhalts kann verlangt werden | 4 | 0 |
+| `hgb-register-access-restricted-copy` | Antrag betrifft ein von der unbeschränkten Registereinsicht ausgenommenes Schriftstück. | — | 5 | 0 |
+| `hgb-register-access-certified-match` | Das Gericht bestätigt die Übereinstimmung mit Authentifizierung durch Vertrauensdienst. | Das Gericht hat die Übereinstimmung der übermittelten Daten mit dem Registerinhalt zu beglaubigen · Die Authentifizierung erfolgt durch einen einschlägigen eIDAS-Vertrauensdienst | 0 | 0 |
+| `hgb-register-access-wrong-content` | Übermittelte Daten stimmen mit der Eintragung nicht überein. | — | 2 | 0 |
+| `hgb-register-access-missing-trust-service` | Vorgesehene Authentifizierung erfüllt die Anforderungen an den Vertrauensdienst nicht. | Das Gericht hat die Übereinstimmung der übermittelten Daten mit dem Registerinhalt zu beglaubigen | 1 | 0 |
+| `hgb-register-access-trust-service-open` | Ob ein einschlägiger Vertrauensdienst eingesetzt wurde, bleibt offen. | Das Gericht hat die Übereinstimmung der übermittelten Daten mit dem Registerinhalt zu beglaubigen | 0 | 1 |
+| `hgb-register-access-no-further-entry` | Vollständige Prüfung findet keine weitere Eintragung zu demselben Gegenstand. | Das Gericht hat die beantragte Negativbescheinigung zu erteilen | 0 | 0 |
+| `hgb-register-access-no-specific-entry` | Vollständige Prüfung belegt, dass die konkret bezeichnete Prokura nicht eingetragen wurde. | Das Gericht hat die beantragte Negativbescheinigung zu erteilen | 0 | 0 |
+| `hgb-register-access-entry-was-found` | Die Prüfung findet genau die als fehlend bezeichnete Eintragung. | — | 1 | 0 |
+| `hgb-register-access-incomplete-search` | Vollständigkeit der durchsuchten registerrechtlichen Unterlagen ist offen. | — | 0 | 1 |
+| `hgb-register-access-company-public-access` | Einzelabruf einer offengelegten Unternehmensunterlage zu Informationszwecken. | Einsicht zu Informationszwecken durch einzelne Abrufe des Unternehmensregisters ist gestattet | 0 | 0 |
+| `hgb-register-access-company-deposit-not-public` | Die Unterlage steht ausschließlich zur dauerhaften Hinterlegung im Unternehmensregister. | — | 1 | 0 |
+| `hgb-register-access-court-relay` | Das Unternehmensregister vermittelt einen Abschriftsantrag an das zuständige Gericht. | Der Antrag kann über das Unternehmensregister an das zuständige Registergericht vermittelt werden | 0 | 0 |
+| `hgb-register-access-wrong-court-relay` | Der Antrag soll an ein unzuständiges Gericht vermittelt werden. | — | 1 | 0 |
+| `hgb-register-access-copy-of-deposit` | Die dauerhaft hinterlegte Unterlage wird auf Antrag durch Übermittlung einer Kopie zugänglich gemacht. | Einsicht in die dauerhaft hinterlegten Daten erfolgt auf Antrag durch Übermittlung einer Kopie | 0 | 0 |
+| `hgb-register-access-no-deposit-request` | Eine Kopie der hinterlegten Unterlage soll ohne Antrag übermittelt werden. | — | 1 | 0 |
+| `hgb-register-access-deposit-without-copy` | Ein Antrag liegt vor, vorgesehen ist eine Einsicht ohne Übermittlung einer Kopie. | — | 1 | 0 |
 
 ## Wirksamkeit und Verordnungsermächtigung nach § 8a HGB
 

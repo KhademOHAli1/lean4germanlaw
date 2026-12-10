@@ -27,6 +27,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 8b bindet die vierzehn Zugangsgruppen an eigene Listennummern. Die Gegenproben prüfen die Zuständigkeit für Originaldaten, die Zweckbindung der Weitergabe, die Reichweite der WpHG-Verweisungen, eine Ersatzübermittlung ohne Übermittlungspflicht und die zeitlichen Grenzen von Beleihung und Datenaustausch. Art. 88 EGHGB grenzt die Geschäftsjahre vor 2022 und den Beginn des Austauschs nach § 9c ab. Das amtliche Änderungsblatt zur eBAnzV belegt die Befristung bis Ende 2031 und das Inkrafttreten der Verlängerung. [Quellenakte](../sources/hgb-packages/company-register.json) · [BGBl. 2025 I Nr. 366](../sources/originals/bgbl-2025-i-366/regelungstext.pdf)
 
+§ 9 prüft einzelne Abrufe zum selben Registerblatt, Zuständigkeit und Vermittlung sowie elektronische Übermittlung, Ausdrucke, Abschriften und Negativbescheinigungen. Der Zehnjahrestest verwendet den Antragszeitpunkt. Für die kalendarisch mehrdeutige Grenze am Schalttag ist ein eigener rechtlicher Befund nötig. Die Gegenproben prüfen einen Abruf des falschen Registerblatts, den Unterschied zwischen Antrags- und Entscheidungszeit, die Zuständigkeit für eine Beglaubigung und offene Registerbefunde. [Quellenakte](../sources/hgb-packages/commercial-register-access.json) · [BT-Drs. 19/30523, S. 100](../sources/originals/bt-drs-19-30523/1930523.pdf) · [BGH, II ZB 7/23, Rn. 32 und 54](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=Aktuell&Gericht=bgh&Sort=12288&anz=1300&nr=137055&pos=4#page=25)
+
 ## Aufrufe
 
 ```bash

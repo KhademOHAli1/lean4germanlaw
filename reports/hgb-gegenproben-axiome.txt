@@ -24,3 +24,11 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_eight_b_applies_the_term_of_delegation_and_start_of_exchange' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_nine_does_not_authorise_a_retrieval_for_another_sheet' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_nine_uses_the_request_time_for_the_paper_age_limit' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_nine_does_not_transfer_court_competence_with_the_application' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_nine_needs_evidence_for_the_kind_of_negative_certificate' depends on axioms: [propext,
+ Quot.sound]

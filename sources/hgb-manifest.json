@@ -131,6 +131,36 @@
             "Eröffnung eines Zugangs zu den Originaldaten",
             "Erteilung von Ausdrucken sowie die Beglaubigung"
           ]
+        },
+        {
+          "pdfPage": 2,
+          "pinpoint": "Art. 1 Nr. 2 EHUG, ursprünglicher § 9 HGB",
+          "usedBy": [
+            "hgb.9.2.1.age-of-paper-file"
+          ],
+          "excerpts": [
+            "weniger als zehn Jahre vor dem Zeitpunkt der Antragstellung"
+          ]
+        },
+        {
+          "pdfPage": 2,
+          "pinpoint": "Art. 1 Nr. 2 EHUG, ursprünglicher § 9 HGB",
+          "usedBy": [
+            "hgb.9.4.2.paper-transcript"
+          ],
+          "excerpts": [
+            "nur in Papierform vorliegen, kann eine Abschrift gefordert werden"
+          ]
+        },
+        {
+          "pdfPage": 2,
+          "pinpoint": "Art. 1 Nr. 2 EHUG, ursprünglicher § 9 HGB",
+          "usedBy": [
+            "hgb.9.5.1.negative-register-certificate"
+          ],
+          "excerpts": [
+            "eine bestimmte Eintragung nicht erfolgt ist."
+          ]
         }
       ]
     }

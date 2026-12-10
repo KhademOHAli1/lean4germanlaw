@@ -14,6 +14,26 @@ gllRule GermanLegalLean.HGB.CommercialRegister.Assessment.designationProhibited 
 gllRule GermanLegalLean.HGB.CommercialRegister.Assessment.officialElectronicRegister : Unit
 gllRule GermanLegalLean.HGB.CommercialRegister.Assessment.scope : Unit
 gllRule GermanLegalLean.HGB.CommercialRegister.Designation.protected : Unit
+gllRule GermanLegalLean.HGB.CommercialRegisterAccess.Certification.authenticated : Unit
+gllRule GermanLegalLean.HGB.CommercialRegisterAccess.Certification.courtCertification : Unit
+gllRule GermanLegalLean.HGB.CommercialRegisterAccess.CourtRelay.allowed : Unit
+gllRule GermanLegalLean.HGB.CommercialRegisterAccess.CourtRequest.officialForm : Unit
+gllRule GermanLegalLean.HGB.CommercialRegisterAccess.CourtRequest.paperTransmission : Unit
+gllRule GermanLegalLean.HGB.CommercialRegisterAccess.CourtRequest.print : Unit
+gllRule GermanLegalLean.HGB.CommercialRegisterAccess.CourtRequest.transcript : Unit
+gllRule GermanLegalLean.HGB.CommercialRegisterAccess.Delegation.authorises : Unit
+gllRule GermanLegalLean.HGB.CommercialRegisterAccess.DepositRequest.accessByCopy : Unit
+gllRule GermanLegalLean.HGB.CommercialRegisterAccess.JointSystem.allowed : Unit
+gllRule GermanLegalLean.HGB.CommercialRegisterAccess.Material.belongsToRegister : Unit
+gllRule GermanLegalLean.HGB.CommercialRegisterAccess.Material.publicInspection : Unit
+gllRule GermanLegalLean.HGB.CommercialRegisterAccess.Medium.paperStatus : Unit
+gllRule GermanLegalLean.HGB.CommercialRegisterAccess.NegativeCertificate.required : Unit
+gllRule GermanLegalLean.HGB.CommercialRegisterAccess.ProcessingAgreement.allowed : Unit
+gllRule GermanLegalLean.HGB.CommercialRegisterAccess.Retrieval.allowed : Unit
+gllRule GermanLegalLean.HGB.CommercialRegisterAccess.StateOrdinance.authorised : Unit
+gllRule GermanLegalLean.HGB.CommercialRegisterAccess.StateSystem.originalCompetence : Unit
+gllRule GermanLegalLean.HGB.CommercialRegisterAccess.companyInspection : Unit
+gllRule GermanLegalLean.HGB.CommercialRegisterAccess.withinTenYears : Unit
 gllRule GermanLegalLean.HGB.CommercialRegisterEntry.Delegation.covers : Unit
 gllRule GermanLegalLean.HGB.CommercialRegisterEntry.EntryAssessment.effect : Unit
 gllRule GermanLegalLean.HGB.CommercialRegisterEntry.EntryAssessment.effectiveAt : Unit
@@ -56,8 +76,6 @@ gllRule GermanLegalLean.HGB.CompanyRegister.WpHGReference.publicInformation : Un
 gllRule GermanLegalLean.HGB.PublicTradeRestrictions.Assessment.merchantRulesRemainApplicable : Unit
 gllRule GermanLegalLean.HGB.PublicTradeRestrictions.MerchantBasis.support : Unit
 gllRule GermanLegalLean.HGB.PublicTradeRestrictions.Restriction.established : Unit
-gllRule GermanLegalLean.HGB.RegisteredFirmReliance.Assessment.denialPrecluded : Unit
-gllRule GermanLegalLean.HGB.RegisteredFirmReliance.Reliance.matches : Unit
 gllProof GermanLegalLean.HGB.AgriculturalMerchants.Examples.agricultural_operation_excludes_the_ordinary_route : Unit
 gllProof
   GermanLegalLean.HGB.AgriculturalMerchants.Examples.agricultural_registration_and_deletion_use_the_identified_entry : Unit
@@ -75,6 +93,18 @@ gllProof
   GermanLegalLean.HGB.CommercialRegister.Examples.the_designation_prohibition_requires_distribution_of_the_other_collection : Unit
 gllProof
   GermanLegalLean.HGB.CommercialRegister.Examples.the_statutory_register_requires_a_court_and_electronic_operation : Unit
+gllProof
+  GermanLegalLean.HGB.CommercialRegisterAccess.Examples.certificates_of_absence_require_matching_and_complete_register_results : Unit
+gllProof
+  GermanLegalLean.HGB.CommercialRegisterAccess.Examples.certification_and_waiver_have_separate_consequences : Unit
+gllProof
+  GermanLegalLean.HGB.CommercialRegisterAccess.Examples.company_register_access_distinguishes_public_relay_and_deposit_requests : Unit
+gllProof
+  GermanLegalLean.HGB.CommercialRegisterAccess.Examples.paper_transmission_and_transcript_have_distinct_age_rules : Unit
+gllProof
+  GermanLegalLean.HGB.CommercialRegisterAccess.Examples.single_retrieval_covers_qualified_material_for_information : Unit
+gllProof
+  GermanLegalLean.HGB.CommercialRegisterAccess.Examples.state_competences_and_agreements_preserve_the_designated_recipient : Unit
 gllProof GermanLegalLean.HGB.CommercialRegisterEntry.Examples.delegation_must_be_effective_at_enactment : Unit
 gllProof GermanLegalLean.HGB.CommercialRegisterEntry.Examples.effect_requires_both_events_for_the_same_entry : Unit
 gllProof GermanLegalLean.HGB.CommercialRegisterEntry.Examples.federal_priority_and_formats_bound_state_ordinances : Unit
@@ -91,10 +121,6 @@ gllProof
   GermanLegalLean.HGB.PublicTradeRestrictions.Examples.prohibition_and_authorisation_conditions_leave_the_merchant_routes_applicable : Unit
 gllProof
   GermanLegalLean.HGB.PublicTradeRestrictions.Examples.the_public_restriction_does_not_establish_the_antecedent : Unit
-gllProof
-  GermanLegalLean.HGB.RegisteredFirmReliance.Examples.reliance_is_specific_to_the_firm_entry_and_concrete_person : Unit
-gllProof
-  GermanLegalLean.HGB.RegisteredFirmReliance.Examples.the_objection_is_precluded_even_though_commercial_organisation_is_unnecessary : Unit
 'GermanLegalLean.HGB.AgriculturalMerchants.Assessment.ancillary' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.AgriculturalMerchants.Assessment.excludesSectionOne' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.AgriculturalMerchants.Assessment.generalDeletionRulesApply' depends on axioms: [propext,
@@ -132,6 +158,38 @@ gllProof
  Quot.sound]
 'GermanLegalLean.HGB.CommercialRegister.Examples.the_statutory_register_requires_a_court_and_electronic_operation' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterAccess.Certification.authenticated' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterAccess.Certification.courtCertification' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterAccess.CourtRelay.allowed' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterAccess.CourtRequest.officialForm' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterAccess.CourtRequest.paperTransmission' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterAccess.CourtRequest.print' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterAccess.CourtRequest.transcript' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterAccess.Delegation.authorises' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterAccess.DepositRequest.accessByCopy' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterAccess.Examples.certificates_of_absence_require_matching_and_complete_register_results' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterAccess.Examples.certification_and_waiver_have_separate_consequences' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterAccess.Examples.company_register_access_distinguishes_public_relay_and_deposit_requests' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterAccess.Examples.paper_transmission_and_transcript_have_distinct_age_rules' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterAccess.Examples.single_retrieval_covers_qualified_material_for_information' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterAccess.Examples.state_competences_and_agreements_preserve_the_designated_recipient' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterAccess.JointSystem.allowed' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterAccess.Material.belongsToRegister' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterAccess.Material.publicInspection' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterAccess.Medium.paperStatus' does not depend on any axioms
+'GermanLegalLean.HGB.CommercialRegisterAccess.NegativeCertificate.required' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterAccess.ProcessingAgreement.allowed' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterAccess.Retrieval.allowed' does not depend on any axioms
+'GermanLegalLean.HGB.CommercialRegisterAccess.StateOrdinance.authorised' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterAccess.StateSystem.originalCompetence' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterAccess.companyInspection' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterAccess.withinTenYears' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.CommercialRegisterEntry.Delegation.covers' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.CommercialRegisterEntry.EntryAssessment.effect' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.CommercialRegisterEntry.EntryAssessment.effectiveAt' depends on axioms: [propext, Quot.sound]
@@ -203,12 +261,8 @@ gllProof
  Quot.sound]
 'GermanLegalLean.HGB.PublicTradeRestrictions.MerchantBasis.support' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.PublicTradeRestrictions.Restriction.established' does not depend on any axioms
-'GermanLegalLean.HGB.RegisteredFirmReliance.Assessment.denialPrecluded' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.RegisteredFirmReliance.Examples.reliance_is_specific_to_the_firm_entry_and_concrete_person' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.RegisteredFirmReliance.Examples.the_objection_is_precluded_even_though_commercial_organisation_is_unnecessary' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.RegisteredFirmReliance.Reliance.matches' depends on axioms: [propext, Quot.sound]
+gllRule GermanLegalLean.HGB.RegisteredFirmReliance.Assessment.denialPrecluded : Unit
+gllRule GermanLegalLean.HGB.RegisteredFirmReliance.Reliance.matches : Unit
 gllRule GermanLegalLean.HGB.RegisteredMerchant.Assessment.commercialBusiness : Unit
 gllRule GermanLegalLean.HGB.RegisteredMerchant.Assessment.deletionAvailable : Unit
 gllRule GermanLegalLean.HGB.RegisteredMerchant.Assessment.merchant : Unit
@@ -217,11 +271,21 @@ gllRule GermanLegalLean.HGB.RegisteredMerchant.DeletionApplication.qualifies : U
 gllRule GermanLegalLean.HGB.RegisteredMerchant.Entry.active : Unit
 gllRule GermanLegalLean.HGB.RegisteredMerchant.RegisterFile.active : Unit
 gllProof
+  GermanLegalLean.HGB.RegisteredFirmReliance.Examples.reliance_is_specific_to_the_firm_entry_and_concrete_person : Unit
+gllProof
+  GermanLegalLean.HGB.RegisteredFirmReliance.Examples.the_objection_is_precluded_even_though_commercial_organisation_is_unnecessary : Unit
+gllProof
   GermanLegalLean.HGB.RegisteredMerchant.Examples.deletion_requires_the_matching_application_and_continued_small_trade : Unit
 gllProof
   GermanLegalLean.HGB.RegisteredMerchant.Examples.only_the_active_entry_of_the_identified_firm_supports_section_two : Unit
 gllProof
   GermanLegalLean.HGB.RegisteredMerchant.Examples.optional_registration_does_not_depend_on_an_existing_entry : Unit
+'GermanLegalLean.HGB.RegisteredFirmReliance.Assessment.denialPrecluded' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.RegisteredFirmReliance.Examples.reliance_is_specific_to_the_firm_entry_and_concrete_person' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.RegisteredFirmReliance.Examples.the_objection_is_precluded_even_though_commercial_organisation_is_unnecessary' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.RegisteredFirmReliance.Reliance.matches' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.RegisteredMerchant.Assessment.commercialBusiness' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.RegisteredMerchant.Assessment.deletionAvailable' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.RegisteredMerchant.Assessment.merchant' depends on axioms: [propext, Quot.sound]

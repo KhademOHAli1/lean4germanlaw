@@ -1,6 +1,7 @@
 import GermanLegalLean.Statutes.HGB.CommercialRegister
 import GermanLegalLean.Statutes.HGB.CommercialRegisterEntry
 import GermanLegalLean.Statutes.HGB.CompanyRegisterCases
+import GermanLegalLean.Statutes.HGB.CommercialRegisterAccessCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -72,5 +73,41 @@ theorem section_eight_b_applies_the_term_of_delegation_and_start_of_exchange :
 #print axioms section_eight_b_applies_the_term_of_delegation_and_start_of_exchange
 
 end CompanyRegister
+
+section CommercialRegisterAccess
+
+open CommercialRegisterAccess
+open CommercialRegisterAccess.Examples
+
+theorem section_nine_does_not_authorise_a_retrieval_for_another_sheet :
+    let differentSheet : Retrieval := ⟨.yes,.recorded ["HRA 10","HRA 10"]⟩
+    (entry.publicInspection differentSheet).established false ∧
+    (entry.publicInspection sameSheetRetrieval).established := by decide
+
+theorem section_nine_uses_the_request_time_for_the_paper_age_limit :
+    let lateDecision := { register with asOf := ⟨date("2026-12-10"),0⟩ }
+    let file := { paperRequest.material with register := lateDecision }
+    let first := { paperRequest with material := file }
+    let muchLater := { paperRequest with material := file, requested := .occurred lateDecision.asOf }
+    first.paperTransmission.established ∧ muchLater.paperTransmission.established false ∧
+    muchLater.transcript.established := by decide
+
+theorem section_nine_does_not_transfer_court_competence_with_the_application :
+    let other := { relay with service := .other }
+    let wrong := { certificate with certifyingCourt := "Anderes Gericht" }
+    other.allowed.established false ∧ wrong.courtCertification.established false := by decide
+
+theorem section_nine_needs_evidence_for_the_kind_of_negative_certificate :
+    let different := { noFurtherEntry with claim := .noFurtherEntry "Anderer Gegenstand" .no .no }
+    let openSpecific := { specificEntryAbsent with claim := .specificEntryAbsent "Bestellung einer Prokuristin" .disputed }
+    different.required.established false ∧
+    !(openSpecific.required.established || openSpecific.required.established false) := by decide
+
+#print axioms section_nine_does_not_authorise_a_retrieval_for_another_sheet
+#print axioms section_nine_uses_the_request_time_for_the_paper_age_limit
+#print axioms section_nine_does_not_transfer_court_competence_with_the_application
+#print axioms section_nine_needs_evidence_for_the_kind_of_negative_certificate
+
+end CommercialRegisterAccess
 
 end GermanLegalLean.HGB.Verification

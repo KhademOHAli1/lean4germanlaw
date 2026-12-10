@@ -7,6 +7,7 @@ import GermanLegalLean.Statutes.HGB.PublicTradeRestrictions
 import GermanLegalLean.Statutes.HGB.CommercialRegister
 import GermanLegalLean.Statutes.HGB.CommercialRegisterEntry
 import GermanLegalLean.Statutes.HGB.CompanyRegisterCases
+import GermanLegalLean.Statutes.HGB.CommercialRegisterAccessCases
 
 namespace GermanLegalLean.HGB
 
@@ -15,6 +16,6 @@ def pinnedNormSet : String := "hgb-gii-xml-20261204-215503"
 def packages : List BGB.Package :=
   [CommercialBusiness.package, RegisteredMerchant.package, AgriculturalMerchants.package,
    RegisteredFirmReliance.package, CommercialCompanies.package, PublicTradeRestrictions.package,
-   CommercialRegister.package, CommercialRegisterEntry.package, CompanyRegister.package]
+   CommercialRegister.package, CommercialRegisterEntry.package, CompanyRegister.package, CommercialRegisterAccess.package]
 
 end GermanLegalLean.HGB
