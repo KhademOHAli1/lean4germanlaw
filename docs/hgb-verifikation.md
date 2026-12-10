@@ -149,6 +149,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 473 trennt das jederzeitige Herausgabeverlangen von Kündigung und Rücknahme. Bei unbefristeter Lagerung berechnet das Modell die Monatsfrist. Ein wichtiger Grund und der maßgebliche Lagerscheinbesitzer werden gesondert geprüft. [Quellenakte](../sources/hgb-packages/storage-duration.json)
 
+§ 474 erfasst tatsächlich gemachte Aufwendungen für das Lagergut und deren Erforderlichkeit nach den Umständen im Zeitpunkt der Ausgabe. [Quellenakte](../sources/hgb-packages/storage-expenses.json)
+
 ## Aufrufe
 
 ```bash

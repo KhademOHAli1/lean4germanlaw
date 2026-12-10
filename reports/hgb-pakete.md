@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-67 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 422 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 67 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 67 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+68 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 423 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 68 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 68 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 254 Beweisterme und 754 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1721 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 255 Beweisterme und 756 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1727 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 422 der 422 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 423 der 423 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 7 | 143 |
+| 4 · Handelsgeschäfte | 150 | 8 | 142 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -3291,6 +3291,35 @@ Für 422 der 422 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-storage-duration-addressed-to-depositor` | Der Lagerhalter verkennt den Wechsel zum letzten legitimierten Lagerscheinbesitzer. | Der Einlagerer kann die Herausgabe verlangen | 4 | 0 |
 | `hgb-storage-duration-holder-open` | Die Legitimation des bezeichneten Lagerscheinbesitzers bleibt offen. | Der Einlagerer kann die Herausgabe verlangen | 2 | 2 |
 | `hgb-storage-duration-short-month` | Für eine am 31. Januar zugegangene Kündigung zählt im Februar der letzte Monatstag. | Der Einlagerer kann die Herausgabe verlangen · Der Einlagerer wahrt Monatsfrist oder wichtigen Grund | 3 | 0 |
+
+## Ersatz erforderlicher Aufwendungen nach § 474 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/storage-expenses.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/StorageExpensesCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 474 | 1 | 1 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Erforderlichkeit und Höhe werden für die einzelne Aufwendung zugrunde gelegt. Laufende Vergütung und bloße Planungen sind als eigene Sachverhalte zu unterscheiden.
+
+### Gelesene Quellen für externe Prämissen
+
+- BGB § 670 (§ 670 BGB, Ersatz von Aufwendungen), § 693 (§ 693 BGB, Aufwendungsersatz bei Verwahrung). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- Entwurf eines Gesetzes zur Neuregelung des Fracht-, Speditions- und Lagerrechts, S. 121. [Archiv](../sources/originals/bt-drs-13-8445/1308445.pdf) · [Bundestag](https://dserver.bundestag.de/btd/13/084/1308445.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-storage-expenses-paid-reasonable` | Der Lagerhalter zahlte notwendige Kosten zur Rettung des konkreten Lagerguts. | Der Lagerhalter kann Ersatz dieser konkreten Aufwendung verlangen | 0 | 0 |
+| `hgb-storage-expenses-unnecessary-expense` | Die Ausgabe war aus Sicht eines sorgfältigen Lagerhalters unnötig. | — | 1 | 0 |
+| `hgb-storage-expenses-estimate-only` | Für eine geplante Maßnahme liegt nur ein Angebot vor. | — | 1 | 0 |
+| `hgb-storage-expenses-unrelated-goods` | Die Ausgabe betraf anderes Lagergut. | — | 1 | 0 |
+| `hgb-storage-expenses-different-payer` | Die Ausgabe wurde vom Einlagerer für eigene Rechnung getragen. | — | 1 | 0 |
+| `hgb-storage-expenses-reasonableness-contested` | Die Erforderlichkeit unter den damaligen Umständen ist streitig. | — | 0 | 1 |
 
 ## Erhaltung, Weisungen und Selbsthilfeverkauf nach § 471 HGB
 
