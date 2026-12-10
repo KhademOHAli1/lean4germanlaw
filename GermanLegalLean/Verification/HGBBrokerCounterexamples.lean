@@ -1,6 +1,7 @@
 import GermanLegalLean.Statutes.HGB.BrokerStatusCases
 import GermanLegalLean.Statutes.HGB.BrokerClosingNoteCases
 import GermanLegalLean.Statutes.HGB.BrokerReservedPartyCases
+import GermanLegalLean.Statutes.HGB.BrokerSamplesCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -56,5 +57,22 @@ theorem section_95_broker_request_and_response_matter :
 #print axioms section_95_broker_request_and_response_matter
 
 end BrokerReservedParty
+
+section BrokerSamples
+
+open BrokerSamples
+open BrokerSamples.Examples
+
+theorem section_96_sample_and_sale_identity_control_custody :
+    retail.custodyDue.established ∧ wrongSample.custodyDue.established false ∧ otherSaleAccepted.custodyDue.established := by decide
+
+#print axioms section_96_sample_and_sale_identity_control_custody
+
+theorem section_96_quality_and_marking_have_distinct_effects :
+    objected.custodyDue.established ∧ settled.custodyDue.established false ∧ wrongMark.identifiablyMarked.established false := by decide
+
+#print axioms section_96_quality_and_marking_have_distinct_effects
+
+end BrokerSamples
 
 end GermanLegalLean.HGB.Verification

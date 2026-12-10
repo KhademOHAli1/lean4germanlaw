@@ -139,6 +139,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 95 regelt den Vorbehalt der späteren Benennung, die Frist nach Ortsgebrauch oder Angemessenheit und die Folgen einer unterbliebenen oder beanstandeten Benennung. Die Fälle prüfen auch das Erfüllungsverlangen und den Ausschluss nach Aufforderung. [Quellenakte](../sources/hgb-packages/broker-reserved-party.json)
 
+§ 96 prüft die Aufbewahrung und Kennzeichnung genau der bei einem Warenverkauf nach Probe ausgehändigten Probe. Die Fälle unterscheiden die Anerkennung der Ware, eine noch offene Beschaffenheitsfrage und eine andere Vereinbarung oder einen abweichenden Ortsgebrauch. [Quellenakte](../sources/hgb-packages/broker-samples.json)
+
 ## Aufrufe
 
 ```bash

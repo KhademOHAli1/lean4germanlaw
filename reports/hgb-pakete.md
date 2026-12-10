@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-62 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 397 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 62 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 62 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+63 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 399 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 63 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 63 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 235 Beweisterme und 704 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1637 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 238 Beweisterme und 710 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1657 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 397 der 397 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 399 der 399 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 62 | 51 |
+| 1 · Handelsstand | 113 | 63 | 50 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -191,6 +191,46 @@ Für 397 der 397 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-broker-reserved-party-late-answer` | Eine eindeutige Antwort geht schuldhaft verspätet zu. | Ein gesetzlicher Grund für die Inanspruchnahme des Handelsmaklers liegt vor · Der Erfüllungsanspruch ist wegen fehlender unverzüglicher Erklärung ausgeschlossen | 3 | 0 |
 | `hgb-broker-reserved-party-premature-request` | Der Makler fordert die Entscheidung, bevor ein gesetzlicher Erfüllungsgrund vorliegt. | Ein gesetzlicher Grund für die Inanspruchnahme des Handelsmaklers liegt vor · Die Partei kann den Makler auf Erfüllung in Anspruch nehmen | 3 | 0 |
 | `hgb-broker-reserved-party-request-for-another-deal` | Die unbeantwortete Aufforderung betrifft ein anderes Geschäft. | Ein gesetzlicher Grund für die Inanspruchnahme des Handelsmaklers liegt vor · Die Partei kann den Makler auf Erfüllung in Anspruch nehmen | 3 | 0 |
+
+## Aufbewahrung und Kennzeichnung von Verkaufsproben nach § 96 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/broker-samples.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/BrokerSamplesCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 96 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Ein Prüfdatensatz bezieht sich auf genau einen Warenverkauf und eine Probe. Ob der Verkauf nach dieser Probe erfolgte, ob ein einschlägiger Ortsgebrauch entbindet und ob das Zeichen die Zuordnung ermöglicht, setzt Feststellungen zum Geschäftsablauf voraus.
+- Annahme, Einwendungen gegen die Beschaffenheit und andere Erledigung werden für dasselbe Geschäft geprüft. Mängelrechte, historische Pflichtverletzungen vor dem Stichtag und etwaige Schadensersatzansprüche erfordern eigene Prüfungen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 93 (§ 93 Abs. 1 HGB, Handelsmakler), § 104 (§ 104 Satz 1 HGB, Gegenstand der Ausnahme). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-broker-samples-pending` | Der Makler verwahrt die vor dem Verkauf übergebene, gekennzeichnete Probe. | Die konkrete Probe ist zum Prüfzeitpunkt aufzubewahren · Der Makler bewahrt die aufbewahrungspflichtige Probe auf · Die aufzubewahrende Probe ist durch ein ihr zuordenbares Zeichen kenntlich gemacht | 0 | 0 |
+| `hgb-broker-samples-handover-after-sale` | Der Makler erhält die Probe erst nach Abschluss des noch unerledigten Geschäfts. | Die konkrete Probe ist zum Prüfzeitpunkt aufzubewahren · Der Makler bewahrt die aufbewahrungspflichtige Probe auf · Die aufzubewahrende Probe ist durch ein ihr zuordenbares Zeichen kenntlich gemacht | 0 | 0 |
+| `hgb-broker-samples-retail` | Die im Kleinverkehr nach Probe verkaufte Ware ist noch nicht angenommen. | Die konkrete Probe ist zum Prüfzeitpunkt aufzubewahren · Der Makler bewahrt die aufbewahrungspflichtige Probe auf · Die aufzubewahrende Probe ist durch ein ihr zuordenbares Zeichen kenntlich gemacht | 0 | 0 |
+| `hgb-broker-samples-no-sale` | Die Verhandlungen haben nicht zum Verkauf geführt. | — | 3 | 0 |
+| `hgb-broker-samples-not-by-sample` | Eine vorhandene Probe hat beim vermittelten Verkauf nicht als Verkaufsprobe gedient. | — | 3 | 0 |
+| `hgb-broker-samples-no-handover` | Die Verkaufsprobe ist beim Verkäufer verblieben. | — | 3 | 0 |
+| `hgb-broker-samples-other-sample` | Dem Makler wurde eine andere Probe übergeben. | — | 3 | 0 |
+| `hgb-broker-samples-joint-release` | Die Parteien erlassen dem Makler die Aufbewahrung. | — | 3 | 0 |
+| `hgb-broker-samples-usage-release` | Ein für die Gattung einschlägiger Ortsgebrauch entbindet von der Aufbewahrung. | — | 3 | 0 |
+| `hgb-broker-samples-accepted-unconditionally` | Die Ware wurde ohne Einwendung gegen ihre Beschaffenheit angenommen. | — | 3 | 0 |
+| `hgb-broker-samples-quality-objection` | Der Käufer nimmt die Ware unter Einwendung gegen ihre Beschaffenheit an. | Die konkrete Probe ist zum Prüfzeitpunkt aufzubewahren · Der Makler bewahrt die aufbewahrungspflichtige Probe auf · Die aufzubewahrende Probe ist durch ein ihr zuordenbares Zeichen kenntlich gemacht | 0 | 0 |
+| `hgb-broker-samples-objection-open` | Ob bei Annahme Einwendungen gegen die Beschaffenheit erhoben wurden, ist ungeklärt. | — | 0 | 3 |
+| `hgb-broker-samples-acceptance-of-other-sale` | Eine vorbehaltlose Annahme betrifft die Ware aus einem anderen Verkauf. | Die konkrete Probe ist zum Prüfzeitpunkt aufzubewahren · Der Makler bewahrt die aufbewahrungspflichtige Probe auf · Die aufzubewahrende Probe ist durch ein ihr zuordenbares Zeichen kenntlich gemacht | 0 | 0 |
+| `hgb-broker-samples-otherwise-settled` | Das Geschäft erledigt sich nach einem Qualitätseinwand durch einverständliche Aufhebung. | — | 3 | 0 |
+| `hgb-broker-samples-future-settlement` | Die anderweitige Erledigung liegt erst nach dem Stichtag. | Die konkrete Probe ist zum Prüfzeitpunkt aufzubewahren · Der Makler bewahrt die aufbewahrungspflichtige Probe auf · Die aufzubewahrende Probe ist durch ein ihr zuordenbares Zeichen kenntlich gemacht | 0 | 0 |
+| `hgb-broker-samples-lost` | Die weiter aufzubewahrende Probe ist verloren gegangen. | Die konkrete Probe ist zum Prüfzeitpunkt aufzubewahren · Die aufzubewahrende Probe ist durch ein ihr zuordenbares Zeichen kenntlich gemacht | 1 | 0 |
+| `hgb-broker-samples-unmarked` | Die vorhandene Probe trägt kein Zeichen. | Die konkrete Probe ist zum Prüfzeitpunkt aufzubewahren · Der Makler bewahrt die aufbewahrungspflichtige Probe auf | 1 | 0 |
+| `hgb-broker-samples-wrong-mark` | Der Makler kennzeichnet eine andere Probe. | Die konkrete Probe ist zum Prüfzeitpunkt aufzubewahren · Der Makler bewahrt die aufbewahrungspflichtige Probe auf | 1 | 0 |
+| `hgb-broker-samples-insufficient-mark` | Das Zeichen ermöglicht keine Zuordnung der Probe. | Die konkrete Probe ist zum Prüfzeitpunkt aufzubewahren · Der Makler bewahrt die aufbewahrungspflichtige Probe auf | 1 | 0 |
+| `hgb-broker-samples-meaning-open` | Ob das Zeichen die Probe kenntlich macht, ist streitig. | Die konkrete Probe ist zum Prüfzeitpunkt aufzubewahren · Der Makler bewahrt die aufbewahrungspflichtige Probe auf | 0 | 1 |
 
 ## Begriff und sachlicher Anwendungsbereich des Handelsmaklers nach § 93 HGB
 

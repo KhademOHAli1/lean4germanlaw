@@ -334,3 +334,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_95_broker_request_and_response_matter' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_96_sample_and_sale_identity_control_custody' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_96_quality_and_marking_have_distinct_effects' depends on axioms: [propext,
+ Quot.sound]
