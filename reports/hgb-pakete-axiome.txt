@@ -2398,6 +2398,17 @@ gllRule GermanLegalLean.HGB.ShopAuthority.Review.apparentReceiptAuthority : Unit
 gllRule GermanLegalLean.HGB.ShopAuthority.Review.apparentSaleAuthority : Unit
 gllRule GermanLegalLean.HGB.ShopAuthority.Review.relianceAllowed : Unit
 gllRule GermanLegalLean.HGB.ShopAuthority.Review.scope : Unit
+gllRule GermanLegalLean.HGB.SpecificationPurchase.DefaultTrigger.effective : Unit
+gllRule GermanLegalLean.HGB.SpecificationPurchase.Determination.matches : Unit
+gllRule GermanLegalLean.HGB.SpecificationPurchase.RemedyPreparation.ready : Unit
+gllRule GermanLegalLean.HGB.SpecificationPurchase.Reservation.qualifies : Unit
+gllRule GermanLegalLean.HGB.SpecificationPurchase.Review.buyerDuty : Unit
+gllRule GermanLegalLean.HGB.SpecificationPurchase.Review.inDefaultAt : Unit
+gllRule GermanLegalLean.HGB.SpecificationPurchase.Review.mayClaimDamages : Unit
+gllRule GermanLegalLean.HGB.SpecificationPurchase.Review.maySubstitute : Unit
+gllRule GermanLegalLean.HGB.SpecificationPurchase.Review.mayWithdraw : Unit
+gllRule GermanLegalLean.HGB.SpecificationPurchase.SellerSubstitution.noticeValid : Unit
+gllRule GermanLegalLean.HGB.SpecificationPurchase.SellerSubstitution.sellerSpecificationControls : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PenaltyReview.mayImpose : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.cessation : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.damagesPreserved : Unit
@@ -2429,6 +2440,16 @@ gllProof
   GermanLegalLean.HGB.ShopAuthority.Examples.customary_receipts_cover_payments_goods_and_related_declarations : Unit
 gllProof GermanLegalLean.HGB.ShopAuthority.Examples.customary_sales_require_qualifying_premises_and_owner_assent : Unit
 gllProof GermanLegalLean.HGB.ShopAuthority.Examples.knowledge_or_chargeable_ignorance_defeats_apparent_authority : Unit
+gllProof
+  GermanLegalLean.HGB.SpecificationPurchase.Examples.buyer_default_requires_due_unfulfilled_and_responsible_delay : Unit
+gllProof
+  GermanLegalLean.HGB.SpecificationPurchase.Examples.buyer_duty_only_for_reserved_variants_of_movable_goods : Unit
+gllProof
+  GermanLegalLean.HGB.SpecificationPurchase.Examples.damages_and_withdrawal_require_their_own_bgb_prerequisites : Unit
+gllProof
+  GermanLegalLean.HGB.SpecificationPurchase.Examples.only_a_timely_proper_buyer_specification_displaces_the_sellers : Unit
+gllProof
+  GermanLegalLean.HGB.SpecificationPurchase.Examples.seller_substitution_requires_a_concurrent_reasonable_notice : Unit
 gllProof
   GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.civil_claim_needs_direct_impact_and_is_independent_of_register_enforcement : Unit
 gllProof
@@ -2504,6 +2525,28 @@ gllProof
 'GermanLegalLean.HGB.ShopAuthority.Review.apparentSaleAuthority' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.ShopAuthority.Review.relianceAllowed' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.ShopAuthority.Review.scope' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SpecificationPurchase.DefaultTrigger.effective' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SpecificationPurchase.Determination.matches' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SpecificationPurchase.Examples.buyer_default_requires_due_unfulfilled_and_responsible_delay' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SpecificationPurchase.Examples.buyer_duty_only_for_reserved_variants_of_movable_goods' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SpecificationPurchase.Examples.damages_and_withdrawal_require_their_own_bgb_prerequisites' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SpecificationPurchase.Examples.only_a_timely_proper_buyer_specification_displaces_the_sellers' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SpecificationPurchase.Examples.seller_substitution_requires_a_concurrent_reasonable_notice' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SpecificationPurchase.RemedyPreparation.ready' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SpecificationPurchase.Reservation.qualifies' does not depend on any axioms
+'GermanLegalLean.HGB.SpecificationPurchase.Review.buyerDuty' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SpecificationPurchase.Review.inDefaultAt' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SpecificationPurchase.Review.mayClaimDamages' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SpecificationPurchase.Review.maySubstitute' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SpecificationPurchase.Review.mayWithdraw' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SpecificationPurchase.SellerSubstitution.noticeValid' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SpecificationPurchase.SellerSubstitution.sellerSpecificationControls' depends on axioms: [propext,
+ Quot.sound]
 'GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.civil_claim_needs_direct_impact_and_is_independent_of_register_enforcement' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.independent_damages_can_remain_without_a_cessation_claim' depends on axioms: [propext,

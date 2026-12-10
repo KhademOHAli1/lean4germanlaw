@@ -141,6 +141,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 374 hält die Rechte des Verkäufers nach dem BGB neben der handelsrechtlichen Selbsthilfe fest. Die Fälle prüfen die fortbestehenden Ansprüche und die Wirkung eines Verkaufs anhand ihrer eigenen Voraussetzungen. [Quellenakte](../sources/hgb-packages/buyer-default-civil-remedies.json)
 
+§ 375 prüft Bestimmungspflicht und Käuferverzug, den Zugang der Ersatzbestimmung mit angemessener Frist sowie die eigenständigen Voraussetzungen für Schadensersatz und Rücktritt nach dem BGB. Vertragsauslegung, Fristangemessenheit und zusätzliche BGB-Voraussetzungen bleiben fallbezogene Belege. [Quellenakte](../sources/hgb-packages/specification-purchase.json) · [BT-Drs. 14/6040, S. 280](../sources/originals/bt-drs-14-6040/1406040.pdf#page=280)
+
 ## Aufrufe
 
 ```bash

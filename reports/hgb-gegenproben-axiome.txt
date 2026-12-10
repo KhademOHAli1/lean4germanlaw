@@ -340,3 +340,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_three_seventy_four_cannot_transfer_civil_power_between_transactions' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_seventy_five_sellers_substitution_does_not_replace_bgb_remedy_requirements' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_seventy_five_original_delay_does_not_make_sellers_selection_final' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_seventy_five_missing_joint_notice_prevents_binding_replacement' depends on axioms: [propext,
+ Quot.sound]

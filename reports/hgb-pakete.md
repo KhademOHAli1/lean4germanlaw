@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-62 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 401 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 62 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 62 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+63 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 407 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 63 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 63 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 239 Beweisterme und 718 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1662 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 244 Beweisterme und 729 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1692 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 401 der 401 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 407 der 407 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 2 | 148 |
+| 4 · Handelsgeschäfte | 150 | 3 | 147 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -3269,6 +3269,63 @@ Für 401 der 401 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-shop-authority-cashier-notice` | Ein deutliches Schild verlangt Zahlung an der Kasse. Der Kunde musste das erkennen. | — | 3 | 0 |
 | `hgb-shop-authority-known-lack-of-authority` | Der Käufer weiß, dass der Mitarbeiter für den Verkauf keine Vollmacht hat. | — | 3 | 0 |
 | `hgb-shop-authority-knowledge-open` | Ob der Kunde die interne Einschränkung tatsächlich kannte, bleibt offen. | — | 1 | 2 |
+
+## Bestimmungspflicht, Verkäuferrechte und Ersatzbestimmung nach § 375 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/specification-purchase.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/SpecificationPurchaseCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 375 | 6 | 6 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Geprüft wird die aktuelle Fassung im gepinnten HGB-Archiv für einen bezeichneten Handelskauf. Historische und grenzüberschreitende Alternativen bleiben außerhalb des Modells.
+- Auslegung des Kaufvertrags, Angemessenheit der Frist, Zugang, Vertretenmüssen und die zusätzlichen Voraussetzungen der §§ 280, 281 und 323 BGB werden als fallbezogene Belege geprüft. Das Paket berechnet keine Schadenshöhe.
+- Beim Ausbleiben einer Käuferbestimmung bezeichnet ein fehlender Eintrag den belegten Nichteintritt. Eine ungeklärte Erklärung wird als offene Beobachtung geführt.
+- Der Wechsel oder Verbrauch von Gestaltungsrechten sowie Besonderheiten des Verbrauchsgüterkaufs, des CISG, des § 315 BGB und der AGB-Kontrolle werden gesondert beurteilt.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 343 (§ 343 Abs. 1 HGB), § 344 (§ 344 Abs. 1 HGB), § 345 (§ 345 HGB), § 381 (§ 381 Abs. 2 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 286 (§ 286 Abs. 1, 2 und 4 BGB), § 280 (§ 280 Abs. 1 und 3 BGB), § 281 (§ 281 Abs. 1 und 2 BGB), § 323 (§ 323 Abs. 1, 2 und 6 BGB). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 14/6040, Entwurf eines Gesetzes zur Modernisierung des Schuldrechts, S. 280. [Archiv](../sources/originals/bt-drs-14-6040/1406040.pdf) · [Bundestag](https://dserver.bundestag.de/btd/14/060/1406040.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-specification-purchase-reserved-form` | Der Käufer bestimmt die Form der beweglichen Kaufsache. | Der Käufer muss das vorbehaltene Merkmal bestimmen · Der Verkäufer darf anstelle des säumigen Käufers bestimmen · Der Verkäufer kann Schadensersatz statt der Leistung verlangen · Der Verkäufer kann nach § 323 BGB zurücktreten · Die mitgeteilte Ersatzbestimmung enthält eine angemessene Nachfrist · Die Ersatzbestimmung des Verkäufers ist maßgebend | 0 | 0 |
+| `hgb-specification-purchase-reserved-dimension` | Das konkrete Maß der Ware innerhalb der Vereinbarung bleibt dem Käufer vorbehalten. | Der Käufer muss das vorbehaltene Merkmal bestimmen · Der Verkäufer darf anstelle des säumigen Käufers bestimmen · Der Verkäufer kann Schadensersatz statt der Leistung verlangen · Der Verkäufer kann nach § 323 BGB zurücktreten · Die mitgeteilte Ersatzbestimmung enthält eine angemessene Nachfrist · Die Ersatzbestimmung des Verkäufers ist maßgebend | 0 | 0 |
+| `hgb-specification-purchase-similar-attribute` | Der Käufer darf die Farbe derselben Warenart aussuchen. | Der Käufer muss das vorbehaltene Merkmal bestimmen · Der Verkäufer darf anstelle des säumigen Käufers bestimmen · Der Verkäufer kann Schadensersatz statt der Leistung verlangen · Der Verkäufer kann nach § 323 BGB zurücktreten · Die mitgeteilte Ersatzbestimmung enthält eine angemessene Nachfrist · Die Ersatzbestimmung des Verkäufers ist maßgebend | 0 | 0 |
+| `hgb-specification-purchase-alternative-performance` | Es besteht eine Wahlschuld zwischen verschiedenen Leistungen. | — | 6 | 0 |
+| `hgb-specification-purchase-no-reservation` | Dem Käufer ist keine nähere Bestimmung vorbehalten. | — | 6 | 0 |
+| `hgb-specification-purchase-reservation-open` | Der Gegenstand des Bestimmungsvorbehalts bleibt offen. | — | 0 | 6 |
+| `hgb-specification-purchase-immovable-subject` | Das bezeichnete Geschäft betrifft keine bewegliche Sache. | — | 6 | 0 |
+| `hgb-specification-purchase-manufactured` | Die Vertragspartner haben die Lieferung erst herzustellender beweglicher Sachen vereinbart. | Der Käufer muss das vorbehaltene Merkmal bestimmen · Der Verkäufer darf anstelle des säumigen Käufers bestimmen · Der Verkäufer kann Schadensersatz statt der Leistung verlangen · Der Verkäufer kann nach § 323 BGB zurücktreten · Die mitgeteilte Ersatzbestimmung enthält eine angemessene Nachfrist · Die Ersatzbestimmung des Verkäufers ist maßgebend | 0 | 0 |
+| `hgb-specification-purchase-not-a-commercial-sale` | Keine Partei handelt als Kaufmann für ihr Handelsgewerbe. | — | 6 | 0 |
+| `hgb-specification-purchase-one-commercial-party` | Der Kauf gehört nur für den Verkäufer zu seinem Handelsgewerbe. | Der Käufer muss das vorbehaltene Merkmal bestimmen · Der Verkäufer darf anstelle des säumigen Käufers bestimmen · Der Verkäufer kann Schadensersatz statt der Leistung verlangen · Der Verkäufer kann nach § 323 BGB zurücktreten · Die mitgeteilte Ersatzbestimmung enthält eine angemessene Nachfrist · Die Ersatzbestimmung des Verkäufers ist maßgebend | 0 | 0 |
+| `hgb-specification-purchase-not-yet-due` | Die vereinbarte Bestimmungspflicht ist am Stichtag noch nicht fällig. | Der Käufer muss das vorbehaltene Merkmal bestimmen | 5 | 0 |
+| `hgb-specification-purchase-premature-warning` | Die Mahnung ist vor Fälligkeit der Bestimmungspflicht zugegangen. | Der Käufer muss das vorbehaltene Merkmal bestimmen | 5 | 0 |
+| `hgb-specification-purchase-not-responsible` | Der Käufer hat seine Verzögerung nicht zu vertreten. | Der Käufer muss das vorbehaltene Merkmal bestimmen | 5 | 0 |
+| `hgb-specification-purchase-warning-unnecessary` | Für diese fällige Pflicht ist eine Mahnung entbehrlich. | Der Käufer muss das vorbehaltene Merkmal bestimmen · Der Verkäufer darf anstelle des säumigen Käufers bestimmen · Der Verkäufer kann Schadensersatz statt der Leistung verlangen · Der Verkäufer kann nach § 323 BGB zurücktreten · Die mitgeteilte Ersatzbestimmung enthält eine angemessene Nachfrist · Die Ersatzbestimmung des Verkäufers ist maßgebend | 0 | 0 |
+| `hgb-specification-purchase-default-open` | Der Eintritt des Käuferverzugs ist ungeklärt. | Der Käufer muss das vorbehaltene Merkmal bestimmen | 0 | 5 |
+| `hgb-specification-purchase-buyer-specified-first` | Der Käufer spezifiziert bereits vor der Ersatzbestimmung des Verkäufers. | Der Käufer muss das vorbehaltene Merkmal bestimmen | 5 | 0 |
+| `hgb-specification-purchase-no-cure-period` | Eine Nachfrist und eine Ausnahme für die BGB-Rechte fehlen. | Der Käufer muss das vorbehaltene Merkmal bestimmen · Der Verkäufer darf anstelle des säumigen Käufers bestimmen · Die mitgeteilte Ersatzbestimmung enthält eine angemessene Nachfrist · Die Ersatzbestimmung des Verkäufers ist maßgebend | 2 | 0 |
+| `hgb-specification-purchase-no-causal-loss` | Ein ersatzfähiger Schaden ist nicht eingetreten. | Der Käufer muss das vorbehaltene Merkmal bestimmen · Der Verkäufer darf anstelle des säumigen Käufers bestimmen · Der Verkäufer kann nach § 323 BGB zurücktreten · Die mitgeteilte Ersatzbestimmung enthält eine angemessene Nachfrist · Die Ersatzbestimmung des Verkäufers ist maßgebend | 1 | 0 |
+| `hgb-specification-purchase-cure-exception` | Die für die BGB-Rechte einschlägige Nachfrist ist entbehrlich. | Der Käufer muss das vorbehaltene Merkmal bestimmen · Der Verkäufer darf anstelle des säumigen Käufers bestimmen · Der Verkäufer kann Schadensersatz statt der Leistung verlangen · Der Verkäufer kann nach § 323 BGB zurücktreten · Die mitgeteilte Ersatzbestimmung enthält eine angemessene Nachfrist · Die Ersatzbestimmung des Verkäufers ist maßgebend | 0 | 0 |
+| `hgb-specification-purchase-cure-exception-open` | Die Entbehrlichkeit der Nachfrist ist ungeklärt. | Der Käufer muss das vorbehaltene Merkmal bestimmen · Der Verkäufer darf anstelle des säumigen Käufers bestimmen · Die mitgeteilte Ersatzbestimmung enthält eine angemessene Nachfrist · Die Ersatzbestimmung des Verkäufers ist maßgebend | 0 | 2 |
+| `hgb-specification-purchase-premature-cure-period` | Die für den Rücktritt oder Ersatz geltend gemachte Frist wurde vor Fälligkeit gesetzt. | Der Käufer muss das vorbehaltene Merkmal bestimmen · Der Verkäufer darf anstelle des säumigen Käufers bestimmen · Die mitgeteilte Ersatzbestimmung enthält eine angemessene Nachfrist · Die Ersatzbestimmung des Verkäufers ist maßgebend | 2 | 0 |
+| `hgb-specification-purchase-separate-deadline` | Der Verkäufer teilt die Ersatzbestimmung und Frist getrennt mit. | Der Käufer muss das vorbehaltene Merkmal bestimmen · Der Verkäufer darf anstelle des säumigen Käufers bestimmen · Der Verkäufer kann Schadensersatz statt der Leistung verlangen · Der Verkäufer kann nach § 323 BGB zurücktreten | 2 | 0 |
+| `hgb-specification-purchase-unreasonable-deadline` | Die mitgeteilte Frist lässt dem Käufer keine angemessene Zeit. | Der Käufer muss das vorbehaltene Merkmal bestimmen · Der Verkäufer darf anstelle des säumigen Käufers bestimmen · Der Verkäufer kann Schadensersatz statt der Leistung verlangen · Der Verkäufer kann nach § 323 BGB zurücktreten | 2 | 0 |
+| `hgb-specification-purchase-misaddressed-notice` | Die Ersatzbestimmung erreicht einen anderen Empfänger. | Der Käufer muss das vorbehaltene Merkmal bestimmen · Der Verkäufer darf anstelle des säumigen Käufers bestimmen · Der Verkäufer kann Schadensersatz statt der Leistung verlangen · Der Verkäufer kann nach § 323 BGB zurücktreten | 2 | 0 |
+| `hgb-specification-purchase-replacement-scope-open` | Der Bezug der Ersatzbestimmung zum vorbehaltenen Merkmal ist ungeklärt. | Der Käufer muss das vorbehaltene Merkmal bestimmen · Der Verkäufer darf anstelle des säumigen Käufers bestimmen · Der Verkäufer kann Schadensersatz statt der Leistung verlangen · Der Verkäufer kann nach § 323 BGB zurücktreten | 0 | 2 |
+| `hgb-specification-purchase-buyer-in-time` | Der Käufer teilt innerhalb der eingeräumten Frist eine andere rechtmäßige Bestimmung mit. | Der Käufer muss das vorbehaltene Merkmal bestimmen · Die mitgeteilte Ersatzbestimmung enthält eine angemessene Nachfrist | 4 | 0 |
+| `hgb-specification-purchase-late-buyer` | Die Erklärung des Käufers geht dem Verkäufer erst nach Fristablauf zu. | Der Käufer muss das vorbehaltene Merkmal bestimmen · Die mitgeteilte Ersatzbestimmung enthält eine angemessene Nachfrist · Die Ersatzbestimmung des Verkäufers ist maßgebend | 3 | 0 |
+| `hgb-specification-purchase-other-purchase` | Die Erklärung des Käufers betrifft einen anderen Kauf. | Der Käufer muss das vorbehaltene Merkmal bestimmen · Der Verkäufer darf anstelle des säumigen Käufers bestimmen · Der Verkäufer kann Schadensersatz statt der Leistung verlangen · Der Verkäufer kann nach § 323 BGB zurücktreten · Die mitgeteilte Ersatzbestimmung enthält eine angemessene Nachfrist · Die Ersatzbestimmung des Verkäufers ist maßgebend | 0 | 0 |
+| `hgb-specification-purchase-buyer-selection-open` | Der rechtzeitige Zugang der Käuferbestimmung ist ungeklärt. | Der Käufer muss das vorbehaltene Merkmal bestimmen | 0 | 5 |
+| `hgb-specification-purchase-deadline-pending` | Die eingeräumte Frist ist am Stichtag noch offen. | Der Käufer muss das vorbehaltene Merkmal bestimmen · Der Verkäufer darf anstelle des säumigen Käufers bestimmen · Der Verkäufer kann Schadensersatz statt der Leistung verlangen · Der Verkäufer kann nach § 323 BGB zurücktreten · Die mitgeteilte Ersatzbestimmung enthält eine angemessene Nachfrist | 1 | 0 |
 
 ## Registerverfahren und privatrechtliche Ansprüche bei unbefugtem Firmengebrauch nach § 37 HGB
 

@@ -172,3 +172,5 @@ Prüfdatum 2026-12-10. § 104a HGB und Abschluss des Abschnitts Bußgeldvorschri
 Prüfdatum 2026-12-10. § 373 HGB. Der inkrementelle Prüflauf bestätigt 61 Normpakete, 236 Lean-Nachweise, 1646 ausgeführte Fälle und 168 gesonderte Gegenproben. Die Prüfung umfasst 11 inventarisierte Aussagen, 32 neue Fälle und 3 zusätzliche unabhängige Gegenproben.
 
 Prüfdatum 2026-12-10. § 374 HGB. Der inkrementelle Prüflauf bestätigt 62 Normpakete, 239 Lean-Nachweise, 1662 ausgeführte Fälle und 171 gesonderte Gegenproben. Die Prüfung umfasst 1 inventarisierte Aussagen, 16 neue Fälle und 3 zusätzliche unabhängige Gegenproben.
+
+Prüfdatum 2026-12-10. § 375 HGB. Der inkrementelle Prüflauf bestätigt 63 Normpakete, 244 Lean-Nachweise, 1692 ausgeführte Fälle und 174 gesonderte Gegenproben. Die Prüfung umfasst 6 inventarisierte Aussagen, 30 neue Fälle und 3 zusätzliche unabhängige Gegenproben.
