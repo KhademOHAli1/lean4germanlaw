@@ -1867,6 +1867,11 @@ gllRule GermanLegalLean.HGB.RegistrationByJudgment.ProhibitionObjection.barsRegi
 gllRule GermanLegalLean.HGB.RegistrationByJudgment.ProhibitionObjection.prohibitingTitle : Unit
 gllRule GermanLegalLean.HGB.RegistrationByJudgment.RevocationApplication.correctlyRecorded : Unit
 gllRule GermanLegalLean.HGB.RegistrationByJudgment.RevocationApplication.recordRequired : Unit
+gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PenaltyReview.mayImpose : Unit
+gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.cessation : Unit
+gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.damagesPreserved : Unit
+gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.ProhibitionOrder.mayProceed : Unit
+gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.Use.unlawful : Unit
 gllProof
   GermanLegalLean.HGB.PartnershipAdmissionLiability.Examples.an_agreement_against_the_third_party_requires_publication_or_partner_notice : Unit
 gllProof
@@ -1909,6 +1914,14 @@ gllProof
   GermanLegalLean.HGB.RegistrationByJudgment.Examples.later_reversal_is_noted_on_request_for_the_existing_entry : Unit
 gllProof
   GermanLegalLean.HGB.RegistrationByJudgment.Examples.only_a_qualifying_ruling_on_the_same_matter_substitutes_for_the_missing_party : Unit
+gllProof
+  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.civil_claim_needs_direct_impact_and_is_independent_of_register_enforcement : Unit
+gllProof
+  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.independent_damages_can_remain_without_a_cessation_claim : Unit
+gllProof
+  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.penalty_requires_effective_notice_resolution_of_objection_and_later_misuse : Unit
+gllProof
+  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.register_court_may_proceed_against_firm_use_without_entitlement : Unit
 'GermanLegalLean.HGB.PartnershipAdmissionLiability.Admission.formedPartnership' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.PartnershipAdmissionLiability.ContraryTerms.opposable' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.PartnershipAdmissionLiability.Examples.an_agreement_against_the_third_party_requires_publication_or_partner_notice' depends on axioms: [propext,
@@ -2018,3 +2031,16 @@ gllProof
  Quot.sound]
 'GermanLegalLean.HGB.RegistrationByJudgment.RevocationApplication.recordRequired' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.civil_claim_needs_direct_impact_and_is_independent_of_register_enforcement' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.independent_damages_can_remain_without_a_cessation_claim' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.penalty_requires_effective_notice_resolution_of_objection_and_later_misuse' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.register_court_may_proceed_against_firm_use_without_entitlement' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.UnauthorisedFirmUse.PenaltyReview.mayImpose' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.cessation' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.damagesPreserved' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.UnauthorisedFirmUse.ProhibitionOrder.mayProceed' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.UnauthorisedFirmUse.Use.unlawful' depends on axioms: [propext, Quot.sound]

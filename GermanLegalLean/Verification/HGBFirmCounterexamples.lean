@@ -15,6 +15,7 @@ import GermanLegalLean.Statutes.HGB.FirmRegisterChangesCases
 import GermanLegalLean.Statutes.HGB.InsolvencyRegisterCases
 import GermanLegalLean.Statutes.HGB.LegalEntityRegistrationCases
 import GermanLegalLean.Statutes.HGB.LegalEntityRegisterChangesCases
+import GermanLegalLean.Statutes.HGB.UnauthorisedFirmUseCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -368,5 +369,28 @@ theorem section_thirty_four_dissolution_by_insolvency_uses_the_special_route :
 #print axioms section_thirty_four_dissolution_by_insolvency_uses_the_special_route
 
 end LegalEntityRegisterChanges
+
+section UnauthorisedFirmUse
+
+open UnauthorisedFirmUse
+open UnauthorisedFirmUse.Examples
+
+theorem section_thirty_seven_register_penalty_requires_misuse_after_notice :
+    (penalty.mayImpose UnauthorisedFirmUse.Examples.misuse).established ∧
+    (earlier.mayImpose UnauthorisedFirmUse.Examples.misuse).established false := by decide
+
+theorem section_thirty_seven_civil_cessation_can_apply_without_an_effective_penalty_threat :
+    (claimant.cessation UnauthorisedFirmUse.Examples.misuse).established ∧
+    (noThreat.mayImpose UnauthorisedFirmUse.Examples.misuse).established false := by decide
+
+theorem section_thirty_seven_damages_survive_absence_of_further_misuse :
+    (noRecurrence.cessation UnauthorisedFirmUse.Examples.misuse).established false ∧
+    (noRecurrence.damagesPreserved UnauthorisedFirmUse.Examples.misuse).established := by decide
+
+#print axioms section_thirty_seven_register_penalty_requires_misuse_after_notice
+#print axioms section_thirty_seven_civil_cessation_can_apply_without_an_effective_penalty_threat
+#print axioms section_thirty_seven_damages_survive_absence_of_further_misuse
+
+end UnauthorisedFirmUse
 
 end GermanLegalLean.HGB.Verification

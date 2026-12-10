@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-46 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 347 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 46 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 46 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+47 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 350 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 47 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 47 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 179 Beweisterme und 584 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1312 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 183 Beweisterme und 589 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1333 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 347 der 347 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 350 der 350 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 46 | 68 |
+| 1 · Handelsstand | 114 | 47 | 67 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -2572,3 +2572,50 @@ Für 347 der 347 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-judgment-entry-objection-unconfirmed` | Ob überhaupt ein Widerspruch einging, ist offen. | — | 0 | 1 |
 | `hgb-judgment-entry-prohibition-not-yet-enforceable` | Das Unzulässigkeitsurteil ist noch nicht rechtskräftig oder vollstreckbar. | — | 1 | 0 |
 | `hgb-judgment-entry-prohibition-already-reversed` | Das herangezogene Unzulässigkeitsurteil ist vor der Eintragung aufgehoben worden. | — | 1 | 0 |
+
+## Registerverfahren und privatrechtliche Ansprüche bei unbefugtem Firmengebrauch nach § 37 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/unauthorised-firm-use.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/UnauthorisedFirmUseCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 37 | 3 | 3 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Der konkrete geschäftliche Gebrauch einer Firma und die firmenrechtliche Berechtigung werden aus den relevanten Tatsachen und den einschlägigen materiellen Firmenvorschriften festgestellt.
+- Das Registerverfahren prüft den Grund des Einschreitens und die Voraussetzungen der Festsetzung. Höhe des Ordnungsgelds und Rechtsmittel haben eigenständige Voraussetzungen.
+- Der privatrechtliche Anspruch wird unabhängig vom Registerverfahren geprüft. Die Voraussetzungen und Höhe eines anderweitigen Schadensersatzanspruchs bestimmt das dafür einschlägige Recht.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 17 (§ 17 Abs. 1 HGB, Geschäftsname des Kaufmanns), § 18 (§ 18 Abs. 2 HGB, Irreführungsverbot für Firmen). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- FamFG § 392 (§ 392 Abs. 1 Nr. 1 und 2 FamFG, Ordnungsgeld bei unbefugtem Firmengebrauch). [Archiv](../sources/originals/famfg-gii-xml-20261207-215506/famfg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/famfg/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- BGH, Beschluss vom 5. März 2024 – II ZB 13/23, Abdruck des Entscheidungstextes, II ZB 13/23, Rn. 16, öffentliches Interesse des Registerverfahrens, Rn. 17, Betroffenheit in rechtlichen Interessen wirtschaftlicher Art. [Archiv](../sources/originals/bgh-ii-zb-13-23/decision-excerpt.html) · [Gericht](https://kvasir.legal/dec/bund/KORE300502024)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-unauthorised-firm-use-continued-misuse` | Der unbefugte Gebrauch derselben Firma dauert nach Bekanntmachung des Unterlassungsbeschlusses fort. | Das Registergericht muss dem unbefugten Firmengebrauch entgegentreten · Das Registergericht darf Ordnungsgeld festsetzen · Die konkret beeinträchtigte Person kann privatrechtlich Unterlassung verlangen | 1 | 0 |
+| `hgb-unauthorised-firm-use-only-product-brand` | Die Bezeichnung dient nur als Warenkennzeichen. | — | 4 | 0 |
+| `hgb-unauthorised-firm-use-lawful-firm` | Die verwendete Firma steht ihrem Inhaber nach den Firmenvorschriften zu. | — | 4 | 0 |
+| `hgb-unauthorised-firm-use-entitlement-open` | Das Recht zur Führung der benutzten Firma ist streitig. | — | 1 | 3 |
+| `hgb-unauthorised-firm-use-never-used` | Die Bezeichnung ist bislang nicht als Firma verwendet worden. | — | 4 | 0 |
+| `hgb-unauthorised-firm-use-incorrect-court` | Ein unzuständiges Gericht will Ordnungsgeld festsetzen. | Die konkret beeinträchtigte Person kann privatrechtlich Unterlassung verlangen | 3 | 0 |
+| `hgb-unauthorised-firm-use-order-not-notified` | Der Unterlassungsbeschluss wurde dem Betroffenen noch nicht bekanntgemacht. | Das Registergericht muss dem unbefugten Firmengebrauch entgegentreten · Die konkret beeinträchtigte Person kann privatrechtlich Unterlassung verlangen | 2 | 0 |
+| `hgb-unauthorised-firm-use-no-penalty-threat` | Der Beschluss enthält keine wirksame Ordnungsgeldandrohung. | Das Registergericht muss dem unbefugten Firmengebrauch entgegentreten · Die konkret beeinträchtigte Person kann privatrechtlich Unterlassung verlangen | 2 | 0 |
+| `hgb-unauthorised-firm-use-objection-pending` | Der Einspruch gegen den Beschluss ist noch anhängig. | Das Registergericht muss dem unbefugten Firmengebrauch entgegentreten · Die konkret beeinträchtigte Person kann privatrechtlich Unterlassung verlangen | 2 | 0 |
+| `hgb-unauthorised-firm-use-objection-rejected-finally` | Der erhobene Einspruch wurde rechtskräftig verworfen. | Das Registergericht muss dem unbefugten Firmengebrauch entgegentreten · Das Registergericht darf Ordnungsgeld festsetzen · Die konkret beeinträchtigte Person kann privatrechtlich Unterlassung verlangen | 1 | 0 |
+| `hgb-unauthorised-firm-use-rejection-not-final` | Die Verwerfung des Einspruchs ist noch nicht rechtskräftig. | Das Registergericht muss dem unbefugten Firmengebrauch entgegentreten · Die konkret beeinträchtigte Person kann privatrechtlich Unterlassung verlangen | 2 | 0 |
+| `hgb-unauthorised-firm-use-earlier-use-only` | Der dokumentierte Firmengebrauch liegt vor der Bekanntmachung des Beschlusses. | Das Registergericht muss dem unbefugten Firmengebrauch entgegentreten · Die konkret beeinträchtigte Person kann privatrechtlich Unterlassung verlangen | 2 | 0 |
+| `hgb-unauthorised-firm-use-other-user` | Nach dem Beschluss nutzt eine andere Person die Bezeichnung. | Das Registergericht muss dem unbefugten Firmengebrauch entgegentreten · Die konkret beeinträchtigte Person kann privatrechtlich Unterlassung verlangen | 2 | 0 |
+| `hgb-unauthorised-firm-use-other-firm` | Nach dem Beschluss wird nur eine andere Firmenbezeichnung gebraucht. | Das Registergericht muss dem unbefugten Firmengebrauch entgegentreten · Die konkret beeinträchtigte Person kann privatrechtlich Unterlassung verlangen | 2 | 0 |
+| `hgb-unauthorised-firm-use-later-use-lawful` | Der spätere Firmengebrauch ist rechtlich erlaubt. | Das Registergericht muss dem unbefugten Firmengebrauch entgegentreten · Die konkret beeinträchtigte Person kann privatrechtlich Unterlassung verlangen | 2 | 0 |
+| `hgb-unauthorised-firm-use-deadline-open` | Die bestimmte Einspruchsfrist läuft noch. | Das Registergericht muss dem unbefugten Firmengebrauch entgegentreten · Die konkret beeinträchtigte Person kann privatrechtlich Unterlassung verlangen | 2 | 0 |
+| `hgb-unauthorised-firm-use-direct-legal-interest` | Das klagende Unternehmen hat ein unmittelbar betroffenes rechtliches Interesse wirtschaftlicher Art. | Das Registergericht muss dem unbefugten Firmengebrauch entgegentreten · Das Registergericht darf Ordnungsgeld festsetzen · Die konkret beeinträchtigte Person kann privatrechtlich Unterlassung verlangen | 1 | 0 |
+| `hgb-unauthorised-firm-use-no-direct-impairment` | Der unbefugte Gebrauch beeinträchtigt die klagende Person nicht unmittelbar. | Das Registergericht muss dem unbefugten Firmengebrauch entgegentreten · Das Registergericht darf Ordnungsgeld festsetzen | 2 | 0 |
+| `hgb-unauthorised-firm-use-public-interest-only` | Die Anregung betrifft ausschließlich das allgemeine öffentliche Interesse. | Das Registergericht muss dem unbefugten Firmengebrauch entgegentreten · Das Registergericht darf Ordnungsgeld festsetzen | 2 | 0 |
+| `hgb-unauthorised-firm-use-damages-without-recurrence` | Ein Anspruch aus einer anderen Vorschrift ist begründet, ein weiterer unbefugter Gebrauch droht nicht. | Das Registergericht muss dem unbefugten Firmengebrauch entgegentreten · Das Registergericht darf Ordnungsgeld festsetzen · Ein anderweitig begründeter Schadensersatzanspruch bleibt bestehen | 1 | 0 |
+| `hgb-unauthorised-firm-use-damages-open` | Die Grundlage eines selbständigen Schadensersatzanspruchs ist noch offen. | Das Registergericht muss dem unbefugten Firmengebrauch entgegentreten · Das Registergericht darf Ordnungsgeld festsetzen · Die konkret beeinträchtigte Person kann privatrechtlich Unterlassung verlangen | 0 | 1 |

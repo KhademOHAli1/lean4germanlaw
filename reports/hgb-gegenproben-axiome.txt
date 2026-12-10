@@ -252,3 +252,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_thirty_four_dissolution_by_insolvency_uses_the_special_route' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirty_seven_register_penalty_requires_misuse_after_notice' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirty_seven_civil_cessation_can_apply_without_an_effective_penalty_threat' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirty_seven_damages_survive_absence_of_further_misuse' depends on axioms: [propext,
+ Quot.sound]

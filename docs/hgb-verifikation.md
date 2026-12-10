@@ -103,6 +103,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 34 prüft Änderungen der Registerangaben und der Satzung, die Auflösung sowie Angaben zu Liquidatoren. Fälle unterscheiden die Bezugnahme auf eingereichte Änderungsurkunden, den Wechsel des zuständigen Anmeldeorgans und die Eintragung gerichtlicher Bestellungen von Amts wegen. Insolvenzentscheidungen verwenden denselben Entscheidungskatalog wie § 32. [Quellenakte](../sources/hgb-packages/legal-entity-register-changes.json) · [BGBl. I 1998 S. 1474](../sources/originals/bgbl-1998-i-38-s1474/bgbl1_1998_38.pdf) · [BGBl. I 2001 S. 3422](../sources/originals/bgbl-2001-i-66-s3422/bgbl1_2001_66.pdf)
 
+§ 37 prüft den unbefugten Gebrauch als Firma und die Voraussetzungen der Ordnungsgeldfestsetzung nach Bekanntmachung, Einspruchsverfahren und späterer Zuwiderhandlung. Der privatrechtliche Unterlassungsanspruch setzt eine unmittelbare Beeinträchtigung voraus. Ein nach anderer Vorschrift begründeter Schadensersatzanspruch wird gesondert beurteilt. [Quellenakte](../sources/hgb-packages/unauthorised-firm-use.json) · [BGBl. I 2008 S. 2586](../sources/originals/bgbl-2008-i-61-s2586/hgb-famfg-2008-bgbl.pdf) · [BGH, II ZB 13/23](https://kvasir.legal/dec/bund/KORE300502024)
+
 ## Aufrufe
 
 ```bash

@@ -140,7 +140,8 @@ def verify_case_law_sources(publications, statement_ids):
             continue
         nrw = r"https://nrwe\.justiz\.nrw\.de/olgs/[a-z]+/j[0-9]{4}/[A-Z0-9a-z_]+\.html"
         brandenburg = r"https://gerichtsentscheidungen\.brandenburg\.de/gerichtsentscheidung/[0-9]+"
-        path = archived_package_source(publication, ".html", f"(?:{nrw}|{brandenburg})")
+        kvasir = r"https://kvasir\.legal/dec/bund/KORE[0-9]{9}"
+        path = archived_package_source(publication, ".html", f"(?:{nrw}|{brandenburg}|{kvasir})")
         content = path.read_text(encoding="utf-8")
         if publication["citation"] not in content:
             raise ValueError(f"Abweichendes Aktenzeichen oder ECLI für {publication['id']}.")
@@ -149,6 +150,10 @@ def verify_case_law_sources(publications, statement_ids):
             if len(bodies) != 2:
                 raise ValueError(f"Entscheidungsgründe für {publication['id']} fehlen.")
             paragraphs = enumerate(re.findall(r"<p>(.*?)</p>", bodies[1], re.S), start=1)
+        elif re.fullmatch(kvasir, publication["url"]):
+            paragraphs = re.findall(
+                r'<dl class="RspDL"><dt><a name="rd_[0-9]+">([0-9]+)</a></dt><dd>(.*?)</dd></dl>', content, re.S
+            )
         else:
             paragraphs = re.findall(
                 r'<span class="absatzRechts">([0-9]+)</span>\s*<p class="absatzLinks">(.*?)</p>', content, re.S
