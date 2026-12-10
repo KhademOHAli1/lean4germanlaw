@@ -71,6 +71,7 @@ import GermanLegalLean.Statutes.HGB.EmployeeCovenantPenaltyCases
 import GermanLegalLean.Statutes.HGB.EmployeeCovenantMandatoryTermsCases
 import GermanLegalLean.Statutes.HGB.InterEmployerHiringRestraintsCases
 import GermanLegalLean.Statutes.HGB.EmployeeMediationAuthorityCases
+import GermanLegalLean.Statutes.HGB.CommercialTraineeCovenantCases
 
 namespace GermanLegalLean.HGB
 
@@ -104,6 +105,7 @@ def packages : List BGB.Package :=
    EmployeeCovenantPenalty.package,
    EmployeeCovenantMandatoryTerms.package,
    InterEmployerHiringRestraints.package,
-   EmployeeMediationAuthority.package]
+   EmployeeMediationAuthority.package,
+   CommercialTraineeCovenant.package]
 
 end GermanLegalLean.HGB

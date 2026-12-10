@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-73 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 440 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 73 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 73 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+74 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 442 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 74 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 74 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 268 Beweisterme und 746 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1738 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 270 Beweisterme und 749 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1750 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 440 der 440 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 442 der 442 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 73 | 40 |
+| 1 · Handelsstand | 113 | 74 | 39 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -906,6 +906,39 @@ Für 440 der 440 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commercial-register-reference-only` | Das angebotene Verzeichnis enthält einen Hinweis auf das amtliche Handelsregister. Der Hinweis ist als Quellenverweis eingeordnet. | — | 2 | 0 |
 | `hgb-commercial-register-undistributed` | Eine nicht in den Verkehr gebrachte interne Datensammlung trägt die Bezeichnung. | — | 2 | 0 |
 | `hgb-commercial-register-other-collection-record` | Der Nachweis zum Inverkehrbringen betrifft eine andere Sammlung. | — | 1 | 1 |
+
+## Wettbewerbsverbote bei kaufmännischer Ausbildung nach § 82a HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-trainee-covenant.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialTraineeCovenantCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 82a | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Regel ermittelt ausschließlich die Anwendbarkeit eines abgegrenzten Regelungsteils über § 82a. Die Wirksamkeit des Wettbewerbsverbots, eine Teilbarkeit des konkreten Regelungsteils und weitere Anspruchsgrundlagen sind eigenständig zu beurteilen.
+- Bei anderen Berufsbildungsverhältnissen nach § 26 BBiG begründet § 17 Abs. 1 BBiG einen Vergütungsanspruch. § 12 Abs. 1 BBiG regelt nachvertragliche Beschränkungen mit einer Ausnahme für eine Einstellungsverpflichtung innerhalb der letzten sechs Monate. Ihre Wirksamkeit wird hier nicht entschieden.
+
+### Gelesene Quellen für externe Prämissen
+
+- BBiG § 26 (§ 26 BBiG, andere Vertragsverhältnisse), § 17 (§ 17 Abs. 1 Satz 1 BBiG, angemessene Vergütung), § 12 (§ 12 Abs. 1 BBiG, nachvertragliche Beschränkung). [Archiv](../sources/originals/bbig-gii-xml-20261007-220006/bbig.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bbig_2005/xml.zip)
+- HGB § 74 (§ 74 Abs. 1 HGB, Schriftform). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commercial-trainee-covenant-writing` | Bei rechtlich unentgeltlicher kaufmännischer Ausbildung außerhalb des BBiG wird das Schriftformerfordernis geprüft. | Die Person erfüllt die Volontärmerkmale des § 82a · Die konkrete Wettbewerbsregel ist über § 82a anwendbar | 1 | 0 |
+| `hgb-commercial-trainee-covenant-earnings-benchmark` | Die Mindestzusage des § 74 Abs. 2 knüpft an zuletzt bezogene vertragsmäßige Leistungen an. | Die Person erfüllt die Volontärmerkmale des § 82a | 2 | 0 |
+| `hgb-commercial-trainee-covenant-unrelated` | Eine Vorschrift über das Zeugnis regelt kein Wettbewerbsverbot. | Die Person erfüllt die Volontärmerkmale des § 82a | 2 | 0 |
+| `hgb-commercial-trainee-covenant-provision-open` | Der Entgeltbezug des abgegrenzten Regelungsteils ist ungeklärt. | Die Person erfüllt die Volontärmerkmale des § 82a | 1 | 1 |
+| `hgb-commercial-trainee-covenant-legal-pay` | Eine andere Berufsbildung nach § 26 BBiG begründet trotz ausgebliebener Zahlung den Vergütungsanspruch. | Die Vergütungspflicht folgt aus § 26 in Verbindung mit § 17 Abs. 1 BBiG | 2 | 0 |
+| `hgb-commercial-trainee-covenant-bbig-open` | Der sachliche Geltungsbereich des BBiG für das konkrete Ausbildungsverhältnis ist offen. | — | 0 | 3 |
+| `hgb-commercial-trainee-covenant-apprentice` | Die Person wurde als Lehrling angenommen. | — | 3 | 0 |
+| `hgb-commercial-trainee-covenant-pay-agreed` | Vergütung wurde wirksam vereinbart und steht noch aus. | — | 3 | 0 |
+| `hgb-commercial-trainee-covenant-other-pay` | Ein weiterer Rechtsgrund begründet einen Entgeltanspruch. | — | 3 | 0 |
+| `hgb-commercial-trainee-covenant-pay-open` | Ob ein anderer Entgeltanspruch besteht, ist ungeklärt. | — | 1 | 2 |
+| `hgb-commercial-trainee-covenant-manual` | Die Ausbildung umfasst ausschließlich nichtkaufmännische Dienste. | — | 3 | 0 |
+| `hgb-commercial-trainee-covenant-work-without-training` | Die Beschäftigung dient der Erledigung laufender Aufgaben ohne Ausbildungszweck. | — | 3 | 0 |
 
 ## Beleihung und Verordnungsermächtigungen nach § 9a HGB
 

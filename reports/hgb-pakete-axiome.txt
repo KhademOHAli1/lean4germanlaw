@@ -565,6 +565,9 @@ gllRule GermanLegalLean.HGB.CommercialRegisterTranslation.Translation.filingPerm
 gllRule GermanLegalLean.HGB.CommercialRegisterTranslation.TranslationNotice.complies : Unit
 gllRule GermanLegalLean.HGB.CommercialRegisterTranslation.TranslationNotice.required : Unit
 gllRule GermanLegalLean.HGB.CommercialRegisterTranslation.officialEULanguage : Unit
+gllRule GermanLegalLean.HGB.CommercialTraineeCovenant.Training.payUnderBBiG26 : Unit
+gllRule GermanLegalLean.HGB.CommercialTraineeCovenant.Training.ruleApplies : Unit
+gllRule GermanLegalLean.HGB.CommercialTraineeCovenant.Training.volunteer : Unit
 gllRule GermanLegalLean.HGB.CompanyRegister.DataClass.gazetteTransfer : Unit
 gllRule GermanLegalLean.HGB.CompanyRegister.DataClass.item : Unit
 gllRule GermanLegalLean.HGB.CompanyRegister.DataClass.originalData : Unit
@@ -648,26 +651,6 @@ gllRule GermanLegalLean.HGB.DomesticBranchRegistration.Registration.refuseForObv
 gllRule GermanLegalLean.HGB.DomesticBranchRegistration.Report.applicationForm : Unit
 gllRule GermanLegalLean.HGB.DomesticBranchRegistration.Report.correctCourt : Unit
 gllRule GermanLegalLean.HGB.DomesticBranchRegistration.Report.reportable : Unit
-gllRule GermanLegalLean.HGB.DomesticSeatRelocation.CrossDistrictReview.performedByNewCourt : Unit
-gllRule GermanLegalLean.HGB.DomesticSeatRelocation.CrossDistrictReview.permitsEntry : Unit
-gllRule GermanLegalLean.HGB.DomesticSeatRelocation.LocalEntry.complies : Unit
-gllRule GermanLegalLean.HGB.DomesticSeatRelocation.LocalFirm.allowsName : Unit
-gllRule GermanLegalLean.HGB.DomesticSeatRelocation.LocalFirm.relevantTo : Unit
-gllRule GermanLegalLean.HGB.DomesticSeatRelocation.LocalReview.permitsEntry : Unit
-gllRule GermanLegalLean.HGB.DomesticSeatRelocation.NameReview.complies : Unit
-gllRule GermanLegalLean.HGB.DomesticSeatRelocation.NewCourtEntry.carriesForward : Unit
-gllRule GermanLegalLean.HGB.DomesticSeatRelocation.NewCourtEntry.entered : Unit
-gllRule GermanLegalLean.HGB.DomesticSeatRelocation.OldRegisterUpdate.complies : Unit
-gllRule GermanLegalLean.HGB.DomesticSeatRelocation.Relocation.crossesDistrict : Unit
-gllRule GermanLegalLean.HGB.DomesticSeatRelocation.Relocation.inScope : Unit
-gllRule GermanLegalLean.HGB.DomesticSeatRelocation.Relocation.withinDistrict : Unit
-gllRule GermanLegalLean.HGB.DomesticSeatRelocation.RelocationApplication.atPreviousCourt : Unit
-gllRule GermanLegalLean.HGB.DomesticSeatRelocation.RelocationApplication.formallyValid : Unit
-gllRule GermanLegalLean.HGB.DomesticSeatRelocation.ReturnNotice.complies : Unit
-gllRule GermanLegalLean.HGB.DomesticSeatRelocation.TransferNotice.attachmentsComplete : Unit
-gllRule GermanLegalLean.HGB.DomesticSeatRelocation.TransferNotice.correctRoute : Unit
-gllRule GermanLegalLean.HGB.DomesticSeatRelocation.TransferNotice.prompt : Unit
-gllRule GermanLegalLean.HGB.DomesticSeatRelocation.TransferNotice.required : Unit
 gllProof
   GermanLegalLean.HGB.CommercialRegister.Examples.the_designation_prohibition_requires_distribution_of_the_other_collection : Unit
 gllProof
@@ -690,6 +673,10 @@ gllProof
   GermanLegalLean.HGB.CommercialRegisterTranslation.Examples.notice_identifies_and_marks_an_outdated_translation : Unit
 gllProof
   GermanLegalLean.HGB.CommercialRegisterTranslation.Examples.register_access_requires_the_specific_translation_and_the_matching_section_nine_procedure : Unit
+gllProof
+  GermanLegalLean.HGB.CommercialTraineeCovenant.Examples.referral_depends_on_concrete_competition_rule_and_reference_to_pay : Unit
+gllProof
+  GermanLegalLean.HGB.CommercialTraineeCovenant.Examples.volunteer_requires_training_commercial_services_and_absence_of_entitlement : Unit
 gllProof
   GermanLegalLean.HGB.CompanyRegister.Examples.access_respects_deposit_duplicates_and_the_applicable_version : Unit
 gllProof GermanLegalLean.HGB.CompanyRegister.Examples.copies_and_exchange_have_separate_conditions : Unit
@@ -726,14 +713,6 @@ gllProof
   GermanLegalLean.HGB.DomesticBranchRegistration.Examples.reportable_establishment_and_court_depend_on_branch_and_enterprise : Unit
 gllProof
   GermanLegalLean.HGB.DomesticBranchRegistration.Examples.subsequent_changes_and_closure_keep_the_same_competent_court_and_sheet : Unit
-gllProof
-  GermanLegalLean.HGB.DomesticSeatRelocation.Examples.formal_application_goes_to_the_previous_court_and_the_attached_register_snapshot_is_complete : Unit
-gllProof
-  GermanLegalLean.HGB.DomesticSeatRelocation.Examples.local_relocation_is_reviewed_and_recorded_on_the_same_sheet : Unit
-gllProof
-  GermanLegalLean.HGB.DomesticSeatRelocation.Examples.the_new_court_reviews_the_move_and_local_name_without_reopening_transferred_entries : Unit
-gllProof
-  GermanLegalLean.HGB.DomesticSeatRelocation.Examples.the_old_register_updates_only_after_receiving_notice_of_the_actual_new_entry : Unit
 'GermanLegalLean.HGB.CommercialRegister.Assessment.designationProhibited' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.CommercialRegister.Assessment.officialElectronicRegister' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.CommercialRegister.Assessment.scope' depends on axioms: [propext, Quot.sound]
@@ -801,6 +780,13 @@ gllProof
 'GermanLegalLean.HGB.CommercialRegisterTranslation.TranslationNotice.complies' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.CommercialRegisterTranslation.TranslationNotice.required' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.CommercialRegisterTranslation.officialEULanguage' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CommercialTraineeCovenant.Examples.referral_depends_on_concrete_competition_rule_and_reference_to_pay' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.CommercialTraineeCovenant.Examples.volunteer_requires_training_commercial_services_and_absence_of_entitlement' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.CommercialTraineeCovenant.Training.payUnderBBiG26' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CommercialTraineeCovenant.Training.ruleApplies' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CommercialTraineeCovenant.Training.volunteer' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.CompanyRegister.DataClass.gazetteTransfer' does not depend on any axioms
 'GermanLegalLean.HGB.CompanyRegister.DataClass.item' does not depend on any axioms
 'GermanLegalLean.HGB.CompanyRegister.DataClass.originalData' does not depend on any axioms
@@ -942,37 +928,26 @@ gllProof
 'GermanLegalLean.HGB.DomesticBranchRegistration.Report.applicationForm' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.DomesticBranchRegistration.Report.correctCourt' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.DomesticBranchRegistration.Report.reportable' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.DomesticSeatRelocation.CrossDistrictReview.performedByNewCourt' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.DomesticSeatRelocation.CrossDistrictReview.permitsEntry' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.DomesticSeatRelocation.Examples.formal_application_goes_to_the_previous_court_and_the_attached_register_snapshot_is_complete' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.DomesticSeatRelocation.Examples.local_relocation_is_reviewed_and_recorded_on_the_same_sheet' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.DomesticSeatRelocation.Examples.the_new_court_reviews_the_move_and_local_name_without_reopening_transferred_entries' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.DomesticSeatRelocation.Examples.the_old_register_updates_only_after_receiving_notice_of_the_actual_new_entry' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.DomesticSeatRelocation.LocalEntry.complies' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.DomesticSeatRelocation.LocalFirm.allowsName' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.DomesticSeatRelocation.LocalFirm.relevantTo' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.DomesticSeatRelocation.LocalReview.permitsEntry' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.DomesticSeatRelocation.NameReview.complies' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.DomesticSeatRelocation.NewCourtEntry.carriesForward' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.DomesticSeatRelocation.NewCourtEntry.entered' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.DomesticSeatRelocation.OldRegisterUpdate.complies' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.DomesticSeatRelocation.Relocation.crossesDistrict' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.DomesticSeatRelocation.Relocation.inScope' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.DomesticSeatRelocation.Relocation.withinDistrict' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.DomesticSeatRelocation.RelocationApplication.atPreviousCourt' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.DomesticSeatRelocation.RelocationApplication.formallyValid' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.DomesticSeatRelocation.ReturnNotice.complies' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.DomesticSeatRelocation.TransferNotice.attachmentsComplete' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.DomesticSeatRelocation.TransferNotice.correctRoute' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.DomesticSeatRelocation.TransferNotice.prompt' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.DomesticSeatRelocation.TransferNotice.required' depends on axioms: [propext, Quot.sound]
+gllRule GermanLegalLean.HGB.DomesticSeatRelocation.CrossDistrictReview.performedByNewCourt : Unit
+gllRule GermanLegalLean.HGB.DomesticSeatRelocation.CrossDistrictReview.permitsEntry : Unit
+gllRule GermanLegalLean.HGB.DomesticSeatRelocation.LocalEntry.complies : Unit
+gllRule GermanLegalLean.HGB.DomesticSeatRelocation.LocalFirm.allowsName : Unit
+gllRule GermanLegalLean.HGB.DomesticSeatRelocation.LocalFirm.relevantTo : Unit
+gllRule GermanLegalLean.HGB.DomesticSeatRelocation.LocalReview.permitsEntry : Unit
+gllRule GermanLegalLean.HGB.DomesticSeatRelocation.NameReview.complies : Unit
+gllRule GermanLegalLean.HGB.DomesticSeatRelocation.NewCourtEntry.carriesForward : Unit
+gllRule GermanLegalLean.HGB.DomesticSeatRelocation.NewCourtEntry.entered : Unit
+gllRule GermanLegalLean.HGB.DomesticSeatRelocation.OldRegisterUpdate.complies : Unit
+gllRule GermanLegalLean.HGB.DomesticSeatRelocation.Relocation.crossesDistrict : Unit
+gllRule GermanLegalLean.HGB.DomesticSeatRelocation.Relocation.inScope : Unit
+gllRule GermanLegalLean.HGB.DomesticSeatRelocation.Relocation.withinDistrict : Unit
+gllRule GermanLegalLean.HGB.DomesticSeatRelocation.RelocationApplication.atPreviousCourt : Unit
+gllRule GermanLegalLean.HGB.DomesticSeatRelocation.RelocationApplication.formallyValid : Unit
+gllRule GermanLegalLean.HGB.DomesticSeatRelocation.ReturnNotice.complies : Unit
+gllRule GermanLegalLean.HGB.DomesticSeatRelocation.TransferNotice.attachmentsComplete : Unit
+gllRule GermanLegalLean.HGB.DomesticSeatRelocation.TransferNotice.correctRoute : Unit
+gllRule GermanLegalLean.HGB.DomesticSeatRelocation.TransferNotice.prompt : Unit
+gllRule GermanLegalLean.HGB.DomesticSeatRelocation.TransferNotice.required : Unit
 gllRule GermanLegalLean.HGB.EmployeeCompensationBasis.Review.basisWithoutExpenses : Unit
 gllRule GermanLegalLean.HGB.EmployeeCompensationBasis.Review.monthEndReached : Unit
 gllRule GermanLegalLean.HGB.EmployeeCompensationBasis.Review.shorterAverage : Unit
@@ -1005,11 +980,14 @@ gllRule GermanLegalLean.HGB.EmployeeCovenantPenalty.Review.specialBasis : Unit
 gllRule GermanLegalLean.HGB.EmployeeCovenantPenalty.Review.specialPenaltyOnly : Unit
 gllRule GermanLegalLean.HGB.EmployeeCovenantWaiver.Review.releasedFromCompensation : Unit
 gllRule GermanLegalLean.HGB.EmployeeCovenantWaiver.Review.waiverEffective : Unit
-gllRule GermanLegalLean.HGB.EmployeeMediationAuthority.Review.effectiveTowardsThirdParty : Unit
-gllRule GermanLegalLean.HGB.EmployeeMediationAuthority.Review.evidenceAuthority : Unit
-gllRule GermanLegalLean.HGB.EmployeeMediationAuthority.Review.noticeAuthority : Unit
-gllRule GermanLegalLean.HGB.EmployeeMediationAuthority.Review.restrictionOpposable : Unit
-gllRule GermanLegalLean.HGB.EmployeeMediationAuthority.Review.scope : Unit
+gllProof
+  GermanLegalLean.HGB.DomesticSeatRelocation.Examples.formal_application_goes_to_the_previous_court_and_the_attached_register_snapshot_is_complete : Unit
+gllProof
+  GermanLegalLean.HGB.DomesticSeatRelocation.Examples.local_relocation_is_reviewed_and_recorded_on_the_same_sheet : Unit
+gllProof
+  GermanLegalLean.HGB.DomesticSeatRelocation.Examples.the_new_court_reviews_the_move_and_local_name_without_reopening_transferred_entries : Unit
+gllProof
+  GermanLegalLean.HGB.DomesticSeatRelocation.Examples.the_old_register_updates_only_after_receiving_notice_of_the_actual_new_entry : Unit
 gllProof GermanLegalLean.HGB.EmployeeCompensationBasis.Examples.each_month_ends_on_its_own_calendar_day : Unit
 gllProof GermanLegalLean.HGB.EmployeeCompensationBasis.Examples.expenses_do_not_raise_the_compensation_basis : Unit
 gllProof GermanLegalLean.HGB.EmployeeCompensationBasis.Examples.only_the_latest_thirty_six_months_count : Unit
@@ -1039,10 +1017,37 @@ gllProof
   GermanLegalLean.HGB.EmployeeCovenantWaiver.Examples.compensation_release_follows_expiry_of_full_calendar_year : Unit
 gllProof
   GermanLegalLean.HGB.EmployeeCovenantWaiver.Examples.waiver_must_reach_correct_employee_before_service_ends : Unit
-gllProof GermanLegalLean.HGB.EmployeeMediationAuthority.Examples.outside_mediator_receives_defect_notices : Unit
-gllProof GermanLegalLean.HGB.EmployeeMediationAuthority.Examples.proof_preservation_requires_existing_right : Unit
-gllProof
-  GermanLegalLean.HGB.EmployeeMediationAuthority.Examples.restrictions_require_relevance_and_knowledge_or_negligence : Unit
+'GermanLegalLean.HGB.DomesticSeatRelocation.CrossDistrictReview.performedByNewCourt' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.DomesticSeatRelocation.CrossDistrictReview.permitsEntry' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.DomesticSeatRelocation.Examples.formal_application_goes_to_the_previous_court_and_the_attached_register_snapshot_is_complete' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.DomesticSeatRelocation.Examples.local_relocation_is_reviewed_and_recorded_on_the_same_sheet' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.DomesticSeatRelocation.Examples.the_new_court_reviews_the_move_and_local_name_without_reopening_transferred_entries' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.DomesticSeatRelocation.Examples.the_old_register_updates_only_after_receiving_notice_of_the_actual_new_entry' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.DomesticSeatRelocation.LocalEntry.complies' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.DomesticSeatRelocation.LocalFirm.allowsName' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.DomesticSeatRelocation.LocalFirm.relevantTo' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.DomesticSeatRelocation.LocalReview.permitsEntry' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.DomesticSeatRelocation.NameReview.complies' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.DomesticSeatRelocation.NewCourtEntry.carriesForward' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.DomesticSeatRelocation.NewCourtEntry.entered' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.DomesticSeatRelocation.OldRegisterUpdate.complies' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.DomesticSeatRelocation.Relocation.crossesDistrict' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.DomesticSeatRelocation.Relocation.inScope' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.DomesticSeatRelocation.Relocation.withinDistrict' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.DomesticSeatRelocation.RelocationApplication.atPreviousCourt' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.DomesticSeatRelocation.RelocationApplication.formallyValid' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.DomesticSeatRelocation.ReturnNotice.complies' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.DomesticSeatRelocation.TransferNotice.attachmentsComplete' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.DomesticSeatRelocation.TransferNotice.correctRoute' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.DomesticSeatRelocation.TransferNotice.prompt' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.DomesticSeatRelocation.TransferNotice.required' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.EmployeeCompensationBasis.Examples.each_month_ends_on_its_own_calendar_day' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.EmployeeCompensationBasis.Examples.expenses_do_not_raise_the_compensation_basis' depends on axioms: [propext,
@@ -1121,18 +1126,11 @@ gllProof
  Quot.sound]
 'GermanLegalLean.HGB.EmployeeCovenantWaiver.Review.releasedFromCompensation' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.EmployeeCovenantWaiver.Review.waiverEffective' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.EmployeeMediationAuthority.Examples.outside_mediator_receives_defect_notices' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.EmployeeMediationAuthority.Examples.proof_preservation_requires_existing_right' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.EmployeeMediationAuthority.Examples.restrictions_require_relevance_and_knowledge_or_negligence' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.EmployeeMediationAuthority.Review.effectiveTowardsThirdParty' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.EmployeeMediationAuthority.Review.evidenceAuthority' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.EmployeeMediationAuthority.Review.noticeAuthority' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.EmployeeMediationAuthority.Review.restrictionOpposable' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.EmployeeMediationAuthority.Review.scope' depends on axioms: [propext, Quot.sound]
+gllRule GermanLegalLean.HGB.EmployeeMediationAuthority.Review.effectiveTowardsThirdParty : Unit
+gllRule GermanLegalLean.HGB.EmployeeMediationAuthority.Review.evidenceAuthority : Unit
+gllRule GermanLegalLean.HGB.EmployeeMediationAuthority.Review.noticeAuthority : Unit
+gllRule GermanLegalLean.HGB.EmployeeMediationAuthority.Review.restrictionOpposable : Unit
+gllRule GermanLegalLean.HGB.EmployeeMediationAuthority.Review.scope : Unit
 gllRule GermanLegalLean.HGB.EmployeeNoncompete.Review.inWriting : Unit
 gllRule GermanLegalLean.HGB.EmployeeNoncompete.Review.instrumentDelivered : Unit
 gllRule GermanLegalLean.HGB.EmployeeNoncompete.Review.promiseThroughout : Unit
@@ -1201,15 +1199,10 @@ gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.RegisterMessage.item : Unit
 gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.StateArrangement.corresponds : Unit
 gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.Supplier.operatorAt : Unit
 gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.Transformation.certificateBasis : Unit
-gllRule GermanLegalLean.HGB.FieldCommercialAuthority.ExtraPower.covers : Unit
-gllRule GermanLegalLean.HGB.FieldCommercialAuthority.Review.appliesSection54 : Unit
-gllRule GermanLegalLean.HGB.FieldCommercialAuthority.Review.closingPowerInsufficient : Unit
-gllRule GermanLegalLean.HGB.FieldCommercialAuthority.Review.mayAmend : Unit
-gllRule GermanLegalLean.HGB.FieldCommercialAuthority.Review.mayClose : Unit
-gllRule GermanLegalLean.HGB.FieldCommercialAuthority.Review.mayCollect : Unit
-gllRule GermanLegalLean.HGB.FieldCommercialAuthority.Review.mayPreserveEvidence : Unit
-gllRule GermanLegalLean.HGB.FieldCommercialAuthority.Review.mayReceiveNotice : Unit
-gllRule GermanLegalLean.HGB.FieldCommercialAuthority.Role.inScope : Unit
+gllProof GermanLegalLean.HGB.EmployeeMediationAuthority.Examples.outside_mediator_receives_defect_notices : Unit
+gllProof GermanLegalLean.HGB.EmployeeMediationAuthority.Examples.proof_preservation_requires_existing_right : Unit
+gllProof
+  GermanLegalLean.HGB.EmployeeMediationAuthority.Examples.restrictions_require_relevance_and_knowledge_or_negligence : Unit
 gllProof GermanLegalLean.HGB.EmployeeNoncompete.Examples.agreement_and_complete_signed_instrument_are_distinct : Unit
 gllProof GermanLegalLean.HGB.EmployeeNoncompete.Examples.annual_half_threshold_applies_to_each_period_separately : Unit
 gllProof GermanLegalLean.HGB.EmployeeNoncompete.Examples.missing_promise_differs_from_insufficient_compensation : Unit
@@ -1249,16 +1242,18 @@ gllProof
   GermanLegalLean.HGB.EuropeanRegisterNetwork.Examples.portal_access_depends_on_entity_material_and_eu_procedure : Unit
 gllProof
   GermanLegalLean.HGB.EuropeanRegisterNetwork.Examples.source_records_are_supplied_only_when_needed_and_by_the_correct_authority : Unit
-gllProof
-  GermanLegalLean.HGB.FieldCommercialAuthority.Examples.accepting_payment_requires_collection_authority_in_force : Unit
-gllProof
-  GermanLegalLean.HGB.FieldCommercialAuthority.Examples.closing_power_does_not_cover_changes_or_post_contract_extension : Unit
-gllProof
-  GermanLegalLean.HGB.FieldCommercialAuthority.Examples.evidence_preservation_depends_on_existing_right_of_the_principal : Unit
-gllProof
-  GermanLegalLean.HGB.FieldCommercialAuthority.Examples.section_54_applies_to_agents_and_entrusted_external_employees : Unit
-gllProof
-  GermanLegalLean.HGB.FieldCommercialAuthority.Examples.statutory_reception_covers_defect_notices_and_reservations : Unit
+'GermanLegalLean.HGB.EmployeeMediationAuthority.Examples.outside_mediator_receives_defect_notices' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.EmployeeMediationAuthority.Examples.proof_preservation_requires_existing_right' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.EmployeeMediationAuthority.Examples.restrictions_require_relevance_and_knowledge_or_negligence' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.EmployeeMediationAuthority.Review.effectiveTowardsThirdParty' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.EmployeeMediationAuthority.Review.evidenceAuthority' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EmployeeMediationAuthority.Review.noticeAuthority' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EmployeeMediationAuthority.Review.restrictionOpposable' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EmployeeMediationAuthority.Review.scope' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.EmployeeNoncompete.Examples.agreement_and_complete_signed_instrument_are_distinct' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.EmployeeNoncompete.Examples.annual_half_threshold_applies_to_each_period_separately' depends on axioms: [propext,
@@ -1385,25 +1380,15 @@ gllProof
 'GermanLegalLean.HGB.EuropeanRegisterNetwork.StateArrangement.corresponds' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.EuropeanRegisterNetwork.Supplier.operatorAt' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.EuropeanRegisterNetwork.Transformation.certificateBasis' does not depend on any axioms
-'GermanLegalLean.HGB.FieldCommercialAuthority.Examples.accepting_payment_requires_collection_authority_in_force' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.FieldCommercialAuthority.Examples.closing_power_does_not_cover_changes_or_post_contract_extension' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.FieldCommercialAuthority.Examples.evidence_preservation_depends_on_existing_right_of_the_principal' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.FieldCommercialAuthority.Examples.section_54_applies_to_agents_and_entrusted_external_employees' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.FieldCommercialAuthority.Examples.statutory_reception_covers_defect_notices_and_reservations' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.FieldCommercialAuthority.ExtraPower.covers' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.FieldCommercialAuthority.Review.appliesSection54' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.FieldCommercialAuthority.Review.closingPowerInsufficient' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.FieldCommercialAuthority.Review.mayAmend' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.FieldCommercialAuthority.Review.mayClose' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.FieldCommercialAuthority.Review.mayCollect' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.FieldCommercialAuthority.Review.mayPreserveEvidence' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.FieldCommercialAuthority.Review.mayReceiveNotice' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.FieldCommercialAuthority.Role.inScope' does not depend on any axioms
+gllRule GermanLegalLean.HGB.FieldCommercialAuthority.ExtraPower.covers : Unit
+gllRule GermanLegalLean.HGB.FieldCommercialAuthority.Review.appliesSection54 : Unit
+gllRule GermanLegalLean.HGB.FieldCommercialAuthority.Review.closingPowerInsufficient : Unit
+gllRule GermanLegalLean.HGB.FieldCommercialAuthority.Review.mayAmend : Unit
+gllRule GermanLegalLean.HGB.FieldCommercialAuthority.Review.mayClose : Unit
+gllRule GermanLegalLean.HGB.FieldCommercialAuthority.Review.mayCollect : Unit
+gllRule GermanLegalLean.HGB.FieldCommercialAuthority.Review.mayPreserveEvidence : Unit
+gllRule GermanLegalLean.HGB.FieldCommercialAuthority.Review.mayReceiveNotice : Unit
+gllRule GermanLegalLean.HGB.FieldCommercialAuthority.Role.inScope : Unit
 gllRule GermanLegalLean.HGB.FirmContinuationOnAcquisition.ConsentingParty.mayConsent : Unit
 gllRule GermanLegalLean.HGB.FirmContinuationOnAcquisition.Continuation.allowedAfterAcquisition : Unit
 gllRule GermanLegalLean.HGB.FirmContinuationOnAcquisition.Continuation.allowedAfterTemporaryTakeover : Unit
@@ -1457,37 +1442,16 @@ gllRule GermanLegalLean.HGB.FirmRegisterChanges.UpdateApplication.reportsExtinct
 gllRule GermanLegalLean.HGB.FirmTransferWithBusiness.Disposition.alienatesFirm : Unit
 gllRule GermanLegalLean.HGB.FirmTransferWithBusiness.FirmDisposition.isolatedTransferProhibited : Unit
 gllRule GermanLegalLean.HGB.FirmTransferWithBusiness.FirmDisposition.transfersBusinessWithFirm : Unit
-gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.applicant : Unit
-gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.branchData : Unit
-gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.existence : Unit
-gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.homeRegistration : Unit
-gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.inScope : Unit
-gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.legalForm : Unit
-gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.representatives : Unit
-gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.thirdCountryLawIndicated : Unit
-gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.CapitalBranch.inScope : Unit
-gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.CapitalBranch.thirdCountryLaw : Unit
-gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.CentralFilingChoice.allowed : Unit
-gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.CrossReferenceFiling.complies : Unit
-gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ForeignCompanyAcknowledgment.complies : Unit
-gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ForeignCompanyNotice.correctCourt : Unit
-gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ForeignCompanyNotice.courtReceived : Unit
-gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ForeignCompanyNotice.forwardingRequired : Unit
-gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.InsolvencyFiling.reportRequired : Unit
-gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.InsolvencyFiling.responsibleReporter : Unit
-gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.MissingAmendmentApplication.requestRequired : Unit
-gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.PermanentRepresentative.documented : Unit
-gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ReceivingAgent.mayRegister : Unit
-gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ReceivingAgentService.allowed : Unit
-gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.RegisteredAgentAuthority.continuesAgainstThirdParty : Unit
-gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.RegisteredAgentAuthority.knowledgeBarsReliance : Unit
-gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.RegisteredAgentAuthority.publishedDeletion : Unit
-gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.RegisteredAgentAuthority.relianceContext : Unit
-gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.RepresentativeChange.mustReport : Unit
-gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.RepresentativeService.allowed : Unit
-gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ThirdCountryRepresentativeCheck.complies : Unit
-gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ThirdCountryRepresentativeCheck.disqualified : Unit
-gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ThirdCountryRepresentativeCheck.required : Unit
+gllProof
+  GermanLegalLean.HGB.FieldCommercialAuthority.Examples.accepting_payment_requires_collection_authority_in_force : Unit
+gllProof
+  GermanLegalLean.HGB.FieldCommercialAuthority.Examples.closing_power_does_not_cover_changes_or_post_contract_extension : Unit
+gllProof
+  GermanLegalLean.HGB.FieldCommercialAuthority.Examples.evidence_preservation_depends_on_existing_right_of_the_principal : Unit
+gllProof
+  GermanLegalLean.HGB.FieldCommercialAuthority.Examples.section_54_applies_to_agents_and_entrusted_external_employees : Unit
+gllProof
+  GermanLegalLean.HGB.FieldCommercialAuthority.Examples.statutory_reception_covers_defect_notices_and_reservations : Unit
 gllProof
   GermanLegalLean.HGB.FirmContinuationOnAcquisition.Examples.the_acquisition_must_cover_the_existing_commercial_business : Unit
 gllProof
@@ -1527,16 +1491,25 @@ gllProof
   GermanLegalLean.HGB.FirmRegisterChanges.Examples.valid_filing_checks_each_changed_fact_and_the_correct_register_application : Unit
 gllProof
   GermanLegalLean.HGB.FirmTransferWithBusiness.Examples.a_firm_cannot_be_alienated_separately_from_the_business_it_identifies : Unit
-gllProof
-  GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Examples.application_matches_corporate_form_court_and_required_information : Unit
-gllProof
-  GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Examples.authority_and_service_follow_registration_publication_and_actual_knowledge : Unit
-gllProof
-  GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Examples.bris_review_checks_the_filing_at_court_receipt_time : Unit
-gllProof
-  GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Examples.central_filing_requires_correct_cross_reference_for_each_other_branch : Unit
-gllProof
-  GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Examples.representative_changes_disqualification_and_insolvency_are_distinct : Unit
+'GermanLegalLean.HGB.FieldCommercialAuthority.Examples.accepting_payment_requires_collection_authority_in_force' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.FieldCommercialAuthority.Examples.closing_power_does_not_cover_changes_or_post_contract_extension' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.FieldCommercialAuthority.Examples.evidence_preservation_depends_on_existing_right_of_the_principal' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.FieldCommercialAuthority.Examples.section_54_applies_to_agents_and_entrusted_external_employees' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.FieldCommercialAuthority.Examples.statutory_reception_covers_defect_notices_and_reservations' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.FieldCommercialAuthority.ExtraPower.covers' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.FieldCommercialAuthority.Review.appliesSection54' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.FieldCommercialAuthority.Review.closingPowerInsufficient' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.FieldCommercialAuthority.Review.mayAmend' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.FieldCommercialAuthority.Review.mayClose' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.FieldCommercialAuthority.Review.mayCollect' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.FieldCommercialAuthority.Review.mayPreserveEvidence' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.FieldCommercialAuthority.Review.mayReceiveNotice' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.FieldCommercialAuthority.Role.inScope' does not depend on any axioms
 'GermanLegalLean.HGB.FirmContinuationOnAcquisition.ConsentingParty.mayConsent' does not depend on any axioms
 'GermanLegalLean.HGB.FirmContinuationOnAcquisition.Continuation.allowedAfterAcquisition' depends on axioms: [propext,
  Quot.sound]
@@ -1644,63 +1617,37 @@ gllProof
  Quot.sound]
 'GermanLegalLean.HGB.FirmTransferWithBusiness.FirmDisposition.transfersBusinessWithFirm' depends on axioms: [propext,
  Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.applicant' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.branchData' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.existence' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.homeRegistration' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.inScope' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.legalForm' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.representatives' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.thirdCountryLawIndicated' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.CapitalBranch.inScope' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.CapitalBranch.thirdCountryLaw' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.CentralFilingChoice.allowed' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.CrossReferenceFiling.complies' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Examples.application_matches_corporate_form_court_and_required_information' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Examples.authority_and_service_follow_registration_publication_and_actual_knowledge' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Examples.bris_review_checks_the_filing_at_court_receipt_time' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Examples.central_filing_requires_correct_cross_reference_for_each_other_branch' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Examples.representative_changes_disqualification_and_insolvency_are_distinct' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ForeignCompanyAcknowledgment.complies' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ForeignCompanyNotice.correctCourt' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ForeignCompanyNotice.courtReceived' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ForeignCompanyNotice.forwardingRequired' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.InsolvencyFiling.reportRequired' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.InsolvencyFiling.responsibleReporter' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.MissingAmendmentApplication.requestRequired' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.PermanentRepresentative.documented' does not depend on any axioms
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ReceivingAgent.mayRegister' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ReceivingAgentService.allowed' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.RegisteredAgentAuthority.continuesAgainstThirdParty' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.RegisteredAgentAuthority.knowledgeBarsReliance' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.RegisteredAgentAuthority.publishedDeletion' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.RegisteredAgentAuthority.relianceContext' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.RepresentativeChange.mustReport' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.RepresentativeService.allowed' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ThirdCountryRepresentativeCheck.complies' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ThirdCountryRepresentativeCheck.disqualified' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ThirdCountryRepresentativeCheck.required' depends on axioms: [propext,
- Quot.sound]
+gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.applicant : Unit
+gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.branchData : Unit
+gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.existence : Unit
+gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.homeRegistration : Unit
+gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.inScope : Unit
+gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.legalForm : Unit
+gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.representatives : Unit
+gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.thirdCountryLawIndicated : Unit
+gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.CapitalBranch.inScope : Unit
+gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.CapitalBranch.thirdCountryLaw : Unit
+gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.CentralFilingChoice.allowed : Unit
+gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.CrossReferenceFiling.complies : Unit
+gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ForeignCompanyAcknowledgment.complies : Unit
+gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ForeignCompanyNotice.correctCourt : Unit
+gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ForeignCompanyNotice.courtReceived : Unit
+gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ForeignCompanyNotice.forwardingRequired : Unit
+gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.InsolvencyFiling.reportRequired : Unit
+gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.InsolvencyFiling.responsibleReporter : Unit
+gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.MissingAmendmentApplication.requestRequired : Unit
+gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.PermanentRepresentative.documented : Unit
+gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ReceivingAgent.mayRegister : Unit
+gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ReceivingAgentService.allowed : Unit
+gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.RegisteredAgentAuthority.continuesAgainstThirdParty : Unit
+gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.RegisteredAgentAuthority.knowledgeBarsReliance : Unit
+gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.RegisteredAgentAuthority.publishedDeletion : Unit
+gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.RegisteredAgentAuthority.relianceContext : Unit
+gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.RepresentativeChange.mustReport : Unit
+gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.RepresentativeService.allowed : Unit
+gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ThirdCountryRepresentativeCheck.complies : Unit
+gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ThirdCountryRepresentativeCheck.disqualified : Unit
+gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ThirdCountryRepresentativeCheck.required : Unit
 gllRule GermanLegalLean.HGB.ForeignCompanyBranchRegistration.BranchProcess.venue : Unit
 gllRule GermanLegalLean.HGB.ForeignCompanyBranchRegistration.CorrespondingRules.applies : Unit
 gllRule GermanLegalLean.HGB.ForeignCompanyBranchRegistration.CorrespondingRules.inScope : Unit
@@ -1823,11 +1770,16 @@ gllRule GermanLegalLean.HGB.InsolvencyRegister.DebtorReview.recordExOfficio : Un
 gllRule GermanLegalLean.HGB.InsolvencyRegister.DebtorReview.scope : Unit
 gllRule GermanLegalLean.HGB.InsolvencyRegister.DisposalRestriction.qualifies : Unit
 gllRule GermanLegalLean.HGB.InsolvencyRegister.Event.covered : Unit
-gllRule GermanLegalLean.HGB.InterEmployerHiringRestraints.Review.hiringBar : Unit
-gllRule GermanLegalLean.HGB.InterEmployerHiringRestraints.Review.mayWithdraw : Unit
-gllRule GermanLegalLean.HGB.InterEmployerHiringRestraints.Review.ordinaryAncillaryTermExceeded : Unit
-gllRule GermanLegalLean.HGB.InterEmployerHiringRestraints.Review.proceduralBar : Unit
-gllRule GermanLegalLean.HGB.InterEmployerHiringRestraints.Review.scope : Unit
+gllProof
+  GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Examples.application_matches_corporate_form_court_and_required_information : Unit
+gllProof
+  GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Examples.authority_and_service_follow_registration_publication_and_actual_knowledge : Unit
+gllProof
+  GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Examples.bris_review_checks_the_filing_at_court_receipt_time : Unit
+gllProof
+  GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Examples.central_filing_requires_correct_cross_reference_for_each_other_branch : Unit
+gllProof
+  GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Examples.representative_changes_disqualification_and_insolvency_are_distinct : Unit
 gllProof
   GermanLegalLean.HGB.ForeignCompanyBranchRegistration.Examples.corresponding_rules_leave_room_for_necessary_foreign_law_deviations_and_special_company_forms : Unit
 gllProof
@@ -1890,8 +1842,63 @@ gllProof
   GermanLegalLean.HGB.InsolvencyRegister.Examples.section_fifteen_is_excluded_for_insolvency_facts_even_if_unpublished_or_wrong : Unit
 gllProof
   GermanLegalLean.HGB.InsolvencyRegister.Examples.self_administration_termination_and_supervision_are_covered_by_the_catalogue : Unit
-gllProof GermanLegalLean.HGB.InterEmployerHiringRestraints.Examples.actions_defences_and_ancillary_restraints : Unit
-gllProof GermanLegalLean.HGB.InterEmployerHiringRestraints.Examples.withdrawal_for_either_employer_only : Unit
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.applicant' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.branchData' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.existence' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.homeRegistration' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.inScope' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.legalForm' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.representatives' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.thirdCountryLawIndicated' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.CapitalBranch.inScope' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.CapitalBranch.thirdCountryLaw' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.CentralFilingChoice.allowed' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.CrossReferenceFiling.complies' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Examples.application_matches_corporate_form_court_and_required_information' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Examples.authority_and_service_follow_registration_publication_and_actual_knowledge' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Examples.bris_review_checks_the_filing_at_court_receipt_time' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Examples.central_filing_requires_correct_cross_reference_for_each_other_branch' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Examples.representative_changes_disqualification_and_insolvency_are_distinct' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ForeignCompanyAcknowledgment.complies' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ForeignCompanyNotice.correctCourt' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ForeignCompanyNotice.courtReceived' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ForeignCompanyNotice.forwardingRequired' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.InsolvencyFiling.reportRequired' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.InsolvencyFiling.responsibleReporter' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.MissingAmendmentApplication.requestRequired' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.PermanentRepresentative.documented' does not depend on any axioms
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ReceivingAgent.mayRegister' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ReceivingAgentService.allowed' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.RegisteredAgentAuthority.continuesAgainstThirdParty' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.RegisteredAgentAuthority.knowledgeBarsReliance' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.RegisteredAgentAuthority.publishedDeletion' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.RegisteredAgentAuthority.relianceContext' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.RepresentativeChange.mustReport' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.RepresentativeService.allowed' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ThirdCountryRepresentativeCheck.complies' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ThirdCountryRepresentativeCheck.disqualified' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.ThirdCountryRepresentativeCheck.required' depends on axioms: [propext,
+ Quot.sound]
 'GermanLegalLean.HGB.ForeignCompanyBranchRegistration.BranchProcess.venue' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.ForeignCompanyBranchRegistration.CorrespondingRules.applies' depends on axioms: [propext,
  Quot.sound]
@@ -2124,17 +2131,12 @@ gllProof GermanLegalLean.HGB.InterEmployerHiringRestraints.Examples.withdrawal_f
  Quot.sound]
 'GermanLegalLean.HGB.InsolvencyRegister.Examples.self_administration_termination_and_supervision_are_covered_by_the_catalogue' depends on axioms: [propext,
  Quot.sound]
-'GermanLegalLean.HGB.InterEmployerHiringRestraints.Examples.actions_defences_and_ancillary_restraints' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.InterEmployerHiringRestraints.Examples.withdrawal_for_either_employer_only' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.InterEmployerHiringRestraints.Review.hiringBar' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.InterEmployerHiringRestraints.Review.mayWithdraw' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.InterEmployerHiringRestraints.Review.ordinaryAncillaryTermExceeded' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.InterEmployerHiringRestraints.Review.proceduralBar' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.InterEmployerHiringRestraints.Review.scope' depends on axioms: [propext, Quot.sound]
 gllRule GermanLegalLean.BGB.Representation.permissibleRecipient : Unit
+gllRule GermanLegalLean.HGB.InterEmployerHiringRestraints.Review.hiringBar : Unit
+gllRule GermanLegalLean.HGB.InterEmployerHiringRestraints.Review.mayWithdraw : Unit
+gllRule GermanLegalLean.HGB.InterEmployerHiringRestraints.Review.ordinaryAncillaryTermExceeded : Unit
+gllRule GermanLegalLean.HGB.InterEmployerHiringRestraints.Review.proceduralBar : Unit
+gllRule GermanLegalLean.HGB.InterEmployerHiringRestraints.Review.scope : Unit
 gllRule GermanLegalLean.HGB.LegalEntityRegisterChanges.DocumentReference.suffices : Unit
 gllRule GermanLegalLean.HGB.LegalEntityRegisterChanges.RegisterEntry.particularsChanged : Unit
 gllRule GermanLegalLean.HGB.LegalEntityRegisterChanges.Review.insolvencyCase : Unit
@@ -2205,14 +2207,8 @@ gllRule GermanLegalLean.HGB.ProcurationLimits.Review.enumeratedLimitIneffective 
 gllRule GermanLegalLean.HGB.ProcurationLimits.Review.externalAuthority : Unit
 gllRule GermanLegalLean.HGB.ProcurationLimits.Review.ineffectiveAgainstThirdParty : Unit
 gllRule GermanLegalLean.HGB.ProcurationLimits.Review.suffixDistinguishes : Unit
-gllRule GermanLegalLean.HGB.ProcurationRegistration.Application.reportsCollectiveGrant : Unit
-gllRule GermanLegalLean.HGB.ProcurationRegistration.Application.reportsExtinction : Unit
-gllRule GermanLegalLean.HGB.ProcurationRegistration.Application.reportsGrant : Unit
-gllRule GermanLegalLean.HGB.ProcurationRegistration.Application.validlyFiled : Unit
-gllRule GermanLegalLean.HGB.ProcurationRegistration.ExtinctionReliance.protected : Unit
-gllRule GermanLegalLean.HGB.ProcurationRegistration.Review.collectiveDuty : Unit
-gllRule GermanLegalLean.HGB.ProcurationRegistration.Review.extinctionDuty : Unit
-gllRule GermanLegalLean.HGB.ProcurationRegistration.Review.grantDuty : Unit
+gllProof GermanLegalLean.HGB.InterEmployerHiringRestraints.Examples.actions_defences_and_ancillary_restraints : Unit
+gllProof GermanLegalLean.HGB.InterEmployerHiringRestraints.Examples.withdrawal_for_either_employer_only : Unit
 gllProof
   GermanLegalLean.HGB.LegalEntityRegisterChanges.Examples.admissible_reporting_depends_on_actual_register_changes_and_dissolution_cause : Unit
 gllProof
@@ -2270,15 +2266,17 @@ gllProof
   GermanLegalLean.HGB.ProcurationLimits.Examples.only_a_proved_distinctly_firmed_establishment_can_limit_external_scope : Unit
 gllProof
   GermanLegalLean.HGB.ProcurationLimits.Examples.operative_suffix_identifies_branch_and_is_part_of_firm_actually_used : Unit
-gllProof
-  GermanLegalLean.HGB.ProcurationRegistration.Examples.collective_grant_requires_disclosure_of_collective_mode : Unit
-gllProof
-  GermanLegalLean.HGB.ProcurationRegistration.Examples.extinction_duty_requires_actual_end_and_same_certified_filing : Unit
-gllProof
-  GermanLegalLean.HGB.ProcurationRegistration.Examples.grant_duty_follows_effective_appointment_before_any_filing : Unit
-gllProof
-  GermanLegalLean.HGB.ProcurationRegistration.Examples.omission_may_protect_third_party_despite_material_extinction : Unit
 'GermanLegalLean.BGB.Representation.permissibleRecipient' does not depend on any axioms
+'GermanLegalLean.HGB.InterEmployerHiringRestraints.Examples.actions_defences_and_ancillary_restraints' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.InterEmployerHiringRestraints.Examples.withdrawal_for_either_employer_only' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.InterEmployerHiringRestraints.Review.hiringBar' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.InterEmployerHiringRestraints.Review.mayWithdraw' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.InterEmployerHiringRestraints.Review.ordinaryAncillaryTermExceeded' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.InterEmployerHiringRestraints.Review.proceduralBar' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.InterEmployerHiringRestraints.Review.scope' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.LegalEntityRegisterChanges.DocumentReference.suffices' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.LegalEntityRegisterChanges.Examples.admissible_reporting_depends_on_actual_register_changes_and_dissolution_cause' depends on axioms: [propext,
  Quot.sound]
@@ -2416,23 +2414,14 @@ gllProof
 'GermanLegalLean.HGB.ProcurationLimits.Review.externalAuthority' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.ProcurationLimits.Review.ineffectiveAgainstThirdParty' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.ProcurationLimits.Review.suffixDistinguishes' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ProcurationRegistration.Application.reportsCollectiveGrant' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ProcurationRegistration.Application.reportsExtinction' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ProcurationRegistration.Application.reportsGrant' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ProcurationRegistration.Application.validlyFiled' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ProcurationRegistration.Examples.collective_grant_requires_disclosure_of_collective_mode' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ProcurationRegistration.Examples.extinction_duty_requires_actual_end_and_same_certified_filing' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ProcurationRegistration.Examples.grant_duty_follows_effective_appointment_before_any_filing' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ProcurationRegistration.Examples.omission_may_protect_third_party_despite_material_extinction' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.ProcurationRegistration.ExtinctionReliance.protected' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ProcurationRegistration.Review.collectiveDuty' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ProcurationRegistration.Review.extinctionDuty' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.ProcurationRegistration.Review.grantDuty' depends on axioms: [propext, Quot.sound]
+gllRule GermanLegalLean.HGB.ProcurationRegistration.Application.reportsCollectiveGrant : Unit
+gllRule GermanLegalLean.HGB.ProcurationRegistration.Application.reportsExtinction : Unit
+gllRule GermanLegalLean.HGB.ProcurationRegistration.Application.reportsGrant : Unit
+gllRule GermanLegalLean.HGB.ProcurationRegistration.Application.validlyFiled : Unit
+gllRule GermanLegalLean.HGB.ProcurationRegistration.ExtinctionReliance.protected : Unit
+gllRule GermanLegalLean.HGB.ProcurationRegistration.Review.collectiveDuty : Unit
+gllRule GermanLegalLean.HGB.ProcurationRegistration.Review.extinctionDuty : Unit
+gllRule GermanLegalLean.HGB.ProcurationRegistration.Review.grantDuty : Unit
 gllRule GermanLegalLean.HGB.ProcurationScope.Review.authorised : Unit
 gllRule GermanLegalLean.HGB.ProcurationScope.Review.baseScope : Unit
 gllRule GermanLegalLean.HGB.ProcurationScope.Review.procurationOperates : Unit
@@ -2482,12 +2471,14 @@ gllRule GermanLegalLean.HGB.RegistrationByJudgment.ProhibitionObjection.barsRegi
 gllRule GermanLegalLean.HGB.RegistrationByJudgment.ProhibitionObjection.prohibitingTitle : Unit
 gllRule GermanLegalLean.HGB.RegistrationByJudgment.RevocationApplication.correctlyRecorded : Unit
 gllRule GermanLegalLean.HGB.RegistrationByJudgment.RevocationApplication.recordRequired : Unit
-gllRule GermanLegalLean.HGB.ShopAuthority.Act.isReceipt : Unit
-gllRule GermanLegalLean.HGB.ShopAuthority.Premises.qualifies : Unit
-gllRule GermanLegalLean.HGB.ShopAuthority.Review.apparentReceiptAuthority : Unit
-gllRule GermanLegalLean.HGB.ShopAuthority.Review.apparentSaleAuthority : Unit
-gllRule GermanLegalLean.HGB.ShopAuthority.Review.relianceAllowed : Unit
-gllRule GermanLegalLean.HGB.ShopAuthority.Review.scope : Unit
+gllProof
+  GermanLegalLean.HGB.ProcurationRegistration.Examples.collective_grant_requires_disclosure_of_collective_mode : Unit
+gllProof
+  GermanLegalLean.HGB.ProcurationRegistration.Examples.extinction_duty_requires_actual_end_and_same_certified_filing : Unit
+gllProof
+  GermanLegalLean.HGB.ProcurationRegistration.Examples.grant_duty_follows_effective_appointment_before_any_filing : Unit
+gllProof
+  GermanLegalLean.HGB.ProcurationRegistration.Examples.omission_may_protect_third_party_despite_material_extinction : Unit
 gllProof
   GermanLegalLean.HGB.ProcurationScope.Examples.general_scope_covers_both_legal_contexts_while_procuration_is_effective : Unit
 gllProof
@@ -2527,10 +2518,23 @@ gllProof
   GermanLegalLean.HGB.RegistrationByJudgment.Examples.later_reversal_is_noted_on_request_for_the_existing_entry : Unit
 gllProof
   GermanLegalLean.HGB.RegistrationByJudgment.Examples.only_a_qualifying_ruling_on_the_same_matter_substitutes_for_the_missing_party : Unit
-gllProof
-  GermanLegalLean.HGB.ShopAuthority.Examples.customary_receipts_cover_payments_goods_and_related_declarations : Unit
-gllProof GermanLegalLean.HGB.ShopAuthority.Examples.customary_sales_require_qualifying_premises_and_owner_assent : Unit
-gllProof GermanLegalLean.HGB.ShopAuthority.Examples.knowledge_or_chargeable_ignorance_defeats_apparent_authority : Unit
+'GermanLegalLean.HGB.ProcurationRegistration.Application.reportsCollectiveGrant' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ProcurationRegistration.Application.reportsExtinction' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ProcurationRegistration.Application.reportsGrant' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ProcurationRegistration.Application.validlyFiled' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ProcurationRegistration.Examples.collective_grant_requires_disclosure_of_collective_mode' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ProcurationRegistration.Examples.extinction_duty_requires_actual_end_and_same_certified_filing' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ProcurationRegistration.Examples.grant_duty_follows_effective_appointment_before_any_filing' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ProcurationRegistration.Examples.omission_may_protect_third_party_despite_material_extinction' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ProcurationRegistration.ExtinctionReliance.protected' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ProcurationRegistration.Review.collectiveDuty' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ProcurationRegistration.Review.extinctionDuty' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ProcurationRegistration.Review.grantDuty' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.ProcurationScope.Examples.general_scope_covers_both_legal_contexts_while_procuration_is_effective' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.ProcurationScope.Examples.third_party_land_requires_explicit_choice_of_interpretation_if_no_special_grant_exists' depends on axioms: [propext,
@@ -2631,6 +2635,29 @@ gllProof GermanLegalLean.HGB.ShopAuthority.Examples.knowledge_or_chargeable_igno
  Quot.sound]
 'GermanLegalLean.HGB.RegistrationByJudgment.RevocationApplication.recordRequired' depends on axioms: [propext,
  Quot.sound]
+gllRule GermanLegalLean.HGB.ShopAuthority.Act.isReceipt : Unit
+gllRule GermanLegalLean.HGB.ShopAuthority.Premises.qualifies : Unit
+gllRule GermanLegalLean.HGB.ShopAuthority.Review.apparentReceiptAuthority : Unit
+gllRule GermanLegalLean.HGB.ShopAuthority.Review.apparentSaleAuthority : Unit
+gllRule GermanLegalLean.HGB.ShopAuthority.Review.relianceAllowed : Unit
+gllRule GermanLegalLean.HGB.ShopAuthority.Review.scope : Unit
+gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PenaltyReview.mayImpose : Unit
+gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.cessation : Unit
+gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.damagesPreserved : Unit
+gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.ProhibitionOrder.mayProceed : Unit
+gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.Use.unlawful : Unit
+gllProof
+  GermanLegalLean.HGB.ShopAuthority.Examples.customary_receipts_cover_payments_goods_and_related_declarations : Unit
+gllProof GermanLegalLean.HGB.ShopAuthority.Examples.customary_sales_require_qualifying_premises_and_owner_assent : Unit
+gllProof GermanLegalLean.HGB.ShopAuthority.Examples.knowledge_or_chargeable_ignorance_defeats_apparent_authority : Unit
+gllProof
+  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.civil_claim_needs_direct_impact_and_is_independent_of_register_enforcement : Unit
+gllProof
+  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.independent_damages_can_remain_without_a_cessation_claim : Unit
+gllProof
+  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.penalty_requires_effective_notice_resolution_of_objection_and_later_misuse : Unit
+gllProof
+  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.register_court_may_proceed_against_firm_use_without_entitlement : Unit
 'GermanLegalLean.HGB.ShopAuthority.Act.isReceipt' does not depend on any axioms
 'GermanLegalLean.HGB.ShopAuthority.Examples.customary_receipts_cover_payments_goods_and_related_declarations' depends on axioms: [propext,
  Quot.sound]
@@ -2643,19 +2670,6 @@ gllProof GermanLegalLean.HGB.ShopAuthority.Examples.knowledge_or_chargeable_igno
 'GermanLegalLean.HGB.ShopAuthority.Review.apparentSaleAuthority' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.ShopAuthority.Review.relianceAllowed' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.ShopAuthority.Review.scope' depends on axioms: [propext, Quot.sound]
-gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PenaltyReview.mayImpose : Unit
-gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.cessation : Unit
-gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.damagesPreserved : Unit
-gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.ProhibitionOrder.mayProceed : Unit
-gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.Use.unlawful : Unit
-gllProof
-  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.civil_claim_needs_direct_impact_and_is_independent_of_register_enforcement : Unit
-gllProof
-  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.independent_damages_can_remain_without_a_cessation_claim : Unit
-gllProof
-  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.penalty_requires_effective_notice_resolution_of_objection_and_later_misuse : Unit
-gllProof
-  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.register_court_may_proceed_against_firm_use_without_entitlement : Unit
 'GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.civil_claim_needs_direct_impact_and_is_independent_of_register_enforcement' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.independent_damages_can_remain_without_a_cessation_claim' depends on axioms: [propext,

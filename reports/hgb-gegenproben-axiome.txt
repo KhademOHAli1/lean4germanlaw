@@ -376,3 +376,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.employee_75g_irrelevant_restriction_and_negligence' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.employee82a_bbig_entitlement_survives_unknown_contract_pay' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.employee82a_unknown_pay_does_not_authorize_form_referral' depends on axioms: [propext,
+ Quot.sound]

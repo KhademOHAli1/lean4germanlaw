@@ -161,6 +161,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 75g nutzt die Handlungstypen des § 55 Abs. 4 für den Außendienstvermittler und das bestehende Modell der Beschränkungen einer Handlungsvollmacht. Die Fälle unterscheiden Mängelerklärung, Zurverfügungstellung, Beweissicherung und Geschäftsabschluss. Eine Beschränkung muss die geprüfte Handlung treffen und dem Dritten bekannt oder erkennbar sein. [Quellenakte](../sources/hgb-packages/employee-mediation-authority.json)
 
+§ 82a verknüpft die unentgeltliche kaufmännische Ausbildung mit dem Entgeltbezug der einzelnen Wettbewerbsregel. Die Fallproben unterscheiden ausstehende Zahlung und fehlenden Anspruch anhand der §§ 17 und 26 BBiG. [Quellenakte](../sources/hgb-packages/commercial-trainee-covenant.json)
+
 ## Aufrufe
 
 ```bash
