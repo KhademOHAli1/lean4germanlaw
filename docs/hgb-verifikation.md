@@ -31,6 +31,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 9a prüft die Voraussetzungen und Wirkungen der Beleihung, das Dienstsiegel und die getrennten Regelungswege für Datenübermittlung und Registerbetrieb. Die Gegenproben prüfen den Ablauf der Befristung, das Verhältnis von Bundesratszustimmung und Einvernehmen des Bundesministeriums der Finanzen sowie die Eignung des Beliehenen bei einer kürzeren Befristung. Die Fälle unterscheiden den regulären Mindestzeitraum von der rechtlich begründeten Ausnahme. [Quellenakte](../sources/hgb-packages/company-register-authority.json) · [BGBl. 2025 I Nr. 366](../sources/originals/bgbl-2025-i-366/regelungstext.pdf)
 
+§ 9b prüft den öffentlichen Zugang über das Europäische Justizportal, die EUID und die Meldungen zwischen den Registern. Die Gegenproben betreffen unzuständige Übermittlung von Rechnungslegungsdaten, eine gleichlautende Eintragungsnummer in einem anderen Register, die Zuordnung zur inländischen Zweigniederlassung und die zeitliche Reihenfolge der Offenlegung und Übermittlung. Das UmRUG belegt die Erweiterung zum 1. März 2023. EU-Richtlinie und Durchführungsverordnung sind mit amtlichen PDFs und Fundstellen gebunden. [Quellenakte](../sources/hgb-packages/european-register-network.json) · [BGBl. 2023 I Nr. 51](../sources/originals/bgbl-2023-i-51/regelungstext.pdf)
+
 ## Aufrufe
 
 ```bash

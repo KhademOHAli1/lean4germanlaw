@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-11 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 76 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 11 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 11 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+12 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 104 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 12 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 12 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 38 Beweisterme und 104 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 183 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 44 Beweisterme und 130 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 281 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 76 der 76 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 104 der 104 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 11 | 103 |
+| 1 · Handelsstand | 114 | 12 | 102 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -355,6 +355,138 @@ Für 76 der 76 modellierten Paketaussagen enthalten die ausdrücklich zugeordnet
 | `hgb-company-register-deposit-certification` | Elektronische Beglaubigung wird für eine nur hinterlegte Unterlage beantragt. | — | 3 | 0 |
 | `hgb-company-register-section-nine-c` | Das Ersuchen fällt unter den gesetzlich geregelten Austausch über Disqualifikationen. | Der nach § 9c qualifizierte Informationsaustausch gehört zur Registerführung | 0 | 0 |
 | `hgb-company-register-other-exchange` | Das Ersuchen fällt außerhalb des Informationsaustauschs nach § 9c. | — | 1 | 0 |
+
+## Zugang und Austausch über das Europäische System der Registervernetzung
+
+[Quellenzuordnung](../sources/hgb-packages/european-register-network.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/EuropeanRegisterNetworkCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 9b | 28 | 28 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Prüfung bindet den Zugang und den Registeraustausch an denselben Rechtsträger, seine Unterlage oder Eintragung und den nach § 9b Abs. 1 Satz 1 erfassten Rechtsraum.
+- Anhang Nr. 9 der Durchführungsverordnung (EU) 2021/1042 liefert die Mindeststruktur der EUID. ISO-Konformität, tatsächliche Vergabe der Kennung und technische Formatvalidierung sind eigene Belege. Die Prüfziffer ist optional.
+- Ausstellung der Umwandlungsbescheinigung, Wirksamkeit der grenzüberschreitenden Maßnahme, Informations- und Übermittlungsfreigaben, Richtlinienumsetzung und technische BRIS-Verfahren werden für den konkreten Fall vorausgesetzt und belegt.
+- Die Pflicht zur Rechnungslegungsübermittlung setzt die Offenlegung der Änderung voraus. Schuldhaftes Zögern und technische Konformität werden gesondert beurteilt. Die eingehende Meldung verlangt den BRIS-Eingang und eine inländische Zweigniederlassung; ein Folgehinweis nach § 325a Abs. 4 gehört zu einem eigenen Paket.
+- Das UmRUG-Änderungsblatt verankert die ab 1. März 2023 geltende Erweiterung. Die alte Fassung und ausländisches Übergangsrecht werden hier nicht abgeleitet.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 8b (§ 8b Abs. 1 und Abs. 2 Nr. 4 HGB), § 9 (§ 9 Abs. 1 Satz 3 bis 5 HGB), § 325 (§ 325 Abs. 1 und Abs. 1b Satz 1 HGB), § 325a (§ 325a Abs. 4 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- HRV § 9 (§ 9 Abs. 1 HRV, unbeschränkt einsehbare Registerdokumente), § 13 (§ 13 Abs. 1 HRV, Registerblatt), § 33 (§ 33 Abs. 1 HRV, Registerbekanntmachungen). [Archiv](../sources/originals/hdlregvfg-gii-xml-20260506180030/hdlregvfg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hdlregvfg/xml.zip)
+- UmwG § 316 (§ 316 Abs. 1 Satz 4 UmwG), § 329 (§ 329 Satz 3 UmwG), § 343 (§ 343 Abs. 1 Satz 4 UmwG). [Archiv](../sources/originals/umwg-gii-xml-20241231222418/umwg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/umwg_1995/xml.zip)
+
+### Amtsblatt der Europäischen Union
+
+- Richtlinie (EU) 2017/1132, ABl. L 169 vom 30.6.2017, S. 46, Art. 22 Abs. 1 bis 3, Art. 22 Abs. 5. Originalurkunde zu Art. 22. Der HGB-Fall setzt den zeitlich anwendbaren Rechtsstand voraus. [Archiv](../sources/originals/eu-32017l1132/32017L1132.pdf) · [Amt für Veröffentlichungen](https://publications.europa.eu/resource/cellar/eba5bed3-5d59-11e7-954d-01aa75ed71a1.0004.01/DOC_1)
+- Durchführungsverordnung (EU) 2021/1042, ABl. L 225 vom 25.6.2021, S. 7, Art. 1 bis 3, Anhang Nr. 4.1, Anhang Nr. 4.2 bis 4.4, Anhang Nr. 6.1.2, Anhang Nr. 6.2.2, Anhang Nr. 6.3.2, Anhang Nr. 7 und 8, Anhang Nr. 9, Anhang Nr. 11. Art. 1 verweist auf den Anhang. Anwendbarkeit und Einhaltung der technischen Vorgaben werden für den einzelnen Vorgang festgestellt. [Archiv](../sources/originals/eu-32021r1042/32021R1042.pdf) · [Amt für Veröffentlichungen](https://publications.europa.eu/resource/celex/32021R1042.DEU)
+
+### Amtliche Verkündung und zeitliche Zuordnung
+
+- BGBl. 2023 I Nr. 51, Art. 6 Nr. 1 Buchst. a bis c UmRUG, Art. 25 Abs. 1 UmRUG. Art. 6 Nr. 1 UmRUG ändert § 9b ab dem 1. März 2023 nach Art. 25 Abs. 1. [Archiv](../sources/originals/bgbl-2023-i-51/regelungstext.pdf) · [Bundesgesetzblatt](https://www.recht.bund.de/bgbl/1/2023/51/regelungstext.pdf?__blob=publicationFile)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-european-register-entry` | Handelsregistereintragung | Die bezeichnete Unterlage gehört zum Zugangsbestand des Europäischen Justizportals · Der Zugang entspricht dem europäischen Zugänglichmachungsverfahren | 0 | 0 |
+| `hgb-european-register-entry-unrelated` | Unterlage betrifft einen anderen Rechtsträger. Prüfart: Handelsregistereintragung | — | 2 | 0 |
+| `hgb-european-register-notice` | Registerbekanntmachung | Die bezeichnete Unterlage gehört zum Zugangsbestand des Europäischen Justizportals · Der Zugang entspricht dem europäischen Zugänglichmachungsverfahren | 0 | 0 |
+| `hgb-european-register-notice-unrelated` | Unterlage betrifft einen anderen Rechtsträger. Prüfart: Registerbekanntmachung | — | 2 | 0 |
+| `hgb-european-register-filed-document` | Zum Handelsregister eingereichtes Dokument | Die bezeichnete Unterlage gehört zum Zugangsbestand des Europäischen Justizportals · Der Zugang entspricht dem europäischen Zugänglichmachungsverfahren | 0 | 0 |
+| `hgb-european-register-filed-document-unrelated` | Unterlage betrifft einen anderen Rechtsträger. Prüfart: Zum Handelsregister eingereichtes Dokument | — | 2 | 0 |
+| `hgb-european-register-accounts` | Unterlage der Rechnungslegung nach § 325 HGB | Die bezeichnete Unterlage gehört zum Zugangsbestand des Europäischen Justizportals · Der Zugang entspricht dem europäischen Zugänglichmachungsverfahren | 0 | 0 |
+| `hgb-european-register-accounts-unrelated` | Unterlage betrifft einen anderen Rechtsträger. Prüfart: Unterlage der Rechnungslegung nach § 325 HGB | — | 2 | 0 |
+| `hgb-european-register-merger-certificate` | Verschmelzungsbescheinigung nach § 316 Abs. 1 Satz 4 UmwG | Die bezeichnete Unterlage gehört zum Zugangsbestand des Europäischen Justizportals · Der Zugang entspricht dem europäischen Zugänglichmachungsverfahren | 0 | 0 |
+| `hgb-european-register-merger-certificate-unrelated` | Unterlage betrifft einen anderen Rechtsträger. Prüfart: Verschmelzungsbescheinigung nach § 316 Abs. 1 Satz 4 UmwG | — | 2 | 0 |
+| `hgb-european-register-division-certificate` | Spaltungsbescheinigung nach § 329 Satz 3 UmwG | Die bezeichnete Unterlage gehört zum Zugangsbestand des Europäischen Justizportals · Der Zugang entspricht dem europäischen Zugänglichmachungsverfahren | 0 | 0 |
+| `hgb-european-register-division-certificate-unrelated` | Unterlage betrifft einen anderen Rechtsträger. Prüfart: Spaltungsbescheinigung nach § 329 Satz 3 UmwG | — | 2 | 0 |
+| `hgb-european-register-conversion-certificate` | Formwechselbescheinigung nach § 343 Abs. 1 Satz 4 UmwG | Die bezeichnete Unterlage gehört zum Zugangsbestand des Europäischen Justizportals · Der Zugang entspricht dem europäischen Zugänglichmachungsverfahren | 0 | 0 |
+| `hgb-european-register-conversion-certificate-unrelated` | Unterlage betrifft einen anderen Rechtsträger. Prüfart: Formwechselbescheinigung nach § 343 Abs. 1 Satz 4 UmwG | — | 2 | 0 |
+| `hgb-european-register-foreign-eu-branch` | Eintragung betrifft Zweigniederlassung einer Gesellschaft aus einem anderen EU-Staat. | Die bezeichnete Unterlage gehört zum Zugangsbestand des Europäischen Justizportals · Der Zugang entspricht dem europäischen Zugänglichmachungsverfahren | 0 | 0 |
+| `hgb-european-register-third-country-branch` | Eintragung betrifft Zweigniederlassung einer Gesellschaft aus einem Drittstaat. | — | 2 | 0 |
+| `hgb-european-register-public-status-open` | Umfang der zulässigen öffentlichen Einsicht in die Unterlage ist ungeklärt. | — | 0 | 2 |
+| `hgb-european-register-portal-wrong-procedure` | Die Veröffentlichung entspricht dem vorgeschriebenen Portalverfahren nicht. | Die bezeichnete Unterlage gehört zum Zugangsbestand des Europäischen Justizportals | 1 | 0 |
+| `hgb-european-register-state-supplies` | Landeszuständigkeit und Bedarf zum Zugang über den EU-Suchdienst sind geklärt. | Zuständige Landesjustizverwaltung hat die erforderlichen Originalzugangsdaten zu übermitteln | 1 | 0 |
+| `hgb-european-register-wrong-state-supplies` | Eine unzuständige Landesjustizverwaltung soll übermitteln. | — | 2 | 0 |
+| `hgb-european-register-unnecessary-supply` | Zugang zu den Originaldaten erfordert die geplante Übermittlung nicht. | — | 2 | 0 |
+| `hgb-european-register-accounting-supply` | Unternehmensregister übermittelt Originalzugangsdaten für die Rechnungslegung. | Unternehmensregister hat die erforderlichen Rechnungslegungsdaten zu übermitteln | 1 | 0 |
+| `hgb-european-register-accounting-wrong-actor` | Eine Landesjustizverwaltung soll die Rechnungslegungsunterlagen liefern. | — | 2 | 0 |
+| `hgb-european-register-necessity-unresolved` | Erforderlichkeit der Übermittlung von Rechnungslegungsdaten ist offen. | — | 1 | 1 |
+| `hgb-european-register-competent-court` | Das zuständige Registergericht führt das Registerblatt und ordnet die EUID zu. | Für das Registerblatt zuständiges Gericht nimmt am EU-Austausch teil · Dem Rechtsträger ist eine einheitliche europäische Kennung zuzuordnen · Die zugeordnete EUID bezeichnet genau diesen Rechtsträger | 0 | 0 |
+| `hgb-european-register-foreign-court` | Ein fremdes Gericht beruft sich auf eine EUID mit falscher Registereintragungsnummer. | Dem Rechtsträger ist eine einheitliche europäische Kennung zuzuordnen | 2 | 0 |
+| `hgb-european-register-euid-missing` | Die EUID ist zuzuordnen, liegt aber im Beleg noch nicht vor. | Für das Registerblatt zuständiges Gericht nimmt am EU-Austausch teil · Dem Rechtsträger ist eine einheitliche europäische Kennung zuzuordnen | 0 | 1 |
+| `hgb-european-register-not-euid-scope` | Die Zweigniederlassung einer Drittstaatsgesellschaft fällt nicht in den Anwendungsbereich. | — | 3 | 0 |
+| `hgb-european-register-insolvency-opened` | Eintragung der Eröffnung eines Insolvenzverfahrens | Das Registergericht hat die Informationen zur zentralen Europäischen Plattform zu übermitteln · Die konkrete Übermittlung folgt dem europäischen Verfahren | 0 | 0 |
+| `hgb-european-register-insolvency-opened-unrelated` | Das Ereignis betrifft einen anderen Rechtsträger. Prüfart: Eintragung der Eröffnung eines Insolvenzverfahrens | — | 2 | 0 |
+| `hgb-european-register-insolvency-discontinued` | Eintragung der Einstellung eines Insolvenzverfahrens | Das Registergericht hat die Informationen zur zentralen Europäischen Plattform zu übermitteln · Die konkrete Übermittlung folgt dem europäischen Verfahren | 0 | 0 |
+| `hgb-european-register-insolvency-discontinued-unrelated` | Das Ereignis betrifft einen anderen Rechtsträger. Prüfart: Eintragung der Einstellung eines Insolvenzverfahrens | — | 2 | 0 |
+| `hgb-european-register-insolvency-lifted` | Eintragung der Aufhebung eines Insolvenzverfahrens | Das Registergericht hat die Informationen zur zentralen Europäischen Plattform zu übermitteln · Die konkrete Übermittlung folgt dem europäischen Verfahren | 0 | 0 |
+| `hgb-european-register-insolvency-lifted-unrelated` | Das Ereignis betrifft einen anderen Rechtsträger. Prüfart: Eintragung der Aufhebung eines Insolvenzverfahrens | — | 2 | 0 |
+| `hgb-european-register-dissolution` | Eintragung der Auflösung der Kapitalgesellschaft | Das Registergericht hat die Informationen zur zentralen Europäischen Plattform zu übermitteln · Die konkrete Übermittlung folgt dem europäischen Verfahren | 0 | 0 |
+| `hgb-european-register-dissolution-unrelated` | Das Ereignis betrifft einen anderen Rechtsträger. Prüfart: Eintragung der Auflösung der Kapitalgesellschaft | — | 2 | 0 |
+| `hgb-european-register-liquidation-ended` | Eintragung des Schlusses der Liquidation | Das Registergericht hat die Informationen zur zentralen Europäischen Plattform zu übermitteln · Die konkrete Übermittlung folgt dem europäischen Verfahren | 0 | 0 |
+| `hgb-european-register-liquidation-ended-unrelated` | Das Ereignis betrifft einen anderen Rechtsträger. Prüfart: Eintragung des Schlusses der Liquidation | — | 2 | 0 |
+| `hgb-european-register-winding-up-ended` | Eintragung des Schlusses der Abwicklung | Das Registergericht hat die Informationen zur zentralen Europäischen Plattform zu übermitteln · Die konkrete Übermittlung folgt dem europäischen Verfahren | 0 | 0 |
+| `hgb-european-register-winding-up-ended-unrelated` | Das Ereignis betrifft einen anderen Rechtsträger. Prüfart: Eintragung des Schlusses der Abwicklung | — | 2 | 0 |
+| `hgb-european-register-continuation` | Eintragung der Fortsetzung der Kapitalgesellschaft | Das Registergericht hat die Informationen zur zentralen Europäischen Plattform zu übermitteln · Die konkrete Übermittlung folgt dem europäischen Verfahren | 0 | 0 |
+| `hgb-european-register-continuation-unrelated` | Das Ereignis betrifft einen anderen Rechtsträger. Prüfart: Eintragung der Fortsetzung der Kapitalgesellschaft | — | 2 | 0 |
+| `hgb-european-register-deletion` | Löschung der Kapitalgesellschaft | Das Registergericht hat die Informationen zur zentralen Europäischen Plattform zu übermitteln · Die konkrete Übermittlung folgt dem europäischen Verfahren | 0 | 0 |
+| `hgb-european-register-deletion-unrelated` | Das Ereignis betrifft einen anderen Rechtsträger. Prüfart: Löschung der Kapitalgesellschaft | — | 2 | 0 |
+| `hgb-european-register-merger-certificate-dispatch` | Gerichtliche Bescheinigung über grenzüberschreitende Verschmelzung | Das Registergericht hat die Informationen zur zentralen Europäischen Plattform zu übermitteln · Die konkrete Übermittlung folgt dem europäischen Verfahren | 0 | 0 |
+| `hgb-european-register-merger-certificate-dispatch-unrelated` | Das Ereignis betrifft einen anderen Rechtsträger. Prüfart: Gerichtliche Bescheinigung über grenzüberschreitende Verschmelzung | — | 2 | 0 |
+| `hgb-european-register-division-certificate-dispatch` | Gerichtliche Spaltungsbescheinigung | Das Registergericht hat die Informationen zur zentralen Europäischen Plattform zu übermitteln · Die konkrete Übermittlung folgt dem europäischen Verfahren | 0 | 0 |
+| `hgb-european-register-division-certificate-dispatch-unrelated` | Das Ereignis betrifft einen anderen Rechtsträger. Prüfart: Gerichtliche Spaltungsbescheinigung | — | 2 | 0 |
+| `hgb-european-register-conversion-certificate-dispatch` | Gerichtliche Formwechselbescheinigung | Das Registergericht hat die Informationen zur zentralen Europäischen Plattform zu übermitteln · Die konkrete Übermittlung folgt dem europäischen Verfahren | 0 | 0 |
+| `hgb-european-register-conversion-certificate-dispatch-unrelated` | Das Ereignis betrifft einen anderen Rechtsträger. Prüfart: Gerichtliche Formwechselbescheinigung | — | 2 | 0 |
+| `hgb-european-register-transformation-effective` | Wirksamwerden eines grenzüberschreitenden Formwechsels | Das Registergericht hat die Informationen zur zentralen Europäischen Plattform zu übermitteln · Die konkrete Übermittlung folgt dem europäischen Verfahren | 0 | 0 |
+| `hgb-european-register-transformation-effective-unrelated` | Das Ereignis betrifft einen anderen Rechtsträger. Prüfart: Wirksamwerden eines grenzüberschreitenden Formwechsels | — | 2 | 0 |
+| `hgb-european-register-new-company-from-division` | Eintragung der neuen aus grenzüberschreitender Spaltung hervorgehenden Gesellschaft | Das Registergericht hat die Informationen zur zentralen Europäischen Plattform zu übermitteln · Die konkrete Übermittlung folgt dem europäischen Verfahren | 0 | 0 |
+| `hgb-european-register-new-company-from-division-unrelated` | Das Ereignis betrifft einen anderen Rechtsträger. Prüfart: Eintragung der neuen aus grenzüberschreitender Spaltung hervorgehenden Gesellschaft | — | 2 | 0 |
+| `hgb-european-register-division-by-acquisition` | Eintragung der grenzüberschreitenden Spaltung im Register der übernehmenden Gesellschaft | Das Registergericht hat die Informationen zur zentralen Europäischen Plattform zu übermitteln · Die konkrete Übermittlung folgt dem europäischen Verfahren | 0 | 0 |
+| `hgb-european-register-division-by-acquisition-unrelated` | Das Ereignis betrifft einen anderen Rechtsträger. Prüfart: Eintragung der grenzüberschreitenden Spaltung im Register der übernehmenden Gesellschaft | — | 2 | 0 |
+| `hgb-european-register-branch-established` | Eintragung der Errichtung der Zweigniederlassung | Das Registergericht hat die Informationen zur zentralen Europäischen Plattform zu übermitteln · Die konkrete Übermittlung folgt dem europäischen Verfahren | 0 | 0 |
+| `hgb-european-register-branch-established-unrelated` | Das Ereignis betrifft einen anderen Rechtsträger. Prüfart: Eintragung der Errichtung der Zweigniederlassung | — | 2 | 0 |
+| `hgb-european-register-branch-closed` | Eintragung der Aufhebung der Zweigniederlassung | Das Registergericht hat die Informationen zur zentralen Europäischen Plattform zu übermitteln · Die konkrete Übermittlung folgt dem europäischen Verfahren | 0 | 0 |
+| `hgb-european-register-branch-closed-unrelated` | Das Ereignis betrifft einen anderen Rechtsträger. Prüfart: Eintragung der Aufhebung der Zweigniederlassung | — | 2 | 0 |
+| `hgb-european-register-name-change` | Änderung der Firma | Das Registergericht hat die Informationen zur zentralen Europäischen Plattform zu übermitteln · Die konkrete Übermittlung folgt dem europäischen Verfahren | 0 | 0 |
+| `hgb-european-register-name-change-unrelated` | Das Ereignis betrifft einen anderen Rechtsträger. Prüfart: Änderung der Firma | — | 2 | 0 |
+| `hgb-european-register-seat-change` | Änderung des Sitzes der Kapitalgesellschaft | Das Registergericht hat die Informationen zur zentralen Europäischen Plattform zu übermitteln · Die konkrete Übermittlung folgt dem europäischen Verfahren | 0 | 0 |
+| `hgb-european-register-seat-change-unrelated` | Das Ereignis betrifft einen anderen Rechtsträger. Prüfart: Änderung des Sitzes der Kapitalgesellschaft | — | 2 | 0 |
+| `hgb-european-register-branch-address-change` | Änderung der Geschäftsanschrift der Zweigniederlassung | Das Registergericht hat die Informationen zur zentralen Europäischen Plattform zu übermitteln · Die konkrete Übermittlung folgt dem europäischen Verfahren | 0 | 0 |
+| `hgb-european-register-branch-address-change-unrelated` | Das Ereignis betrifft einen anderen Rechtsträger. Prüfart: Änderung der Geschäftsanschrift der Zweigniederlassung | — | 2 | 0 |
+| `hgb-european-register-legal-form-change` | Änderung der Rechtsform | Das Registergericht hat die Informationen zur zentralen Europäischen Plattform zu übermitteln · Die konkrete Übermittlung folgt dem europäischen Verfahren | 0 | 0 |
+| `hgb-european-register-legal-form-change-unrelated` | Das Ereignis betrifft einen anderen Rechtsträger. Prüfart: Änderung der Rechtsform | — | 2 | 0 |
+| `hgb-european-register-registration-number-change` | Änderung der Eintragungsnummer | Das Registergericht hat die Informationen zur zentralen Europäischen Plattform zu übermitteln · Die konkrete Übermittlung folgt dem europäischen Verfahren | 0 | 0 |
+| `hgb-european-register-registration-number-change-unrelated` | Das Ereignis betrifft einen anderen Rechtsträger. Prüfart: Änderung der Eintragungsnummer | — | 2 | 0 |
+| `hgb-european-register-representation-change` | Wechsel des vertretungsbefugten Organs | Das Registergericht hat die Informationen zur zentralen Europäischen Plattform zu übermitteln · Die konkrete Übermittlung folgt dem europäischen Verfahren | 0 | 0 |
+| `hgb-european-register-representation-change-unrelated` | Das Ereignis betrifft einen anderen Rechtsträger. Prüfart: Wechsel des vertretungsbefugten Organs | — | 2 | 0 |
+| `hgb-european-register-management-change` | Wechsel einer Personenangabe zur Verwaltung | Das Registergericht hat die Informationen zur zentralen Europäischen Plattform zu übermitteln · Die konkrete Übermittlung folgt dem europäischen Verfahren | 0 | 0 |
+| `hgb-european-register-management-change-unrelated` | Das Ereignis betrifft einen anderen Rechtsträger. Prüfart: Wechsel einer Personenangabe zur Verwaltung | — | 2 | 0 |
+| `hgb-european-register-supervision-change` | Wechsel einer Personenangabe zur Beaufsichtigung | Das Registergericht hat die Informationen zur zentralen Europäischen Plattform zu übermitteln · Die konkrete Übermittlung folgt dem europäischen Verfahren | 0 | 0 |
+| `hgb-european-register-supervision-change-unrelated` | Das Ereignis betrifft einen anderen Rechtsträger. Prüfart: Wechsel einer Personenangabe zur Beaufsichtigung | — | 2 | 0 |
+| `hgb-european-register-control-change` | Wechsel einer Personenangabe zur Kontrolle | Das Registergericht hat die Informationen zur zentralen Europäischen Plattform zu übermitteln · Die konkrete Übermittlung folgt dem europäischen Verfahren | 0 | 0 |
+| `hgb-european-register-control-change-unrelated` | Das Ereignis betrifft einen anderen Rechtsträger. Prüfart: Wechsel einer Personenangabe zur Kontrolle | — | 2 | 0 |
+| `hgb-european-register-wrong-platform` | Die Mitteilung soll an einen anderen Empfänger gehen. | — | 2 | 0 |
+| `hgb-european-register-wrong-protocol` | Registergericht muss übermitteln. Die konkret geplante Übermittlung folgt dem EU-Verfahren nicht. | Das Registergericht hat die Informationen zur zentralen Europäischen Plattform zu übermitteln | 1 | 0 |
+| `hgb-european-register-register-event-open` | Ob die Löschung eingetreten ist, bleibt offen. | — | 0 | 2 |
+| `hgb-european-register-unchanged` | Alte und neue Firma lauten gleich. | — | 2 | 0 |
+| `hgb-european-register-wrong-euid` | Die EUID gehört zu einem anderen Rechtsträger. | Das Registergericht hat die Informationen zur zentralen Europäischen Plattform zu übermitteln | 1 | 0 |
+| `hgb-european-register-dispatch-euid-open` | Löschung steht fest. EUID für die Übermittlung liegt noch nicht vor. | Das Registergericht hat die Informationen zur zentralen Europäischen Plattform zu übermitteln | 0 | 1 |
+| `hgb-european-register-state-network` | Landesjustizverwaltung bestimmt das Registersystem und wickelt den Registerdatenverkehr ab. | Landesjustizverwaltung bestimmt das System · Landesjustizverwaltung wickelt den konkreten Datenverkehr ab | 0 | 0 |
+| `hgb-european-register-company-register-exception` | Rechnungslegungsdaten fallen in die Zuständigkeit des Unternehmensregisters. | Landesjustizverwaltung bestimmt das System | 1 | 0 |
+| `hgb-european-register-unrelated-system` | Das bezeichnete System ist für diesen EU-Registerdatenverkehr nicht bestimmt. | — | 2 | 0 |
+| `hgb-european-register-state-ordinance` | Landesregierung oder ermächtigte Landesjustizverwaltung regelt die Zuständigkeit für den BRIS-Verkehr. | Die Zuständigkeitsregel oder Vereinbarung gilt entsprechend für BRIS | 0 | 0 |
+| `hgb-european-register-central-arrangement` | Die beteiligten Länder bestimmen ein länderübergreifendes BRIS-System. | Die Zuständigkeitsregel oder Vereinbarung gilt entsprechend für BRIS | 0 | 0 |
+| `hgb-european-register-company-operator-agreement` | Abwicklungsaufgaben werden durch Vereinbarung an den zuständigen Betreiber übertragen. | Die Zuständigkeitsregel oder Vereinbarung gilt entsprechend für BRIS | 0 | 0 |
+| `hgb-european-register-arrangement-outside-scope` | Die Vereinbarung betrifft einen anderen Verfahrensbereich. | — | 1 | 0 |
+| `hgb-european-register-send-amendment` | Inländische Kapitalgesellschaft hat geänderte Rechnungslegung offengelegt und eine EWR-Auslandsniederlassung. | Unternehmensregister muss die Änderung unverzüglich übermitteln · Änderung wurde unverzüglich und verfahrensgerecht übermittelt | 0 | 1 |
+| `hgb-european-register-send-delayed` | Die Übermittlung der Änderung verzögert sich schuldhaft. | Unternehmensregister muss die Änderung unverzüglich übermitteln | 1 | 1 |
+| `hgb-european-register-amendment-not-disclosed` | Die Änderung ist noch nicht nach § 325 Abs. 1b Satz 1 offengelegt. | — | 2 | 1 |
+| `hgb-european-register-third-country-amendment` | Die Niederlassung unterliegt dem Recht eines Drittstaats. | — | 2 | 1 |
+| `hgb-european-register-received-amendment` | Die Änderung der Rechnungslegung einer EU-Gesellschaft mit Inlandsniederlassung geht über BRIS ein. | Unternehmensregister bestätigt den Eingang über BRIS | 2 | 0 |
+| `hgb-european-register-not-received-through-bris` | Die ausländische Rechnungslegungsänderung ist nicht über BRIS eingegangen. | — | 3 | 0 |
+| `hgb-european-register-company-law-unresolved` | Das Recht der ausländischen Gesellschaft ist streitig oder unbekannt. | — | 2 | 1 |
 
 ## Öffentlich-rechtliche Gewerbebeschränkungen nach § 7 HGB
 

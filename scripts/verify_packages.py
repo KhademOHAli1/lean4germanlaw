@@ -798,6 +798,12 @@ def markdown(report, json_path, case_archive=None, *, statute="BGB",
             for entry in package.get("crossReferences", []):
                 locators = ", ".join(item["citation"] for item in entry["provisions"])
                 lines.append(f"- {locators}. [Archiv](../{entry['xmlPath']}) · [Gesetze im Internet]({entry['url']})")
+        if package.get("euSources"):
+            lines += ["", "### Amtsblatt der Europäischen Union", ""]
+            for entry in package["euSources"]:
+                locators = ", ".join(dict.fromkeys(item["pinpoint"] for item in entry["locations"]))
+                lines.append(f"- {entry['title']}, {entry['citation']}, {locators}. {entry['temporalApplicability']} "
+                             f"[Archiv](../{entry['path']}) · [Amt für Veröffentlichungen]({entry['url']})")
         if package.get("interpretiveSources"):
             lines += ["", "### Gesetzgebungsmaterial zur Auslegung", ""]
             for entry in package["interpretiveSources"]:

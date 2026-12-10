@@ -297,6 +297,32 @@ gllProof
  Quot.sound]
 'GermanLegalLean.HGB.CompanyRegisterAuthority.OrdinanceSubject.stateTransfer' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.CompanyRegisterAuthority.StateDeviation.prohibited' depends on axioms: [propext, Quot.sound]
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.AccountingAmendment.acknowledgeReceipt : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.AccountingAmendment.scope : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.AccountingAmendment.sendPromptly : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.AccountingAmendment.sentInCompliance : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.ChangeField.subitem : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.CourtFile.participates : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.Dispatch.required : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.Dispatch.viaEUProcedure : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.Entity.inScope : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.IdentifierAssignment.required : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.IdentifierAssignment.valid : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.Jurisdiction.otherContractingState : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.NetworkAdministration.manageTraffic : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.NetworkAdministration.selectSystem : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.OriginalDataSupply.commercialRegister : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.OriginalDataSupply.companyRegister : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.OriginalDataSupply.required : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.Platform.central : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.PortalItem.access : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.PortalItem.accessViaEUProcedure : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.PublicMaterial.item : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.RegisterMessage.classified : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.RegisterMessage.item : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.StateArrangement.corresponds : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.Supplier.operatorAt : Unit
+gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.Transformation.certificateBasis : Unit
 gllRule GermanLegalLean.HGB.PublicTradeRestrictions.Assessment.merchantRulesRemainApplicable : Unit
 gllRule GermanLegalLean.HGB.PublicTradeRestrictions.MerchantBasis.support : Unit
 gllRule GermanLegalLean.HGB.PublicTradeRestrictions.Restriction.established : Unit
@@ -309,6 +335,17 @@ gllRule GermanLegalLean.HGB.RegisteredMerchant.Assessment.optionalRegistration :
 gllRule GermanLegalLean.HGB.RegisteredMerchant.DeletionApplication.qualifies : Unit
 gllRule GermanLegalLean.HGB.RegisteredMerchant.Entry.active : Unit
 gllRule GermanLegalLean.HGB.RegisteredMerchant.RegisterFile.active : Unit
+gllProof
+  GermanLegalLean.HGB.EuropeanRegisterNetwork.Examples.accounting_update_and_receipt_follow_different_cross_border_conditions : Unit
+gllProof
+  GermanLegalLean.HGB.EuropeanRegisterNetwork.Examples.data_traffic_uses_the_state_system_subject_to_company_register_competence : Unit
+gllProof GermanLegalLean.HGB.EuropeanRegisterNetwork.Examples.euid_identifies_the_actual_register_subject : Unit
+gllProof
+  GermanLegalLean.HGB.EuropeanRegisterNetwork.Examples.listed_events_are_transmitted_with_subject_and_protocol_checks : Unit
+gllProof
+  GermanLegalLean.HGB.EuropeanRegisterNetwork.Examples.portal_access_depends_on_entity_material_and_eu_procedure : Unit
+gllProof
+  GermanLegalLean.HGB.EuropeanRegisterNetwork.Examples.source_records_are_supplied_only_when_needed_and_by_the_correct_authority : Unit
 gllProof
   GermanLegalLean.HGB.PublicTradeRestrictions.Examples.prohibition_and_authorisation_conditions_leave_the_merchant_routes_applicable : Unit
 gllProof
@@ -323,6 +360,50 @@ gllProof
   GermanLegalLean.HGB.RegisteredMerchant.Examples.only_the_active_entry_of_the_identified_firm_supports_section_two : Unit
 gllProof
   GermanLegalLean.HGB.RegisteredMerchant.Examples.optional_registration_does_not_depend_on_an_existing_entry : Unit
+'GermanLegalLean.HGB.EuropeanRegisterNetwork.AccountingAmendment.acknowledgeReceipt' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.EuropeanRegisterNetwork.AccountingAmendment.scope' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EuropeanRegisterNetwork.AccountingAmendment.sendPromptly' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EuropeanRegisterNetwork.AccountingAmendment.sentInCompliance' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.EuropeanRegisterNetwork.ChangeField.subitem' does not depend on any axioms
+'GermanLegalLean.HGB.EuropeanRegisterNetwork.CourtFile.participates' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EuropeanRegisterNetwork.Dispatch.required' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EuropeanRegisterNetwork.Dispatch.viaEUProcedure' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EuropeanRegisterNetwork.Entity.inScope' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EuropeanRegisterNetwork.Examples.accounting_update_and_receipt_follow_different_cross_border_conditions' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.EuropeanRegisterNetwork.Examples.data_traffic_uses_the_state_system_subject_to_company_register_competence' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.EuropeanRegisterNetwork.Examples.euid_identifies_the_actual_register_subject' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.EuropeanRegisterNetwork.Examples.listed_events_are_transmitted_with_subject_and_protocol_checks' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.EuropeanRegisterNetwork.Examples.portal_access_depends_on_entity_material_and_eu_procedure' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.EuropeanRegisterNetwork.Examples.source_records_are_supplied_only_when_needed_and_by_the_correct_authority' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.EuropeanRegisterNetwork.IdentifierAssignment.required' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EuropeanRegisterNetwork.IdentifierAssignment.valid' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EuropeanRegisterNetwork.Jurisdiction.otherContractingState' does not depend on any axioms
+'GermanLegalLean.HGB.EuropeanRegisterNetwork.NetworkAdministration.manageTraffic' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.EuropeanRegisterNetwork.NetworkAdministration.selectSystem' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.EuropeanRegisterNetwork.OriginalDataSupply.commercialRegister' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.EuropeanRegisterNetwork.OriginalDataSupply.companyRegister' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.EuropeanRegisterNetwork.OriginalDataSupply.required' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EuropeanRegisterNetwork.Platform.central' does not depend on any axioms
+'GermanLegalLean.HGB.EuropeanRegisterNetwork.PortalItem.access' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EuropeanRegisterNetwork.PortalItem.accessViaEUProcedure' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EuropeanRegisterNetwork.PublicMaterial.item' does not depend on any axioms
+'GermanLegalLean.HGB.EuropeanRegisterNetwork.RegisterMessage.classified' does not depend on any axioms
+'GermanLegalLean.HGB.EuropeanRegisterNetwork.RegisterMessage.item' does not depend on any axioms
+'GermanLegalLean.HGB.EuropeanRegisterNetwork.StateArrangement.corresponds' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EuropeanRegisterNetwork.Supplier.operatorAt' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.EuropeanRegisterNetwork.Transformation.certificateBasis' does not depend on any axioms
 'GermanLegalLean.HGB.PublicTradeRestrictions.Assessment.merchantRulesRemainApplicable' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.PublicTradeRestrictions.Examples.prohibition_and_authorisation_conditions_leave_the_merchant_routes_applicable' depends on axioms: [propext,

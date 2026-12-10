@@ -9,6 +9,7 @@ import GermanLegalLean.Statutes.HGB.CommercialRegisterEntry
 import GermanLegalLean.Statutes.HGB.CompanyRegisterCases
 import GermanLegalLean.Statutes.HGB.CommercialRegisterAccessCases
 import GermanLegalLean.Statutes.HGB.CompanyRegisterAuthorityCases
+import GermanLegalLean.Statutes.HGB.EuropeanRegisterNetworkCases
 
 namespace GermanLegalLean.HGB
 
@@ -18,6 +19,6 @@ def packages : List BGB.Package :=
   [CommercialBusiness.package, RegisteredMerchant.package, AgriculturalMerchants.package,
    RegisteredFirmReliance.package, CommercialCompanies.package, PublicTradeRestrictions.package,
    CommercialRegister.package, CommercialRegisterEntry.package, CompanyRegister.package, CommercialRegisterAccess.package,
-   CompanyRegisterAuthority.package]
+   CompanyRegisterAuthority.package, EuropeanRegisterNetwork.package]
 
 end GermanLegalLean.HGB

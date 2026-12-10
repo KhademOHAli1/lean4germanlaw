@@ -29,6 +29,12 @@ HISTORICAL_GAZETTE_PDF = (
 )
 
 
+EU_OFFICIAL_PDF = (
+    r"https://publications\.europa\.eu/resource/"
+    r"(?:celex/3[0-9]{4}[LR][0-9]{4}\.DEU|cellar/[0-9a-f-]{36}\.[0-9]{4}\.[0-9]{2}/DOC_[0-9]+)"
+)
+
+
 def read_hgb(xml):
     root = ET.fromstring(xml)
     if root.tag != "dokumente" or root.get("doknr") != "BJNR002190897":
@@ -88,6 +94,8 @@ def load_packages(source, root):
         verify_external_sources(package)
         verify_interpretive_sources(package)
         verify_promulgation_sources(package)
+        verify_pdf_passages(package.get("euSources", []), EU_OFFICIAL_PDF,
+                            {claim["id"] for section in package_sections for claim in section["statements"]})
         packages.append(package)
     if not packages:
         raise ValueError("Keine HGB-Normpakete gefunden.")
@@ -97,13 +105,13 @@ def load_packages(source, root):
             "sections": [section for package in packages for section in package["sections"]],
             "interpretiveSources": source["interpretiveSources"],
         })
-    verify_historical_publications(source, statement_ids)
+    verify_pdf_passages(source.get("historicalPublications", []), HISTORICAL_GAZETTE_PDF, statement_ids)
     return packages
 
 
-def verify_historical_publications(source, statement_ids):
-    for publication in source.get("historicalPublications", []):
-        archived_package_source(publication, ".pdf", HISTORICAL_GAZETTE_PDF)
+def verify_pdf_passages(publications, official_url, statement_ids):
+    for publication in require_list(publications, "Amtliche PDF-Quellen"):
+        archived_package_source(publication, ".pdf", official_url)
         path = (ROOT / publication["textPath"]).resolve()
         if path != ROOT / "sources/extracts" / f"{publication['id']}.txt":
             raise ValueError(f"Ungültiger Textauszug für {publication['id']}.")
@@ -112,14 +120,17 @@ def verify_historical_publications(source, statement_ids):
             raise ValueError(f"Abweichender Textauszug für {publication['id']}.")
         pages = [" ".join(re.sub(r"(?<=\w)-\s*\n(?=\w)", "", page).split())
                  for page in transcript.decode("utf-8").rstrip("\f\n").split("\f")]
-        for locator in publication["locations"]:
+        locations = require_list(publication["locations"], f"Fundstellen zu {publication['id']}")
+        if not locations:
+            raise ValueError(f"Fehlende Fundstellen für {publication['id']}.")
+        for locator in locations:
             number = locator["pdfPage"]
-            cited = set(require_strings(locator["usedBy"], "HGB-Verkündungsbezüge"))
-            excerpts = require_strings(locator["excerpts"], "HGB-Verkündungsauszüge")
+            cited = set(require_strings(locator["usedBy"], "HGB-Quellenbezüge"))
+            excerpts = require_strings(locator["excerpts"], "HGB-Quellenauszüge")
             if (not cited or not cited <= statement_ids or type(number) is not int
                     or not 1 <= number <= len(pages) or not excerpts
                     or any(excerpt not in pages[number - 1] for excerpt in excerpts)):
-                raise ValueError(f"Abweichende Verkündungsfundstelle {publication['id']} Seite {number}.")
+                raise ValueError(f"Abweichende PDF-Fundstelle {publication['id']} Seite {number}.")
 
 
 def inventory(source, root, packages):

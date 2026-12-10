@@ -38,3 +38,11 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_nine_a_exception_to_duration_cannot_cure_an_unqualified_candidate' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_nine_b_state_cannot_supply_accounting_data_just_because_access_is_needed' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_nine_b_the_same_number_in_another_register_does_not_identify_the_subject' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_nine_b_incoming_receipt_requires_the_local_branch_of_that_company' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_nine_b_outgoing_amendment_cannot_count_a_transmission_before_disclosure' depends on axioms: [propext,
+ Quot.sound]

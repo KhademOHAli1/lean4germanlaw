@@ -3,6 +3,7 @@ import GermanLegalLean.Statutes.HGB.CommercialRegisterEntry
 import GermanLegalLean.Statutes.HGB.CompanyRegisterCases
 import GermanLegalLean.Statutes.HGB.CommercialRegisterAccessCases
 import GermanLegalLean.Statutes.HGB.CompanyRegisterAuthorityCases
+import GermanLegalLean.Statutes.HGB.EuropeanRegisterNetworkCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -137,5 +138,39 @@ theorem section_nine_a_exception_to_duration_cannot_cure_an_unqualified_candidat
 #print axioms section_nine_a_exception_to_duration_cannot_cure_an_unqualified_candidate
 
 end CompanyRegisterAuthority
+
+section EuropeanRegisterNetwork
+
+open EuropeanRegisterNetwork
+open EuropeanRegisterNetwork.Examples
+
+theorem section_nine_b_state_cannot_supply_accounting_data_just_because_access_is_needed :
+    let proposed := { accountingSupply with actor := .stateJusticeAdministration "Land A" }
+    proposed.item.access.established ∧ proposed.commercialRegister.established false ∧
+    proposed.companyRegister.established false := by decide
+
+theorem section_nine_b_the_same_number_in_another_register_does_not_identify_the_subject :
+    let another := { official with collection := { official.collection with id := "Anderes Register" } }
+    let different := { assignment with entity := { entity with domesticRegister := another } }
+    let proposed := { deletion with identification := different }
+    proposed.required.established ∧ proposed.viaEUProcedure.established false := by decide
+
+theorem section_nine_b_incoming_receipt_requires_the_local_branch_of_that_company :
+    let unrelated := { receiveAmendment with branchBelongsToCompany := .no }
+    let notLocal := { receiveAmendment with domesticBranch := .no }
+    let incoming := { receiveAmendment with companyLaw := .otherEEA }
+    unrelated.acknowledgeReceipt.established false ∧ notLocal.acknowledgeReceipt.established false ∧
+    incoming.acknowledgeReceipt.established := by decide
+
+theorem section_nine_b_outgoing_amendment_cannot_count_a_transmission_before_disclosure :
+    let early := { amend with transmission := .occurred ⟨date("2026-01-01"),0⟩ }
+    early.sendPromptly.established ∧ early.sentInCompliance.established false := by decide
+
+#print axioms section_nine_b_state_cannot_supply_accounting_data_just_because_access_is_needed
+#print axioms section_nine_b_the_same_number_in_another_register_does_not_identify_the_subject
+#print axioms section_nine_b_incoming_receipt_requires_the_local_branch_of_that_company
+#print axioms section_nine_b_outgoing_amendment_cannot_count_a_transmission_before_disclosure
+
+end EuropeanRegisterNetwork
 
 end GermanLegalLean.HGB.Verification

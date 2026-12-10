@@ -28,3 +28,7 @@ Für alle 16 inventarisierten Aussagen des § 9 sind gestützte und widerlegte F
 Beleihung und Verordnungsermächtigungen für das Unternehmensregister
 Prüfdatum 2026-12-10. § 9a HGB. Zwei vollständige Prüfungen mit python3 scripts/verify_hgb.py bestätigen elf HGB-Normpakete, 38 Lean-Nachweise, 183 ausführbare Fälle und 20 gesonderte Gegenproben. Acht erzeugte Berichte stimmen bytegleich überein.
 Für alle 13 inventarisierten Aussagen des § 9a sind gestützte und widerlegte Folgenbefunde dokumentiert. Die Prüfung umfasst 27 neue Fälle und drei neue Gegenproben. Der Fassungsvergleich weist weiterhin keine Änderung der Einzelparagraphen aus.
+
+Europäisches System der Registervernetzung
+Prüfdatum 2026-12-10. § 9b HGB. python3 scripts/verify_hgb.py --clean mit Lean 4.19.0 auf macOS arm64 und Apples Linker. Die zwölf HGB-Normpakete umfassen 44 Lean-Nachweise, 281 ausgeführte Fälle und 24 gesonderte Gegenproben. Acht erzeugte Berichte stimmen mit dem vorangegangenen Lauf bytegleich überein.
+Für alle 28 inventarisierten Aussagen des § 9b sind gestützte und widerlegte Folgenbefunde dokumentiert. Die Prüfung umfasst 98 neue Fälle und vier neue Gegenproben. Der Fassungsvergleich weist weiterhin keine Änderung der Einzelparagraphen aus.
