@@ -141,6 +141,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 231 prüft den angemessenen Gewinn- und Verlustanteil bei Vertragslücken, den zulässigen Ausschluss der Verlustbeteiligung und das Verbot des vollständigen Gewinnausschlusses. [Quellenakte](../sources/hgb-packages/silent-partnership-sharing.json) · [BFH, I R 4/14](../sources/originals/bfh-i-r-4-14/entscheidung.pdf#page=2)
 
+§ 232 prüft den Jahresabschluss der Beteiligung, den auszahlbaren Gewinnanteil, die begrenzte Verlustbeteiligung, die Deckung früherer Verluste und die vereinbarte Einlageerhöhung aus nicht erhobenem Gewinn. [Quellenakte](../sources/hgb-packages/silent-partnership-annual.json) · [BFH, I R 62/08](../sources/originals/bfh-i-r-62-08/entscheidung.pdf#page=3)
+
 ## Aufrufe
 
 ```bash

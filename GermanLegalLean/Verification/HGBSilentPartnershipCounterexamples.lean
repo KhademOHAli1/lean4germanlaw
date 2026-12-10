@@ -1,3 +1,4 @@
+import GermanLegalLean.Statutes.HGB.SilentPartnershipAnnualCases
 import GermanLegalLean.Statutes.HGB.SilentPartnershipSharingCases
 import GermanLegalLean.Statutes.HGB.SilentPartnershipCases
 namespace GermanLegalLean.HGB.Verification
@@ -45,5 +46,27 @@ theorem section_two_hundred_thirty_one_mandatory_profit_differs_from_waivable_lo
 #print axioms section_two_hundred_thirty_one_mandatory_profit_differs_from_waivable_loss
 
 end SilentPartnershipSharing
+
+section SilentPartnershipAnnual
+
+open SilentPartnershipAnnual.Examples
+
+theorem section_two_hundred_thirty_two_remaining_profit_is_paid_after_loss_coverage :
+    priorLoss.replenishmentCents = some 6000 ∧ priorLoss.distributableProfitCents = some 19000 ∧
+    profitBelowDeficit.payoutAvailable.established false := by decide
+
+theorem section_two_hundred_thirty_two_outstanding_contribution_changes_loss_cap :
+    paidOnly.chargeableLossCents = some 5000 ∧ loss.chargeableLossCents = some 8000 ∧
+    exhausted.chargeableLossCents = some 0 := by decide
+
+theorem section_two_hundred_thirty_two_capitalisation_differs_from_retention :
+    priorLoss.retentionWithoutIncrease.established ∧ capitalized.retentionWithoutIncrease.established false ∧
+    capitalized.retentionIncreasesByAgreement.established := by decide
+
+#print axioms section_two_hundred_thirty_two_remaining_profit_is_paid_after_loss_coverage
+#print axioms section_two_hundred_thirty_two_outstanding_contribution_changes_loss_cap
+#print axioms section_two_hundred_thirty_two_capitalisation_differs_from_retention
+
+end SilentPartnershipAnnual
 
 end GermanLegalLean.HGB.Verification

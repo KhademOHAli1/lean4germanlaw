@@ -172,3 +172,5 @@ Prüfdatum 2026-12-10. § 104a HGB und Abschluss des Abschnitts Bußgeldvorschri
 Prüfdatum 2026-12-10. § 230 HGB. Der inkrementelle Prüflauf bestätigt 61 Normpakete, 232 Lean-Nachweise, 1633 ausgeführte Fälle und 168 gesonderte Gegenproben. Beide inventarisierten Aussagen des § 230 haben gestützte, widerlegte und offene Fallbefunde. Die Prüfung umfasst 19 neue Fälle und drei neue Gegenproben.
 
 Prüfdatum 2026-12-10. § 231 HGB. Der inkrementelle Prüflauf bestätigt 62 Normpakete, 235 Lean-Nachweise, 1647 ausgeführte Fälle und 170 gesonderte Gegenproben. Die Prüfung umfasst 14 neue Fälle und zwei neue Gegenproben zu den Voraussetzungen der gesetzlichen Quotenbestimmung und den Grenzen des Verlust- und Gewinnausschlusses.
+
+Prüfdatum 2026-12-10. § 232 HGB. Der inkrementelle Prüflauf bestätigt 63 Normpakete, 241 Lean-Nachweise, 1668 ausgeführte Fälle und 173 gesonderte Gegenproben. Das Paket umfasst 21 neue Fälle mit gestützten, widerlegten und offenen Befunden sowie 3 neue Gegenproben.

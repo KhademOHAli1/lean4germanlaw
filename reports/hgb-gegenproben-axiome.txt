@@ -338,3 +338,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_two_hundred_thirty_one_mandatory_profit_differs_from_waivable_loss' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_two_hundred_thirty_two_remaining_profit_is_paid_after_loss_coverage' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_two_hundred_thirty_two_outstanding_contribution_changes_loss_cap' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_two_hundred_thirty_two_capitalisation_differs_from_retention' depends on axioms: [propext,
+ Quot.sound]

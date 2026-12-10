@@ -2,16 +2,16 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-62 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 394 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 62 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 62 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+63 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 400 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 63 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 63 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 235 Beweisterme und 696 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1647 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 241 Beweisterme und 708 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1668 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 394 der 394 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 400 der 400 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
-| 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 2 | 72 |
+| 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 3 | 71 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
 | 5 · Seehandel | 144 | 0 | 144 |
@@ -3171,6 +3171,52 @@ Für 394 der 394 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-shop-authority-cashier-notice` | Ein deutliches Schild verlangt Zahlung an der Kasse. Der Kunde musste das erkennen. | — | 3 | 0 |
 | `hgb-shop-authority-known-lack-of-authority` | Der Käufer weiß, dass der Mitarbeiter für den Verkauf keine Vollmacht hat. | — | 3 | 0 |
 | `hgb-shop-authority-knowledge-open` | Ob der Kunde die interne Einschränkung tatsächlich kannte, bleibt offen. | — | 1 | 2 |
+
+## Jährliche Abrechnung, Verlustgrenze und Gewinnverwendung nach § 232 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/silent-partnership-annual.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/SilentPartnershipAnnualCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 232 | 6 | 6 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Geprüft sind die gesetzlichen Abrechnungsregeln. Vertragliche Verlustvortragskonten über die gesetzliche Einlagegrenze und andere besondere Abreden werden gesondert beurteilt.
+- Die Einlagenstände, Ergebnisquoten und das Geschäftsjahresergebnis sind festzustellen. Die Anteilsrechnung verwendet rationale Centbeträge. Eine Rundung oder buchhalterische Behandlung richtet sich nach den konkreten Vorgaben.
+- Die insolvenzrechtliche Rückforderung von Auszahlungen, insbesondere nach § 136 InsO, ist gesondert zu prüfen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 231 (§ 231 Abs. 1 und 2 HGB, Ergebnisanteil und Vertrag). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- BFH, Urteil vom 27. März 2012 – I R 62/08, I R 62/08, Rn. 14, Geschäftsjahresende als Berechnungszeitpunkt. [Archiv](../sources/originals/bfh-i-r-62-08/entscheidung.pdf) · [Gericht](https://www.bundesfinanzhof.de/de/entscheidung/entscheidungen-online/detail/pdf/STRE201210113?type=1646225765)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-silent-partnership-annual-closed-year-profit` | Das Geschäftsjahr ist beendet. Der volle Gewinnanteil ist auszahlbar und wird erhoben. | Gewinn und Verlust sind zum Schluss des bezeichneten Geschäftsjahrs zu berechnen · Ein auszahlbarer Gewinnanteil bleibt nach der Verlustdeckung. Der errechnete Betrag lautet 25000 Cent | 5 | 0 |
+| `hgb-silent-partnership-annual-year-still-running` | Das bezeichnete Geschäftsjahr läuft zum Prüfzeitpunkt noch. | — | 7 | 0 |
+| `hgb-silent-partnership-annual-year-end-disputed` | Der Ablauf des Geschäftsjahrs ist streitig. | — | 4 | 3 |
+| `hgb-silent-partnership-annual-result-disputed` | Das Geschäftsjahr ist beendet. Die Parteien streiten über das Ergebnis. | Gewinn und Verlust sind zum Schluss des bezeichneten Geschäftsjahrs zu berechnen | 2 | 4 |
+| `hgb-silent-partnership-annual-break-even` | Das abgeschlossene Geschäftsjahr weist weder Gewinn noch Verlust aus. | Gewinn und Verlust sind zum Schluss des bezeichneten Geschäftsjahrs zu berechnen | 6 | 0 |
+| `hgb-silent-partnership-annual-alternative-accounting` | Eine abweichende wirksame Verlustverrechnungsabrede macht eine gesonderte Abrechnung erforderlich. | — | 7 | 0 |
+| `hgb-silent-partnership-annual-accounting-agreement-open` | Es ist nicht bekannt, ob die gesetzlichen Abrechnungsregeln für dieses Jahr gelten. | — | 4 | 3 |
+| `hgb-silent-partnership-annual-partial-restoration` | Ein Teil des Gewinnanteils füllt die durch frühere Verluste verminderte Einlage wieder auf. | Gewinn und Verlust sind zum Schluss des bezeichneten Geschäftsjahrs zu berechnen · Ein auszahlbarer Gewinnanteil bleibt nach der Verlustdeckung. Der errechnete Betrag lautet 19000 Cent · Jahresgewinn ist zur Deckung der Verlustminderung der Einlage zu verwenden. Der errechnete Betrag lautet 6000 Cent · Der nicht erhobene Gewinn wird ohne abweichende Vereinbarung der Einlage nicht zugeschlagen | 3 | 0 |
+| `hgb-silent-partnership-annual-full-profit-used-for-loss` | Der gesamte Jahresgewinnanteil dient der teilweisen Deckung des noch offenen Verlustbetrags. | Gewinn und Verlust sind zum Schluss des bezeichneten Geschäftsjahrs zu berechnen · Jahresgewinn ist zur Deckung der Verlustminderung der Einlage zu verwenden. Der errechnete Betrag lautet 5000 Cent | 5 | 0 |
+| `hgb-silent-partnership-annual-contract-capitalisation` | Eine wirksame Vereinbarung erhöht die Einlage um den nicht erhobenen Teil des Auszahlungsbetrags. | Gewinn und Verlust sind zum Schluss des bezeichneten Geschäftsjahrs zu berechnen · Ein auszahlbarer Gewinnanteil bleibt nach der Verlustdeckung. Der errechnete Betrag lautet 19000 Cent · Jahresgewinn ist zur Deckung der Verlustminderung der Einlage zu verwenden. Der errechnete Betrag lautet 6000 Cent · Nicht erhobener Gewinn erhöht aufgrund der Vereinbarung die Einlage. Der errechnete Betrag lautet 14000 Cent | 3 | 0 |
+| `hgb-silent-partnership-annual-capitalisation-disputed` | Die Parteien streiten über eine wirksame Vereinbarung zur Kapitalisierung. | Gewinn und Verlust sind zum Schluss des bezeichneten Geschäftsjahrs zu berechnen · Ein auszahlbarer Gewinnanteil bleibt nach der Verlustdeckung. Der errechnete Betrag lautet 19000 Cent · Jahresgewinn ist zur Deckung der Verlustminderung der Einlage zu verwenden. Der errechnete Betrag lautet 6000 Cent | 2 | 2 |
+| `hgb-silent-partnership-annual-withdrawal-open` | Die Höhe des tatsächlich erhobenen Gewinns ist ungeklärt. | Gewinn und Verlust sind zum Schluss des bezeichneten Geschäftsjahrs zu berechnen · Ein auszahlbarer Gewinnanteil bleibt nach der Verlustdeckung. Der errechnete Betrag lautet 19000 Cent · Jahresgewinn ist zur Deckung der Verlustminderung der Einlage zu verwenden. Der errechnete Betrag lautet 6000 Cent | 3 | 1 |
+| `hgb-silent-partnership-annual-loss-over-cap` | Der rechnerische Verlustanteil übersteigt den noch verfügbaren Betrag der bereits gezahlten oder rückständigen Einlage. | Gewinn und Verlust sind zum Schluss des bezeichneten Geschäftsjahrs zu berechnen · Der rechnerische Verlustanteil ist durch die Einlage begrenzt. Der errechnete Betrag lautet 8000 Cent · Der spätere Verlust begründet keine Pflicht zur Rückzahlung des bereits bezogenen Gewinns | 4 | 0 |
+| `hgb-silent-partnership-annual-loss-within-cap` | Der rechnerische Verlustanteil bleibt unter dem noch verfügbaren Betrag der Einlage. | Gewinn und Verlust sind zum Schluss des bezeichneten Geschäftsjahrs zu berechnen · Der rechnerische Verlustanteil ist durch die Einlage begrenzt. Der errechnete Betrag lautet 5000 Cent · Der spätere Verlust begründet keine Pflicht zur Rückzahlung des bereits bezogenen Gewinns | 4 | 0 |
+| `hgb-silent-partnership-annual-paid-contribution-only` | Es ist keine Einlage rückständig. Die Verlustdeckung ist auf den unverbrauchten Teil der Einzahlung begrenzt. | Gewinn und Verlust sind zum Schluss des bezeichneten Geschäftsjahrs zu berechnen · Der rechnerische Verlustanteil ist durch die Einlage begrenzt. Der errechnete Betrag lautet 5000 Cent · Der spätere Verlust begründet keine Pflicht zur Rückzahlung des bereits bezogenen Gewinns | 4 | 0 |
+| `hgb-silent-partnership-annual-contribution-exhausted` | Frühere Verluste haben die Einlage in voller Höhe vermindert. | Gewinn und Verlust sind zum Schluss des bezeichneten Geschäftsjahrs zu berechnen · Der rechnerische Verlustanteil ist durch die Einlage begrenzt. Der errechnete Betrag lautet 0 Cent · Der spätere Verlust begründet keine Pflicht zur Rückzahlung des bereits bezogenen Gewinns | 4 | 0 |
+| `hgb-silent-partnership-annual-no-earlier-receipt` | Der stille Gesellschafter hat noch keinen Gewinn bezogen. | Gewinn und Verlust sind zum Schluss des bezeichneten Geschäftsjahrs zu berechnen · Der rechnerische Verlustanteil ist durch die Einlage begrenzt. Der errechnete Betrag lautet 8000 Cent | 5 | 0 |
+| `hgb-silent-partnership-annual-loss-excluded` | Der Vertrag schließt die Verlustbeteiligung wirksam aus. | Gewinn und Verlust sind zum Schluss des bezeichneten Geschäftsjahrs zu berechnen · Der spätere Verlust begründet keine Pflicht zur Rückzahlung des bereits bezogenen Gewinns | 5 | 0 |
+| `hgb-silent-partnership-annual-loss-share-disputed` | Die Parteien streiten über die anzuwendende Verlustquote. | Gewinn und Verlust sind zum Schluss des bezeichneten Geschäftsjahrs zu berechnen · Der spätere Verlust begründet keine Pflicht zur Rückzahlung des bereits bezogenen Gewinns | 4 | 1 |
+| `hgb-silent-partnership-annual-ledger-open` | Die Beträge der gezahlten und rückständigen Einlage sind noch nicht nachgewiesen. | Gewinn und Verlust sind zum Schluss des bezeichneten Geschäftsjahrs zu berechnen | 4 | 2 |
+| `hgb-silent-partnership-annual-inconsistent-ledger` | Der angegebene frühere Verlust übersteigt bereits die ganze Einlage. | Gewinn und Verlust sind zum Schluss des bezeichneten Geschäftsjahrs zu berechnen · Der spätere Verlust begründet keine Pflicht zur Rückzahlung des bereits bezogenen Gewinns | 5 | 0 |
 
 ## Gewinn- und Verlustbeteiligung der stillen Gesellschafter nach § 231 HGB
 
