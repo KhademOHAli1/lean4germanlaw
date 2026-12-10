@@ -30,7 +30,8 @@
     "GermanLegalLean/Verification/HGBTransactions352Checks.lean",
     "GermanLegalLean/Verification/HGBTransactions353Checks.lean",
     "GermanLegalLean/Verification/HGBTransactions354Checks.lean",
-    "GermanLegalLean/Verification/HGBTransactions354aChecks.lean"
+    "GermanLegalLean/Verification/HGBTransactions354aChecks.lean",
+    "GermanLegalLean/Verification/HGBTransactions355Checks.lean"
   ],
   "comparison": {
     "id": "hgb-gii-xml-20261209-215502",

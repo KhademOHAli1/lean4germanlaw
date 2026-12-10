@@ -161,6 +161,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 354a HGB prüft die Wirksamkeit der Abtretung trotz Abtretungsverbots, die befreiende Leistung an den bisherigen Gläubiger und die Ausnahme für Kreditinstitute. [Quellenakte](../sources/hgb-packages/commercial-claim-assignment.json)
 
+§ 355 HGB erfasst Kontokorrent, Verzinsung des Saldos, Regelabschluss und Kündigung mit Anspruch auf Zahlung des abschließenden Saldos. [Quellenakte](../sources/hgb-packages/current-account.json)
+
 ## Aufrufe
 
 ```bash

@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-72 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 416 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 72 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 72 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+73 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 421 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 73 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 73 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 264 Beweisterme und 737 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1756 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 268 Beweisterme und 744 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1770 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 416 der 416 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 421 der 421 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 12 | 138 |
+| 4 · Handelsgeschäfte | 150 | 13 | 137 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -1437,6 +1437,41 @@ Für 416 der 416 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-company-register-deposit-certification` | Elektronische Beglaubigung wird für eine nur hinterlegte Unterlage beantragt. | — | 3 | 0 |
 | `hgb-company-register-section-nine-c` | Das Ersuchen fällt unter den gesetzlich geregelten Austausch über Disqualifikationen. | Der nach § 9c qualifizierte Informationsaustausch gehört zur Registerführung | 0 | 0 |
 | `hgb-company-register-other-exchange` | Das Ersuchen fällt außerhalb des Informationsaustauschs nach § 9c. | — | 1 | 0 |
+
+## Kontokorrent, Saldozinsen und Kündigung nach § 355 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/current-account.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CurrentAccountCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 355 | 5 | 5 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Vereinbarung der laufenden Rechnung, der Abrechnungsvorgang und die Wirksamkeit der Kündigung werden als nachweisbedürftige Tatsachen geprüft.
+- Der jeweilige Überschuss wird als ermittelter Betrag übernommen. Buchung, Saldoberechnung und Anerkenntnis werden gesondert beurteilt.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 352 (§ 352 Abs. 2 HGB, Zinshöhe für den offenen HGB-Satz). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 248 (§ 248 BGB, Zinseszinsvereinbarungen). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-current-account-closing-includes-interest` | Der Rechnungsabschluss weist 120 Euro Überschuss aus. Davon entfallen 20 Euro auf eingestellte Zinsen. | Die Geschäftsverbindung ist eine laufende Rechnung · Der ganze Überschuss ist ab dem Tag des Rechnungsabschlusses zu verzinsen · Die laufende Rechnung wird nach der gesetzlichen Grundregel jährlich einmal abgeschlossen · Die laufende Rechnung wurde nach der gesetzlichen Zweifelsregel gekündigt · Der Berechtigte kann Zahlung des sich aus dieser Kündigung ergebenden Überschusses verlangen | 0 | 0 |
+| `hgb-current-account-one-sided-record` | Ein einseitiges Forderungsbuch erfasst keine beiderseitigen Ansprüche. | — | 5 | 0 |
+| `hgb-current-account-no-periodic-settlement` | Die Parteien rechnen ohne regelmäßige Saldenfeststellung ab. | — | 5 | 0 |
+| `hgb-current-account-account-open` | Ob das Verhältnis die nötigen Bestandteile einer laufenden Rechnung erfasst, ist ungeklärt. | — | 0 | 5 |
+| `hgb-current-account-interim-statement` | Ein zwischendurch erstellter Kontoauszug ist noch kein Rechnungsabschluss. | Die Geschäftsverbindung ist eine laufende Rechnung · Die laufende Rechnung wird nach der gesetzlichen Grundregel jährlich einmal abgeschlossen · Die laufende Rechnung wurde nach der gesetzlichen Zweifelsregel gekündigt · Der Berechtigte kann Zahlung des sich aus dieser Kündigung ergebenden Überschusses verlangen | 1 | 0 |
+| `hgb-current-account-closure-open` | Ob ein Rechnungsabschluss vorliegt, bleibt offen. | Die Geschäftsverbindung ist eine laufende Rechnung · Die laufende Rechnung wird nach der gesetzlichen Grundregel jährlich einmal abgeschlossen · Die laufende Rechnung wurde nach der gesetzlichen Zweifelsregel gekündigt · Der Berechtigte kann Zahlung des sich aus dieser Kündigung ergebenden Überschusses verlangen | 0 | 1 |
+| `hgb-current-account-different-schedule` | Die Parteien haben einen abweichenden Abschlussrhythmus bestimmt. | Die Geschäftsverbindung ist eine laufende Rechnung · Der ganze Überschuss ist ab dem Tag des Rechnungsabschlusses zu verzinsen · Die laufende Rechnung wurde nach der gesetzlichen Zweifelsregel gekündigt · Der Berechtigte kann Zahlung des sich aus dieser Kündigung ergebenden Überschusses verlangen | 1 | 0 |
+| `hgb-current-account-schedule-disputed` | Die Parteien streiten, ob sie eine abweichende Abrechnungsperiode bestimmt haben. | Die Geschäftsverbindung ist eine laufende Rechnung · Der ganze Überschuss ist ab dem Tag des Rechnungsabschlusses zu verzinsen · Die laufende Rechnung wurde nach der gesetzlichen Zweifelsregel gekündigt · Der Berechtigte kann Zahlung des sich aus dieser Kündigung ergebenden Überschusses verlangen | 0 | 1 |
+| `hgb-current-account-zero-balance` | Weder der Abschluss noch die Abrechnung nach der Kündigung weist einen Überschuss aus. | Die Geschäftsverbindung ist eine laufende Rechnung · Die laufende Rechnung wird nach der gesetzlichen Grundregel jährlich einmal abgeschlossen · Die laufende Rechnung wurde nach der gesetzlichen Zweifelsregel gekündigt | 2 | 0 |
+| `hgb-current-account-mid-period-termination` | Das Kontokorrent wird in einer laufenden Periode gekündigt. Aus dieser Kündigung ergibt sich ein Überschuss. | Die Geschäftsverbindung ist eine laufende Rechnung · Der ganze Überschuss ist ab dem Tag des Rechnungsabschlusses zu verzinsen · Die laufende Rechnung wird nach der gesetzlichen Grundregel jährlich einmal abgeschlossen · Die laufende Rechnung wurde nach der gesetzlichen Zweifelsregel gekündigt · Der Berechtigte kann Zahlung des sich aus dieser Kündigung ergebenden Überschusses verlangen | 0 | 0 |
+| `hgb-current-account-restricted-termination` | Eine bindende Abweichung beschränkt das Kündigungsrecht während der laufenden Periode. | Die Geschäftsverbindung ist eine laufende Rechnung · Der ganze Überschuss ist ab dem Tag des Rechnungsabschlusses zu verzinsen · Die laufende Rechnung wird nach der gesetzlichen Grundregel jährlich einmal abgeschlossen | 2 | 0 |
+| `hgb-current-account-no-termination` | Es liegt ein positiver Abschlusssaldo vor. Eine Kündigung wurde nicht erklärt. | Die Geschäftsverbindung ist eine laufende Rechnung · Der ganze Überschuss ist ab dem Tag des Rechnungsabschlusses zu verzinsen · Die laufende Rechnung wird nach der gesetzlichen Grundregel jährlich einmal abgeschlossen | 2 | 0 |
+| `hgb-current-account-termination-balance-open` | Die Kündigung ist wirksam. Ob sich daraus ein Überschuss ergibt, ist ungeklärt. | Die Geschäftsverbindung ist eine laufende Rechnung · Der ganze Überschuss ist ab dem Tag des Rechnungsabschlusses zu verzinsen · Die laufende Rechnung wird nach der gesetzlichen Grundregel jährlich einmal abgeschlossen · Die laufende Rechnung wurde nach der gesetzlichen Zweifelsregel gekündigt | 0 | 1 |
+| `hgb-current-account-balance-from-earlier-period` | Der angegebene Überschuss stammt aus einem früheren Abschluss. | Die Geschäftsverbindung ist eine laufende Rechnung · Der ganze Überschuss ist ab dem Tag des Rechnungsabschlusses zu verzinsen · Die laufende Rechnung wird nach der gesetzlichen Grundregel jährlich einmal abgeschlossen · Die laufende Rechnung wurde nach der gesetzlichen Zweifelsregel gekündigt | 1 | 0 |
 
 ## BRIS-Ersuchen über disqualifizierte Personen nach § 9c HGB
 

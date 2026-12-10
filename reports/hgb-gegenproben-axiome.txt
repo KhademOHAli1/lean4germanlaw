@@ -376,3 +376,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_354a_a_later_waiver_does_not_validate_a_separate_general_deviation' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_355_net_interest_and_payment_can_belong_to_the_nonmerchant' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_355_an_annual_default_does_not_create_an_unrendered_balance' depends on axioms: [propext,
+ Quot.sound]
