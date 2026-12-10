@@ -129,6 +129,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 57 prüft den erforderlichen Vollmachtszusatz und das Verbot eines Prokurazusatzes. Die Fallproben unterscheiden die Zeichnungspflicht von der Zurechnung einer konkreten Vertretererklärung. [Quellenakte](../sources/hgb-packages/commercial-agent-signing.json)
 
+§ 58 prüft die Übertragung einer bestehenden Handlungsvollmacht und die Zustimmung des konkreten Inhabers. Die Fallproben unterscheiden Einwilligung, Genehmigung, Neuerteilung und Untervollmacht. [Quellenakte](../sources/hgb-packages/commercial-authority-transfer.json)
+
 ## Aufrufe
 
 ```bash

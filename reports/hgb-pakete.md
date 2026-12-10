@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-58 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 385 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 58 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 58 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+59 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 386 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 59 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 59 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 221 Beweisterme und 675 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1569 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 224 Beweisterme und 679 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1581 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 385 der 385 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 386 der 386 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 58 | 55 |
+| 1 · Handelsstand | 113 | 59 | 54 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -194,6 +194,40 @@ Für 385 der 385 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commercial-agent-signing-indicator-but-no-authority` | Die fehlerhafte Zeichnung betrifft eine Darlehensaufnahme ohne besondere Vollmacht. | — | 4 | 0 |
 | `hgb-commercial-agent-signing-different-signer` | Eine andere Person als der geprüfte Bevollmächtigte zeichnet. | — | 4 | 0 |
 | `hgb-commercial-agent-signing-oral` | Die Erklärung wurde ohne schriftliche Zeichnung abgegeben. | — | 4 | 0 |
+
+## Zustimmung zur Übertragung einer Handlungsvollmacht nach § 58 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-authority-transfer.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialAuthorityTransferCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 58 | 1 | 1 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die konkrete Zustimmung kann als vorherige Einwilligung oder als nachträgliche Genehmigung vorliegen. Ihr Zugang, eine Rücknahme und gesetzliche Grenzen ihrer Wirkung sind nach dem Einzelfall festzustellen.
+- Das Modell entscheidet die Übertragung am Prüfzeitpunkt. Die Wirkungen einer Genehmigung auf zwischenzeitliche Verfügungen oder Geschäfte werden gesondert beurteilt.
+- Neuerteilung und Untervollmacht werden vom Tatbestand der Übertragung unterschieden. Ihre Voraussetzungen sind gesondert zu prüfen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 54 (§ 54 Abs. 1 HGB, übertragene Handlungsvollmacht), § 52 (§ 52 Abs. 2 HGB, Sonderregel für Prokura). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 182 (§ 182 Abs. 1 BGB, Erklärung der Zustimmung), § 183 (§ 183 BGB, Widerruflichkeit der vorherigen Einwilligung), § 184 (§ 184 Abs. 1 BGB, nachträgliche Zustimmung). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commercial-authority-transfer-no-consent` | Die Bevollmächtigte will ohne Zustimmung des Inhabers ihre bestehende Handlungsvollmacht übertragen. | Die Übertragung der bestehenden Vollmacht bedarf der Zustimmung des Inhabers · Die Übertragung scheitert an der fehlenden Zustimmung | 2 | 0 |
+| `hgb-commercial-authority-transfer-prior-consent` | Der Inhaber willigt in die genau bezeichnete Übertragung ein. | Die Übertragung der bestehenden Vollmacht bedarf der Zustimmung des Inhabers · Die Zustimmung des Inhabers gilt für diese Übertragung · Die konkrete Handlungsvollmacht kann mit Zustimmung übertragen werden | 1 | 0 |
+| `hgb-commercial-authority-transfer-later-approval` | Der Inhaber genehmigt die konkrete Übertragung nachträglich. | Die Übertragung der bestehenden Vollmacht bedarf der Zustimmung des Inhabers · Die Zustimmung des Inhabers gilt für diese Übertragung · Die konkrete Handlungsvollmacht kann mit Zustimmung übertragen werden | 1 | 0 |
+| `hgb-commercial-authority-transfer-approval-not-yet-effective` | Die nachträgliche Genehmigung liegt beim Prüfzeitpunkt noch nicht vor. | Die Übertragung der bestehenden Vollmacht bedarf der Zustimmung des Inhabers · Die Übertragung scheitert an der fehlenden Zustimmung | 2 | 0 |
+| `hgb-commercial-authority-transfer-another-recipient` | Die Zustimmung erfasst eine andere Person als vorgesehen. | Die Übertragung der bestehenden Vollmacht bedarf der Zustimmung des Inhabers · Die Übertragung scheitert an der fehlenden Zustimmung | 2 | 0 |
+| `hgb-commercial-authority-transfer-another-transaction` | Die Erklärung des Inhabers bezieht sich auf einen anderen Übertragungsvorgang. | Die Übertragung der bestehenden Vollmacht bedarf der Zustimmung des Inhabers · Die Übertragung scheitert an der fehlenden Zustimmung | 2 | 0 |
+| `hgb-commercial-authority-transfer-other-holder` | Ein anderer Geschäftsinhaber erklärt die Zustimmung. | Die Übertragung der bestehenden Vollmacht bedarf der Zustimmung des Inhabers · Die Übertragung scheitert an der fehlenden Zustimmung | 2 | 0 |
+| `hgb-commercial-authority-transfer-consent-disputed` | Die Zurechnung der Erklärung an den Inhaber ist streitig. | Die Übertragung der bestehenden Vollmacht bedarf der Zustimmung des Inhabers | 0 | 3 |
+| `hgb-commercial-authority-transfer-consent-revoked` | Die zunächst erteilte Einwilligung gilt für die Übertragung nicht mehr. | Die Übertragung der bestehenden Vollmacht bedarf der Zustimmung des Inhabers · Die Übertragung scheitert an der fehlenden Zustimmung | 2 | 0 |
+| `hgb-commercial-authority-transfer-no-existing-authority` | Die ursprünglich erteilte Vollmacht ist beim Übertragungsversuch bereits erloschen. | Die Zustimmung des Inhabers gilt für diese Übertragung | 3 | 0 |
+| `hgb-commercial-authority-transfer-subauthority` | Die Bevollmächtigte will unter Beibehaltung der eigenen Vollmacht eine Untervollmacht erteilen. | — | 4 | 0 |
+| `hgb-commercial-authority-transfer-independent-grant` | Der Inhaber prüft die eigenständige Erteilung an eine weitere Person. | — | 4 | 0 |
 
 ## Umfang, Ausnahmegeschäfte und sonstige Beschränkungen nach § 54 HGB
 

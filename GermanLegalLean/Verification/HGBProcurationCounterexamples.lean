@@ -8,6 +8,7 @@ import GermanLegalLean.Statutes.HGB.CommercialAuthorityCases
 import GermanLegalLean.Statutes.HGB.FieldCommercialAuthorityCases
 import GermanLegalLean.Statutes.HGB.ShopAuthorityCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentSigningCases
+import GermanLegalLean.Statutes.HGB.CommercialAuthorityTransferCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -210,5 +211,21 @@ theorem section_fifty_seven_ordinary_indicator_is_required_even_without_procurat
 #print axioms section_fifty_seven_ordinary_indicator_is_required_even_without_procuration_indicator
 
 end CommercialAgentSigning
+
+section CommercialAuthorityTransfer
+
+open CommercialAuthorityTransfer.Examples
+
+theorem section_fifty_eight_holder_consent_is_specific_to_assignment :
+    approved.canTransfer.established ∧ otherTransfer.canTransfer.established false ∧
+    noHolderConsent.barredForLackOfConsent.established := by decide
+
+theorem section_fifty_eight_later_approval_requires_underlying_authority :
+    pending.canTransfer.established false ∧ ratified.canTransfer.established ∧ notAuthorised.canTransfer.established false := by decide
+
+#print axioms section_fifty_eight_holder_consent_is_specific_to_assignment
+#print axioms section_fifty_eight_later_approval_requires_underlying_authority
+
+end CommercialAuthorityTransfer
 
 end GermanLegalLean.HGB.Verification

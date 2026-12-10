@@ -318,3 +318,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_fifty_seven_ordinary_indicator_is_required_even_without_procuration_indicator' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_fifty_eight_holder_consent_is_specific_to_assignment' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_fifty_eight_later_approval_requires_underlying_authority' depends on axioms: [propext,
+ Quot.sound]
