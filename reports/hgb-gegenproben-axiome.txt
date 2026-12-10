@@ -372,3 +372,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_354_an_outlay_is_reviewed_independently_of_service_remuneration' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_354a_a_public_debtor_cannot_bypass_the_credit_institution_exception' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_354a_a_later_waiver_does_not_validate_a_separate_general_deviation' depends on axioms: [propext,
+ Quot.sound]

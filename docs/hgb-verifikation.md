@@ -159,6 +159,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 354 HGB umfasst Provision und Lagergeld nach dem ortsüblichen Satz und Zinsen auf geschäftsbezogene Verwendungen ab Leistung. [Quellenakte](../sources/hgb-packages/commercial-remuneration.json)
 
+§ 354a HGB prüft die Wirksamkeit der Abtretung trotz Abtretungsverbots, die befreiende Leistung an den bisherigen Gläubiger und die Ausnahme für Kreditinstitute. [Quellenakte](../sources/hgb-packages/commercial-claim-assignment.json)
+
 ## Aufrufe
 
 ```bash

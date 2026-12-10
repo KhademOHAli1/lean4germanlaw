@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-71 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 412 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 71 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 71 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+72 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 416 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 72 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 72 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 260 Beweisterme und 733 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1742 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 264 Beweisterme und 737 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1756 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 412 der 412 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 416 der 416 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 11 | 139 |
+| 4 · Handelsgeschäfte | 150 | 12 | 138 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -333,6 +333,48 @@ Für 412 der 412 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commercial-care-standard-own-care-gross` | Das Verhalten entspricht der eigenen Übung, ist aber grob fahrlässig. | Der BGB-Maßstab der eigenüblichen Sorgfalt bleibt bestehen · Der Schuldner unterschreitet den einschlägigen Maßstab | 2 | 0 |
 | `hgb-commercial-care-standard-privilege-open` | Welches BGB-Privileg auf die Sorgfaltspflicht anwendbar ist, bleibt offen. | — | 0 | 4 |
 | `hgb-commercial-care-standard-gross-negligence-open` | Der Schuldner wahrt seine eigenübliche Sorgfalt. Grobe Fahrlässigkeit ist ungeklärt. | Der BGB-Maßstab der eigenüblichen Sorgfalt bleibt bestehen | 2 | 1 |
+
+## Abtretung trotz Abtretungsverbots nach § 354a HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-claim-assignment.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialClaimAssignmentCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 354a | 4 | 4 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Der anwendbare Rechtsstand, insbesondere Art. 64 EGHGB bei älteren Vereinbarungen, und die übrigen Anforderungen an Zession, Abtretungsverbot und Leistungserfüllung werden als Prämissen festgestellt.
+- Die Kreditinstitutseigenschaft wird nach dem KWG vorausgesetzt. Die Prüfung umfasst die Leistung an den bisherigen Gläubiger. Aufrechnung, Vertragsänderung, Forderungsrang und Mehrfachabtretung bleiben gesonderte Prüfungen.
+- Ein klarer, mit dem Zessionar nach Kenntnis der konkreten Abtretung erklärter Verzicht wird eng gesondert behandelt (BGH, Urteil vom 21. März 2018, VIII ZR 17/17, Rn. 45 ff.).
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 343 (§ 343 Abs. 1 HGB, Begriff des Handelsgeschäfts). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 398 (§ 398 BGB, Forderungsabtretung), § 399 (§ 399 Alt. 2 BGB, vertragliches Abtretungsverbot), § 407 (§ 407 Abs. 1 BGB, allgemeine Regel zur Leistung an den bisherigen Gläubiger). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+- KWG § 1 (§ 1 Abs. 1 KWG, Kreditinstitutsbegriff). [Archiv](../sources/originals/kwg-gii-xml-20261208-215505/kwg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/kredwg/xml.zip)
+- EGHGB Art 64 (Art. 64 EGHGB, Übergangsregel zum Risikobegrenzungsgesetz). [Archiv](../sources/originals/hgbeg-gii-xml-20261109215504/hgbeg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgbeg/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 12/7912, Beschlussempfehlung und Bericht des Rechtsausschusses, S. 24–25. [Archiv](../sources/originals/bt-drs-12-7912/1207912.pdf) · [Bundestag](https://dserver.bundestag.de/btd/12/079/1207912.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commercial-claim-assignment-bilateral` | Eine Geldforderung aus beiderseitigem Handelsgeschäft wird trotz Verbots abgetreten. Es wird an den Altgläubiger geleistet. | Die Abtretung ist trotz vereinbarten Abtretungsverbots wirksam · Die Leistung an den bisherigen Gläubiger wirkt nach Abs. 1 Satz 2 befreiend · Die abweichende Vereinbarung ist nach Abs. 1 Satz 3 unwirksam | 1 | 0 |
+| `hgb-commercial-claim-assignment-private-unilateral` | Die Forderung beruht gegenüber einem privaten Schuldner auf einem einseitigen Handelsgeschäft. | — | 4 | 0 |
+| `hgb-commercial-claim-assignment-public-entity` | Die Schuldnerin ist eine juristische Person des öffentlichen Rechts. | Die Abtretung ist trotz vereinbarten Abtretungsverbots wirksam · Die Leistung an den bisherigen Gläubiger wirkt nach Abs. 1 Satz 2 befreiend · Die abweichende Vereinbarung ist nach Abs. 1 Satz 3 unwirksam | 1 | 0 |
+| `hgb-commercial-claim-assignment-special-assets` | Das einseitige Handelsgeschäft begründet eine Forderung gegen ein öffentlich-rechtliches Sondervermögen. | Die Abtretung ist trotz vereinbarten Abtretungsverbots wirksam · Die Leistung an den bisherigen Gläubiger wirkt nach Abs. 1 Satz 2 befreiend · Die abweichende Vereinbarung ist nach Abs. 1 Satz 3 unwirksam | 1 | 0 |
+| `hgb-commercial-claim-assignment-status-open` | Die öffentlich-rechtliche Einordnung der Schuldnerin bleibt ungeklärt. | — | 1 | 3 |
+| `hgb-commercial-claim-assignment-no-prohibition` | Die Parteien haben die Abtretbarkeit nicht durch Vereinbarung ausgeschlossen. | — | 4 | 0 |
+| `hgb-commercial-claim-assignment-other-defect` | Die bezeichnete Abtretung leidet an einem weiteren Wirksamkeitsmangel. | Die abweichende Vereinbarung ist nach Abs. 1 Satz 3 unwirksam | 3 | 0 |
+| `hgb-commercial-claim-assignment-nonmonetary` | Die abzutretende Forderung hat eine Sachleistung zum Gegenstand. | — | 4 | 0 |
+| `hgb-commercial-claim-assignment-bank-loan` | Das Kreditinstitut tritt eine Forderung aus einem Darlehensvertrag ab. | Die Darlehensforderung eines Kreditinstituts fällt unter Abs. 2 | 3 | 0 |
+| `hgb-commercial-claim-assignment-nonbank-loan` | Die abgetretene Darlehensforderung steht einem Gläubiger außerhalb des KWG-Kreditinstitutsbegriffs zu. | Die Abtretung ist trotz vereinbarten Abtretungsverbots wirksam · Die Leistung an den bisherigen Gläubiger wirkt nach Abs. 1 Satz 2 befreiend · Die abweichende Vereinbarung ist nach Abs. 1 Satz 3 unwirksam | 1 | 0 |
+| `hgb-commercial-claim-assignment-institution-open` | Die Kreditinstitutseigenschaft des Darlehensgläubigers ist ungeklärt. | — | 0 | 4 |
+| `hgb-commercial-claim-assignment-performance-before-assignment` | Die Leistung an den bisherigen Gläubiger erfolgte schon vor der Abtretung. | Die Abtretung ist trotz vereinbarten Abtretungsverbots wirksam · Die abweichende Vereinbarung ist nach Abs. 1 Satz 3 unwirksam | 2 | 0 |
+| `hgb-commercial-claim-assignment-specific-waiver` | Der Schuldner verzichtet nach Kenntnis der konkreten Abtretung wirksam auf die Möglichkeit der Zahlung an den Altgläubiger. | Die Abtretung ist trotz vereinbarten Abtretungsverbots wirksam | 3 | 0 |
+| `hgb-commercial-claim-assignment-no-deviation` | Eine abweichende Vereinbarung wurde nicht getroffen. | Die Abtretung ist trotz vereinbarten Abtretungsverbots wirksam · Die Leistung an den bisherigen Gläubiger wirkt nach Abs. 1 Satz 2 befreiend | 2 | 0 |
 
 ## Handelsgesellschaften und Formkaufleute nach § 6 HGB
 
