@@ -15,6 +15,7 @@ import GermanLegalLean.Statutes.HGB.CommercialAgentIndemnityCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentSecretsCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentNonCompetitionCases
 import GermanLegalLean.Statutes.HGB.AgentStatutoryAuthorityCases
+import GermanLegalLean.Statutes.HGB.CommercialAgentRatificationCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -386,3 +387,21 @@ theorem section_91_evidence_rights_require_entitlement_and_unopposable_restricti
 end AgentStatutoryAuthority
 
 end GermanLegalLean.HGB.Verification
+
+namespace GermanLegalLean.HGB.CommercialAgentRatification.Counterchecks
+
+open Examples
+set_option maxHeartbeats 600000
+set_option maxRecDepth 8192
+
+theorem silence_while_response_possible_is_insufficient :
+    pending.protectedThird.established ∧ pending.qualifyingNotification.established ∧ pending.intermediaryApproved.established false := by decide
+
+#print axioms silence_while_response_possible_is_insufficient
+
+theorem rejecting_to_agent_or_late_is_insufficient :
+    agentOnly.intermediaryApproved.established ∧ late.intermediaryApproved.established ∧ rejected.intermediaryApproved.established false := by decide
+
+#print axioms rejecting_to_agent_or_late_is_insufficient
+
+end GermanLegalLean.HGB.CommercialAgentRatification.Counterchecks

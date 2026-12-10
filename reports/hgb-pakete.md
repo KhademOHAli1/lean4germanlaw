@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-76 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 501 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 76 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 76 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+77 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 506 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 77 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 77 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 329 Beweisterme und 798 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1936 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 333 Beweisterme und 803 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1951 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 501 der 501 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 506 der 506 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 76 | 37 |
+| 1 · Handelsstand | 113 | 77 | 36 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -584,6 +584,41 @@ Für 501 der 501 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-agent-ordinary-notice-unilateral` | Nur der Vertreter setzt den Vertrag nach Ablauf fort. | — | 7 | 0 |
 | `hgb-agent-ordinary-notice-disputed` | Die Mitwirkung an der Fortsetzung ist streitig. | — | 3 | 4 |
 | `hgb-agent-ordinary-notice-fixedBeforeEnd` | Die feste Laufzeit ist bei Kündigungszugang noch nicht abgelaufen. | — | 7 | 0 |
+
+## Genehmigung vollmachtloser Abschlüsse nach § 91a HGB
+
+[Quellenzuordnung](../sources/hgb-packages/agent-ratification.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialAgentRatificationCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 91a | 5 | 5 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Unverzüglichkeit erfordert eine rechtliche Bewertung der konkreten Informations- und Prüfungszeit. Das Modell enthält keine starre Tagesfrist.
+- Eine tatsächliche Genehmigung oder eine Bindung aus Anscheins- oder Duldungsvollmacht wird getrennt beurteilt. Die Prüfung identifiziert jeweils einen Vertrag und die ihm zugeordneten Erklärungen.
+
+### Gelesene Quellen für externe Prämissen
+
+- BGB § 177 (§ 177 Abs. 1 BGB, Genehmigung des Vertretenen). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-agent-ratification-baseReview` | Der reine Vermittler meldet einen vollmachtlosen Abschluss vollständig. Der Unternehmer schweigt über die Reaktionszeit hinaus. | Der Abschluss des Vermittlungsvertreters gilt als genehmigt · Der Dritte ist beim vollmachtlosen Vertretergeschäft gutgläubig im Sinne dieser Norm · Eine den Reaktionszeitraum auslösende Unterrichtung ist erfolgt | 2 | 0 |
+| `hgb-agent-ratification-concluding` | Ein Abschlussvertreter überschreitet seine Vollmacht. Die Kundin unterrichtet den Unternehmer vollständig. | Der Dritte ist beim vollmachtlosen Vertretergeschäft gutgläubig im Sinne dieser Norm · Eine den Reaktionszeitraum auslösende Unterrichtung ist erfolgt · Auch der Abschluss des insoweit unbefugten Abschlussvertreters gilt als genehmigt | 2 | 0 |
+| `hgb-agent-ratification-informed` | Die Kundin weiß bei Abschluss vom Vollmachtsmangel. | Eine den Reaktionszeitraum auslösende Unterrichtung ist erfolgt | 4 | 0 |
+| `hgb-agent-ratification-otherPerson` | Ein außenstehender Dritter gibt sich als Vertreter aus. | Eine den Reaktionszeitraum auslösende Unterrichtung ist erfolgt | 4 | 0 |
+| `hgb-agent-ratification-empowered` | Das Geschäft liegt innerhalb der erteilten Abschlussvollmacht. | Eine den Reaktionszeitraum auslösende Unterrichtung ist erfolgt | 4 | 0 |
+| `hgb-agent-ratification-ownName` | Der Vertreter kontrahiert im eigenen Namen. | Eine den Reaktionszeitraum auslösende Unterrichtung ist erfolgt | 4 | 0 |
+| `hgb-agent-ratification-hearsay` | Eine unbeteiligte Person trägt dem Unternehmer die Einzelheiten zu. | Der Dritte ist beim vollmachtlosen Vertretergeschäft gutgläubig im Sinne dieser Norm | 4 | 0 |
+| `hgb-agent-ratification-incomplete` | Die Nachricht verschweigt wesentliche Vertragsbedingungen. | Der Dritte ist beim vollmachtlosen Vertretergeschäft gutgläubig im Sinne dieser Norm | 4 | 0 |
+| `hgb-agent-ratification-beforeDeal` | Der Unternehmer erhielt lediglich vor Abschluss eine Mitteilung über Verhandlungen. | Der Dritte ist beim vollmachtlosen Vertretergeschäft gutgläubig im Sinne dieser Norm | 4 | 0 |
+| `hgb-agent-ratification-rejected` | Die rechtzeitige Ablehnung erreicht die Kundin. | Der Dritte ist beim vollmachtlosen Vertretergeschäft gutgläubig im Sinne dieser Norm · Eine den Reaktionszeitraum auslösende Unterrichtung ist erfolgt · Der Unternehmer hat gegenüber dem Dritten unverzüglich abgelehnt | 2 | 0 |
+| `hgb-agent-ratification-agentOnly` | Die Ablehnung erreicht allein den Vertreter. | Der Abschluss des Vermittlungsvertreters gilt als genehmigt · Der Dritte ist beim vollmachtlosen Vertretergeschäft gutgläubig im Sinne dieser Norm · Eine den Reaktionszeitraum auslösende Unterrichtung ist erfolgt | 2 | 0 |
+| `hgb-agent-ratification-late` | Die Kundin erhält die Ablehnung erst nach schuldhaftem Zögern. | Der Abschluss des Vermittlungsvertreters gilt als genehmigt · Der Dritte ist beim vollmachtlosen Vertretergeschäft gutgläubig im Sinne dieser Norm · Eine den Reaktionszeitraum auslösende Unterrichtung ist erfolgt | 2 | 0 |
+| `hgb-agent-ratification-pending` | Die nach den Umständen angemessene Reaktionszeit läuft noch. | Der Dritte ist beim vollmachtlosen Vertretergeschäft gutgläubig im Sinne dieser Norm · Eine den Reaktionszeitraum auslösende Unterrichtung ist erfolgt | 3 | 0 |
+| `hgb-agent-ratification-unknownNotice` | Der Zugang der Nachricht beim Unternehmer ist ungeklärt. | Der Dritte ist beim vollmachtlosen Vertretergeschäft gutgläubig im Sinne dieser Norm | 2 | 2 |
+| `hgb-agent-ratification-disputedRejection` | Der Zugang einer rechtzeitigen Ablehnung ist streitig. | Der Dritte ist beim vollmachtlosen Vertretergeschäft gutgläubig im Sinne dieser Norm · Eine den Reaktionszeitraum auslösende Unterrichtung ist erfolgt | 1 | 2 |
 
 ## Zurückbehaltungsrechte des Handelsvertreters nach § 88a HGB
 

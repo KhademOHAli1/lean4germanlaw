@@ -74,6 +74,7 @@ import GermanLegalLean.Statutes.HGB.CommercialAgentIndemnityCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentSecretsCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentNonCompetitionCases
 import GermanLegalLean.Statutes.HGB.AgentStatutoryAuthorityCases
+import GermanLegalLean.Statutes.HGB.CommercialAgentRatificationCases
 
 namespace GermanLegalLean.HGB
 
@@ -110,6 +111,7 @@ def packages : List BGB.Package :=
    CommercialAgentIndemnity.package,
    CommercialAgentSecrets.package,
    CommercialAgentNonCompetition.package,
-   AgentStatutoryAuthority.package]
+   AgentStatutoryAuthority.package,
+   CommercialAgentRatification.package]
 
 end GermanLegalLean.HGB

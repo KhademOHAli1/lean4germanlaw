@@ -394,3 +394,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_91_evidence_rights_require_entitlement_and_unopposable_restriction' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.CommercialAgentRatification.Counterchecks.silence_while_response_possible_is_insufficient' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.CommercialAgentRatification.Counterchecks.rejecting_to_agent_or_late_is_insufficient' depends on axioms: [propext,
+ Quot.sound]

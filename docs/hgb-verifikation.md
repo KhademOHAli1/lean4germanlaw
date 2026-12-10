@@ -169,6 +169,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 91 erstreckt die Regeln des § 55 auf die Abschlussvollmacht beim unternehmerischen Nichtkaufmann. Für die Mängelerklärungen und die Beweissicherung prüft das Paket die gesetzliche Ermächtigung auch bei bloßer Vermittlung sowie die Wirkung einer Beschränkung gegenüber Dritten. [Quellenakte](../sources/hgb-packages/agent-statutory-authority.json)
 
+§ 91a HGB. Die Genehmigungsfiktion für Vermittlungs- und Abschlussvertreter wird anhand von Vollmacht, Kenntnis, vollständiger Benachrichtigung und rechtzeitiger Ablehnung gegenüber dem Dritten geprüft. [Quellenakte](../sources/hgb-packages/agent-ratification.json)
+
 ## Aufrufe
 
 ```bash
