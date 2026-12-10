@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-74 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 440 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 74 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 74 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+75 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 443 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 75 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 75 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 269 Beweisterme und 756 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1783 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 272 Beweisterme und 763 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1801 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 440 der 440 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 443 der 443 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 14 | 136 |
+| 4 · Handelsgeschäfte | 150 | 15 | 135 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -1360,6 +1360,54 @@ Für 440 der 440 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commission-396-no-actual-use` | Das eigene Fahrzeug war verfügbar und wurde tatsächlich nicht eingesetzt. | Die Ausführung begründet den gewöhnlichen Provisionsanspruch | 3 | 0 |
 | `hgb-commission-396-expense-for-another-commission` | Der Lagerbeleg gehört zu einem anderen Auftrag. | Die Ausführung begründet den gewöhnlichen Provisionsanspruch | 3 | 0 |
 | `hgb-commission-396-facility-not-classified` | Die Zuordnung der benutzten Einrichtung zum Kommissionär ist ungeklärt. | Die Ausführung begründet den gewöhnlichen Provisionsanspruch | 2 | 1 |
+
+## Pfandrecht an Kommissionsgut aus Einzelgeschäft oder laufender Rechnung nach § 397 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commission-397.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/Commission397Cases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 397 | 3 | 3 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Das Modell verwendet die Einordnung nach § 383 HGB. Die entsprechende Anwendung auf weitere Geschäfte oder Werkgegenstände ist Gegenstand des § 406.
+- Eigentum, Einwilligung des Dritten, Forderungsgrund, Besitz und dokumentäre Verfügungsmacht werden auf den konkreten Fall bezogen zugrunde gelegt.
+- Eine laufende Rechnung erfordert eine rechtliche Zuordnung der Forderung zu Kommissionsgeschäften zwischen den bezeichneten Beteiligten. Sie wird als Befund eingegeben. Die Sicherung an Drittgut bleibt auf Forderungen des konkreten Geschäfts beschränkt.
+- Gutgläubiger Erwerb, Rang, Dokumentenkette, wirksame Übertragung eines Traditionspapiers und Insolvenzfolgen werden gesondert geprüft.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 448 (§ 448 HGB, Traditionswirkung des Ladescheins), § 475g (§ 475g HGB, Traditionswirkung des Lagerscheins), § 524 (§ 524 HGB, Traditionswirkung des Konnossements). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 17/10309, Entwurf eines Gesetzes zur Reform des Seehandelsrechts, S. 51–52. [Archiv](../sources/originals/bt-drs-17-10309/1710309.pdf) · [Bundestag](https://dserver.bundestag.de/btd/17/103/1710309.pdf)
+
+### Veröffentlichte Rechtsprechung
+
+- Bundesgerichtshof, Urteil über das Frachtführerpfandrecht für Altforderungen, BGH, Urteil vom 18. April 2002 – IX ZR 219/01, S. 8, S. 8, systematischer Vergleich des laufenden Kommissionskontos in der älteren Fassung des § 397. [Archiv](../sources/originals/bgh-ix-zr-219-01/IX_ZR_219-01.pdf) · [Gericht](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/IX_ZS/2001/IX_ZR_219-01.pdf?__blob=publicationFile&v=1)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commission-397-connected-principal-goods` | Die Provision des Kommissionärs betrifft das in seinem Besitz befindliche Gut des Kommittenten. | Das Gut sichert eine Forderung aus demselben Kommissionsgeschäft · Der Kommissionär besitzt das Gut oder kann mittels eines benannten Dokuments darüber verfügen | 1 | 0 |
+| `hgb-commission-397-consenting-third-party` | Der Eigentümer als Dritter hat dem Verkauf des belasteten Gutes zugestimmt. | Das Gut sichert eine Forderung aus demselben Kommissionsgeschäft · Der Kommissionär besitzt das Gut oder kann mittels eines benannten Dokuments darüber verfügen | 1 | 0 |
+| `hgb-commission-397-no-third-party-consent` | Der Eigentümer als Dritter hat den Verkauf des belasteten Gutes untersagt. | Der Kommissionär besitzt das Gut oder kann mittels eines benannten Dokuments darüber verfügen | 2 | 0 |
+| `hgb-commission-397-consent-unresolved` | Die Zustimmung des dritten Eigentümers steht noch nicht fest. | Der Kommissionär besitzt das Gut oder kann mittels eines benannten Dokuments darüber verfügen | 1 | 1 |
+| `hgb-commission-397-running-account-principal-goods` | Das Gut des Kommittenten sichert eine Forderung aus früheren Kommissionsgeschäften der laufenden Rechnung. | Das Gut des Kommittenten sichert eine Forderung aus laufender Rechnung · Der Kommissionär besitzt das Gut oder kann mittels eines benannten Dokuments darüber verfügen | 1 | 0 |
+| `hgb-commission-397-running-account-third-party-goods` | Der Kommissionär will eine Forderung aus der laufenden Rechnung mit dem Gut eines Dritten sichern. | Der Kommissionär besitzt das Gut oder kann mittels eines benannten Dokuments darüber verfügen | 2 | 0 |
+| `hgb-commission-397-unrelated-to-running-account` | Die Forderung stammt weder aus dem konkreten Geschäft noch aus laufender Rechnung in Kommissionsgeschäften. | Der Kommissionär besitzt das Gut oder kann mittels eines benannten Dokuments darüber verfügen | 2 | 0 |
+| `hgb-commission-397-running-account-disputed` | Die Zuordnung zur laufenden Rechnung in Kommissionsgeschäften ist streitig. | Der Kommissionär besitzt das Gut oder kann mittels eines benannten Dokuments darüber verfügen | 1 | 1 |
+| `hgb-commission-397-another-debtor` | Die zu sichernde Forderung richtet sich gegen eine andere Person als den Kommittenten. | Der Kommissionär besitzt das Gut oder kann mittels eines benannten Dokuments darüber verfügen | 2 | 0 |
+| `hgb-commission-397-agent-owned-goods` | Der Gegenstand gehört dem Kommissionär selbst. | Der Kommissionär besitzt das Gut oder kann mittels eines benannten Dokuments darüber verfügen | 2 | 0 |
+| `hgb-commission-397-not-commission-goods` | Ein nicht mit der Kommission verknüpfter Gegenstand ist im Besitz des Kommissionärs. | — | 3 | 0 |
+| `hgb-commission-397-no-possession-or-title` | Das Gut ist herausgegeben und ein Dokument verschafft keine Verfügungsmacht. | — | 3 | 0 |
+| `hgb-commission-397-bill-of-lading` | Ein wirksames Konnossement erlaubt die Verfügung über das nicht besessene Gut. | Das Gut sichert eine Forderung aus demselben Kommissionsgeschäft · Der Kommissionär besitzt das Gut oder kann mittels eines benannten Dokuments darüber verfügen | 1 | 0 |
+| `hgb-commission-397-loading-note` | Ein wirksamer Ladeschein erlaubt die Verfügung über das nicht besessene Gut. | Das Gut sichert eine Forderung aus demselben Kommissionsgeschäft · Der Kommissionär besitzt das Gut oder kann mittels eines benannten Dokuments darüber verfügen | 1 | 0 |
+| `hgb-commission-397-warehouse-receipt` | Ein wirksamer Lagerschein erlaubt die Verfügung über das nicht besessene Gut. | Das Gut sichert eine Forderung aus demselben Kommissionsgeschäft · Der Kommissionär besitzt das Gut oder kann mittels eines benannten Dokuments darüber verfügen | 1 | 0 |
+| `hgb-commission-397-ordinary-receipt` | Ein gewöhnlicher Empfangsbeleg ersetzt Besitz oder Verfügungsmacht aus einem benannten Dokument nicht. | — | 3 | 0 |
+| `hgb-commission-397-lapsed-title` | Ein Lagerschein begründet keine dauernde Verfügungsmacht mehr. | — | 3 | 0 |
+| `hgb-commission-397-title-unresolved` | Der Kommissionär hat keinen Besitz. Art oder Wirkung des Dokuments sind ungeklärt. | — | 1 | 2 |
 
 ## Beleihung und Verordnungsermächtigungen nach § 9a HGB
 

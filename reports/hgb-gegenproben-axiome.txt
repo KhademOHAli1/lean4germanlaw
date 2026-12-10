@@ -384,3 +384,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_396_successful_performance_does_not_make_an_unused_facility_reimbursable' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_397_each_statutory_category_can_be_connected_to_the_goods' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_397_control_still_matters_for_every_running_account_claim' depends on axioms: [propext,
+ Quot.sound]

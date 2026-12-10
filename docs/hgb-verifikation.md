@@ -165,6 +165,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 396 unterscheidet die regelmäßige Provision und ihre Fortgeltung bei Nichtausführung von Aufwendungsersatz und Nutzungsvergütung für eigene Mittel. [Quellenakte](../sources/hgb-packages/commission-396.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission396Counterexamples.lean)
 
+§ 397 verbindet das Pfandrecht mit der Forderungsart, pfandrechtlicher Zuordnung, Besitz oder dokumentärer Verfügungsbefugnis. [Quellenakte](../sources/hgb-packages/commission-397.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission397Counterexamples.lean)
+
 ## Aufrufe
 
 ```bash
