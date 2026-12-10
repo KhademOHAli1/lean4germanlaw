@@ -38,7 +38,7 @@ COURT_DECISION_PDF = (
     r"[A-Z0-9_]+/[0-9]{4}/[A-Z0-9_-]+\.pdf\?__blob=publicationFile(?:&v=[0-9]+)?"
     r"|https://www\.dnoti\.de/download/\?cHash=[0-9a-f]{32}"
     r"&tx_dnotionlineplusapi_download%5Bnodeid%5D=[0-9a-f-]{36}"
-    r"&tx_dnotionlineplusapi_download%5Bpreview%5D=1"
+    r"(?:&tx_dnotionlineplusapi_download%5Bpreview%5D=1)?"
     r"|https://www\.gesetze-bayern\.de/Content/Pdf/Y-300-Z-BECKRS-B-[0-9]{4}-N-[0-9]+\?all=False)"
 )
 
@@ -129,16 +129,23 @@ def verify_case_law_sources(publications, statement_ids):
         if publication.get("mediaType") != "text/html":
             verify_pdf_passages([publication], COURT_DECISION_PDF, statement_ids)
             continue
-        official = r"https://nrwe\.justiz\.nrw\.de/olgs/[a-z]+/j[0-9]{4}/[A-Z0-9a-z_]+\.html"
-        path = archived_package_source(publication, ".html", official)
+        nrw = r"https://nrwe\.justiz\.nrw\.de/olgs/[a-z]+/j[0-9]{4}/[A-Z0-9a-z_]+\.html"
+        brandenburg = r"https://gerichtsentscheidungen\.brandenburg\.de/gerichtsentscheidung/[0-9]+"
+        path = archived_package_source(publication, ".html", f"(?:{nrw}|{brandenburg})")
         content = path.read_text(encoding="utf-8")
         if publication["citation"] not in content:
-            raise ValueError(f"Abweichender ECLI für {publication['id']}.")
-        numbered = {
-            int(number): " ".join(unescape(re.sub(r"<[^>]*>", "", paragraph)).split())
-            for number, paragraph in re.findall(
-                r'<span class="absatzRechts">([0-9]+)</span>\s*<p class="absatzLinks">(.*?)</p>', content, re.S)
-        }
+            raise ValueError(f"Abweichendes Aktenzeichen oder ECLI für {publication['id']}.")
+        if re.fullmatch(brandenburg, publication["url"]):
+            bodies = re.findall(r"<p><body>(.*?)</body></p>", content, re.S)
+            if len(bodies) != 2:
+                raise ValueError(f"Entscheidungsgründe für {publication['id']} fehlen.")
+            paragraphs = enumerate(re.findall(r"<p>(.*?)</p>", bodies[1], re.S), start=1)
+        else:
+            paragraphs = re.findall(
+                r'<span class="absatzRechts">([0-9]+)</span>\s*<p class="absatzLinks">(.*?)</p>', content, re.S
+            )
+        numbered = {int(number): " ".join(unescape(re.sub(r"<[^>]*>", "", paragraph)).split())
+                    for number, paragraph in paragraphs}
         locations = require_list(publication["locations"], f"Fundstellen zu {publication['id']}")
         if not locations:
             raise ValueError(f"Fehlende Fundstellen für {publication['id']}.")

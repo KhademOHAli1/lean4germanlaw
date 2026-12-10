@@ -18,6 +18,7 @@ import GermanLegalLean.Statutes.HGB.ForeignStockCompanyBranchCases
 import GermanLegalLean.Statutes.HGB.ForeignLimitedCompanyBranchCases
 import GermanLegalLean.Statutes.HGB.DomesticSeatRelocationCases
 import GermanLegalLean.Statutes.HGB.CommercialRegisterCoercionCases
+import GermanLegalLean.Statutes.HGB.CommercialRegisterPublicityCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -628,5 +629,36 @@ theorem section_fourteen_the_ceiling_applies_to_each_order_independently :
 #print axioms section_fourteen_the_ceiling_applies_to_each_order_independently
 
 end CommercialRegisterCoercion
+
+section CommercialRegisterPublicity
+
+open CommercialRegisterPublicity
+open CommercialRegisterPublicity.Examples
+
+theorem section_fifteen_another_entries_publication_does_not_remove_negative_publicity :
+    let unmatched := { register with entryId := "Andere Eintragung" }
+    let absent := { correctDisclosure with register := unmatched }
+    correctDisclosure.notOpposable.established false ∧ absent.notOpposable.established := by decide
+
+theorem section_fifteen_the_presumed_midnight_and_proved_later_access_have_distinct_grace_deadlines :
+    lastOfGrace.graceApplies.established ∧ firstAfterGrace.graceApplies.established false ∧
+    becameAvailableLater.graceApplies.established := by decide
+
+theorem section_fifteen_foreign_branch_information_exclusion_reaches_all_three_publicity_rules :
+    omitted.notOpposable.established ∧ omittedButExcluded.notOpposable.established false ∧
+    wellAfter.opposable.established ∧ correctButExcluded.opposable.established false ∧
+    incorrect.mayInvoke.established ∧ incorrectButExcluded.mayInvoke.established false := by decide
+
+theorem section_fifteen_attribution_and_actual_knowledge_control_independent_conditions :
+    let knowinglyInvoked := { attributedError with knewError := .yes }
+    attributedError.mayInvoke.established ∧ fabricatedApplication.mayInvoke.established false ∧
+    knowinglyInvoked.knowledgeException.established ∧ knowinglyInvoked.mayInvoke.established false := by decide
+
+#print axioms section_fifteen_another_entries_publication_does_not_remove_negative_publicity
+#print axioms section_fifteen_the_presumed_midnight_and_proved_later_access_have_distinct_grace_deadlines
+#print axioms section_fifteen_foreign_branch_information_exclusion_reaches_all_three_publicity_rules
+#print axioms section_fifteen_attribution_and_actual_knowledge_control_independent_conditions
+
+end CommercialRegisterPublicity
 
 end GermanLegalLean.HGB.Verification

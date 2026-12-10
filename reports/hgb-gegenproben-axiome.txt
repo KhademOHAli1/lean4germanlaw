@@ -138,3 +138,11 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_fourteen_the_ceiling_applies_to_each_order_independently' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_fifteen_another_entries_publication_does_not_remove_negative_publicity' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_fifteen_the_presumed_midnight_and_proved_later_access_have_distinct_grace_deadlines' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_fifteen_foreign_branch_information_exclusion_reaches_all_three_publicity_rules' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_fifteen_attribution_and_actual_knowledge_control_independent_conditions' depends on axioms: [propext,
+ Quot.sound]

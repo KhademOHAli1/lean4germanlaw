@@ -329,6 +329,16 @@
             "In § 14 Satz 1 wird nach dem Wort",
             "durch das Wort „Dokumenten“ ersetzt"
           ]
+        },
+        {
+          "pdfPage": 4,
+          "pinpoint": "Art. 1 Nr. 9 EHUG, § 15 Abs. 4 HGB, BGBl. I 2006 S. 2556",
+          "usedBy": [
+            "hgb.15.4.1.court-of-domestic-branch-of-foreign-enterprise"
+          ],
+          "excerpts": [
+            "eines Unternehmens mit Sitz oder Hauptniederlassung im Ausland"
+          ]
         }
       ]
     },
@@ -451,7 +461,16 @@
             "hgb.13g.5.1.register-liquidators-and-powers",
             "hgb.13g.5.1.liquidators-file-end-of-liquidation",
             "hgb.13g.5.2.eu-eea-exemption-from-new-manager-assurance",
-            "hgb.13g.6.1.corresponding-branch-closure-procedure"
+            "hgb.13g.6.1.corresponding-branch-closure-procedure",
+            "hgb.15.1.1.omitted-fact-cannot-be-asserted",
+            "hgb.15.1.1.actual-knowledge-of-unpublished-fact",
+            "hgb.15.1.1.abuse-limits-representative-reliance",
+            "hgb.15.2.1.correct-entry-and-publication-bind-third-party",
+            "hgb.15.2.2.proven-ignorance-during-fifteen-day-period",
+            "hgb.15.3.1.reliance-on-published-incorrect-entry",
+            "hgb.15.3.1.positive-knowledge-of-inaccuracy",
+            "hgb.15.4.1.court-of-domestic-branch-of-foreign-enterprise",
+            "hgb.15.5.1.exclude-information-about-foreign-branches"
           ],
           "excerpts": [
             "Dieses Gesetz tritt vorbehaltlich des Absatzes 2 am 1. August 2022 in Kraft"
@@ -546,6 +565,19 @@
           "excerpts": [
             "§ 8 Absatz 3 des Gesetzes betreffend die Gesellschaften mit beschränkter Haftung ist nicht anzuwenden",
             "§ 39 Absatz 3 des Gesetzes betreffend die Gesellschaften mit beschränkter Haftung ist nicht anzuwenden"
+          ]
+        },
+        {
+          "pdfPage": 6,
+          "pinpoint": "Art. 1 Nr. 13 DiRUG, § 15 Abs. 3 und 5 HGB, BGBl. I 2021 S. 3342",
+          "usedBy": [
+            "hgb.15.3.1.reliance-on-published-incorrect-entry",
+            "hgb.15.3.1.positive-knowledge-of-inaccuracy",
+            "hgb.15.5.1.exclude-information-about-foreign-branches"
+          ],
+          "excerpts": [
+            "Ist eine einzutragende und bekannt gemachte Tatsache unrichtig eingetragen",
+            "Die Absätze 1 bis 3 sind nicht anzuwenden"
           ]
         }
       ]

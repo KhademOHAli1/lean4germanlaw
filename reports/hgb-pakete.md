@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-26 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 254 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 26 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 26 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+27 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 263 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 27 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 27 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 101 Beweisterme und 372 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 771 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 106 Beweisterme und 389 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 812 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 254 der 254 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 263 der 263 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 26 | 88 |
+| 1 · Handelsstand | 114 | 27 | 87 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -416,6 +416,83 @@ Für 254 der 254 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-publication-restricted-document` | Das Dokument unterliegt nicht der unbeschränkten Einsicht. | — | 2 | 0 |
 | `hgb-publication-inspection-open` | Umfang der unbeschränkten Einsicht nach § 9 ist ungeklärt. | — | 0 | 2 |
 | `hgb-publication-culpable-delay` | Die erforderliche Abrufbereitstellung verzögert sich schuldhaft. | Das Register muss Eintragung oder Unterlage unverzüglich zum Abruf bereitstellen | 1 | 0 |
+
+## Publizität des Handelsregisters nach § 15 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-register-publicity.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialRegisterPublicityCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 15 | 9 | 9 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Geprüft wird die durch das DiRUG geltende Fassung. § 10 HGB steuert den Bekanntmachungszeitpunkt für genau diese Eintragung.
+- § 15 Abs. 2 Satz 2 betrifft Rechtshandlungen. Der Fünfzehntageszeitraum wird anhand von § 187 und § 188 BGB berechnet. Mangelnde Kenntnis und mangelndes Kennenmüssen sind eigenständige Nachweise.
+- Für § 15 Abs. 3 wird die Zurechnung entweder unmittelbar nach dem Wortlaut oder unter dem vom OLG Brandenburg angelegten modifizierten Veranlasserprinzip geprüft. Ohne ausgewiesene Rechtsauffassung bleibt die streitige Prüfung offen.
+- Abweichende ergänzende Übersetzungen richten sich nach § 11 HGB. Die Regeln entscheiden die Registerpublizität für den bezeichneten Geschäftsverkehr und beurteilen den Missbrauch der Vertretungsmacht anhand der dokumentierten Umstände.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 10 (§ 10 Abs. 1 und 4 HGB), § 11 (§ 11 Abs. 2 HGB), § 13a (§ 13a Abs. 1 bis 3 HGB), § 13d (§ 13d Abs. 1 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 187 (§ 187 Abs. 1 und 2 BGB), § 188 (§ 188 Abs. 1 BGB), § 242 (§ 242 BGB). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Quellen des Europäischen Unionsrechts
+
+- Richtlinie (EU) 2019/1151, ABl. L 186 vom 11.7.2019, S. 80, Art. 1 Nr. 6, Art. 16 Abs. 3 bis 5 der Richtlinie (EU) 2017/1132. Die Änderungsrichtlinie belegt Offenlegung und Entgegenhaltbarkeit der Registerangaben in der Gesellschaftsrechtsrichtlinie. [Archiv](../sources/originals/eu-32019l1151/32019L1151.pdf) · [Amt für Veröffentlichungen](https://publications.europa.eu/resource/celex/32019L1151.DEU)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 19/28177, Entwurf eines Gesetzes zur Umsetzung der Digitalisierungsrichtlinie, S. 99–100. [Archiv](../sources/originals/bt-drs-19-28177/1928177.pdf) · [Bundestag](https://dserver.bundestag.de/btd/19/281/1928177.pdf)
+
+### Veröffentlichte Rechtsprechung
+
+- BGH, Urteil vom 9. Januar 2024 – II ZR 220/22, Entscheidungsabdruck DNotI, ECLI:DE:BGH:2024:090124UIIZR220.22.0, Rn. 28, positive Kenntnis der einzutragenden Tatsache, Rn. 35–36, objektive Evidenz und Grenzen des Registerrechtsscheins. [Archiv](../sources/originals/bgh-ii-zr-220-22/II_ZR_220-22.pdf) · [Gericht](https://www.dnoti.de/download/?cHash=07c3c83de185b71291fd72cb21c879ba&tx_dnotionlineplusapi_download%5Bnodeid%5D=6831a95c-1093-4968-b5aa-d96775b93ceb)
+- OLG Brandenburg, Urteil vom 21. Juni 2012, 5 U 66/11, Gründe II.2.b.aa, Gründe II.2.b.cc. [Archiv](../sources/originals/olg-brandenburg-5-u-66-11/olg-brandenburg-5-u-66-11.html) · [Gericht](https://gerichtsentscheidungen.brandenburg.de/gerichtsentscheidung/9710)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-publicity-no-entry` | Die Abberufung des Geschäftsführers wurde weder eingetragen noch bekannt gemacht. | Die nicht vollständig offengelegte Tatsache kann dem Dritten nicht entgegengehalten werden | 1 | 0 |
+| `hgb-publicity-unpublished-entry` | Die Abberufung steht im Register; die Eintragung war beim Vertragsschluss noch nicht bekannt gemacht. | Die nicht vollständig offengelegte Tatsache kann dem Dritten nicht entgegengehalten werden | 1 | 0 |
+| `hgb-publicity-published-true` | Die richtig eingetragene Abberufung war bereits bekannt gemacht. | — | 2 | 0 |
+| `hgb-publicity-positive-knowledge` | Der Vertragspartner kennt den wirksamen Abberufungsbeschluss bereits. | Durch positive Kenntnis entfällt der Schutz wegen fehlender Offenlegung | 1 | 0 |
+| `hgb-publicity-knowledge-open` | Positive Kenntnis des Geschäftspartners ist offen. | — | 0 | 2 |
+| `hgb-publicity-publication-open` | Die Bekanntmachung der eingetragenen Tatsache ist streitig. | — | 1 | 1 |
+| `hgb-publicity-before-day-end` | Der Vertrag kommt vor Ablauf des Eintragungstags ohne zeitlich abweichenden Nachweis zustande. | Die nicht vollständig offengelegte Tatsache kann dem Dritten nicht entgegengehalten werden | 1 | 0 |
+| `hgb-publicity-earlier-access-proved` | Der Vertrag kommt nach bereits nachgewiesener Abrufbarkeit am Eintragungstag zustande. | — | 2 | 0 |
+| `hgb-publicity-tax-assessment` | Die Registerlage wird allein in einem hoheitlichen Festsetzungsverfahren herangezogen. | — | 2 | 0 |
+| `hgb-publicity-voluntary-fact` | Die mitgeteilte Angabe unterliegt keiner gesetzlichen Eintragungspflicht. | — | 2 | 0 |
+| `hgb-publicity-ordinary-representation` | Die nicht offengelegte Abberufung begegnet einem redlichen Geschäftspartner ohne Verdachtsmomente. | Berufung auf den Rechtsschein der Vertretungsmacht greift | 1 | 0 |
+| `hgb-publicity-evident-abuse` | Massive Verdachtsmomente legen dem Geschäftspartner eine Rückfrage beim Vertretenen auf. | Missbrauch begrenzt den Rechtsschein aus der fehlenden Offenlegung | 1 | 0 |
+| `hgb-publicity-collusion` | Geschäftsgegner und Handelnder wirken bewusst zum Nachteil des Vertretenen zusammen. | Missbrauch begrenzt den Rechtsschein aus der fehlenden Offenlegung | 1 | 0 |
+| `hgb-publicity-known-abuse` | Der Geschäftspartner kennt den Missbrauch, während die Abberufung noch nicht offengelegt ist. | Missbrauch begrenzt den Rechtsschein aus der fehlenden Offenlegung | 1 | 0 |
+| `hgb-publicity-abuse-open` | Die objektive Evidenz des behaupteten Missbrauchs ist noch ungeklärt. | — | 0 | 2 |
+| `hgb-publicity-within-grace` | Für die Rechtshandlung in der Schutzfrist weist der Dritte fehlende Kenntnis und fehlendes Kennenmüssen nach. | Rechtshandlung in der Schutzfrist und belegte Unkenntnis begründen die Ausnahme | 1 | 0 |
+| `hgb-publicity-last-grace-day` | Die Rechtshandlung fällt in den fünfzehnten vollen Tag nach dem vermuteten Bekanntmachungszeitpunkt. | Rechtshandlung in der Schutzfrist und belegte Unkenntnis begründen die Ausnahme | 1 | 0 |
+| `hgb-publicity-after-grace` | Die Rechtshandlung wird nach Ablauf der Schutzfrist vorgenommen. | Die richtig eingetragene und bekannt gemachte Tatsache ist dem Dritten entgegenzuhalten | 1 | 0 |
+| `hgb-publicity-later-retrieval` | Die abweichend belegte tatsächliche spätere Abrufbarkeit verschiebt das Fristende. | Rechtshandlung in der Schutzfrist und belegte Unkenntnis begründen die Ausnahme | 1 | 0 |
+| `hgb-publicity-well-after` | Die richtig eingetragene Tatsache ist nach Ablauf der Schutzfrist bekannt gemacht. | Die richtig eingetragene und bekannt gemachte Tatsache ist dem Dritten entgegenzuhalten | 1 | 0 |
+| `hgb-publicity-ignorance-not-proven` | Der Dritte kann die behauptete Unkenntnis nicht beweisen. | Die richtig eingetragene und bekannt gemachte Tatsache ist dem Dritten entgegenzuhalten | 1 | 0 |
+| `hgb-publicity-should-have-known` | Der Dritte konnte fehlendes Kennenmüssen nicht nachweisen. | Die richtig eingetragene und bekannt gemachte Tatsache ist dem Dritten entgegenzuhalten | 1 | 0 |
+| `hgb-publicity-factual-ignorance-open` | Der Nachweis zum Kennenmüssen ist offen. | — | 0 | 2 |
+| `hgb-publicity-other-business-matter` | Der Vorgang ist eine Angelegenheit des Geschäftsverkehrs ohne die durch Absatz 2 Satz 2 geschützte Rechtshandlung. | Die richtig eingetragene und bekannt gemachte Tatsache ist dem Dritten entgegenzuhalten | 1 | 0 |
+| `hgb-publicity-never-published` | Eine Eintragung ist erwiesen, eine Bekanntmachung ist ausgeblieben. | — | 2 | 0 |
+| `hgb-publicity-wrong-published` | Der erstmals abrufbare Eintrag gibt die Vertretungsbefugnis materiell falsch wieder. | Der Dritte darf sich auf die bekannt gemachte unrichtige Eintragung berufen | 1 | 0 |
+| `hgb-publicity-actual-knowledge-of-error` | Der Dritte kennt die Unrichtigkeit der veröffentlichten Eintragung. | Der Dritte kannte die Unrichtigkeit positiv und verliert den Schutz | 1 | 0 |
+| `hgb-publicity-wrong-unpublished` | Die inhaltlich fehlerhafte Eintragung wurde noch nicht bekannt gemacht. | — | 2 | 0 |
+| `hgb-publicity-correct-record` | Die eingetragene Vertretungsbefugnis entspricht der materiellen Rechtslage. | — | 2 | 0 |
+| `hgb-publicity-error-knowledge-open` | Die Kenntnis des Dritten von der Unrichtigkeit ist offen. | — | 0 | 2 |
+| `hgb-publicity-attributed` | Nach dem modifizierten Veranlasserprinzip ist die unrichtige Eintragung der Gesellschaft zuzurechnen. | Der Dritte darf sich auf die bekannt gemachte unrichtige Eintragung berufen | 1 | 0 |
+| `hgb-publicity-forged-without-attribution` | Die Fälschung der Anmeldung ist der Gesellschaft nicht zuzurechnen; die Prüfung folgt dem modifizierten Veranlasserprinzip. | — | 2 | 0 |
+| `hgb-publicity-choice-of-attribution-open` | Welcher Maßstab für die Zurechnung der Fehleintragung anzuwenden ist, bleibt offen. | — | 1 | 1 |
+| `hgb-publicity-local-branch-court` | Der einschlägige Eintrag befindet sich beim Gericht der eingetragenen inländischen Zweigniederlassung. | Eintragung und Bekanntmachung stammen vom Gericht der betroffenen Zweigniederlassung | 0 | 0 |
+| `hgb-publicity-head-office-register` | Der Beleg stammt vom Gericht des Sitzes statt vom Gericht der Zweigniederlassung. | — | 1 | 0 |
+| `hgb-publicity-head-office-publication` | Der Eintrag gehört zur Zweigniederlassung; die belegte Bekanntmachung stammt aber vom Gericht des Sitzes. | — | 1 | 0 |
+| `hgb-publicity-unregistered-branch` | Eine inländische Zweigniederlassung ist noch nicht im Handelsregister eingetragen. | — | 1 | 0 |
+| `hgb-publicity-head-office-domestic` | Die Hauptniederlassung liegt im Inland. | — | 1 | 0 |
+| `hgb-publicity-foreign-branch-company-sheet` | Auf dem Blatt der Kapitalgesellschaft stehen gezielt die Daten ihrer ausländischen Zweigniederlassung. | Die Publizitätswirkungen der Absätze 1 bis 3 sind für diese ausländische Zweigniederlassungsangabe ausgeschlossen | 0 | 0 |
+| `hgb-publicity-ordinary-company-data` | Die Angabe auf dem Blatt der Kapitalgesellschaft betrifft die Gesellschaft selbst. | — | 1 | 0 |
+| `hgb-publicity-branch-sheet-relation-open` | Die Zuordnung der Angabe zur ausländischen Zweigniederlassung ist noch ungeklärt. | — | 0 | 1 |
 
 ## Übersetzungen und Drittschutz nach § 11 HGB
 
