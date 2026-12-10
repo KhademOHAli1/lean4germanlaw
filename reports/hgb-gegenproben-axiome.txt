@@ -322,3 +322,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_fifty_eight_later_approval_requires_underlying_authority' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.employee59_wrong_period_changes_salary_claim_even_with_proven_custom' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.employee59_salary_agreement_leaves_other_service_terms_to_local_custom' depends on axioms: [propext,
+ Quot.sound]

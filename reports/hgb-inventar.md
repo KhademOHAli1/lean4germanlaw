@@ -10,7 +10,7 @@ Geprüfter Normenstand `hgb-gii-xml-20261204-215503` mit 814 XML-Datensätzen un
 | `010030` | Handelsfirma | 19 | 19 | 0 | 0 |
 | `010040` | Handelsbücher | 0 | 0 | 0 | 0 |
 | `010050` | Prokura und Handlungsvollmacht | 11 | 11 | 0 | 0 |
-| `010060` | Handlungsgehilfen und Handlungslehrlinge | 19 | 0 | 0 | 19 |
+| `010060` | Handlungsgehilfen und Handlungslehrlinge | 19 | 1 | 0 | 18 |
 | `010070` | Handelsvertreter | 22 | 0 | 0 | 22 |
 | `010080` | Handelsmakler | 12 | 0 | 0 | 12 |
 | `010090` | Bußgeldvorschriften | 1 | 0 | 0 | 1 |

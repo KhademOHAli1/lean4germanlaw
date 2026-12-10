@@ -131,6 +131,10 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 58 prüft die Übertragung einer bestehenden Handlungsvollmacht und die Zustimmung des konkreten Inhabers. Die Fallproben unterscheiden Einwilligung, Genehmigung, Neuerteilung und Untervollmacht. [Quellenakte](../sources/hgb-packages/commercial-authority-transfer.json)
 
+## Handlungsgehilfen und Handlungslehrlinge
+
+§ 59 prüft die Anstellung zu entgeltlichen kaufmännischen Diensten und den Vorrang besonderer Vereinbarungen für Dienstleistungsart, Umfang und Vergütung. Die Fallproben unterscheiden einen festgestellten, fehlenden oder ungeklärten Ortsgebrauch. [Quellenakte](../sources/hgb-packages/commercial-employee-terms.json)
+
 ## Aufrufe
 
 ```bash

@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-59 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 386 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 59 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 59 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+60 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 390 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 60 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 60 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 224 Beweisterme und 679 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1581 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 228 Beweisterme und 684 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1594 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 386 der 386 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 390 der 390 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 59 | 54 |
+| 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -321,6 +321,39 @@ Für 386 der 386 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-companies-classification-open` | Die Stellung als Handelsgesellschaft ist festgestellt. Die gesonderte gesetzliche Einordnung bleibt offen. | Die kaufmännischen Vorschriften gelten für diese Handelsgesellschaft | 0 | 1 |
 | `hgb-companies-dependent-classification` | Die vorgelegte Einordnung gilt nachweislich nur abhängig von der ausgeübten Tätigkeit. | Die kaufmännischen Vorschriften gelten für diese Handelsgesellschaft | 1 | 0 |
 | `hgb-companies-no-company` | Die Einordnung als Handelsgesellschaft ist ausdrücklich widerlegt. | — | 1 | 1 |
+
+## Handlungsgehilfen, Dienste und Vergütung nach § 59 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-employee-terms.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialEmployeeTermsCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 59 | 4 | 4 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Ein Ortsgebrauch und seine konkrete Regelung sind für die Tätigkeit und den maßgeblichen Ort zu belegen. Angemessenheit, Tarifbindung, zwingende Entgeltuntergrenzen und die Wirksamkeit einzelner Vertragsabreden werden anhand des Einzelfalls festgestellt.
+- Die Auswertung vergleicht den jeweils beanspruchten Dienst oder Geldbetrag samt Bezugsgröße. Sie berechnet keine Gesamtvergütung für wechselnde Abrechnungszeiträume.
+
+### Gelesene Quellen für externe Prämissen
+
+- BGB § 611a (§ 611a Abs. 1 Satz 1 BGB, persönliche Abhängigkeit). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commercial-employee-terms-local-custom` | Art, Wochenstunden und Monatsvergütung folgen dem einschlägigen Ortsgebrauch. | Die Person ist Handlungsgehilfe · Der Ortsgebrauch bestimmt die Art der Dienste · Der Ortsgebrauch bestimmt den Umfang der Dienste · Der Ortsgebrauch bestimmt die Vergütung · Die geprüfte Art der Dienste ist geschuldet · Der geprüfte Umfang der Dienste ist geschuldet · Die geprüfte Vergütung ist für den Bezugszeitraum geschuldet | 1 | 0 |
+| `hgb-commercial-employee-terms-agreed-salary` | Die vereinbarte Monatsvergütung beträgt 3.400 Euro. Geprüft werden die ortsüblichen 3.200 Euro. | Die Person ist Handlungsgehilfe · Der Ortsgebrauch bestimmt die Art der Dienste · Der Ortsgebrauch bestimmt den Umfang der Dienste · Die geprüfte Art der Dienste ist geschuldet · Der geprüfte Umfang der Dienste ist geschuldet | 3 | 0 |
+| `hgb-commercial-employee-terms-agreed-amount-matches` | Die Handlungsgehilfin verlangt die vereinbarten 3.400 Euro im Monat. | Die Person ist Handlungsgehilfe · Der Ortsgebrauch bestimmt die Art der Dienste · Der Ortsgebrauch bestimmt den Umfang der Dienste · Die geprüfte Art der Dienste ist geschuldet · Der geprüfte Umfang der Dienste ist geschuldet · Die geprüfte Vergütung ist für den Bezugszeitraum geschuldet | 2 | 0 |
+| `hgb-commercial-employee-terms-partial-agreement` | Der Vertrag legt nur den Stundenumfang fest. Bei der Art der Tätigkeit bleibt eine Lücke. | Die Person ist Handlungsgehilfe · Der Ortsgebrauch bestimmt die Art der Dienste · Der Ortsgebrauch bestimmt die Vergütung · Die geprüfte Art der Dienste ist geschuldet · Die geprüfte Vergütung ist für den Bezugszeitraum geschuldet | 3 | 0 |
+| `hgb-commercial-employee-terms-no-local-custom` | Für die offenen Bedingungen fehlt ein Ortsgebrauch. Die geprüften Leistungen sind angemessen. | Die Person ist Handlungsgehilfe · Die angemessene Vergütung gilt mangels Vereinbarung und Ortsgebrauch als vereinbart · Die geprüfte Art der Dienste ist geschuldet · Der geprüfte Umfang der Dienste ist geschuldet · Die geprüfte Vergütung ist für den Bezugszeitraum geschuldet | 3 | 0 |
+| `hgb-commercial-employee-terms-amount-unreasonable` | Bei fehlendem Ortsgebrauch verlangt die Gehilfin eine nach den Umständen unangemessene Vergütung. | Die Person ist Handlungsgehilfe · Die angemessene Vergütung gilt mangels Vereinbarung und Ortsgebrauch als vereinbart · Die geprüfte Art der Dienste ist geschuldet · Der geprüfte Umfang der Dienste ist geschuldet | 4 | 0 |
+| `hgb-commercial-employee-terms-custom-unresolved` | Ob ein Ortsgebrauch zur Monatsvergütung besteht, ist ungeklärt. | Die Person ist Handlungsgehilfe · Die geprüfte Art der Dienste ist geschuldet · Der geprüfte Umfang der Dienste ist geschuldet | 2 | 3 |
+| `hgb-commercial-employee-terms-custom-value-unresolved` | Ein Ortsgebrauch ist belegt. Seine konkrete Vergütungshöhe bleibt ungeklärt. | Die Person ist Handlungsgehilfe · Der Ortsgebrauch bestimmt die Art der Dienste · Der Ortsgebrauch bestimmt den Umfang der Dienste · Der Ortsgebrauch bestimmt die Vergütung · Die geprüfte Art der Dienste ist geschuldet · Der geprüfte Umfang der Dienste ist geschuldet | 1 | 1 |
+| `hgb-commercial-employee-terms-wrong-period` | Der monatlich übliche Betrag wird für eine Woche beansprucht. | Die Person ist Handlungsgehilfe · Der Ortsgebrauch bestimmt die Art der Dienste · Der Ortsgebrauch bestimmt den Umfang der Dienste · Der Ortsgebrauch bestimmt die Vergütung · Die geprüfte Art der Dienste ist geschuldet · Der geprüfte Umfang der Dienste ist geschuldet | 2 | 0 |
+| `hgb-commercial-employee-terms-manual-services` | Die Arbeitnehmerin leistet ausschließlich nichtkaufmännische Dienste. | — | 8 | 0 |
+| `hgb-commercial-employee-terms-unpaid` | Die Dienste werden unentgeltlich erbracht. | — | 8 | 0 |
+| `hgb-commercial-employee-terms-independent` | Die Person erledigt die Tätigkeit als selbständige Auftragnehmerin. | — | 8 | 0 |
+| `hgb-commercial-employee-terms-employment-open` | Die persönliche Abhängigkeit und damit die Anstellung sind ungeklärt. | — | 1 | 7 |
 
 ## Handelsfirma und Parteibezeichnung nach § 17 HGB
 
