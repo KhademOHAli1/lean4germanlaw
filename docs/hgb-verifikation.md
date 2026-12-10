@@ -37,6 +37,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 9d prüft den Katalog der ESAP-Sammelstelle und die Ermächtigung zum Erlass von Übermittlungsvorschriften. Die Erstfassung gilt ab dem 10. Juli 2026 mit der zuvor erfolgten mittelbaren Änderung. Das Standortfördergesetz belegt die Ablösung des Katalogs am 10. Januar 2028 und die weitere Änderung am 10. Januar 2030. Die Benennung und der Geltungsbeginn der einzelnen Übermittlungspflicht werden getrennt geprüft. Die Gegenproben betreffen eine noch nicht anwendbare Übermittlung, das fehlende Einvernehmen des Bundesministeriums der Finanzen und einen erst von einer künftigen Fassung erfassten Verordnungsgegenstand. [Quellenakte](../sources/hgb-packages/european-access-point.json) · [BGBl. 2025 I Nr. 69](../sources/originals/bgbl-2025-i-69/regelungstext.pdf) · [BGBl. 2026 I Nr. 33](../sources/originals/bgbl-2026-i-33/regelungstext.pdf)
 
+§ 10 prüft den Zeitpunkt der Bekanntmachung im bestimmten Registersystem und die unverzügliche Bereitstellung. Die Vermutung zum Tagesablauf wird durch belegte frühere Abrufbarkeit oder belegte spätere erstmalige Abrufbarkeit widerlegt. Die Gegenproben betreffen ein anderes Portal, einen Abruf vor Wirksamkeit der Eintragung, einen offenen Erstzeitpunkt und das Inkrafttreten der Neuregelung am 1. August 2022. Die Fallbelege geben den ermittelten Bekanntmachungszeitpunkt an. [Quellenakte](../sources/hgb-packages/commercial-register-publication.json) · [BGBl. I 2021 S. 3338](../sources/originals/bgbl-2021-i-52-s3338/bgbl1_2021_52.pdf) · [BT-Drs. 19/28177, S. 94–95](../sources/originals/bt-drs-19-28177/1928177.pdf)
+
 ## Aufrufe
 
 ```bash

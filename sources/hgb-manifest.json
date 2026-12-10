@@ -208,6 +208,57 @@
           ]
         }
       ]
+    },
+    {
+      "id": "bgbl-2021-i-52-s3338",
+      "citation": "BGBl. I 2021 S. 3338 (Faksimile im Archiv OffeneGesetze.de)",
+      "url": "https://media.offenegesetze.de/bgbl1/2021/bgbl1_2021_52.pdf",
+      "path": "sources/originals/bgbl-2021-i-52-s3338/bgbl1_2021_52.pdf",
+      "retrievedAt": "2026-12-10T10:23:23+00:00",
+      "sha256": "446b3cbd80dbb50e2c0017a0f705c4a0cb6d21b104475405ad447dcb4032d0e8",
+      "textPath": "sources/extracts/bgbl-2021-i-52-s3338.txt",
+      "textSha256": "192ae0a60f9bf6c44aec3651b21d93bfa3e01c0330afb36696ba8e16a3145be2",
+      "extraction": "pdftotext -raw",
+      "locations": [
+        {
+          "pdfPage": 5,
+          "pinpoint": "Art. 1 Nr. 6 DiRUG, BGBl. I 2021 S. 3341",
+          "usedBy": [
+            "hgb.10.1.1.publication-through-first-retrievability",
+            "hgb.10.1.2.joint-system-and-processing-arrangements",
+            "hgb.10.2.1.prompt-provision",
+            "hgb.10.3.1.additional-register-notices",
+            "hgb.10.4.1.presumed-publication-at-day-end",
+            "hgb.10.4.2.1.proven-earlier-retrievability",
+            "hgb.10.4.2.2.proven-later-first-retrievability"
+          ],
+          "excerpts": [
+            "6. § 10 wird wie folgt gefasst",
+            "durch ihre erstmalige Abrufbarkeit",
+            "§ 9 Absatz 1 Satz 4 und 5 gilt entsprechend",
+            "unverzüglich nach der Eintragung",
+            "sonstige oder zusätzliche Tatsachen",
+            "bereits zu einem früheren Zeitpunkt möglich war",
+            "erstmalig erst zu einem späteren Zeitpunkt möglich war"
+          ]
+        },
+        {
+          "pdfPage": 33,
+          "pinpoint": "Art. 31 Abs. 1 DiRUG, BGBl. I 2021 S. 3369",
+          "usedBy": [
+            "hgb.10.1.1.publication-through-first-retrievability",
+            "hgb.10.1.2.joint-system-and-processing-arrangements",
+            "hgb.10.2.1.prompt-provision",
+            "hgb.10.3.1.additional-register-notices",
+            "hgb.10.4.1.presumed-publication-at-day-end",
+            "hgb.10.4.2.1.proven-earlier-retrievability",
+            "hgb.10.4.2.2.proven-later-first-retrievability"
+          ],
+          "excerpts": [
+            "Dieses Gesetz tritt vorbehaltlich des Absatzes 2 am 1. August 2022 in Kraft"
+          ]
+        }
+      ]
     }
   ]
 }

@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-14 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 132 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 14 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 14 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+15 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 139 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 15 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 15 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 54 Beweisterme und 168 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 367 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 57 Beweisterme und 181 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 389 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 132 der 132 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 139 der 139 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 14 | 100 |
+| 1 · Handelsstand | 114 | 15 | 99 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -179,6 +179,55 @@ Für 132 der 132 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-register-ordinance-format-unsuitable` | Die vorgesehene Dokumentform eignet sich nachweislich nicht für die gerichtliche Verarbeitung. | — | 3 | 0 |
 | `hgb-register-ordinance-delegation-matched` | Die Landesjustizverwaltung erlässt die Verordnung nach rechtzeitiger Übertragung. | Die Regelung ist von der landesrechtlichen Ermächtigung erfasst · Die Landesjustizverwaltung handelt im Rahmen der übertragenen Ermächtigung | 1 | 0 |
 | `hgb-register-ordinance-delegation-late` | Die Übertragung auf die Landesjustizverwaltung wird erst nach Erlass wirksam. | — | 3 | 0 |
+
+## Abrufbereitstellung und Bekanntmachungszeitpunkt nach § 10 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-register-publication.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialRegisterPublicationCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 10 | 7 | 7 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Fassung des DiRUG gilt ab dem 1. August 2022. Die historische Bekanntmachung über das seinerzeit bestimmte Verkündungssystem und die Publizitätsfolgen nach § 15 HGB werden gesondert geprüft.
+- Aufnahme in den Datenspeicher und dauerhafte unveränderte lesbare Wiedergabefähigkeit werden über § 8a HGB ermittelt. Die nach § 27 Abs. 4 HRV zu bezeichnende Eintragung und die Datumsangabe nach § 33 Abs. 5 HRV beziehen sich auf dieselbe Eintragung beziehungsweise dieselbe Registerbekanntmachung.
+- Zeitangaben werden vor der Prüfung auf die maßgebliche Ortszeit bezogen. Widersprüchliche Belege und die Beurteilung einer schuldhaften Verzögerung sind an den einzeln festgestellten Sachverhalt gebunden.
+- Identität, zuständiges Register, Eignung des konkreten Nachweises und seine Zuordnung zum nach § 9 HGB bestimmten System werden für den Einzelfall ermittelt. § 10 Abs. 3 setzt eine besondere Bekanntmachungsgrundlage voraus.
+
+### Gelesene Quellen für externe Prämissen
+
+- HRV § 9 (§ 9 Abs. 1 Satz 1 bis 3 HRV), § 27 (§ 27 Abs. 4 und 5 HRV), § 32 (§ 32 HRV), § 33 (§ 33 Abs. 1, 2 und 5 HRV). [Archiv](../sources/originals/hdlregvfg-gii-xml-20260506180030/hdlregvfg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hdlregvfg/xml.zip)
+- HGB § 8a (§ 8a Abs. 1 HGB), § 9 (§ 9 Abs. 1 Satz 1, 2, 4 und 5 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 19/28177, Entwurf eines Gesetzes zur Umsetzung der Digitalisierungsrichtlinie, S. 94, 94–95. [Archiv](../sources/originals/bt-drs-19-28177/1928177.pdf) · [Bundestag](https://dserver.bundestag.de/btd/19/281/1928177.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-publication-entry-day-end` | Tagesablauf ist erreicht. Ein Gegenbeweis für die Eintragung liegt nicht vor. | Die Bekanntmachung gilt mit Ablauf des Registertages als erfolgt | 2 | 1 |
+| `hgb-publication-before-day-end` | Die Eintragung ist wirksam. Ihr Tag ist noch nicht abgelaufen. | — | 3 | 1 |
+| `hgb-publication-notice-day-end` | Tagesablauf ist erreicht. Ein Gegenbeweis für die Registerbekanntmachung liegt nicht vor. | Die Bekanntmachung gilt mit Ablauf des Registertages als erfolgt | 2 | 1 |
+| `hgb-publication-earlier-retrieval` | Ein Registerausdruck belegt die Abrufbarkeit vor Tagesablauf, ohne den genauen Erstzeitpunkt zu belegen. | Eine vor Tagesablauf bereits bestehende Abrufmöglichkeit ist nachgewiesen | 3 | 0 |
+| `hgb-publication-later-first-retrieval` | Eine spätere Abrufbarkeit und das Fehlen jeder vorherigen Abrufbarkeit sind belegt. | Erstmalige Abrufbarkeit im bestimmten Registersystem ist nachgewiesen · Ein späterer Zeitpunkt ist als erstmalige Abrufbarkeit nachgewiesen | 2 | 0 |
+| `hgb-publication-later-retrieval-only` | Ein späterer Abruf ist belegt. Ob er der erste war, lässt sich daraus nicht ableiten. | Die Bekanntmachung gilt mit Ablauf des Registertages als erfolgt | 3 | 0 |
+| `hgb-publication-earlier-retrieval-disputed` | Vorherige Abrufbarkeit für den vorgesehenen späteren Erstzeitpunkt ist streitig. | — | 1 | 3 |
+| `hgb-publication-unrelated-printout` | Der vorgelegte Registerausdruck betrifft eine andere Eintragung. | Die Bekanntmachung gilt mit Ablauf des Registertages als erfolgt | 3 | 0 |
+| `hgb-publication-exact-cutoff` | Erstmalige Abrufbarkeit ist genau zum Tagesablauf belegt. | Erstmalige Abrufbarkeit im bestimmten Registersystem ist nachgewiesen · Die Bekanntmachung gilt mit Ablauf des Registertages als erfolgt | 2 | 0 |
+| `hgb-publication-notice-first-retrieval` | Die erste Abrufbarkeit einer zulässigen zusätzlichen Bekanntmachung ist belegt. | Erstmalige Abrufbarkeit im bestimmten Registersystem ist nachgewiesen · Eine vor Tagesablauf bereits bestehende Abrufmöglichkeit ist nachgewiesen | 2 | 0 |
+| `hgb-publication-notice-without-legal-ground` | Abruf belegt eine Veröffentlichung ohne gesetzliche Bekanntmachungsgrundlage. | — | 4 | 0 |
+| `hgb-publication-joint-system` | Das gemeinsame Registerportal umfasst Bekanntmachungen der beteiligten Länder. | Gemeinschaftssystem oder Abwicklungsvereinbarung gilt entsprechend für diese Registerbekanntmachung | 0 | 0 |
+| `hgb-publication-transfer-processing` | Länder übertragen die Abwicklung der Bekanntmachungen durch passende Vereinbarung. | Gemeinschaftssystem oder Abwicklungsvereinbarung gilt entsprechend für diese Registerbekanntmachung | 0 | 0 |
+| `hgb-publication-agreement-outside-scope` | Die Abwicklungsvereinbarung erfasst keine Bekanntmachungen. | — | 1 | 0 |
+| `hgb-publication-authorised-notice` | Das zuständige Registergericht verfügt eine gesetzlich vorgesehene zusätzliche Bekanntmachung. | Registergericht kann diese sonstige oder zusätzliche Tatsache bekannt machen | 0 | 0 |
+| `hgb-publication-no-statutory-basis` | Für diese zusätzliche Tatsache fehlt ein gesetzlich bestimmter Bekanntmachungsfall. | — | 1 | 0 |
+| `hgb-publication-notice-basis-open` | Die gesetzliche Grundlage des konkreten Bekanntmachungsfalls bleibt offen. | — | 0 | 1 |
+| `hgb-publication-entry-provided` | Die Eintragung wird im bestimmten System unverzüglich bereitgestellt. | Das Register muss Eintragung oder Unterlage unverzüglich zum Abruf bereitstellen · Die konkrete Bereitstellung im Registersystem erfolgte unverzüglich | 0 | 0 |
+| `hgb-publication-public-document-provided` | Ein zur unbeschränkten Einsicht bestimmtes Dokument wird unverzüglich bereitgestellt. | Das Register muss Eintragung oder Unterlage unverzüglich zum Abruf bereitstellen · Die konkrete Bereitstellung im Registersystem erfolgte unverzüglich | 0 | 0 |
+| `hgb-publication-restricted-document` | Das Dokument unterliegt nicht der unbeschränkten Einsicht. | — | 2 | 0 |
+| `hgb-publication-inspection-open` | Umfang der unbeschränkten Einsicht nach § 9 ist ungeklärt. | — | 0 | 2 |
+| `hgb-publication-culpable-delay` | Die erforderliche Abrufbereitstellung verzögert sich schuldhaft. | Das Register muss Eintragung oder Unterlage unverzüglich zum Abruf bereitstellen | 1 | 0 |
 
 ## Gerichtliche Registerführung und Bezeichnungsschutz nach § 8 HGB
 

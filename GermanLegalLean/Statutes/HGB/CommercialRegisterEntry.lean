@@ -42,12 +42,15 @@ def EntryAssessment.effect (a : EntryAssessment) : Guard :=
     .fact "Die Wiedergabefähigkeit ist dauerhaft, inhaltlich unverändert und lesbar"
       a.durableUnchangedAndLegible [effectSource]]
 
-def EntryAssessment.effectiveAt (a : EntryAssessment) : Option Tick := do
+def EntryAssessment.effectiveMoment (a : EntryAssessment) : Option Moment := do
   if !a.effect.established then none
   else
     let stored ← a.stored.event.when?
     let readable ← a.readable.event.when?
-    (if stored.noLaterThan readable then readable else stored).tick?
+    some (if stored.noLaterThan readable then readable else stored)
+
+def EntryAssessment.effectiveAt (a : EntryAssessment) : Option Tick :=
+  a.effectiveMoment >>= Moment.tick?
 
 def EntryAssessment.finding (a : EntryAssessment) : Branch String :=
   ⟨"commercial-register-entry-effective", [effectSource], a.register.collection.id ++ " · " ++ a.entry,

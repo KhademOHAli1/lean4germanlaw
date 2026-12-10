@@ -40,3 +40,7 @@ Für alle 22 inventarisierten Aussagen des § 9c sind gestützte und widerlegte 
 Sammelstelle für das zentrale europäische Zugangsportal
 Prüfdatum 2026-12-10. § 9d HGB. Zwei vollständige Läufe mit python3 scripts/verify_hgb.py bestätigen 14 Normpakete, 54 Lean-Nachweise, 367 ausgeführte Fälle und 31 gesonderte Gegenproben. Acht erzeugte Berichte stimmen bytegleich überein.
 Für alle sechs inventarisierten Aussagen des § 9d sind gestützte und widerlegte Folgenbefunde dokumentiert. Die Prüfung umfasst 36 neue Fälle und drei neue Gegenproben. Der Fassungsvergleich weist weiterhin keine Änderung der Einzelparagraphen aus.
+
+Abrufbereitstellung und Bekanntmachungszeitpunkt
+Prüfdatum 2026-12-10. § 10 HGB. Der saubere Neuaufbau und die erneute Prüfung mit python3 scripts/verify_hgb.py bestätigen 15 Normpakete, 57 Lean-Nachweise, 389 ausgeführte Fälle und 35 gesonderte Gegenproben. Acht erzeugte Berichte stimmen bytegleich überein.
+Für alle sieben inventarisierten Aussagen des § 10 sind gestützte und widerlegte Folgenbefunde dokumentiert. Die Prüfung umfasst 22 neue Fälle und vier neue Gegenproben. Der Textauszug aus dem archivierten Bundesgesetzblatt lässt sich bytegleich aus dem PDF erzeugen. Der Fassungsvergleich weist weiterhin keine Änderung der Einzelparagraphen aus.

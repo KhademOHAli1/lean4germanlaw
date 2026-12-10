@@ -6,6 +6,7 @@ import GermanLegalLean.Statutes.HGB.CompanyRegisterAuthorityCases
 import GermanLegalLean.Statutes.HGB.EuropeanRegisterNetworkCases
 import GermanLegalLean.Statutes.HGB.DirectorDisqualificationExchangeCases
 import GermanLegalLean.Statutes.HGB.EuropeanAccessPointCases
+import GermanLegalLean.Statutes.HGB.CommercialRegisterPublicationCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -239,5 +240,41 @@ theorem section_nine_d_future_material_cannot_ground_a_current_ordinance :
 #print axioms section_nine_d_future_material_cannot_ground_a_current_ordinance
 
 end EuropeanAccessPoint
+
+section CommercialRegisterPublication
+
+open CommercialRegisterPublication
+open CommercialRegisterPublication.Examples
+
+theorem section_ten_access_in_the_wrong_portal_cannot_displace_presumed_publication :
+    let event := { certificate entry.entry earlierAccess .yes with systemId := "Unabhängiges Portal" }
+    let wrongPortal := { ordinary with proof := .recorded event }
+    wrongPortal.firstAvailability.established false ∧ wrongPortal.earlier.established false ∧
+    isAt wrongPortal.legallyEstablishedAt dayEnd := by decide
+
+theorem section_ten_effective_entry_date_is_distinct_from_initial_storage :
+    let stored := CommercialRegisterEntry.Examples.storedAt
+    let record := { ordinary with proof := .recorded (certificate entry.entry stored .yes) }
+    record.firstAvailability.established false ∧ isAt record.legallyEstablishedAt dayEnd := by decide
+
+theorem section_ten_proved_late_access_leaves_first_access_open_if_the_record_is_incomplete :
+    let event := certificate entry.entry laterAccess .unknown
+    let incompleteRecord := { ordinary with proof := .recorded event }
+    !(incompleteRecord.later.established || incompleteRecord.later.established false) ∧
+    !(incompleteRecord.presumedAtEnd.established || incompleteRecord.presumedAtEnd.established false) ∧
+    incompleteRecord.legallyEstablishedAt.isNone := by decide
+
+theorem section_ten_dirug_rule_cannot_establish_publication_before_its_effective_date :
+    let old := BGB.AvoidanceGrounds.Moment.mk date("2022-07-31") 115
+    let oldNotice := { courtNotice with issued := .occurred old }
+    let record := { noticed with item := .notice oldNotice }
+    record.presumedAtEnd.established false ∧ record.legallyEstablishedAt.isNone := by decide
+
+#print axioms section_ten_access_in_the_wrong_portal_cannot_displace_presumed_publication
+#print axioms section_ten_effective_entry_date_is_distinct_from_initial_storage
+#print axioms section_ten_proved_late_access_leaves_first_access_open_if_the_record_is_incomplete
+#print axioms section_ten_dirug_rule_cannot_establish_publication_before_its_effective_date
+
+end CommercialRegisterPublication
 
 end GermanLegalLean.HGB.Verification

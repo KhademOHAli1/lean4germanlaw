@@ -60,3 +60,11 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_nine_d_future_material_cannot_ground_a_current_ordinance' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_ten_access_in_the_wrong_portal_cannot_displace_presumed_publication' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_ten_effective_entry_date_is_distinct_from_initial_storage' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_ten_proved_late_access_leaves_first_access_open_if_the_record_is_incomplete' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_ten_dirug_rule_cannot_establish_publication_before_its_effective_date' depends on axioms: [propext,
+ Quot.sound]

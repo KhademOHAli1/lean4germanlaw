@@ -23,9 +23,10 @@ from verify_packages import (
 )
 
 HISTORICAL_GAZETTE_PDF = (
-    r"https://www\.bundesgerichtshof\.de/SharedDocs/Downloads/DE/Bibliothek/"
+    r"(?:https://www\.bundesgerichtshof\.de/SharedDocs/Downloads/DE/Bibliothek/"
     r"Gesetzesmaterialien/[a-zA-Z0-9_/-]+/bgbl[0-9a-z]+\.pdf"
     r"(?:\?__blob=publicationFile(?:&v=[0-9]+)?)?"
+    r"|https://media\.offenegesetze\.de/bgbl1/2021/bgbl1_2021_52\.pdf)"
 )
 
 
