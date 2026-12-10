@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-6 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 13 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 6 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 6 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+7 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 15 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 7 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 7 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 15 Beweisterme und 24 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 37 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 17 Beweisterme und 28 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 43 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 13 der 13 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 15 der 15 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 6 | 108 |
+| 1 · Handelsstand | 114 | 7 | 107 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -79,6 +79,28 @@ Für 13 der 13 modellierten Paketaussagen enthalten die ausdrücklich zugeordnet
 | `hgb-companies-classification-open` | Die Stellung als Handelsgesellschaft ist festgestellt. Die gesonderte gesetzliche Einordnung bleibt offen. | Die kaufmännischen Vorschriften gelten für diese Handelsgesellschaft | 0 | 1 |
 | `hgb-companies-dependent-classification` | Die vorgelegte Einordnung gilt nachweislich nur abhängig von der ausgeübten Tätigkeit. | Die kaufmännischen Vorschriften gelten für diese Handelsgesellschaft | 1 | 0 |
 | `hgb-companies-no-company` | Die Einordnung als Handelsgesellschaft ist ausdrücklich widerlegt. | — | 1 | 1 |
+
+## Gerichtliche Registerführung und Bezeichnungsschutz nach § 8 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-register.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialRegister.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 8 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Gerichtliche Führung, elektronische Führung und Eigenschaft als gesetzliches Handelsregister sind eigene Fallbefunde.
+- Das Inverkehrbringen und die rechtliche Verwendung als Bezeichnung oder Zusatz betreffen genau die bezeichnete Datensammlung.
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commercial-register-official-electronic` | Das gesetzliche Handelsregister wird durch das Registergericht elektronisch geführt. | Das bezeichnete Handelsregister wird vom Gericht elektronisch geführt | 1 | 0 |
+| `hgb-commercial-register-official-paper-only` | Die Führungsform des gesetzlichen Registers ist als ausschließlich papiergebunden belegt. | — | 2 | 0 |
+| `hgb-commercial-register-private-protected-name` | Ein privater Datendienst wird mit Handelsregister als Zusatz in den Verkehr gebracht. | Die andere Datensammlung darf unter dieser Bezeichnung oder mit diesem Zusatz nicht in den Verkehr gebracht werden | 1 | 0 |
+| `hgb-commercial-register-reference-only` | Das angebotene Verzeichnis enthält einen Hinweis auf das amtliche Handelsregister. Der Hinweis ist als Quellenverweis eingeordnet. | — | 2 | 0 |
+| `hgb-commercial-register-undistributed` | Eine nicht in den Verkehr gebrachte interne Datensammlung trägt die Bezeichnung. | — | 2 | 0 |
+| `hgb-commercial-register-other-collection-record` | Der Nachweis zum Inverkehrbringen betrifft eine andere Sammlung. | — | 1 | 1 |
 
 ## Öffentlich-rechtliche Gewerbebeschränkungen nach § 7 HGB
 

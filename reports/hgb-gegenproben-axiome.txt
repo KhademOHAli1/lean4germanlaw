@@ -10,3 +10,5 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_seven_requires_an_independent_merchant_basis' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_eight_matches_the_official_collection_and_actual_distribution' depends on axioms: [propext,
+ Quot.sound]

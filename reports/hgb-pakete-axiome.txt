@@ -10,6 +10,10 @@ gllRule GermanLegalLean.HGB.CommercialBusiness.Assessment.smallTrade : Unit
 gllRule GermanLegalLean.HGB.CommercialBusiness.Assessment.trade : Unit
 gllRule GermanLegalLean.HGB.CommercialCompanies.Assessment.companyRules : Unit
 gllRule GermanLegalLean.HGB.CommercialCompanies.Assessment.statutoryRightsAndDuties : Unit
+gllRule GermanLegalLean.HGB.CommercialRegister.Assessment.designationProhibited : Unit
+gllRule GermanLegalLean.HGB.CommercialRegister.Assessment.officialElectronicRegister : Unit
+gllRule GermanLegalLean.HGB.CommercialRegister.Assessment.scope : Unit
+gllRule GermanLegalLean.HGB.CommercialRegister.Designation.protected : Unit
 gllRule GermanLegalLean.HGB.PublicTradeRestrictions.Assessment.merchantRulesRemainApplicable : Unit
 gllRule GermanLegalLean.HGB.PublicTradeRestrictions.MerchantBasis.support : Unit
 gllRule GermanLegalLean.HGB.PublicTradeRestrictions.Restriction.established : Unit
@@ -35,6 +39,10 @@ gllProof
   GermanLegalLean.HGB.CommercialCompanies.Examples.commercial_company_rules_are_independent_of_the_section_one_threshold : Unit
 gllProof
   GermanLegalLean.HGB.CommercialCompanies.Examples.statutory_rights_require_the_matching_independent_legal_classification : Unit
+gllProof
+  GermanLegalLean.HGB.CommercialRegister.Examples.the_designation_prohibition_requires_distribution_of_the_other_collection : Unit
+gllProof
+  GermanLegalLean.HGB.CommercialRegister.Examples.the_statutory_register_requires_a_court_and_electronic_operation : Unit
 gllProof
   GermanLegalLean.HGB.PublicTradeRestrictions.Examples.prohibition_and_authorisation_conditions_leave_the_merchant_routes_applicable : Unit
 gllProof
@@ -77,6 +85,14 @@ gllProof
 'GermanLegalLean.HGB.CommercialCompanies.Examples.commercial_company_rules_are_independent_of_the_section_one_threshold' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.CommercialCompanies.Examples.statutory_rights_require_the_matching_independent_legal_classification' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.CommercialRegister.Assessment.designationProhibited' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CommercialRegister.Assessment.officialElectronicRegister' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CommercialRegister.Assessment.scope' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CommercialRegister.Designation.protected' does not depend on any axioms
+'GermanLegalLean.HGB.CommercialRegister.Examples.the_designation_prohibition_requires_distribution_of_the_other_collection' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.CommercialRegister.Examples.the_statutory_register_requires_a_court_and_electronic_operation' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.PublicTradeRestrictions.Assessment.merchantRulesRemainApplicable' depends on axioms: [propext,
  Quot.sound]

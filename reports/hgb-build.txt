@@ -5,3 +5,8 @@ Die HGB-Inventur erfasst 814 XML-Datensätze und 665 Paragraphen mit Normtext in
 Der Lauf prüfte sechs HGB-Normpakete, 15 paketgebundene Lean-Nachweise, 37 ausgeführte Fälle und sechs getrennte Gegenproben. Acht erzeugte Berichte stimmten mit der vorigen Prüfung bytegleich überein.
 Der Vergleich mit dem Direktabruf markierte keine Änderung an den Einzelparagraphen. Ein synthetisch geänderter Text zu § 5 markierte ausschließlich § 5 und verwies auf die betroffenen Regeln, Nachweise und Fälle.
 Der BGB-Paketbericht ließ sich über den gemeinsam verwendeten Berichtsrenderer bytegleich aus seinen archivierten Fallbelegen wiederherstellen.
+
+Beginn des zweiten Abschnitts Handelsregister und Unternehmensregister
+Prüfdatum 2026-12-10. python3 scripts/verify_hgb.py mit Lean 4.19.0 auf macOS arm64 und Apples Linker.
+§ 8 HGB. Sieben HGB-Normpakete mit 17 Lean-Nachweisen und 43 Fällen sowie sieben gesonderten Gegenproben geprüft.
+Das archivierte EHUG belegt § 8 in Art. 1 Nr. 2 und den allgemeinen Zeitpunkt des Inkrafttretens in Art. 13 Abs. 2.

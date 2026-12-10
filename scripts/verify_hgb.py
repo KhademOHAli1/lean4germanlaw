@@ -22,6 +22,12 @@ from verify_packages import (
     verify_statement, write_case_archive,
 )
 
+HISTORICAL_GAZETTE_PDF = (
+    r"https://www\.bundesgerichtshof\.de/SharedDocs/Downloads/DE/Bibliothek/"
+    r"Gesetzesmaterialien/[a-zA-Z0-9_/-]+/bgbl[0-9a-z]+\.pdf"
+    r"(?:\?__blob=publicationFile(?:&v=[0-9]+)?)?"
+)
+
 
 def read_hgb(xml):
     root = ET.fromstring(xml)
@@ -91,7 +97,29 @@ def load_packages(source, root):
             "sections": [section for package in packages for section in package["sections"]],
             "interpretiveSources": source["interpretiveSources"],
         })
+    verify_historical_publications(source, statement_ids)
     return packages
+
+
+def verify_historical_publications(source, statement_ids):
+    for publication in source.get("historicalPublications", []):
+        archived_package_source(publication, ".pdf", HISTORICAL_GAZETTE_PDF)
+        path = (ROOT / publication["textPath"]).resolve()
+        if path != ROOT / "sources/extracts" / f"{publication['id']}.txt":
+            raise ValueError(f"Ungültiger Textauszug für {publication['id']}.")
+        transcript = path.read_bytes()
+        if sha256(transcript) != publication["textSha256"]:
+            raise ValueError(f"Abweichender Textauszug für {publication['id']}.")
+        pages = [" ".join(re.sub(r"(?<=\w)-\s*\n(?=\w)", "", page).split())
+                 for page in transcript.decode("utf-8").rstrip("\f\n").split("\f")]
+        for locator in publication["locations"]:
+            number = locator["pdfPage"]
+            cited = set(require_strings(locator["usedBy"], "HGB-Verkündungsbezüge"))
+            excerpts = require_strings(locator["excerpts"], "HGB-Verkündungsauszüge")
+            if (not cited or not cited <= statement_ids or type(number) is not int
+                    or not 1 <= number <= len(pages) or not excerpts
+                    or any(excerpt not in pages[number - 1] for excerpt in excerpts)):
+                raise ValueError(f"Abweichende Verkündungsfundstelle {publication['id']} Seite {number}.")
 
 
 def inventory(source, root, packages):

@@ -14,7 +14,8 @@
     "Mittelbare Änderung durch Art. 59 Nr. 1 G v. 4.2.2026 I Nr. 33 ist berücksichtigt"
   ],
   "countercheckFiles": [
-    "GermanLegalLean/Verification/HGBMerchantCounterexamples.lean"
+    "GermanLegalLean/Verification/HGBMerchantCounterexamples.lean",
+    "GermanLegalLean/Verification/HGBRegisterCounterexamples.lean"
   ],
   "comparison": {
     "id": "hgb-gii-xml-20261209-215502",
@@ -57,6 +58,45 @@
             "hgb.2.1.optional-entry-constitutes-commercial-business",
             "hgb.3.2.1.registration-route-for-organised-agriculture",
             "hgb.5.1.reliance-precludes-denial-of-commercial-business"
+          ]
+        }
+      ]
+    }
+  ],
+  "historicalPublications": [
+    {
+      "id": "bgbl-2006-i-52-s2553",
+      "citation": "BGBl. I 2006 S. 2553",
+      "url": "https://www.bundesgerichtshof.de/SharedDocs/Downloads/DE/Bibliothek/Gesetzesmaterialien/16_wp/ehug/bgbl106s2553nd.pdf?__blob=publicationFile",
+      "path": "sources/originals/bgbl-2006-i-52-s2553/bgbl106s2553nd.pdf",
+      "retrievedAt": "2026-12-10T09:19:38Z",
+      "sha256": "c80e01ab0f2c37357d60bc742d811a56108b539dbd8c0f235abb2fb0b18c8ded",
+      "textPath": "sources/extracts/bgbl-2006-i-52-s2553.txt",
+      "textSha256": "c144a596c41b8772d86242fef2a29d8fee91a72d3841d9ba9ddba1e53ac49000",
+      "extraction": "pdftotext -raw",
+      "locations": [
+        {
+          "pdfPage": 1,
+          "pinpoint": "Art. 1 Nr. 2 EHUG, § 8 HGB",
+          "usedBy": [
+            "hgb.8.1.1.courts-keep-the-commercial-register-electronically",
+            "hgb.8.2.1.protected-commercial-register-designation"
+          ],
+          "excerpts": [
+            "von den Gerichten elektronisch geführt",
+            "oder Beifügung der Bezeichnung",
+            "ausgegeben zu Bonn am 15. November 2006"
+          ]
+        },
+        {
+          "pdfPage": 34,
+          "pinpoint": "Art. 13 Abs. 2 EHUG, allgemeines Inkrafttreten",
+          "usedBy": [
+            "hgb.8.1.1.courts-keep-the-commercial-register-electronically",
+            "hgb.8.2.1.protected-commercial-register-designation"
+          ],
+          "excerpts": [
+            "tritt dieses Gesetz am 1. Januar 2007 in Kraft"
           ]
         }
       ]
