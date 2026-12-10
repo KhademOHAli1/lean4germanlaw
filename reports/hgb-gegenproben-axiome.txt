@@ -352,3 +352,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.urgent_perishable_sale_may_omit_warning_but_keeps_other_notice_duties' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.Storage472.warehouse_consent_is_distinct_from_insurance_request' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.Storage472.later_express_permission_does_not_authorize_earlier_placement' depends on axioms: [propext,
+ Quot.sound]

@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-65 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 414 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 65 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 65 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+66 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 417 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 66 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 66 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 247 Beweisterme und 741 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1699 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 250 Beweisterme und 746 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1708 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 414 der 414 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 417 der 417 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 5 | 145 |
+| 4 · Handelsgeschäfte | 150 | 6 | 144 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -3343,6 +3343,39 @@ Für 414 der 414 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-storage-goods-receipt-late-notice` | Der Lagerhalter benachrichtigt den Einlagerer erst einen Monat später. | Die Empfangspflichten wurden ausgelöst · Der Lagerhalter hat die Schadensersatzansprüche des Einlagerers gesichert | 1 | 0 |
 | `hgb-storage-goods-receipt-wrong-recipient` | Der Lagerhalter meldet den Empfangsschaden nur dem Frachtführer. | Die Empfangspflichten wurden ausgelöst · Der Lagerhalter hat die Schadensersatzansprüche des Einlagerers gesichert | 1 | 0 |
 | `hgb-storage-goods-receipt-notice-before-receipt` | Die angeführte Nachricht datiert vor dem Empfang. | Die Empfangspflichten wurden ausgelöst · Der Lagerhalter hat die Schadensersatzansprüche des Einlagerers gesichert | 1 | 0 |
+
+## Versicherung und Drittlagerung nach § 472 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/storage-insurance.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/StorageInsuranceCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 472 | 3 | 3 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Der Verbraucherstatus und die hinreichende Reichweite der ausdrücklichen Erlaubnis werden anhand des Sachverhalts vorgegeben.
+- Versicherungsumfang, Vertragsart und Folgeschäden aus der Verletzung der Informationspflicht sind gesondert zu prüfen.
+
+### Gelesene Quellen für externe Prämissen
+
+- BGB § 13 (§ 13 BGB, Verbraucher), § 691 (§ 691 BGB, Hinterlegung bei Dritten). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- Entwurf eines Gesetzes zur Neuregelung des Fracht-, Speditions- und Lagerrechts, S. 120–121. [Archiv](../sources/originals/bt-drs-13-8445/1308445.pdf) · [Bundestag](https://dserver.bundestag.de/btd/13/084/1308445.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-storage-insurance-agreed` | Verbraucherin verlangt Versicherung und erlaubt die bezeichnete Drittlagerung ausdrücklich vorab. | Der Lagerhalter muss das konkret bezeichnete Gut versichern · Die Versicherungspflicht ist erfüllt · Der Lagerhalter schuldet einen Hinweis an den Verbraucher · Der Verbraucher wurde auf eine Versicherung hingewiesen · Der Dritte darf mit der Lagerung betraut werden | 0 | 0 |
+| `hgb-storage-insurance-no-demand` | Eine Versicherung wurde nicht verlangt. Die Verbraucherin wurde unterrichtet. | Der Lagerhalter schuldet einen Hinweis an den Verbraucher · Der Verbraucher wurde auf eine Versicherung hingewiesen · Der Dritte darf mit der Lagerung betraut werden | 2 | 0 |
+| `hgb-storage-insurance-wrong-goods` | Das Versicherungsverlangen betrifft einen anderen Karton. | Der Lagerhalter schuldet einen Hinweis an den Verbraucher · Der Verbraucher wurde auf eine Versicherung hingewiesen · Der Dritte darf mit der Lagerung betraut werden | 2 | 0 |
+| `hgb-storage-insurance-insurance-unperformed` | Trotz zugegangenen Verlangens besteht keine Versicherung. | Der Lagerhalter muss das konkret bezeichnete Gut versichern · Der Lagerhalter schuldet einen Hinweis an den Verbraucher · Der Verbraucher wurde auf eine Versicherung hingewiesen · Der Dritte darf mit der Lagerung betraut werden | 1 | 0 |
+| `hgb-storage-insurance-commercial-depositor` | Der Einlagerer handelt im Betrieb seines Unternehmens. | Der Lagerhalter muss das konkret bezeichnete Gut versichern · Die Versicherungspflicht ist erfüllt · Der Dritte darf mit der Lagerung betraut werden | 2 | 0 |
+| `hgb-storage-insurance-notice-missing` | Der Lagerhalter unterlässt den Hinweis gegenüber der Verbraucherin. | Der Lagerhalter muss das konkret bezeichnete Gut versichern · Die Versicherungspflicht ist erfüllt · Der Lagerhalter schuldet einen Hinweis an den Verbraucher · Der Dritte darf mit der Lagerung betraut werden | 1 | 0 |
+| `hgb-storage-insurance-only-implied` | Die Erlaubnis zur Unterbringung bei einem Dritten ist allenfalls konkludent. | Der Lagerhalter muss das konkret bezeichnete Gut versichern · Die Versicherungspflicht ist erfüllt · Der Lagerhalter schuldet einen Hinweis an den Verbraucher · Der Verbraucher wurde auf eine Versicherung hingewiesen | 1 | 0 |
+| `hgb-storage-insurance-permission-open` | Die ausdrückliche Gestattung steht noch nicht fest. | Der Lagerhalter muss das konkret bezeichnete Gut versichern · Die Versicherungspflicht ist erfüllt · Der Lagerhalter schuldet einen Hinweis an den Verbraucher · Der Verbraucher wurde auf eine Versicherung hingewiesen | 0 | 1 |
+| `hgb-storage-insurance-later-permission` | Die Erklärung zur Unterbringung geht erst nach der bereits begonnenen Drittlagerung zu. | Der Lagerhalter muss das konkret bezeichnete Gut versichern · Die Versicherungspflicht ist erfüllt · Der Lagerhalter schuldet einen Hinweis an den Verbraucher · Der Verbraucher wurde auf eine Versicherung hingewiesen | 1 | 0 |
 
 ## Vermischung, Bruchteilseigentum und Auslieferung nach § 469 HGB
 

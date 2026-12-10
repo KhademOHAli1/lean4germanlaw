@@ -145,6 +145,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 471 ordnet den Zugang des Einlagerers, erforderliche Erhaltungsarbeiten, Anzeige und Weisungsanfrage sowie die Maßnahmen bei ausbleibender Weisung. Der Selbsthilfeverkauf berücksichtigt Verhältnismäßigkeit, zulässige Verkaufswege und die richtigen Empfänger. [Quellenakte](../sources/hgb-packages/storage-goods-preservation.json)
 
+§ 472 erfasst die Versicherung auf Verlangen, den davon unabhängigen Verbraucherhinweis und die ausdrückliche Gestattung vor Drittlagerung. [Quellenakte](../sources/hgb-packages/storage-insurance.json)
+
 ## Aufrufe
 
 ```bash
