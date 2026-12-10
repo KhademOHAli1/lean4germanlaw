@@ -170,3 +170,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_eighteen_unclear_appearance_leaves_the_register_issue_open' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_nineteen_a_broken_path_cannot_establish_indirect_personal_liability' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_nineteen_a_valid_form_label_does_not_replace_the_liability_warning' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_nineteen_an_unrelated_labels_general_intelligibility_does_not_correct_the_form' depends on axioms: [propext,
+ Quot.sound]

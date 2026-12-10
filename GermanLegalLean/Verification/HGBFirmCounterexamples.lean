@@ -1,5 +1,6 @@
 import GermanLegalLean.Statutes.HGB.CommercialFirmCases
 import GermanLegalLean.Statutes.HGB.FirmNameCriteriaCases
+import GermanLegalLean.Statutes.HGB.FirmLegalForm
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -48,5 +49,25 @@ theorem section_eighteen_unclear_appearance_leaves_the_register_issue_open :
 #print axioms section_eighteen_an_articulable_industry_term_still_lacks_distinctiveness
 #print axioms section_eighteen_appearance_alone_does_not_make_a_business_statement_misleading
 #print axioms section_eighteen_unclear_appearance_leaves_the_register_issue_open
+
+open FirmLegalForm
+open FirmLegalForm.Examples
+
+theorem section_nineteen_a_broken_path_cannot_establish_indirect_personal_liability :
+    let broken := { thirdTier with links := [firstLink, ⟨"Andere Gesellschaft","Maria Beispiel",.yes⟩] }
+    let supposedNatural := { warning with paths := [broken] }
+    thirdTierNatural.warningRequired.established false ∧ supposedNatural.warningRequired.established := by decide
+
+theorem section_nineteen_a_valid_form_label_does_not_replace_the_liability_warning :
+    continuationWarningMissing.firm.limitedLabel.established ∧
+    continuationWarningMissing.warningRequired.established ∧
+    continuationWarningMissing.warningSatisfied.established false := by decide
+
+theorem section_nineteen_an_unrelated_labels_general_intelligibility_does_not_correct_the_form :
+    generalOtherShort.generalLabel.established ∧ generalWithWrongLabel.generalLabel.established false := by decide
+
+#print axioms section_nineteen_a_broken_path_cannot_establish_indirect_personal_liability
+#print axioms section_nineteen_a_valid_form_label_does_not_replace_the_liability_warning
+#print axioms section_nineteen_an_unrelated_labels_general_intelligibility_does_not_correct_the_form
 
 end GermanLegalLean.HGB.Verification

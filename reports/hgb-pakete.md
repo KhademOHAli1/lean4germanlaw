@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-31 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 278 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 31 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 31 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+32 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 283 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 32 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 32 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 121 Beweisterme und 432 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 934 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 126 Beweisterme und 442 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 962 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 278 der 278 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 283 der 283 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 31 | 83 |
+| 1 · Handelsstand | 114 | 32 | 82 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -1266,6 +1266,63 @@ Für 278 der 278 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-european-register-received-amendment` | Die Änderung der Rechnungslegung einer EU-Gesellschaft mit Inlandsniederlassung geht über BRIS ein. | Unternehmensregister bestätigt den Eingang über BRIS | 2 | 0 |
 | `hgb-european-register-not-received-through-bris` | Die ausländische Rechnungslegungsänderung ist nicht über BRIS eingegangen. | — | 3 | 0 |
 | `hgb-european-register-company-law-unresolved` | Das Recht der ausländischen Gesellschaft ist streitig oder unbekannt. | — | 2 | 1 |
+
+## Rechtsformzusatz und Haftungshinweis nach § 19 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/firm-legal-form.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/FirmLegalForm.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 19 | 5 | 5 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Prüfung setzt die tatsächliche Rechtsform und die Zuordnung des Wortlauts als Zusatz der konkreten Firma voraus.
+- Aus der Firma allein wird keine tatsächliche persönliche Haftung abgeleitet. Persönliche Haftung aus der Gesellschafterstellung und die gesellschaftsrechtliche Kette sind anhand eigenständiger Nachweise festzustellen.
+- Die Zulässigkeit der Firmenfortführung, eine weitergehende Irreführung sowie bilanzrechtliche Rechtsfolgen nach § 264a HGB sind getrennte Prüfungen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 21 (§ 21 HGB, Fortführung bei Namensänderung), § 22 (§ 22 Abs. 1 HGB, Fortführung bei Erwerb), § 24 (§ 24 Abs. 1 HGB, Fortführung bei Änderungen im Gesellschafterbestand), § 126 (§ 126 HGB, persönliche Haftung für Gesellschaftsschulden), § 161 (§ 161 Abs. 1 und 2 HGB, persönlich haftende Gesellschafter und Kommanditisten). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 13/8444, Entwurf des Handelsrechtsreformgesetzes, S. 55–56. [Archiv](../sources/originals/bt-drs-13-8444/1308444.pdf) · [Bundestag](https://dserver.bundestag.de/btd/13/084/1308444.pdf)
+
+### Veröffentlichte Rechtsprechung
+
+- OLG Hamm, Urteil vom 30. März 2007 – 30 U 142/06, 30 U 142/06, Gründe, Hinweiswirkung des gebräuchlichen Firmenzusatzes. [Archiv](../sources/originals/olg-hamm-30-u-142-06/30_U_142_06urteil20070330.html) · [Gericht](https://nrwe.justiz.nrw.de/olgs/hamm/j2007/30_U_142_06urteil20070330.html)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-form-label-new-firm` | Ein Einzelkaufmann bildet seine Firma erstmals. | Die Firma muss einen Rechtsformzusatz nach § 19 Abs. 1 führen | 0 | 0 |
+| `hgb-form-label-continued-firm` | Die KG führt nach einem Inhaberwechsel eine bisherige Firma ohne Zusatz fort. | Die Firma muss einen Rechtsformzusatz nach § 19 Abs. 1 führen | 0 | 0 |
+| `hgb-form-label-form-outside-subsection` | Eine Kapitalgesellschaft verwendet einen Rechtsformzusatz nach ihrem eigenen Rechtsformgesetz. | — | 1 | 0 |
+| `hgb-form-label-sole-male-long` | Die Firma enthält die ausgeschriebene Bezeichnung eingetragener Kaufmann. | Die Firma enthält einen zutreffenden Zusatz für einen Einzelkaufmann | 0 | 0 |
+| `hgb-form-label-sole-female-long` | Die Firma enthält die ausgeschriebene Bezeichnung eingetragene Kauffrau. | Die Firma enthält einen zutreffenden Zusatz für einen Einzelkaufmann | 0 | 0 |
+| `hgb-form-label-sole-neutral-short` | Die Firma enthält die Bezeichnung e.K. | Die Firma enthält einen zutreffenden Zusatz für einen Einzelkaufmann | 0 | 0 |
+| `hgb-form-label-sole-male-short` | Die Firma enthält die Bezeichnung e.Kfm. | Die Firma enthält einen zutreffenden Zusatz für einen Einzelkaufmann | 0 | 0 |
+| `hgb-form-label-sole-female-short` | Die Firma enthält die Bezeichnung e.Kfr. | Die Firma enthält einen zutreffenden Zusatz für einen Einzelkaufmann | 0 | 0 |
+| `hgb-form-label-sole-label-missing` | Die Firma des Einzelkaufmanns enthält keinen Rechtsformzusatz. | — | 1 | 0 |
+| `hgb-form-label-private-code` | Eine firmeninterne Abkürzung ist dem allgemeinen Geschäftsverkehr unverständlich. | — | 1 | 0 |
+| `hgb-form-label-sole-unknown-label` | Die allgemeine Verständlichkeit einer nicht beispielhaft im Gesetz bezeichneten Abkürzung bleibt offen. | — | 0 | 1 |
+| `hgb-form-label-general-long` | Die Firma bezeichnet die offene Handelsgesellschaft ausgeschrieben. | Die Firma enthält einen zutreffenden Zusatz für die offene Handelsgesellschaft | 0 | 0 |
+| `hgb-form-label-general-short` | Die Firma verwendet die geläufige Abkürzung OHG. | Die Firma enthält einen zutreffenden Zusatz für die offene Handelsgesellschaft | 0 | 0 |
+| `hgb-form-label-general-alternate-short` | Die Firma verwendet eine andere allgemein verständliche Abkürzung. | Die Firma enthält einen zutreffenden Zusatz für die offene Handelsgesellschaft | 0 | 0 |
+| `hgb-form-label-wrong-legal-form` | Die offene Handelsgesellschaft führt den Zusatz einer KG. | — | 1 | 0 |
+| `hgb-form-label-limited-short` | Die Firma bezeichnet die Kommanditgesellschaft mit dem Zusatz KG. | Die Firma enthält einen zutreffenden Zusatz für die Kommanditgesellschaft | 0 | 0 |
+| `hgb-form-label-limited-long` | Die Firma bezeichnet die Kommanditgesellschaft ausgeschrieben. | Die Firma enthält einen zutreffenden Zusatz für die Kommanditgesellschaft | 0 | 0 |
+| `hgb-form-label-limited-missing` | Die Firma der Kommanditgesellschaft enthält keinen Rechtsformzusatz. | — | 1 | 0 |
+| `hgb-form-label-continued-limited-missing` | Die fortgeführte Firma enthält den für ihre aktuelle Rechtsform erforderlichen Zusatz nicht. | — | 1 | 0 |
+| `hgb-form-label-corporate-general-partner` | Die allein persönlich haftende Gesellschafterin der KG ist eine GmbH. Die Firma weist darauf hin. | Die Firma muss die Haftungsbeschränkung offenlegen · Der erforderliche Haftungshinweis ist in der Firma enthalten | 0 | 0 |
+| `hgb-form-label-general-partnership-no-person` | Für die OHG haftet nach vollständiger Prüfung keine natürliche Person persönlich. | Die Firma muss die Haftungsbeschränkung offenlegen | 1 | 0 |
+| `hgb-form-label-continued-warning-missing` | Die fortgeführte Firma enthält den Rechtsformzusatz, aber keinen Hinweis auf die Haftungsbeschränkung. | Die Firma muss die Haftungsbeschränkung offenlegen | 1 | 0 |
+| `hgb-form-label-natural-general-partner` | Neben einer GmbH haftet eine natürliche Person aus ihrer Gesellschafterstellung unmittelbar. | — | 2 | 0 |
+| `hgb-form-label-natural-person-third-tier` | Eine natürliche Person haftet über eine durchgehende Kette persönlich haftender Gesellschafter auf der dritten Stufe. | — | 2 | 0 |
+| `hgb-form-label-limited-investors-only` | Beteiligte natürliche Personen sind nur Kommanditisten oder Anteilseigner einer GmbH. | Die Firma muss die Haftungsbeschränkung offenlegen · Der erforderliche Haftungshinweis ist in der Firma enthalten | 0 | 0 |
+| `hgb-form-label-ownership-roster-open` | Die Gesellschafts- und Haftungsverhältnisse sind noch nicht vollständig festgestellt. | — | 0 | 2 |
+| `hgb-form-label-sole-merchant` | Der geprüfte Unternehmensträger ist Einzelkaufmann. | — | 2 | 0 |
+| `hgb-form-label-unproved-liability-link` | Die persönliche Haftung auf einer Gesellschaftsstufe steht noch nicht fest. | — | 0 | 2 |
 
 ## Kennzeichnung, Unterscheidungskraft und Irreführung nach § 18 HGB
 

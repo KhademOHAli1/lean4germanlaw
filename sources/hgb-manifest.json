@@ -1086,6 +1086,21 @@
             "zur Kennzeichnung des Kaufmanns geeignet sein und Unterscheidungskraft besitzen",
             "wenn sie ersichtlich ist."
           ]
+        },
+        {
+          "pdfPage": 3,
+          "pinpoint": "Art. 3 Nr. 12 HRefG, BGBl. I 1998 S. 1475",
+          "usedBy": [
+            "hgb.19.1.1.designation-required-also-for-continued-firms",
+            "hgb.19.1.1.no1.sole-merchant-designation",
+            "hgb.19.1.1.no2.general-partnership-designation",
+            "hgb.19.1.1.no3.limited-partnership-designation",
+            "hgb.19.2.1.liability-warning-without-naturally-personal-liability"
+          ],
+          "excerpts": [
+            "insbesondere „e.K.“, „e.Kfm.“ oder „e.Kfr.“",
+            "keine natürliche Person persönlich haftet"
+          ]
         }
       ]
     }

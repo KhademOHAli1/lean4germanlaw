@@ -73,6 +73,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 18 prüft die Artikulierbarkeit der Gesamtfirma als Name und ihre originäre Unterscheidungskraft. Die Fälle erfassen aussprechbare Buchstabenfolgen, grafische Sonderzeichen und Domains mit oder ohne eigenständig unterscheidungskräftigen Kern. Bei geschäftlichen Angaben werden die Verständnismöglichkeiten des durchschnittlichen Angehörigen des angesprochenen Verkehrskreises, die Richtigkeit und die Wesentlichkeit geprüft. Die zusätzliche Ersichtlichkeit in der Registerprüfung ist ein eigener Befund. [Quellenakte](../sources/hgb-packages/firm-name-criteria.json) · [BGH, II ZB 15/21](../sources/originals/bgh-ii-zb-15-21/II_ZB_15-21.pdf) · [BGH, II ZB 9/24](../sources/originals/bgh-ii-zb-9-24/II_ZB_9-24.pdf) · [OLG Düsseldorf, 3 Wx 104/23](https://nrwe.justiz.nrw.de/olgs/duesseldorf/j2023/3_Wx_104_23_Beschluss_20230815.html)
 
+§ 19 prüft die Rechtsformzusätze der Einzelkaufleute, offenen Handelsgesellschaften und Kommanditgesellschaften auch bei Firmenfortführung. Der gesonderte Haftungshinweis hängt von der persönlichen gesellschaftsrechtlichen Haftung natürlicher Personen ab. Die Prüfung umfasst mehrstufige Haftungsketten, die Abgrenzung zu beschränkt haftenden Beteiligten und offene Haftungsverhältnisse. [Quellenakte](../sources/hgb-packages/firm-legal-form.json) · [BT-Drs. 13/8444, S. 55–56](../sources/originals/bt-drs-13-8444/1308444.pdf) · [OLG Hamm, 30 U 142/06](https://nrwe.justiz.nrw.de/olgs/hamm/j2007/30_U_142_06urteil20070330.html)
+
 ## Aufrufe
 
 ```bash
