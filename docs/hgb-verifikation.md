@@ -139,6 +139,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 74 prüft Schriftform, Übergabe der unterzeichneten Urkunde sowie die Entschädigungszusage und deren Mindesthöhe für jedes Verbotsjahr. Die Fallproben unterscheiden fehlende Zusage, Unterdeckung und ausgebliebene Übergabe. [BAG, 10 AZR 448/15](../sources/originals/bag-10-azr-448-15/10-AZR-448-15.pdf) · [BAG, 8 AZR 498/20](../sources/originals/bag-8-azr-498-20/8-AZR-498-20.pdf) [Quellenakte](../sources/hgb-packages/employee-noncompete.json)
 
+§ 61 HGB knüpft an den nach § 60 ermittelten Wettbewerbsverstoß an. Das Paket trennt Schadensersatz, Eintritt ins Eigengeschäft, Herausgabe und Abtretung. Für Einzelgeschäfte berechnet es die beiden regulären Verjährungsfristen nach Kalender einschließlich Monatsverkürzung und örtlichem Werktag. [Quellenakte](../sources/hgb-packages/employee-competition-remedies.json)
+
 ## Aufrufe
 
 ```bash

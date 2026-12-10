@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-62 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 397 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 62 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 62 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+63 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 403 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 63 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 63 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 234 Beweisterme und 692 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1616 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 237 Beweisterme und 699 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1632 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 397 der 397 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 403 der 403 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 62 | 51 |
+| 1 · Handelsstand | 113 | 63 | 50 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -1278,6 +1278,48 @@ Für 397 der 397 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-seat-relocation-local-name-conflict` | Am neuen Ort innerhalb des Bezirks besteht eine identische eingetragene Firma. | — | 1 | 0 |
 | `hgb-seat-relocation-local-entry` | Dasselbe Gericht trägt die Verlegung auf dem bisherigen Blatt ein. | Die Verlegung ist im bisherigen Register eingetragen | 0 | 0 |
 | `hgb-seat-relocation-local-entry-wrong-sheet` | Die Verlegung innerhalb des Gerichtsbezirks wurde auf einem anderen Registerblatt vermerkt. | — | 1 | 0 |
+
+## Rechtsfolgen unerlaubter Konkurrenz nach § 61 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/employee-competition-remedies.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/EmployeeCompetitionRemediesCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 61 | 6 | 6 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Fristbefunde betreffen den gewöhnlichen Lauf für ein bezeichnetes Einzelgeschäft. Hemmung, Neubeginn, Einrede und Sonderfragen bei Dauerverstößen sind gesondert zu prüfen.
+- Die Wahl wird für das geprüfte Geschäft vorgegeben. Betragsberechnung, Auskunft und die Zuordnung eines gezahlten Entgelts zu einem einzelnen Geschäft setzen weitere Feststellungen voraus.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 60 (§ 60 Abs. 1). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 187 (§ 187 Abs. 1), § 188 (§ 188 Abs. 3), § 193 (§ 193). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- Beginn der Verjährung bei Wettbewerbsverstoß, BAG, Urteil vom 25. November 2021 – 8 AZR 226/20, Rn. 85, Rn. 73. [Archiv](../sources/originals/bag-8-azr-226-20/8-AZR-226-20.pdf) · [Gericht](https://www.bundesarbeitsgericht.de/wp-content/uploads/2022/04/8-AZR-226-20.pdf)
+- Ersatzansprüche bei unerlaubter Konkurrenztätigkeit, BAG, Urteil vom 17. Oktober 2012 – 10 AZR 809/11, Entscheidungsgründe zum unmittelbaren Zusammenhang zwischen Vergütung und Drittgeschäft. [Archiv](../sources/originals/bag-10-azr-809-11/10-AZR-809-11.pdf) · [Gericht](https://www.bundesarbeitsgericht.de/wp-content/uploads/2021/01/10-AZR-809-11.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-employee-competition-remedies-own` | Der Prinzipal wählt Eintritt in das Eigengeschäft. | Das Eigengeschäft kann für Rechnung des Prinzipals gelten | 5 | 0 |
+| `hgb-employee-competition-remedies-damages` | Der schuldhafte Verstoß hat einen nachgewiesenen Schaden verursacht. | Der Prinzipal kann den verursachten Schaden ersetzt verlangen | 5 | 0 |
+| `hgb-employee-competition-remedies-no-loss` | Trotz Pflichtverletzung fehlt ein kausaler Vermögensschaden. | — | 6 | 0 |
+| `hgb-employee-competition-remedies-no-fault` | Der Gehilfe hat den Verstoß nicht zu vertreten. | — | 6 | 0 |
+| `hgb-employee-competition-remedies-paid` | Die Vergütung aus dem Fremdgeschäft ist eingegangen. | Die bezogene Vergütung ist herauszugeben | 5 | 0 |
+| `hgb-employee-competition-remedies-unpaid` | Die Vergütung aus dem Fremdgeschäft steht aus. | Der ausstehende Vergütungsanspruch ist abzutreten | 5 | 0 |
+| `hgb-employee-competition-remedies-rival-wages` | Der Konkurrent zahlt Arbeitslohn ohne Bezug zu einem bestimmten Drittgeschäft. | — | 6 | 0 |
+| `hgb-employee-competition-remedies-consent` | Der Prinzipal hatte das Fremdgeschäft vorab gebilligt. | — | 6 | 0 |
+| `hgb-employee-competition-remedies-three-months` | Nach dem gekürzten Monatsende ist die Dreimonatsfrist abgelaufen. | Das Eigengeschäft kann für Rechnung des Prinzipals gelten · Die reguläre kenntnisbezogene Dreimonatsfrist ist verstrichen | 4 | 0 |
+| `hgb-employee-competition-remedies-gross-negligence` | Der Prinzipal hätte den Abschluss ohne grobe Fahrlässigkeit erfahren. | Das Eigengeschäft kann für Rechnung des Prinzipals gelten · Die reguläre kenntnisbezogene Dreimonatsfrist ist verstrichen | 4 | 0 |
+| `hgb-employee-competition-remedies-saturday` | Das Ende der Fünfjahresfrist fällt auf einen Samstag. Montag ist der letzte Tag. | Das Eigengeschäft kann für Rechnung des Prinzipals gelten | 5 | 0 |
+| `hgb-employee-competition-remedies-outer-limit` | Am Dienstag ist die Frist auch ohne Kenntnis abgelaufen. | Das Eigengeschäft kann für Rechnung des Prinzipals gelten · Die reguläre kenntnisunabhängige Fünfjahresfrist ist verstrichen | 4 | 0 |
+| `hgb-employee-competition-remedies-unclear-knowledge` | Der Kenntniszeitpunkt ist umstritten. | Das Eigengeschäft kann für Rechnung des Prinzipals gelten | 4 | 1 |
+| `hgb-employee-competition-remedies-unclear-payment` | Zufluss und Forderungsbestand sind ungeklärt. | — | 4 | 2 |
+| `hgb-employee-competition-remedies-unclear-breach` | Die Gefährdung der Wettbewerbsinteressen ist streitig. | — | 5 | 1 |
+| `hgb-employee-competition-remedies-unclear-calendar` | Die örtliche Feiertagslage fehlt. | Das Eigengeschäft kann für Rechnung des Prinzipals gelten | 4 | 1 |
 
 ## Wettbewerbsverbot im bestehenden Dienstverhältnis nach § 60 HGB
 
