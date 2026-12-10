@@ -368,3 +368,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.employee_75d_favourable_terms_and_foreign_law' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.employee_75f_contractual_penalty_only_when_based_on_restraint' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.employee_75f_scope_and_aftereffect_are_separate' depends on axioms: [propext,
+ Quot.sound]

@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-71 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 435 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 71 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 71 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+72 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 437 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 72 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 72 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 263 Beweisterme und 736 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1714 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 265 Beweisterme und 741 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1725 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 435 der 435 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 437 der 437 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 71 | 42 |
+| 1 · Handelsstand | 113 | 72 | 41 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -2763,6 +2763,40 @@ Für 435 der 435 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-insolvency-register-false-opening-entry` | Die Registerangabe betrifft eine angebliche Eröffnung, die Entscheidung ist tatsächlich unwirksam. | § 15 HGB ist für diese Insolvenzregistertatsache ausgeschlossen | 6 | 0 |
 | `hgb-insolvency-register-not-a-merchant` | Der Schuldner ist kein Kaufmann. | — | 7 | 0 |
 | `hgb-insolvency-register-effect-unresolved` | Die rechtliche Wirksamkeit des Eröffnungsbeschlusses steht noch nicht fest. | § 15 HGB ist für diese Insolvenzregistertatsache ausgeschlossen | 5 | 1 |
+
+## Sperrabreden zwischen Arbeitgebern nach § 75f HGB
+
+[Quellenzuordnung](../sources/hgb-packages/inter-employer-hiring-restraints.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/InterEmployerHiringRestraintsCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 75f | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Der Rücktritt betrifft die Parteien der Sperrabrede. Der Ausschluss erfasst auf die Sperrabrede gestützte Klagen, Sicherungsstrafen und Einreden. Die Zulässigkeit wettbewerbsrechtlicher Ansprüche und die Wirksamkeit einer Nebenabrede aus anderen Gründen werden nicht entschieden. Ein atypischer Nachschutz über zwei Jahre bedarf einer eigenen rechtlichen Beurteilung.
+
+### Gelesene Quellen für externe Prämissen
+
+- GewO § 110 (§ 110 Satz 2 GewO). [Archiv](../sources/originals/gewo-gii-xml-20261119-215513/gewo.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/gewo/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- BGH, Urteil vom 30. April 2014 – I ZR 245/12, Abwerbeverbot, I ZR 245/12, Rn. 12, Rn. 13, Rn. 14, Rn. 31, Rn. 32, Rn. 35, Rn. 40. [Archiv](../sources/originals/bgh-i-zr-245-12/decision-excerpt.html) · [Gericht](https://kvasir.legal/dec/bund/KORE301182014)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-inter-employer-hiring-restraints-hiring` | A verspricht der B KG, eine Arbeitnehmerin der B KG nicht einzustellen. | Die bezeichnete Vertragspartei kann von der Sperrabrede zurücktreten · Die Vertragspartei kann ihre Klage oder Einrede nicht auf die Sperrabrede stützen | 0 | 0 |
+| `hgb-inter-employer-hiring-restraints-conditional` | B beruft sich auf eine vereinbarte Zustimmungspflicht. | Die bezeichnete Vertragspartei kann von der Sperrabrede zurücktreten · Die Vertragspartei kann ihre Klage oder Einrede nicht auf die Sperrabrede stützen | 0 | 0 |
+| `hgb-inter-employer-hiring-restraints-penalty` | Das gegenseitige Abwerbeverbot wird durch eine Vertragsstrafe gesichert. | Die bezeichnete Vertragspartei kann von der Sperrabrede zurücktreten · Die Vertragspartei kann ihre Klage oder Einrede nicht auf die Sperrabrede stützen | 0 | 0 |
+| `hgb-inter-employer-hiring-restraints-trust` | Das Abwerbeverbot ist Nebenbestimmung einer besonders vertrauensabhängigen Vertriebskooperation. | — | 2 | 0 |
+| `hgb-inter-employer-hiring-restraints-last-day` | Die Abwerbung fällt noch auf den letzten Tag des zweijährigen Nachschutzes. | — | 2 | 0 |
+| `hgb-inter-employer-hiring-restraints-unfair` | Die Unterlassungserklärung betrifft einen unlauteren Abwerbevorgang. | — | 2 | 0 |
+| `hgb-inter-employer-hiring-restraints-independent` | Eine Partei beruft sich auf eine unabhängige Anspruchsgrundlage. | Die bezeichnete Vertragspartei kann von der Sperrabrede zurücktreten | 1 | 0 |
+| `hgb-inter-employer-hiring-restraints-different-employer` | Die Gehilfin war bei einem unbeteiligten Dritten angestellt. | — | 2 | 0 |
+| `hgb-inter-employer-hiring-restraints-third-party` | Ein Dritter möchte von der Abrede zurücktreten. | — | 2 | 0 |
+| `hgb-inter-employer-hiring-restraints-trust-open` | Das besondere Vertrauensverhältnis ist ungeklärt. | — | 0 | 2 |
+| `hgb-inter-employer-hiring-restraints-extended-open` | Ein atypischer Nachschutz ist ungeklärt. | — | 2 | 0 |
 
 ## Änderungsanmeldungen und Eintragungen juristischer Personen nach § 34 HGB
 

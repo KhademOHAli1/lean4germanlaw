@@ -157,6 +157,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 75d vergleicht den Anspruch oder die Bindungsdauer aus der Abrede mit dem gesetzlichen Maß und prüft, wer sich auf die Abrede beruft. Für Verrechnungen und sonstige Umgehungen zählt der Zweck der konkreten Gestaltung. Die Fälle unterscheiden eine günstige Abweichung, nominell ausreichende Entschädigung mit Rückzahlungsklausel und eine Verrechnung mit offenem Zweck. [Quellenakte](../sources/hgb-packages/employee-covenant-mandatory-terms.json)
 
+§ 75f erfasst unbedingte und bedingte Einstellungssperren, den freien Rücktritt beider Arbeitgeber sowie Klage und Einrede. Die Gegenproben zu BGH I ZR 245/12 unterscheiden einfache Abwerbeverbote, strafbewehrte Unterlassung nach unlauterer Abwerbung und Nebenabreden eines gemeinsamen Vertriebs. Für den gewöhnlichen Nachschutz berechnet das Modell zwei Kalenderjahre ab Kooperationsende. [Quellenakte](../sources/hgb-packages/inter-employer-hiring-restraints.json)
+
 ## Aufrufe
 
 ```bash
