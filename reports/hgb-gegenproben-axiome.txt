@@ -102,3 +102,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_thirteen_a_matching_field_must_still_belong_to_the_correct_branch_message' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirteen_d_special_company_rules_do_not_remove_the_domestic_venue' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirteen_d_foreign_law_deviation_has_no_effect_on_the_domestic_address' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirteen_d_a_publication_is_distinct_from_an_establishment_entry' depends on axioms: [propext,
+ Quot.sound]

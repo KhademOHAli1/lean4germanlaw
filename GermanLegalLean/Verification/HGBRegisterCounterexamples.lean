@@ -12,6 +12,7 @@ import GermanLegalLean.Statutes.HGB.CommercialRegisterTranslationCases
 import GermanLegalLean.Statutes.HGB.CommercialRegisterFilingCases
 import GermanLegalLean.Statutes.HGB.DomesticBranchRegistrationCases
 import GermanLegalLean.Statutes.HGB.EuropeanBranchRegistrationCases
+import GermanLegalLean.Statutes.HGB.ForeignCompanyBranchRegistrationCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -441,5 +442,32 @@ theorem section_thirteen_a_matching_field_must_still_belong_to_the_correct_branc
 #print axioms section_thirteen_a_matching_field_must_still_belong_to_the_correct_branch_message
 
 end EuropeanBranchRegistration
+
+section ForeignCompanyBranchRegistration
+
+open ForeignCompanyBranchRegistration
+open ForeignCompanyBranchRegistration.Examples
+
+theorem section_thirteen_d_special_company_rules_do_not_remove_the_domestic_venue :
+    let capitalCompanyFiling := { companyFiling with branch := limitedLiability }
+    let misfiled := { capitalCompanyFiling with actorCourt := "Gericht des ausländischen Sitzes" }
+    limitedLiability.specialCapitalCompany.established ∧ limitedRules.applies.established false ∧
+    capitalCompanyFiling.venue.established ∧ misfiled.venue.established false := by decide
+
+theorem section_thirteen_d_foreign_law_deviation_has_no_effect_on_the_domestic_address :
+    let wrongCountry := { otherCountryAddress with process := { entry with branch := company } }
+    deviation.requiresDeviation.established ∧ deviation.process.venue.established ∧
+    wrongCountry.locationAndAddress.established false := by decide
+
+theorem section_thirteen_d_a_publication_is_distinct_from_an_establishment_entry :
+    let asPublication := { info with process := { entry with operation := .publication } }
+    publication.applies.established ∧ publication.process.venue.established false ∧
+    asPublication.locationAndAddress.established false := by decide
+
+#print axioms section_thirteen_d_special_company_rules_do_not_remove_the_domestic_venue
+#print axioms section_thirteen_d_foreign_law_deviation_has_no_effect_on_the_domestic_address
+#print axioms section_thirteen_d_a_publication_is_distinct_from_an_establishment_entry
+
+end ForeignCompanyBranchRegistration
 
 end GermanLegalLean.HGB.Verification

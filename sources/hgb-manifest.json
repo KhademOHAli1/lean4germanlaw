@@ -279,6 +279,17 @@
             "Zweigniederlassung ist offensichtlich nicht errichtet worden",
             "für die Aufhebung der Zweigniederlassung"
           ]
+        },
+        {
+          "pdfPage": 4,
+          "pinpoint": "Art. 1 Nr. 5 EHUG, Änderung des § 13d Abs. 1 und 3",
+          "usedBy": [
+            "hgb.13d.1.1.court-at-domestic-branch",
+            "hgb.13d.3.1.corresponding-head-office-rules"
+          ],
+          "excerpts": [
+            "§ 13d Abs. 1 und 3 wird jeweils nach dem Wort „Anmeldungen“"
+          ]
         }
       ]
     },
@@ -516,11 +527,70 @@
           "pinpoint": "Art. 25 MoMiG, Inkrafttreten",
           "usedBy": [
             "hgb.13.1.1.application-branch-details",
-            "hgb.13.2.1.record-branch-on-primary-sheet"
+            "hgb.13.2.1.record-branch-on-primary-sheet",
+            "hgb.13d.2.1.branch-location-and-domestic-address",
+            "hgb.13d.3.1.corresponding-head-office-rules"
           ],
           "excerpts": [
             "Dieses Gesetz tritt am ersten Tag des auf die Verkündung folgenden Kalendermonats in Kraft",
             "ausgegeben zu Bonn am 28. Oktober 2008"
+          ]
+        },
+        {
+          "pdfPage": 16,
+          "pinpoint": "Art. 3 Nr. 2 MoMiG, Änderung des § 13d Abs. 2 und 3",
+          "usedBy": [
+            "hgb.13d.2.1.branch-location-and-domestic-address",
+            "hgb.13d.3.1.corresponding-head-office-rules"
+          ],
+          "excerpts": [
+            "2. § 13d wird wie folgt geändert",
+            "Bekanntmachungen und Änderungen einzutragender Tatsachen"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bgbl-1993-i-39-s1282",
+      "url": "https://media.offenegesetze.de/bgbl1/1993/bgbl1_1993_39.pdf",
+      "path": "sources/originals/bgbl-1993-i-39-s1282/bgbl1_1993_39.pdf",
+      "retrievedAt": "2026-12-10T11:04:02+00:00",
+      "sha256": "fde30c7f400bf40d61bf9fddcc7f893ebe0d4b45cab5df62aa0aeb61d099f8bc",
+      "citation": "BGBl. I 1993 S. 1282 (Faksimile im Archiv OffeneGesetze.de)",
+      "extraction": "pdftotext -raw",
+      "textPath": "sources/extracts/bgbl-1993-i-39-s1282.txt",
+      "textSha256": "954fa0762f93ec07a3275d563e1128b7ddd734c22b307add1bc20e81592cdcdf",
+      "locations": [
+        {
+          "pdfPage": 3,
+          "pinpoint": "Art. 1 Nr. 2 des Gesetzes zur Durchführung der Elften gesellschaftsrechtlichen Richtlinie, § 13d HGB",
+          "usedBy": [
+            "hgb.13d.1.1.court-at-domestic-branch",
+            "hgb.13d.2.1.branch-location-and-domestic-address",
+            "hgb.13d.2.2.record-firm-suffix",
+            "hgb.13d.3.1.corresponding-head-office-rules",
+            "hgb.13d.3.1.capital-company-exceptions",
+            "hgb.13d.3.1.foreign-law-deviation"
+          ],
+          "excerpts": [
+            "in dessen Bezirk die Zweigniederlassung besteht",
+            "ist auch dieser einzutragen",
+            "nicht das ausländische Recht Abweichungen nötig macht"
+          ]
+        },
+        {
+          "pdfPage": 7,
+          "pinpoint": "Art. 7 Abs. 1, Inkrafttreten",
+          "usedBy": [
+            "hgb.13d.1.1.court-at-domestic-branch",
+            "hgb.13d.2.1.branch-location-and-domestic-address",
+            "hgb.13d.2.2.record-firm-suffix",
+            "hgb.13d.3.1.corresponding-head-office-rules",
+            "hgb.13d.3.1.capital-company-exceptions",
+            "hgb.13d.3.1.foreign-law-deviation"
+          ],
+          "excerpts": [
+            "1. November 1993 in Kraft"
           ]
         }
       ]

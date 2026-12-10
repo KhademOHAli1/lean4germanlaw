@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-20 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 175 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 20 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 20 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+21 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 181 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 21 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 21 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 76 Beweisterme und 238 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 528 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 79 Beweisterme und 247 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 550 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 175 der 175 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 181 der 181 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 20 | 94 |
+| 1 · Handelsstand | 114 | 21 | 93 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -999,6 +999,57 @@ Für 175 der 175 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-european-register-received-amendment` | Die Änderung der Rechnungslegung einer EU-Gesellschaft mit Inlandsniederlassung geht über BRIS ein. | Unternehmensregister bestätigt den Eingang über BRIS | 2 | 0 |
 | `hgb-european-register-not-received-through-bris` | Die ausländische Rechnungslegungsänderung ist nicht über BRIS eingegangen. | — | 3 | 0 |
 | `hgb-european-register-company-law-unresolved` | Das Recht der ausländischen Gesellschaft ist streitig oder unbekannt. | — | 2 | 1 |
+
+## Inländische Zweigniederlassung eines Auslandsunternehmens nach § 13d HGB
+
+[Quellenzuordnung](../sources/hgb-packages/foreign-company-branch-registration.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/ForeignCompanyBranchRegistrationCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 13d | 6 | 6 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Fassung des MoMiG ab 1. November 2008 ergänzt die inländische Geschäftsanschrift und spätere Änderungen einzutragender Tatsachen. Art. 65 EGHGB regelt den Übergang für ältere Registerbestände.
+- Für die Zweigniederlassung bleibt der Bezirk im Inland zuständig. Die Einordnung des ausländischen Unternehmens und der Inhalt seines Gründungsrechts sind eigenständige Fallfeststellungen.
+- Die Ausnahme in Abs. 3 betrifft den allgemeinen Verweis auf Hauptniederlassungs- oder Sitzregeln. Die ausdrücklichen Anforderungen von Abs. 1 und 2 und die besonderen Vorschriften der §§ 13e bis 13g sind eigenständig zu prüfen.
+- Der Nachweis, welche ausländische Regel im konkreten Fall eine Abweichung nötig macht, und welche der deutschen Regeln sinngemäß ist, wird für den einzelnen Vorgang geführt.
+
+### Gelesene Quellen für externe Prämissen
+
+- HRV § 13 (§ 13 Abs. 1 HRV), § 40 (§ 40 Nr. 2 Buchstabe b HRV). [Archiv](../sources/originals/hdlregvfg-gii-xml-20260506180030/hdlregvfg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hdlregvfg/xml.zip)
+- HGB § 13e (§ 13e Abs. 1 HGB), § 13f (§ 13f Abs. 1 und 7 HGB), § 13g (§ 13g Abs. 1 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- EGHGB Art 65 (Art. 65 EGHGB). [Archiv](../sources/originals/hgbeg-gii-xml-20261109215504/hgbeg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgbeg/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 16/960, Entwurf eines Gesetzes über elektronische Handelsregister und Genossenschaftsregister sowie das Unternehmensregister, S. 46. [Archiv](../sources/originals/bt-drs-16-960/1600960.pdf) · [Bundestag](https://dserver.bundestag.de/btd/16/009/1600960.pdf)
+- BT-Drs. 16/6140, S. 49. [Archiv](../sources/originals/bt-drs-16-6140/1606140.pdf) · [Bundestag](https://dserver.bundestag.de/btd/16/061/1606140.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-foreign-head-foreign-merchant` | Ein Einzelkaufmann mit Hauptniederlassung in der Schweiz meldet die deutsche Zweigniederlassung am Ort der Zweigniederlassung an. | Die Anmeldung, Einreichung oder Eintragung erfolgt beim Gericht der inländischen Zweigniederlassung | 0 | 0 |
+| `hgb-foreign-head-foreign-trading-company` | Eine Handelsgesellschaft mit Sitz in Österreich reicht die Unterlage beim Gericht der deutschen Zweigniederlassung ein. | Die Anmeldung, Einreichung oder Eintragung erfolgt beim Gericht der inländischen Zweigniederlassung | 0 | 0 |
+| `hgb-foreign-head-foreign-legal-person` | Die inländische Zweigniederlassung einer juristischen Person wird im zuständigen Gerichtsbezirk eingetragen. | Die Anmeldung, Einreichung oder Eintragung erfolgt beim Gericht der inländischen Zweigniederlassung | 0 | 0 |
+| `hgb-foreign-head-wrong-court` | Die Anmeldung geht nur beim Gericht am ausländischen Sitz ein. | — | 1 | 0 |
+| `hgb-foreign-head-district-open` | Der Bezirk der inländischen Zweigniederlassung ist noch ungeklärt. | — | 0 | 1 |
+| `hgb-foreign-head-domestic-seat` | Eine Handelsgesellschaft mit inländischem Sitz nutzt den Anmeldeweg nach § 13d. | — | 1 | 0 |
+| `hgb-foreign-head-foreign-branch` | Die bezeichnete Zweigniederlassung besteht außerhalb Deutschlands. | — | 1 | 0 |
+| `hgb-foreign-head-location-and-address` | Die Errichtungseintragung nennt den Ort, die inländische Geschäftsanschrift und den verwendeten Zusatz. | Die Eintragung nennt Ort und inländische Geschäftsanschrift · Die Eintragung gibt den tatsächlich verwendeten Firmenzusatz gegebenenfalls an | 0 | 0 |
+| `hgb-foreign-head-place-missing` | Die Eintragung enthält die Geschäftsanschrift, aber keinen Ort. | — | 2 | 0 |
+| `hgb-foreign-head-foreign-address` | Die als Geschäftsanschrift angegebene Adresse liegt außerhalb Deutschlands. | — | 2 | 0 |
+| `hgb-foreign-head-address-open` | Die Zuordnung der inländischen Geschäftsanschrift zur Zweigniederlassung ist ungeklärt. | — | 0 | 2 |
+| `hgb-foreign-head-no-suffix` | Die Zweigniederlassung führt die Firma ohne Zusatz. | Die Eintragung nennt Ort und inländische Geschäftsanschrift · Die Eintragung gibt den tatsächlich verwendeten Firmenzusatz gegebenenfalls an | 0 | 0 |
+| `hgb-foreign-head-omitted-suffix` | Der Firma wurde ein Zusatz beigefügt. Die Eintragung lässt ihn aus. | Die Eintragung nennt Ort und inländische Geschäftsanschrift | 1 | 0 |
+| `hgb-foreign-head-corresponding-filing` | Für die Einreichung ist eine entsprechende Hauptniederlassungsregel ermittelt. | Die Vorschrift für die Hauptniederlassung oder den Gesellschaftssitz ist sinngemäß anwendbar | 2 | 0 |
+| `hgb-foreign-head-corresponding-publication` | Die Bekanntmachung der eingetragenen Tatsache folgt der entsprechenden Sitzregel. | Die Vorschrift für die Hauptniederlassung oder den Gesellschaftssitz ist sinngemäß anwendbar | 2 | 0 |
+| `hgb-foreign-head-corresponding-change` | Die spätere Änderung einer einzutragenden Tatsache wird nach der entsprechenden Regel behandelt. | Die Vorschrift für die Hauptniederlassung oder den Gesellschaftssitz ist sinngemäß anwendbar | 2 | 0 |
+| `hgb-foreign-head-foreign-law-requires-deviation` | Für die konkret geprüfte Angelegenheit macht das maßgebliche ausländische Recht eine Abweichung nötig. | Ausländisches Recht erfordert eine Abweichung für diese sinngemäße Anwendung | 2 | 0 |
+| `hgb-foreign-head-foreign-law-open` | Ob das ausländische Recht eine Abweichung erfordert, ist offen. | — | 1 | 2 |
+| `hgb-foreign-head-rule-unrelated` | Die bezeichnete Hauptniederlassungsregel betrifft eine andere Angelegenheit. | — | 3 | 0 |
+| `hgb-foreign-head-stock-corporation` | Die Zweigniederlassung ist einer ausländischen Aktiengesellschaft zugeordnet. | Die Gesellschaftsform ist von der allgemeinen entsprechenden Anwendung nach Abs. 3 ausgenommen | 2 | 0 |
+| `hgb-foreign-head-partnership-limited-by-shares` | Die Zweigniederlassung ist einer ausländischen Kommanditgesellschaft auf Aktien zugeordnet. | Die Gesellschaftsform ist von der allgemeinen entsprechenden Anwendung nach Abs. 3 ausgenommen | 2 | 0 |
+| `hgb-foreign-head-limited-liability-company` | Die Zweigniederlassung ist einer ausländischen Gesellschaft mit beschränkter Haftung zugeordnet. | Die Gesellschaftsform ist von der allgemeinen entsprechenden Anwendung nach Abs. 3 ausgenommen | 2 | 0 |
 
 ## Öffentlich-rechtliche Gewerbebeschränkungen nach § 7 HGB
 

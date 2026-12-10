@@ -18,6 +18,7 @@ import GermanLegalLean.Statutes.HGB.CommercialRegisterTranslationCases
 import GermanLegalLean.Statutes.HGB.CommercialRegisterFilingCases
 import GermanLegalLean.Statutes.HGB.DomesticBranchRegistrationCases
 import GermanLegalLean.Statutes.HGB.EuropeanBranchRegistrationCases
+import GermanLegalLean.Statutes.HGB.ForeignCompanyBranchRegistrationCases
 
 namespace GermanLegalLean.HGB
 
@@ -31,6 +32,7 @@ def packages : List BGB.Package :=
    DirectorDisqualificationExchange.package, EuropeanAccessPoint.package,
    CommercialRegisterPublication.package, CommercialRegisterPrivacy.package,
    CommercialRegisterTranslation.package, CommercialRegisterFiling.package,
-   DomesticBranchRegistration.package, EuropeanBranchRegistration.package]
+   DomesticBranchRegistration.package, EuropeanBranchRegistration.package,
+   ForeignCompanyBranchRegistration.package]
 
 end GermanLegalLean.HGB
