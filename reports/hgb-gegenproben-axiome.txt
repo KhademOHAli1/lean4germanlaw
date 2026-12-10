@@ -388,3 +388,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_475e_signature_and_damage_require_separate_review' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_475f_reference_cannot_create_content_but_personal_right_stands' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_475f_validity_objection_does_not_require_written_defence_term' depends on axioms: [propext,
+ Quot.sound]

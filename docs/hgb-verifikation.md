@@ -163,6 +163,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 475e prüft das Auslieferungsverlangen, die bescheinigte Rückgabe des Lagerscheins, die unterschriebene Teilabschreibung und den kausalen Schaden des materiell Berechtigten. [Quellenakte](../sources/hgb-packages/warehouse-receipt-delivery.json)
 
+§ 475f unterscheidet Einwendungen gegen dokumentierte Erklärungen, aus dem Lagerscheininhalt und unmittelbar gegen den Berechtigten. Ein bloßer Verweis begründet keinen Lagerscheininhalt. [Quellenakte](../sources/hgb-packages/warehouse-receipt-defenses.json)
+
 ## Aufrufe
 
 ```bash

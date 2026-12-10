@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-74 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 463 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 74 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 74 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+75 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 465 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 75 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 75 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 282 Beweisterme und 821 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1831 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 284 Beweisterme und 827 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1840 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 463 der 463 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 465 der 465 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 14 | 136 |
+| 4 · Handelsgeschäfte | 150 | 15 | 135 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -3654,6 +3654,38 @@ Für 463 der 463 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-unauthorised-firm-use-public-interest-only` | Die Anregung betrifft ausschließlich das allgemeine öffentliche Interesse. | Das Registergericht muss dem unbefugten Firmengebrauch entgegentreten · Das Registergericht darf Ordnungsgeld festsetzen | 2 | 0 |
 | `hgb-unauthorised-firm-use-damages-without-recurrence` | Ein Anspruch aus einer anderen Vorschrift ist begründet, ein weiterer unbefugter Gebrauch droht nicht. | Das Registergericht muss dem unbefugten Firmengebrauch entgegentreten · Das Registergericht darf Ordnungsgeld festsetzen · Ein anderweitig begründeter Schadensersatzanspruch bleibt bestehen | 1 | 0 |
 | `hgb-unauthorised-firm-use-damages-open` | Die Grundlage eines selbständigen Schadensersatzanspruchs ist noch offen. | Das Registergericht muss dem unbefugten Firmengebrauch entgegentreten · Das Registergericht darf Ordnungsgeld festsetzen · Die konkret beeinträchtigte Person kann privatrechtlich Unterlassung verlangen | 0 | 1 |
+
+## Einwendungsgruppen und bloße Verweisungen nach § 475f HGB
+
+[Quellenzuordnung](../sources/hgb-packages/warehouse-receipt-defenses.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/WarehouseReceiptDefensesCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 475f | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die materiell-rechtliche Begründetheit der konkreten Einwendung ist als Tatsache festzustellen. Diese Prüfung entscheidet, ob die Einwendung nach ihrer Art gegenüber dem bezeichneten Berechtigten geltend gemacht werden kann.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 475d (§ 475d Abs. 3 HGB, materielle Berechtigung und formelle Legitimation). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- Entwurf eines Gesetzes zur Reform des Seehandelsrechts, BT-Drs. 17/10309, S. 62. [Archiv](../sources/originals/bt-drs-17-10309/1710309.pdf) · [Bundestag](https://dserver.bundestag.de/btd/17/103/1710309.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-warehouse-receipt-defenses-stated-term` | Eine im Lagerschein abgedruckte Regelung stützt die Einwendung des Lagerhalters. | Die betreffende Einwendung kann dem aus dem Lagerschein Berechtigten entgegengesetzt werden | 1 | 0 |
+| `hgb-warehouse-receipt-defenses-document-validity` | Der Lagerhalter macht eine Einwendung gegen die Gültigkeit einer im Schein enthaltenen Erklärung geltend. | Die betreffende Einwendung kann dem aus dem Lagerschein Berechtigten entgegengesetzt werden | 1 | 0 |
+| `hgb-warehouse-receipt-defenses-mere-reference` | Der Schein verweist lediglich auf die AGB des Lagerhalters. | Die bloß in Bezug genommene Vereinbarung ist als Lagerscheininhalt ausgeschlossen | 1 | 0 |
+| `hgb-warehouse-receipt-defenses-direct-against-claimant` | Der Lagerhalter hat eine unmittelbare Einwendung aus eigener Vereinbarung mit dem jetzigen Berechtigten. Der Lagerschein verweist nur auf die Vereinbarung. | Die betreffende Einwendung kann dem aus dem Lagerschein Berechtigten entgegengesetzt werden · Die bloß in Bezug genommene Vereinbarung ist als Lagerscheininhalt ausgeschlossen | 0 | 0 |
+| `hgb-warehouse-receipt-defenses-direct-against-other` | Der persönliche Anspruch richtet sich allein gegen den früheren Inhaber. | Die bloß in Bezug genommene Vereinbarung ist als Lagerscheininhalt ausgeschlossen | 1 | 0 |
+| `hgb-warehouse-receipt-defenses-printed-but-unrelated` | Der Lagerschein enthält eine Regelung. Sie trägt die konkrete Einwendung nicht. | — | 2 | 0 |
+| `hgb-warehouse-receipt-defenses-content-open` | Es ist ungeklärt, ob die nachgereichten Bedingungen im Lagerschein enthalten sind. | — | 0 | 2 |
+| `hgb-warehouse-receipt-defenses-wrong-keeper` | Ein nicht zuständiger Lagerhalter versucht eine Einwendung geltend zu machen. | — | 2 | 0 |
+| `hgb-warehouse-receipt-defenses-rebutted-claim` | Die Anspruchsperson ist nachweislich nicht aus dem Lagerschein berechtigt. | — | 2 | 0 |
 
 ## Auslieferungsverlangen, Rückgabe, Teilabschreibung und Haftung nach § 475e HGB
 
