@@ -143,6 +143,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 86b ordnet die besondere Vergütung dem bestimmten Geschäft zu und trennt ihre Entstehung beim Geschäftsschluss von den Ausnahmen des Absatzes 3. [Quellenakte](../sources/hgb-packages/agent-del-credere.json)
 
+§ 87 trennt persönliche und bezirksbezogene Provisionsgründe, die zeitlichen Alternativen nach Vertragsende, den Vorrang eines Vorgängers, die Billigkeitsteilung und das Inkasso. Der verbleibende Provisionsanteil ist in Basispunkten prüfbar. [Quellenakte](../sources/hgb-packages/agent-commission-entitlement.json)
+
 ## Aufrufe
 
 ```bash

@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-64 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 413 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 64 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 64 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+65 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 421 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 65 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 65 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 251 Beweisterme und 706 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1664 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 259 Beweisterme und 714 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1689 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 413 der 413 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 421 der 421 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 64 | 49 |
+| 1 · Handelsstand | 113 | 65 | 48 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -85,6 +85,52 @@ Für 413 der 413 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-acquirer-liability-uncustomary-announcement` | Der Erwerber verwendet eine nicht handelsübliche Form der Kundmachung. | — | 1 | 0 |
 | `hgb-acquirer-liability-wrong-debt-announced` | Die Kundmachung erfasst ausschließlich eine andere Verbindlichkeit. | — | 1 | 0 |
 | `hgb-acquirer-liability-binding-ground-open` | Die Unterlagen zum besonderen Verpflichtungsgrund sind unvollständig. | — | 0 | 1 |
+
+## Provisionsberechtigung und Nachfolge nach § 87 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/agent-commission-entitlement.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/AgentCommissionEntitlementCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 87 | 8 | 8 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Bewertet wird die gesetzliche Verteilung einer Provision für ein konkret bezeichnetes Geschäft. Die unter § 87 Abs. 3 dem Vorgänger zustehende Quote wird, nach etwaiger Billigkeitsteilung, als Fallbefund in Basispunkten eingegeben; das Modell setzt keine allgemeine Billigkeitsquote fest.
+- Der Endzeitpunkt ist der erste Zeitpunkt außerhalb der Vertragsbindung. Überwiegende Ursächlichkeit, Geschäfte gleicher Art, Bezirkszugehörigkeit, angemessene Nachfrist und Billigkeit sind Feststellungen des Einzelfalls.
+- Entstehung, Fälligkeit, Bemessung, Abrechnung und besondere Vertretergruppen werden nach den jeweiligen Anschlussnormen beurteilt.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 84 (§ 84 Abs. 1 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-agent-commission-entitlement-direct` | Abschluss aufgrund der eigenen Tätigkeit im laufenden Vertrag. | Provision für den während des Vertragsverhältnisses vermittelten Abschluss oder ein Folgegeschäft gleicher Art | 7 | 0 |
+| `hgb-agent-commission-entitlement-unrelated` | Geschäft ohne Zurechnung, Kundenwerbung oder Bezirkszuordnung. | — | 8 | 0 |
+| `hgb-agent-commission-entitlement-recruited` | Wiederholungsgeschäft gleicher Art mit einem selbst geworbenen Kunden. | Provision für den während des Vertragsverhältnisses vermittelten Abschluss oder ein Folgegeschäft gleicher Art | 7 | 0 |
+| `hgb-agent-commission-entitlement-other-trade` | Der geworbene Kunde tätigt ein Geschäft anderer Art. | — | 8 | 0 |
+| `hgb-agent-commission-entitlement-unclear-cause` | Die ursächliche Mitwirkung ist offen. | — | 7 | 1 |
+| `hgb-agent-commission-entitlement-zone` | Verkauf des Unternehmers in den zugewiesenen Bezirk ohne Vermittlung. | Der zugewiesene Bezirk oder Kundenkreis begründet Provision auch ohne Mitwirkung | 7 | 0 |
+| `hgb-agent-commission-entitlement-group` | Verkauf an die zugewiesene Kundengruppe ohne Vermittlung. | Der zugewiesene Bezirk oder Kundenkreis begründet Provision auch ohne Mitwirkung | 7 | 0 |
+| `hgb-agent-commission-entitlement-zone-open` | Die Zuweisung zum Kundenkreis ist streitig. | — | 7 | 1 |
+| `hgb-agent-commission-entitlement-partial-prior` | Dem Vorgänger stehen 35 Prozent der Geschäftsprovision zu. | Provision für den während des Vertragsverhältnisses vermittelten Abschluss oder ein Folgegeschäft gleicher Art · Ein eigener Provisionsgrund wird im Umfang der vorrangigen Provision des ausgeschiedenen Vertreters verdrängt · Der zugewiesene Bezirk oder Kundenkreis begründet Provision auch ohne Mitwirkung · Die Bezirks- oder Kundenkreisprovision tritt im Umfang des vorrangigen Anteils zurück | 4 | 0 |
+| `hgb-agent-commission-entitlement-full-prior` | Die vollständige Provision steht dem ausgeschiedenen Vertreter zu. | Ein eigener Provisionsgrund wird im Umfang der vorrangigen Provision des ausgeschiedenen Vertreters verdrängt · Die Bezirks- oder Kundenkreisprovision tritt im Umfang des vorrangigen Anteils zurück | 6 | 0 |
+| `hgb-agent-commission-entitlement-prior-open` | Der vorrangige Anteil des Vorgängers ist ungeklärt. | — | 4 | 4 |
+| `hgb-agent-commission-entitlement-mediated` | Vermitteltes Geschäft wird nach Beendigung innerhalb angemessener Frist geschlossen. | Nachvertraglicher Anspruch aus Vermittlung oder überwiegend ursächlicher Vorbereitung innerhalb angemessener Frist | 7 | 0 |
+| `hgb-agent-commission-entitlement-prepared` | Einleitung und überwiegend ursächliche Vorbereitung führen zeitnah nach Beendigung zum Abschluss. | Nachvertraglicher Anspruch aus Vermittlung oder überwiegend ursächlicher Vorbereitung innerhalb angemessener Frist | 7 | 0 |
+| `hgb-agent-commission-entitlement-late` | Der vorbereitete Abschluss erfolgt außerhalb der angemessenen Frist. | — | 8 | 0 |
+| `hgb-agent-commission-entitlement-interval-open` | Angemessenheit der Frist ist ungeklärt. | — | 7 | 1 |
+| `hgb-agent-commission-entitlement-timely-offer` | Das Angebot ging vor Beendigung dem Vertreter zu. | Das Angebot zu einem provisionsfähigen Geschäft ging dem Vertreter oder Unternehmer vor Vertragsende zu | 7 | 0 |
+| `hgb-agent-commission-entitlement-principal-offer` | Vor Beendigung erhielt der Unternehmer das Angebot des Dritten. | Das Angebot zu einem provisionsfähigen Geschäft ging dem Vertreter oder Unternehmer vor Vertragsende zu | 7 | 0 |
+| `hgb-agent-commission-entitlement-boundary-offer` | Zugang erst im Zeitpunkt der Beendigung. | — | 8 | 0 |
+| `hgb-agent-commission-entitlement-wrong-addressee` | Vorzeitiger Zugang ausschließlich bei einem unbeteiligten Dritten. | — | 8 | 0 |
+| `hgb-agent-commission-entitlement-offer-open` | Der Zeitpunkt des Angebotszugangs ist offen. | — | 7 | 1 |
+| `hgb-agent-commission-entitlement-split` | Besondere Umstände rechtfertigen die Beteiligung des Nachfolgers. | Nachvertraglicher Anspruch aus Vermittlung oder überwiegend ursächlicher Vorbereitung innerhalb angemessener Frist · Ein Anteil der nachvertraglichen Provision steht dem Nachfolger bei besonderer Billigkeitsgrundlage zu | 6 | 0 |
+| `hgb-agent-commission-entitlement-fairness-open` | Ob die Teilung der Billigkeit entspricht, ist offen. | Nachvertraglicher Anspruch aus Vermittlung oder überwiegend ursächlicher Vorbereitung innerhalb angemessener Frist | 6 | 1 |
+| `hgb-agent-commission-entitlement-collection` | Der Vertreter zieht auftragsgemäß 500 Euro ein. | Inkassoprovision für den durch den Vertreter auftragsgemäß eingezogenen positiven Betrag | 7 | 0 |
+| `hgb-agent-commission-entitlement-zero` | Trotz Inkassoauftrag erfolgt kein Zahlungseingang. | — | 8 | 0 |
+| `hgb-agent-commission-entitlement-collection-open` | Der Zahlungseingang ist belegt, der Auftrag ist ungeklärt. | — | 7 | 1 |
 
 ## Beurkundung des Handelsvertretervertrags nach § 85 HGB
 

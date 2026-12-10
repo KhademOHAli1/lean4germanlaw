@@ -3,6 +3,7 @@ import GermanLegalLean.Statutes.HGB.CommercialAgentContractRecordCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentDutiesCases
 import GermanLegalLean.Statutes.HGB.PrincipalAgentSupportCases
 import GermanLegalLean.Statutes.HGB.AgentDelCredereCases
+import GermanLegalLean.Statutes.HGB.AgentCommissionEntitlementCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -103,3 +104,23 @@ theorem section_86b_exception_does_not_remove_subsection_two :
 end AgentDelCredere
 
 end GermanLegalLean.HGB.Verification
+
+namespace GermanLegalLean.HGB.AgentCommissionEntitlementCountercheck
+open GermanLegalLean.HGB.AgentCommissionEntitlement
+open GermanLegalLean.HGB.AgentCommissionEntitlement.Examples
+
+set_option maxRecDepth 8192
+set_option maxHeartbeats 800000
+
+theorem predecessor_and_successor_do_not_each_obtain_the_full_fraction :
+    partialPrior.remainingFractionBps = some 6500 ∧ fullPrior.remainingFractionBps = some 0 ∧
+    direct.remainingFractionBps = some 10000 := by decide
+
+theorem an_early_offer_is_a_separate_route_to_post_contract_commission :
+    longAfter.postContractPreparation.established false ∧ timelyOffer.postContractPreparation.established false ∧
+    timelyOffer.postContractOffer.established ∧ wrongAddressee.postContractOffer.established false := by decide
+
+#print axioms predecessor_and_successor_do_not_each_obtain_the_full_fraction
+#print axioms an_early_offer_is_a_separate_route_to_post_contract_commission
+
+end GermanLegalLean.HGB.AgentCommissionEntitlementCountercheck

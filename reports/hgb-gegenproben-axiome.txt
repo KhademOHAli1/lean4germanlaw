@@ -337,3 +337,7 @@
 'GermanLegalLean.HGB.Verification.section_86b_fee_created_only_at_closing' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.Verification.section_86b_exception_does_not_remove_subsection_two' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.AgentCommissionEntitlementCountercheck.predecessor_and_successor_do_not_each_obtain_the_full_fraction' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.AgentCommissionEntitlementCountercheck.an_early_offer_is_a_separate_route_to_post_contract_commission' depends on axioms: [propext,
+ Quot.sound]
