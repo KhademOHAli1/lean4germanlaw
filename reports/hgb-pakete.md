@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-60 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 389 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 60 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 60 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+61 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 394 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 61 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 61 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 229 Beweisterme und 688 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1614 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 232 Beweisterme und 697 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1627 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 389 der 389 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 394 der 394 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 0 | 150 |
+| 4 · Handelsgeschäfte | 150 | 1 | 149 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -3171,6 +3171,43 @@ Für 389 der 389 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-shop-authority-cashier-notice` | Ein deutliches Schild verlangt Zahlung an der Kasse. Der Kunde musste das erkennen. | — | 3 | 0 |
 | `hgb-shop-authority-known-lack-of-authority` | Der Käufer weiß, dass der Mitarbeiter für den Verkauf keine Vollmacht hat. | — | 3 | 0 |
 | `hgb-shop-authority-knowledge-open` | Ob der Kunde die interne Einschränkung tatsächlich kannte, bleibt offen. | — | 1 | 2 |
+
+## Lagervertrag und ergänzende Handelsgeschäftsregeln nach § 467 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/storage-contract.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/StorageContractCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 467 | 5 | 5 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Wirksamer Vertrag und vereinbarte Vergütung werden aus dem festgestellten Sachverhalt zugrunde gelegt.
+- Die besondere Erweiterung für nicht eingetragene Kleingewerbe wird getrennt von einer eigenen Anwendung allgemeiner Handelsgeschäftsregeln geprüft.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 1 (§ 1 HGB), § 2 (§ 2 HGB), § 347 (§ 347 HGB), § 348 (§ 348 HGB), § 349 (§ 349 HGB), § 350 (§ 350 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 13/8445, Entwurf eines Transportrechtsreformgesetzes, S. 116–117. [Archiv](../sources/originals/bt-drs-13-8445/1308445.pdf) · [Bundestag](https://dserver.bundestag.de/btd/13/084/1308445.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-storage-contract-commercial` | Ein wirksamer Lagervertrag im Gewerbebetrieb legt die Vergütung fest. | Der Lagerhalter ist zur Lagerung und Aufbewahrung verpflichtet · Der Einlagerer schuldet die vereinbarte Vergütung · Die Lagerung gehört zum Gewerbebetrieb des Lagerhalters | 2 | 0 |
+| `hgb-storage-contract-private-storage` | Die Verwahrung liegt außerhalb des Gewerbebetriebs. | — | 5 | 0 |
+| `hgb-storage-contract-no-contract` | Der Lagerhalter erbringt Lagerleistungen gewerblich, aber mit diesem Einlagerer besteht kein Vertrag. | Die Lagerung gehört zum Gewerbebetrieb des Lagerhalters | 4 | 0 |
+| `hgb-storage-contract-free-storage` | Die Parteien haben keine Zahlung vereinbart. | Der Lagerhalter ist zur Lagerung und Aufbewahrung verpflichtet · Die Lagerung gehört zum Gewerbebetrieb des Lagerhalters | 3 | 0 |
+| `hgb-storage-contract-fee-open` | Die Vergütungsvereinbarung ist noch ungeklärt. | Der Lagerhalter ist zur Lagerung und Aufbewahrung verpflichtet · Die Lagerung gehört zum Gewerbebetrieb des Lagerhalters | 2 | 1 |
+| `hgb-storage-contract-trade-scope-open` | Die Zuordnung der Lagerung zum Gewerbebetrieb ist streitig. | — | 2 | 3 |
+| `hgb-storage-contract-small-trade` | Das nicht eingetragene Kleingewerbe prüft § 347 HGB als ergänzende Vorschrift. | Der Lagerhalter ist zur Lagerung und Aufbewahrung verpflichtet · Der Einlagerer schuldet die vereinbarte Vergütung · Die Lagerung gehört zum Gewerbebetrieb des Lagerhalters · Die geprüfte Norm gilt auf dem Weg der besonderen Ergänzungsregel | 1 | 0 |
+| `hgb-storage-contract-registered-small-trade` | Die Firma des Kleingewerbes ist nach § 2 HGB eingetragen. | Der Lagerhalter ist zur Lagerung und Aufbewahrung verpflichtet · Der Einlagerer schuldet die vereinbarte Vergütung · Die Lagerung gehört zum Gewerbebetrieb des Lagerhalters | 2 | 0 |
+| `hgb-storage-contract-registration-open` | Ob die Firma des Kleingewerbes eingetragen ist, steht noch nicht fest. | Der Lagerhalter ist zur Lagerung und Aufbewahrung verpflichtet · Der Einlagerer schuldet die vereinbarte Vergütung · Die Lagerung gehört zum Gewerbebetrieb des Lagerhalters | 1 | 1 |
+| `hgb-storage-contract-provision-348-excluded` | Das nicht eingetragene Kleingewerbe prüft § 348 HGB auf dem besonderen Ergänzungsweg. | Der Lagerhalter ist zur Lagerung und Aufbewahrung verpflichtet · Der Einlagerer schuldet die vereinbarte Vergütung · Die Lagerung gehört zum Gewerbebetrieb des Lagerhalters · Die geprüfte Norm ist von der besonderen Ergänzungsregel ausgenommen | 1 | 0 |
+| `hgb-storage-contract-provision-349-excluded` | Der Lagerhalter beruft sich auf § 349 HGB in einem nicht eingetragenen Kleingewerbe. | Der Lagerhalter ist zur Lagerung und Aufbewahrung verpflichtet · Der Einlagerer schuldet die vereinbarte Vergütung · Die Lagerung gehört zum Gewerbebetrieb des Lagerhalters · Die geprüfte Norm ist von der besonderen Ergänzungsregel ausgenommen | 1 | 0 |
+| `hgb-storage-contract-provision-350-excluded` | Der Lagerhalter beruft sich auf § 350 HGB in einem nicht eingetragenen Kleingewerbe. | Der Lagerhalter ist zur Lagerung und Aufbewahrung verpflichtet · Der Einlagerer schuldet die vereinbarte Vergütung · Die Lagerung gehört zum Gewerbebetrieb des Lagerhalters · Die geprüfte Norm ist von der besonderen Ergänzungsregel ausgenommen | 1 | 0 |
+| `hgb-storage-contract-different-chapter` | Die geprüfte Vorschrift gehört nicht zum Ersten Abschnitt. | Der Lagerhalter ist zur Lagerung und Aufbewahrung verpflichtet · Der Einlagerer schuldet die vereinbarte Vergütung · Die Lagerung gehört zum Gewerbebetrieb des Lagerhalters | 2 | 0 |
 
 ## Registerverfahren und privatrechtliche Ansprüche bei unbefugtem Firmengebrauch nach § 37 HGB
 

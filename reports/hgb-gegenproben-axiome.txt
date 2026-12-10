@@ -328,3 +328,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_one_hundred_four_a_authority_does_not_depend_on_final_merits' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.private_custody_is_outside_commercial_storage_even_for_a_merchant' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.unregistered_small_business_has_only_the_specified_supplementary_route' depends on axioms: [propext,
+ Quot.sound]

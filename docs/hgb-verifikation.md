@@ -135,6 +135,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 104a verwendet die Übermittlungspflicht nach § 8b Abs. 3 Satz 1 Nr. 2 HGB. Das Paket prüft Zuwiderhandlung und persönliche Vorwerfbarkeit, den Regelrahmen der Geldbuße einschließlich § 17 OWiG und die sachliche Zuständigkeit der BaFin. [Quellenakte](../sources/hgb-packages/company-register-fine.json) · [BT-Drs. 16/2498, S. 54](../sources/originals/bt-drs-16-2498/1602498.pdf#page=54)
 
+§ 467 prüft Lagerungs- und Vergütungspflichten, die Einordnung als Lagergeschäft eines Gewerbebetriebs und die ergänzende Anwendung allgemeiner Handelsgeschäftsregeln auf nicht eingetragene Kleingewerbe. Die §§ 348–350 bleiben von dieser besonderen Erweiterung ausgenommen. [BT-Drs. 13/8445, S. 116–117](../sources/originals/bt-drs-13-8445/1308445.pdf#page=116) [Quellenakte](../sources/hgb-packages/storage-contract.json)
+
 ## Aufrufe
 
 ```bash
