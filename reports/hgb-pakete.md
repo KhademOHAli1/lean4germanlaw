@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-76 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 427 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 76 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 76 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+77 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 429 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 77 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 77 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 277 Beweisterme und 753 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1804 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 280 Beweisterme und 757 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1816 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 427 der 427 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 429 der 429 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 16 | 134 |
+| 4 · Handelsgeschäfte | 150 | 17 | 133 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -582,6 +582,39 @@ Für 427 der 427 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commercial-penalty-reduction-not-payable` | Die zugesagte Vertragsstrafe ist noch nicht verwirkt. | Die Herabsetzung nach § 343 BGB ist nach § 348 HGB ausgeschlossen | 2 | 0 |
 | `hgb-commercial-penalty-reduction-commercial-status-open` | Der betriebliche Bezug des Strafversprechens ist ungeklärt. | — | 1 | 2 |
 | `hgb-commercial-penalty-reduction-extraordinary-disproportion-open` | Ob ein außerordentliches Missverhältnis besteht, bleibt zwischen den Parteien streitig. | Die Herabsetzung nach § 343 BGB ist nach § 348 HGB ausgeschlossen | 1 | 1 |
+
+## Saisonale Leistungszeit und volle acht Tage nach § 359 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-performance-period.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialPerformancePeriodCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 359 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Einordnung vergleichbarer Angaben, der Leistungsort und der einschlägige Handelsgebrauch sind Tatsachenprämissen des Falls.
+- Die Berechnung verwendet die vorgegebene Ausgangsbasis und gibt den letzten Kalendertag der Acht-Tage-Frist vor einer etwaigen Verschiebung nach § 193 BGB aus.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 343 (§ 343 Abs. 1 HGB · Begriff des Handelsgeschäfts), § 345 (§ 345 HGB · Reichweite einseitiger Handelsgeschäfte und Vorrang spezieller Regeln). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 157 (§ 157 BGB · Vertragsauslegung), § 187 (§ 187 Abs. 1 und 2 BGB · Fristbeginn), § 188 (§ 188 Abs. 1 BGB · Ende einer Tagesfrist), § 193 (§ 193 BGB · Abgrenzung einer möglichen Verschiebung des Endtags), § 269 (§ 269 Abs. 1 BGB · Anknüpfung für die Bestimmung des Leistungsorts). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commercial-performance-period-spring` | Für die vereinbarte Frühjahrsleistung besteht ein einschlägiger Berliner Handelsgebrauch. | Der bezeichnete Handelsgebrauch entscheidet die saisonale Zeitangabe · Der geprüfte Tag liegt im Zeitraum des einschlägigen Handelsgebrauchs | 1 | 0 |
+| `hgb-commercial-performance-period-autumn` | Der örtliche Handelsgebrauch bestimmt die vereinbarte Herbstleistung. | Der bezeichnete Handelsgebrauch entscheidet die saisonale Zeitangabe · Der geprüfte Tag liegt im Zeitraum des einschlägigen Handelsgebrauchs | 1 | 0 |
+| `hgb-commercial-performance-period-comparable-season` | Die vereinbarte Erntezeit folgt dem örtlichen Handelsgebrauch für diese Bezeichnung. | Der bezeichnete Handelsgebrauch entscheidet die saisonale Zeitangabe · Der geprüfte Tag liegt im Zeitraum des einschlägigen Handelsgebrauchs | 1 | 0 |
+| `hgb-commercial-performance-period-wrong-place` | Der belegte Handelsgebrauch gilt in Bremen und der Leistungsort liegt in Berlin. | — | 3 | 0 |
+| `hgb-commercial-performance-period-wrong-term` | Der vorgelegte Handelsgebrauch betrifft den Frühling und vereinbart war der Herbst. | — | 3 | 0 |
+| `hgb-commercial-performance-period-outside-window` | Die Frühjahrsleistung liegt einen Tag nach Ende des einschlägigen örtlichen Zeitraums. | Der bezeichnete Handelsgebrauch entscheidet die saisonale Zeitangabe | 2 | 0 |
+| `hgb-commercial-performance-period-definite-season` | Der Vertrag legt den Zeitraum eindeutig fest. | — | 3 | 0 |
+| `hgb-commercial-performance-period-disputed-usage` | Die Geltung des behaupteten örtlichen Handelsgebrauchs ist streitig. | — | 1 | 2 |
+| `hgb-commercial-performance-period-eight-days` | Die Parteien haben ohne nähere Konkretisierung eine Frist von acht Tagen vereinbart. | Die Frist ist als volle acht Tage zu verstehen | 2 | 0 |
+| `hgb-commercial-performance-period-seven-days` | Die Parteien haben nur sieben Tage vereinbart. | — | 3 | 0 |
+| `hgb-commercial-performance-period-definite-day-count` | Die Bedeutung der Acht-Tage-Frist ergibt sich eindeutig aus dem Vertrag. | — | 3 | 0 |
+| `hgb-commercial-performance-period-term-open` | Der Wortlaut der Leistungsfrist ist ungeklärt. | — | 2 | 1 |
 
 ## Einsicht, Abschrift und Bescheinigung nach § 9 HGB
 

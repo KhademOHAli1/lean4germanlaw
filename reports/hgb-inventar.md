@@ -22,7 +22,7 @@ Geprüfter Normenstand `hgb-gii-xml-20261204-215503` mit 814 XML-Datensätzen un
 | `030030` | Ergänzende Vorschriften für eingetragene Genossenschaften | 4 | 0 | 0 | 4 |
 | `030040` | Ergänzende Vorschriften für bestimmte Unternehmen | 59 | 0 | 0 | 59 |
 | `030050` | Privates Rechnungslegungsgremium; Rechnungslegungsbeirat | 2 | 0 | 0 | 2 |
-| `040010` | Allgemeine Vorschriften | 30 | 16 | 0 | 14 |
+| `040010` | Allgemeine Vorschriften | 30 | 17 | 0 | 13 |
 | `040020` | Handelskauf | 8 | 0 | 0 | 8 |
 | `040030` | Kommissionsgeschäft | 24 | 0 | 0 | 24 |
 | `040040` | Frachtgeschäft | 57 | 0 | 0 | 57 |

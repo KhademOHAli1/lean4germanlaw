@@ -169,6 +169,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 358 prüft Bewirken und Fordern der Leistung getrennt für die gewöhnliche Geschäftszeit am Leistungsort. Beim einseitigen Handelsgeschäft erstreckt § 345 die Regel auf beide Seiten. Eine einschlägige abweichende Regelung hat Vorrang. [Quellenakte](../sources/hgb-packages/commercial-business-hours.json)
 
+§ 359 prüft bei zweifelhaften saisonalen Leistungsangaben den Handelsgebrauch am Leistungsort und legt eine vereinbarte Acht-Tage-Frist im Zweifel als volle acht Tage aus. Für das rechnerische Fristende übernimmt das Modell die vorgegebene Anfangsgrundlage in die BGB-Fristenberechnung. [Quellenakte](../sources/hgb-packages/commercial-performance-period.json)
+
 ## Aufrufe
 
 ```bash

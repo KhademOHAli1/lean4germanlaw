@@ -392,3 +392,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_358_a_disputed_override_does_not_establish_the_ordinary_hours_rule' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_359_usage_cannot_create_an_inverted_date_range' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_359_the_default_period_preserves_leap_day_and_requires_an_interpretive_doubt' depends on axioms: [propext,
+ Quot.sound]
