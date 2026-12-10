@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-43 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 326 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 43 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 43 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+44 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 333 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 44 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 44 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 167 Beweisterme und 560 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1243 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 171 Beweisterme und 565 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1266 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 326 der 326 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 333 der 333 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 43 | 71 |
+| 1 · Handelsstand | 114 | 44 | 70 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -2111,6 +2111,52 @@ Für 326 der 326 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-initial-firm-registration-ordinary-signature` | Die Anmeldung geht elektronisch mit einfacher Unterschrift ein. | Der Kaufmann ist zur Anmeldung zur Eintragung verpflichtet · Die Anmeldung ist an das zuständige Registergericht gerichtet · Die Anmeldung bezeichnet die Firma des Kaufmanns · Die Anmeldung bezeichnet den Ort der Handelsniederlassung · Die Anmeldung enthält die inländische Geschäftsanschrift | 1 | 0 |
 | `hgb-initial-firm-registration-official-video` | Die Anmeldung geht nach ordnungsgemäßer Videobeglaubigung elektronisch ein. | Der Kaufmann ist zur Anmeldung zur Eintragung verpflichtet · Die Anmeldepflicht ist am Prüfzeitpunkt formgerecht erfüllt · Die Anmeldung ist an das zuständige Registergericht gerichtet · Die Anmeldung bezeichnet die Firma des Kaufmanns · Die Anmeldung bezeichnet den Ort der Handelsniederlassung · Die Anmeldung enthält die inländische Geschäftsanschrift | 0 | 0 |
 | `hgb-initial-firm-registration-future-filing` | Der elektronisch beglaubigte Antrag geht erst nach dem Prüfzeitpunkt ein. | Der Kaufmann ist zur Anmeldung zur Eintragung verpflichtet · Die Anmeldung ist an das zuständige Registergericht gerichtet · Die Anmeldung bezeichnet die Firma des Kaufmanns · Die Anmeldung bezeichnet den Ort der Handelsniederlassung · Die Anmeldung enthält die inländische Geschäftsanschrift | 1 | 0 |
+
+## Insolvenzentscheidungen im Handelsregister nach § 32 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/insolvency-register.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/InsolvencyRegisterCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 32 | 7 | 7 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Das Paket setzt die gerichtliche Entscheidung und ihren Bezug zum Insolvenzverfahren des konkreten Kaufmanns als Beweistatsachen voraus.
+- Der Katalog prüft die Eintragung von Amts wegen nach § 32 HGB. Für die Abweisung mangels Masse und andere insolvenzrechtliche Registertatbestände kommen gesonderte Rechtsgrundlagen in Betracht.
+- Die Publizitätsprüfung des § 15 HGB übernimmt die Einordnung der in diesem Geschäft geprüften Registertatsache als Insolvenzregistertatsache des § 32. Insolvenzrechtliche Gutglaubens- und Leistungsvorschriften werden gesondert beurteilt.
+- Das Verfahren der gerichtlichen Mitteilung, die historische Rechtslage vor dem DiRUG und besondere weitere Insolvenzregister bleiben eigenständige Prüfgegenstände.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 1 (§ 1 Abs. 1 HGB, Kaufmann kraft Betriebs eines Handelsgewerbes), § 15 (§ 15 Abs. 1 HGB, Publizität der Registereintragung). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- InsO § 21 (§ 21 Abs. 2 Nr. 2 InsO, Verfügungsverbot oder Zustimmungsvorbehalt), § 25 (§ 25 Abs. 1 InsO, Aufhebung der Sicherungsmaßnahmen), § 31 (§ 31 Nr. 1 InsO, Übermittlung des Eröffnungsbeschlusses), § 34 (§ 34 Abs. 3 InsO, aufgehobener Eröffnungsbeschluss), § 200 (§ 200 Abs. 1 InsO, Aufhebung des Insolvenzverfahrens), § 215 (§ 215 Abs. 1 InsO, Beschluss über die Verfahrenseinstellung), § 270 (§ 270 Abs. 1 InsO, Anordnung der Eigenverwaltung), § 272 (§ 272 Abs. 1 InsO, Aufhebung der Eigenverwaltung), § 277 (§ 277 Abs. 1 InsO, Zustimmung zu bestimmten Rechtsgeschäften), § 260 (§ 260 Abs. 1 InsO, Überwachung der Planerfüllung), § 268 (§ 268 Abs. 1 InsO, Aufhebung der Planüberwachung). [Archiv](../sources/originals/inso-gii-xml-20261204-215518/inso.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/inso/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-insolvency-register-opened` | Das Insolvenzgericht eröffnet das Verfahren über das Vermögen des bezeichneten Kaufmanns. | Die konkrete Insolvenzentscheidung ist von Amts wegen einzutragen · § 15 HGB ist für diese Insolvenzregistertatsache ausgeschlossen | 5 | 0 |
+| `hgb-insolvency-register-opening-reversed` | Der Eröffnungsbeschluss wird aufgehoben. | Die konkrete Insolvenzentscheidung ist von Amts wegen einzutragen · § 15 HGB ist für diese Insolvenzregistertatsache ausgeschlossen | 5 | 0 |
+| `hgb-insolvency-register-general-disposal-prohibition` | Mit Bestellung des vorläufigen Insolvenzverwalters ordnet das Gericht ein allgemeines Verfügungsverbot an. | Die konkrete Insolvenzentscheidung ist von Amts wegen einzutragen · § 15 HGB ist für diese Insolvenzregistertatsache ausgeschlossen | 5 | 0 |
+| `hgb-insolvency-register-provisional-consent` | Verfügungen des Schuldners bedürfen der Zustimmung des vorläufigen Insolvenzverwalters. | Die konkrete Insolvenzentscheidung ist von Amts wegen einzutragen · § 15 HGB ist für diese Insolvenzregistertatsache ausgeschlossen | 5 | 0 |
+| `hgb-insolvency-register-provisional-without-restriction` | Das Gericht bestellt einen vorläufigen Insolvenzverwalter ohne allgemeines Verfügungsverbot oder Zustimmungsvorbehalt. | — | 7 | 0 |
+| `hgb-insolvency-register-provisional-restriction-open` | Ob gleichzeitig die qualifizierende Verfügungsbeschränkung angeordnet ist, bleibt offen. | — | 5 | 2 |
+| `hgb-insolvency-register-safeguard-lifted` | Das Gericht hebt die qualifizierende Sicherungsmaßnahme auf. | Die konkrete Insolvenzentscheidung ist von Amts wegen einzutragen · § 15 HGB ist für diese Insolvenzregistertatsache ausgeschlossen | 5 | 0 |
+| `hgb-insolvency-register-other-measure-lifted` | Das Gericht hebt eine andersartige vorläufige Maßnahme auf. | — | 7 | 0 |
+| `hgb-insolvency-register-self-administration-ordered` | Das Gericht ordnet die Eigenverwaltung des Schuldners an. | Die konkrete Insolvenzentscheidung ist von Amts wegen einzutragen · § 15 HGB ist für diese Insolvenzregistertatsache ausgeschlossen | 5 | 0 |
+| `hgb-insolvency-register-self-administration-lifted` | Das Gericht hebt die Eigenverwaltung auf. | Die konkrete Insolvenzentscheidung ist von Amts wegen einzutragen · § 15 HGB ist für diese Insolvenzregistertatsache ausgeschlossen | 5 | 0 |
+| `hgb-insolvency-register-specified-transactions-consent` | Bestimmte Rechtsgeschäfte des Schuldners bedürfen gerichtlicher Anordnung zufolge der Zustimmung des Sachwalters. | Die konkrete Insolvenzentscheidung ist von Amts wegen einzutragen · § 15 HGB ist für diese Insolvenzregistertatsache ausgeschlossen | 5 | 0 |
+| `hgb-insolvency-register-discontinued` | Das Insolvenzverfahren wird eingestellt. | Die konkrete Insolvenzentscheidung ist von Amts wegen einzutragen · § 15 HGB ist für diese Insolvenzregistertatsache ausgeschlossen | 5 | 0 |
+| `hgb-insolvency-register-closed` | Das Insolvenzverfahren wird aufgehoben. | Die konkrete Insolvenzentscheidung ist von Amts wegen einzutragen · § 15 HGB ist für diese Insolvenzregistertatsache ausgeschlossen | 5 | 0 |
+| `hgb-insolvency-register-supervision-ordered` | Das Gericht ordnet die Überwachung der Erfüllung des Insolvenzplans an. | Die konkrete Insolvenzentscheidung ist von Amts wegen einzutragen · § 15 HGB ist für diese Insolvenzregistertatsache ausgeschlossen | 5 | 0 |
+| `hgb-insolvency-register-supervision-lifted` | Das Gericht hebt die Überwachung der Planerfüllung auf. | Die konkrete Insolvenzentscheidung ist von Amts wegen einzutragen · § 15 HGB ist für diese Insolvenzregistertatsache ausgeschlossen | 5 | 0 |
+| `hgb-insolvency-register-application-only` | Der Insolvenzantrag liegt vor, ein Eröffnungsbeschluss ist noch nicht ergangen. | — | 7 | 0 |
+| `hgb-insolvency-register-lack-of-assets` | Das Gericht weist den Eröffnungsantrag mangels Masse ab. | — | 7 | 0 |
+| `hgb-insolvency-register-other-debtor` | Die Eröffnung betrifft das Vermögen eines anderen Schuldners. | — | 7 | 0 |
+| `hgb-insolvency-register-other-proceeding` | Die Entscheidung ergeht in einem anderen Verfahren. | — | 7 | 0 |
+| `hgb-insolvency-register-future-opening` | Die Eröffnungsentscheidung wird erst nach dem Stichtag wirksam. | § 15 HGB ist für diese Insolvenzregistertatsache ausgeschlossen | 6 | 0 |
+| `hgb-insolvency-register-false-opening-entry` | Die Registerangabe betrifft eine angebliche Eröffnung, die Entscheidung ist tatsächlich unwirksam. | § 15 HGB ist für diese Insolvenzregistertatsache ausgeschlossen | 6 | 0 |
+| `hgb-insolvency-register-not-a-merchant` | Der Schuldner ist kein Kaufmann. | — | 7 | 0 |
+| `hgb-insolvency-register-effect-unresolved` | Die rechtliche Wirksamkeit des Eröffnungsbeschlusses steht noch nicht fest. | § 15 HGB ist für diese Insolvenzregistertatsache ausgeschlossen | 5 | 1 |
 
 ## Örtliche Unterscheidbarkeit neuer Firmen nach § 30 HGB
 

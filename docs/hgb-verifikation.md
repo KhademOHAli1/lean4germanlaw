@@ -97,6 +97,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 31 prüft Änderungen der Firma, der Inhaber, des Niederlassungsorts und der inländischen Geschäftsanschrift sowie die Anmeldung des Erlöschens. Die Fälle unterscheiden den fehlgeschlagenen Zwangsweg nach § 14 und die gesonderte Eintragungsreife nach § 393 FamFG. Die Formprüfung ordnet den elektronischen Eingang in §§ 29 und 31 dem zuständigen Gericht zu. [Quellenakte](../sources/hgb-packages/firm-register-changes.json) · [BGBl. I 2008 S. 2026](../sources/originals/bgbl-2008-i-48-s2026/bgbl1_2008_48.pdf) · [BGBl. I 2008 S. 2586](../sources/originals/bgbl-2008-i-61-s2586/hgb-famfg-2008-bgbl.pdf)
 
+§ 32 prüft die Eintragung von Amts wegen für die bezeichneten Insolvenzentscheidungen. Die Fälle unterscheiden Bestellung und Aufhebung qualifizierter Sicherungsmaßnahmen, Eigenverwaltung, Verfahrensbeendigung und Planüberwachung. Die Prüfung nach § 15 berücksichtigt den Ausschluss auch bei fehlender oder fehlerhafter Insolvenzregisterangabe. [Quellenakte](../sources/hgb-packages/insolvency-register.json) · [BGBl. I 1994 S. 2911](../sources/originals/bgbl-1994-i-70-s2911/bgbl194s2911.pdf) · [BGBl. I 1998 S. 3836](../sources/originals/bgbl-1998-i-85-s3836/bgbl1_1998_85.pdf) · [BGBl. I 2021 S. 3338](../sources/originals/bgbl-2021-i-52-s3338/bgbl1_2021_52.pdf)
+
 ## Aufrufe
 
 ```bash

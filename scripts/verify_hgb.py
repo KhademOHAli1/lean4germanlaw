@@ -28,7 +28,9 @@ HISTORICAL_GAZETTE_PDF = (
     r"Gesetzesmaterialien/[a-zA-Z0-9_/-]+/bgbl[0-9a-z]+\.pdf"
     r"(?:\?__blob=publicationFile(?:&v=[0-9]+)?)?"
     r"|https://www\.bgbl\.de/xaver/bgbl/start\.xav\?startbk=Bundesanzeiger_BGBl&jumpTo=bgbl101s3138\.pdf"
-    r"|https://media\.offenegesetze\.de/bgbl1/(?:2014/bgbl1_2014_63|2017/bgbl1_2017_49|2021/bgbl1_2021_52|2022/bgbl1_2022_26|2008/bgbl1_2008_48|2008/bgbl1_2008_61|1998/bgbl1_1998_38|1994/bgbl1_1994_18|1993/bgbl1_1993_39)\.pdf"
+    r"|https://www\.bgbl\.de/xaver/bgbl/text\.xav\?start=%2F%2F%2A%5B%40attr_id%3D%27bgbl194s2911\.pdf%27%5D"
+    r"&bk=Bundesanzeiger_BGBl&startbk=Bundesanzeiger_BGBl&skin=pdf"
+    r"|https://media\.offenegesetze\.de/bgbl1/(?:2014/bgbl1_2014_63|2017/bgbl1_2017_49|2021/bgbl1_2021_52|2022/bgbl1_2022_26|2008/bgbl1_2008_48|2008/bgbl1_2008_61|1998/bgbl1_1998_38|1998/bgbl1_1998_85|1994/bgbl1_1994_18|1993/bgbl1_1993_39)\.pdf"
     r"|https://www\.bmjv\.de/SharedDocs/Downloads/DE/Gesetzgebung/BGBl/Bgbl_MoPeG\.pdf"
     r"\?__blob=publicationFile&v=3)"
 )

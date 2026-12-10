@@ -471,7 +471,8 @@
             "hgb.15.3.1.reliance-on-published-incorrect-entry",
             "hgb.15.3.1.positive-knowledge-of-inaccuracy",
             "hgb.15.4.1.court-of-domestic-branch-of-foreign-enterprise",
-            "hgb.15.5.1.exclude-information-about-foreign-branches"
+            "hgb.15.5.1.exclude-information-about-foreign-branches",
+            "hgb.32.2.1.exclude-section-fifteen"
           ],
           "excerpts": [
             "Dieses Gesetz tritt vorbehaltlich des Absatzes 2 am 1. August 2022 in Kraft"
@@ -579,6 +580,16 @@
           "excerpts": [
             "Ist eine einzutragende und bekannt gemachte Tatsache unrichtig eingetragen",
             "Die Absätze 1 bis 3 sind nicht anzuwenden"
+          ]
+        },
+        {
+          "pdfPage": 6,
+          "pinpoint": "Art. 1 Nr. 14 DiRUG, § 32 Abs. 2 HGB, BGBl. I 2021 S. 3342",
+          "usedBy": [
+            "hgb.32.2.1.exclude-section-fifteen"
+          ],
+          "excerpts": [
+            "§ 32 Absatz 2 Satz 1 wird aufgehoben."
           ]
         }
       ]
@@ -1253,6 +1264,60 @@
             "die in § 26 Abs. 1 bestimmte Frist mit dem Ende des Tages beginnt",
             "Dies gilt auch, wenn er in der Gesellschaft",
             "Seine Haftung als Kommanditist bleibt unberührt."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bgbl-1994-i-70-s2911",
+      "url": "https://www.bgbl.de/xaver/bgbl/text.xav?start=%2F%2F%2A%5B%40attr_id%3D%27bgbl194s2911.pdf%27%5D&bk=Bundesanzeiger_BGBl&startbk=Bundesanzeiger_BGBl&skin=pdf",
+      "path": "sources/originals/bgbl-1994-i-70-s2911/bgbl194s2911.pdf",
+      "citation": "BGBl. I 1994 Nr. 70 S. 2911",
+      "retrievedAt": "2026-12-09T06:37:04Z",
+      "sha256": "dab90cae314516e7bf4e002292c83aeb54e9dcc6e0c9551914e9144090e58b31",
+      "extraction": "Tesseract 5.5.2 (deu), § 32 auf PDF-Seite 17 am Faksimile abgeglichen",
+      "textPath": "sources/extracts/bgbl-1994-i-70-s2911.txt",
+      "textSha256": "307b6cdde299631764b9c1d67d478478d02465051882448bae82cecb46ec9ca6",
+      "locations": [
+        {
+          "pdfPage": 17,
+          "pinpoint": "Art. 40 Nr. 2 EGInsO, BGBl. I 1994 S. 2927",
+          "usedBy": [
+            "hgb.32.1.1.register-opening-ex-officio",
+            "hgb.32.1.2.1.register-reversal-of-opening",
+            "hgb.32.1.2.2.register-qualified-preliminary-measure",
+            "hgb.32.1.2.4.register-discontinuance-and-closure",
+            "hgb.32.1.2.5.register-plan-supervision",
+            "hgb.32.2.1.exclude-section-fifteen"
+          ],
+          "excerpts": [
+            "Wird über das Vermögen eines Kaufmanns das Insolvenzverfahren eröffnet",
+            "die Aufhebung des Eröffnungsbeschlusses",
+            "die Überwachung der Erfüllung eines Insolvenzplans",
+            "Die Vorschriften des § 15 sind nicht anzuwenden."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bgbl-1998-i-85-s3836",
+      "url": "https://media.offenegesetze.de/bgbl1/1998/bgbl1_1998_85.pdf",
+      "path": "sources/originals/bgbl-1998-i-85-s3836/bgbl1_1998_85.pdf",
+      "citation": "BGBl. I 1998 S. 3836 (Faksimile im Archiv OffeneGesetze.de)",
+      "retrievedAt": "2026-12-10T13:21:29.551215+00:00",
+      "sha256": "d5c6e8df812d49db67bbd43d021221887cffdc8bd841a2d5ac730dfcd2de85f2",
+      "extraction": "pdftotext -layout",
+      "textPath": "sources/extracts/bgbl-1998-i-85-s3836.txt",
+      "textSha256": "a5cc14b5fce044e7a25da8a0c8bb9eba78cdd131a715ba2b3e0dd71ef5def452",
+      "locations": [
+        {
+          "pdfPage": 5,
+          "pinpoint": "Art. 2 Nr. 7a EGInsOÄndG, BGBl. I 1998 S. 3837",
+          "usedBy": [
+            "hgb.32.1.2.3.register-self-administration-orders"
+          ],
+          "excerpts": [
+            "die Anordnung der Eigenverwaltung"
           ]
         }
       ]

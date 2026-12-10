@@ -1,3 +1,4 @@
+import GermanLegalLean.Statutes.HGB.InsolvencyRegister
 import GermanLegalLean.Statutes.HGB.CommercialRegisterPublication
 
 namespace GermanLegalLean.HGB.CommercialRegisterPublicity
@@ -38,6 +39,7 @@ structure PublicityCase where
   factIsRegistrableAsDuty : Evidence := .unknown
   relatesToAffectedParty : Evidence := .unknown
   actorIsThirdParty : Evidence := .unknown
+  insolvencyFact : Option InsolvencyRegister.Event := none
   deriving Repr
 
 def PublicityCase.timeInScope (c : PublicityCase) (source : String) : Guard := .all [
@@ -83,6 +85,7 @@ def PublicityCase.venue (c : PublicityCase) (court source : String) : Guard :=
 def PublicityCase.inScope (c : PublicityCase) (source : String) : Guard := .all [
   c.timeInScope source,
   .deny c.excludedBranchSheet,
+  .deny ((c.insolvencyFact.map InsolvencyRegister.Event.covered).getD .bottom),
   .check "Registertatsache und Beteiligte des Geschäftsverkehrs sind bestimmt"
     (!c.factId.isEmpty && !c.partyInWhoseAffairs.isEmpty && !c.thirdParty.isEmpty &&
       c.partyInWhoseAffairs != c.thirdParty),

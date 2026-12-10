@@ -12,6 +12,7 @@ import GermanLegalLean.Statutes.HGB.PartnershipAdmissionLiabilityCases
 import GermanLegalLean.Statutes.HGB.InitialFirmRegistrationCases
 import GermanLegalLean.Statutes.HGB.LocalFirmDistinctionCases
 import GermanLegalLean.Statutes.HGB.FirmRegisterChangesCases
+import GermanLegalLean.Statutes.HGB.InsolvencyRegisterCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -305,5 +306,28 @@ theorem initial_firm_registration_must_reach_the_court_designated_in_the_applica
 #print axioms initial_firm_registration_must_reach_the_court_designated_in_the_application
 
 end FirmRegisterChanges
+
+section InsolvencyRegister
+
+open InsolvencyRegister
+open InsolvencyRegister.Examples
+
+theorem section_thirty_two_case_id_and_debtor_must_both_match :
+    opening.recordExOfficio.established ∧ wrongProceeding.recordExOfficio.established false ∧
+    wrongDebtor.recordExOfficio.established false := by decide
+
+theorem section_thirty_two_a_false_insolvency_entry_does_not_restore_register_reliance :
+    invalid.recordExOfficio.established false ∧ invalid.excludesPublicity.established ∧
+    (inaccurate .opened).mayInvoke.established false := by decide
+
+theorem section_thirty_two_preliminary_appointment_requires_a_qualifying_restriction :
+    (forEvent (.provisionalAdministrator .none)).recordExOfficio.established false ∧
+    (forEvent (.provisionalAdministrator .administratorConsent)).recordExOfficio.established := by decide
+
+#print axioms section_thirty_two_case_id_and_debtor_must_both_match
+#print axioms section_thirty_two_a_false_insolvency_entry_does_not_restore_register_reliance
+#print axioms section_thirty_two_preliminary_appointment_requires_a_qualifying_restriction
+
+end InsolvencyRegister
 
 end GermanLegalLean.HGB.Verification

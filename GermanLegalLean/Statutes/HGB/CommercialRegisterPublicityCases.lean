@@ -21,7 +21,7 @@ def lateDate : Moment := ⟨date("2026-11-03"), 0⟩
 
 def caseFacts : PublicityCase :=
   ⟨review, "Unternehmen A", "Vertragspartner B", "Befugnis des Geschäftsführers", dateOfSale,
-    .legalActInBusiness, .ordinary court, .yes, .yes, .yes⟩
+    .legalActInBusiness, .ordinary court, .yes, .yes, .yes,none⟩
 
 def register : RegisterEvidence :=
   ⟨caseFacts, entryId, caseFacts.factId, court, .occurred entryTime,

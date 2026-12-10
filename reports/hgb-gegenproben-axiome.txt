@@ -236,3 +236,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.initial_firm_registration_must_reach_the_court_designated_in_the_application' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirty_two_case_id_and_debtor_must_both_match' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirty_two_a_false_insolvency_entry_does_not_restore_register_reliance' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirty_two_preliminary_appointment_requires_a_qualifying_restriction' depends on axioms: [propext,
+ Quot.sound]
