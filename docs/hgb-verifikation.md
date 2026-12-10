@@ -151,12 +151,17 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 380 prüft die Abrechnung nach Gewicht und den Abzug der Verpackung. Das Paket erfasst die Wirkung von Vertrag oder Handelsbrauch sowie Tara nach bestimmtem Ansatz, Gutgewicht und Refaktie. [Quellenakte](../sources/hgb-packages/weight-pricing.json)
 
+§ 381 prüft die Erstreckung der Vorschriften des Handelskaufabschnitts auf Wertpapiere und auf die Lieferung herzustellender oder zu erzeugender beweglicher Sachen. Die Fälle prüfen die jeweiligen zusätzlichen Voraussetzungen der betroffenen Handelskaufregeln. [Quellenakte](../sources/hgb-packages/commercial-sale-extensions.json) · [BGH, VII ZR 151/08](../sources/originals/bgh-vii-zr-151-08/decision.pdf)
+
+§§ 378 und 382 sind in der amtlichen Fassung als weggefallen verzeichnet.
+
 ## Aufrufe
 
 ```bash
 lake exe hgb-demo --json
 python3 scripts/verify_hgb.py --clean --section 010010
 python3 scripts/verify_hgb.py --clean --section 010020
+python3 scripts/verify_hgb.py --clean --section 040020
 python3 scripts/verify_hgb.py --inventory
 python3 scripts/verify_hgb.py --compare PFAD-ZUR-HGB-XML
 ```

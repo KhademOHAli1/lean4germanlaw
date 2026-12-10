@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-67 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 430 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 67 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 67 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+68 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 432 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 68 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 68 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 266 Beweisterme und 781 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1800 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 270 Beweisterme und 788 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1821 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 430 der 430 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 432 der 432 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 7 | 143 |
+| 4 · Handelsgeschäfte | 150 | 8 | 142 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -912,6 +912,55 @@ Für 430 der 430 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commercial-register-reference-only` | Das angebotene Verzeichnis enthält einen Hinweis auf das amtliche Handelsregister. Der Hinweis ist als Quellenverweis eingeordnet. | — | 2 | 0 |
 | `hgb-commercial-register-undistributed` | Eine nicht in den Verkehr gebrachte interne Datensammlung trägt die Bezeichnung. | — | 2 | 0 |
 | `hgb-commercial-register-other-collection-record` | Der Nachweis zum Inverkehrbringen betrifft eine andere Sammlung. | — | 1 | 1 |
+
+## § 381 HGB – Wertpapierkauf und Werklieferungsvertrag
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-sale-extensions.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialSaleExtensionsCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 381 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Beide Absätze erweitern den gegenständlichen Anwendungsbereich. Die konkreten Tatbestandsmerkmale und Rechtsfolgen der jeweiligen Zielvorschrift bleiben in deren Regel zu prüfen.
+- Wertpapierqualität, Vertragstyp und wirksame elektronische Begebung sind eingegebene rechtliche Bewertungen. Das Modell prüft weder Registervorgänge nach dem eWpG noch Wertpapierhandel, Verwahrung und Sonderregeln für Finanzinstrumente.
+- Die Vertragsauslegung ermittelt, ob die Lieferung bei Vertragsschluss noch herzustellender oder zu erzeugender beweglicher Sachen geschuldet ist. Beweglichkeit ist bei Lieferung zu beurteilen. Untergeordnete Planungs- oder Montageleistungen schließen die Einordnung nicht aus. Ein erst durch Einbau geschuldetes Gesamtwerk erfordert eigene Würdigung.
+- Die im Abschnitt geregelten Voraussetzungen sind an der jeweiligen Transaktion zu prüfen. Das Modell bestimmt keine Rechtsfolgen für eigenständige Werk-, Dienst- oder Reparaturverträge und keine besonderen kaufrechtlichen Rechtsfolgen nach § 650 Abs. 1 BGB.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 343 (§ 343 Abs. 1 HGB), § 344 (§ 344 Abs. 1 HGB), § 345 (§ 345 HGB), § 377 (§ 377 Abs. 1 HGB), § 379 (§ 379 Abs. 1 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 650 (§ 650 Abs. 1 Satz 1 BGB), § 453 (§ 453 Abs. 1 Satz 1 BGB). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+- eWpG § 2 (§ 2 Abs. 1 bis 3 eWpG). [Archiv](../sources/originals/ewpg-gii-xml-20260506-175445/ewpg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/ewpg/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- Abgrenzung von Werklieferungsvertrag und Werkvertrag bei beweglichen Anlagenteilen, BGH, Urteil vom 23. Juli 2009 – VII ZR 151/08, Amtliche Leitsätze b und c zu § 651 BGB a.F. (heute § 650 Abs. 1 Satz 1 BGB), Entscheidungsgründe II. 1 Buchstabe b, Rn. 13, Entscheidungsgründe III zur Untersuchungs- und Rügepflicht. [Archiv](../sources/originals/bgh-vii-zr-151-08/decision.pdf) · [Gericht](https://www.dnoti.de/download/?cHash=16b3775bb845fc2e3b2bbaef5ddc2ead&tx_dnotionlineplusapi_download%5Bnodeid%5D=b7962cd7-46f2-482b-bc93-dd48eb529503&tx_dnotionlineplusapi_download%5Bpreview%5D=1)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commercial-sale-extensions-certificated-security` | Zwei Kaufleute schließen für ihre Handelsgewerbe einen Wertpapierkauf. | Die Handelskaufvorschriften sind für den Wertpapierkauf eröffnet · Gegenstand und Handelsgeschäft liegen im Anwendungsbereich von § 373 HGB · Gegenstand und beiderseitiges Handelsgeschäft liegen im Anwendungsbereich von § 377 HGB · Gegenstand und beiderseitiges Handelsgeschäft liegen im Anwendungsbereich von § 379 HGB | 1 | 0 |
+| `hgb-commercial-sale-extensions-electronic-security` | Gekauft wird ein wirksam nach dem eWpG begebenes elektronisches Wertpapier. | Die Handelskaufvorschriften sind für den Wertpapierkauf eröffnet · Gegenstand und Handelsgeschäft liegen im Anwendungsbereich von § 373 HGB · Gegenstand und beiderseitiges Handelsgeschäft liegen im Anwendungsbereich von § 377 HGB · Gegenstand und beiderseitiges Handelsgeschäft liegen im Anwendungsbereich von § 379 HGB | 1 | 0 |
+| `hgb-commercial-sale-extensions-invalid-electronic-issue` | Der angebliche elektronische Wertpapierkauf betrifft ein nicht wirksam begebenes Papier. | — | 5 | 0 |
+| `hgb-commercial-sale-extensions-electronic-issue-open` | Die wirksame Begebung des elektronischen Wertpapiers ist offen. | — | 1 | 4 |
+| `hgb-commercial-sale-extensions-security-pledge` | Die Parteien vereinbaren die Verpfändung eines Wertpapiers. | — | 5 | 0 |
+| `hgb-commercial-sale-extensions-ordinary-receivable` | Der Kauf betrifft eine gewöhnliche unverbriefte Forderung ohne Wertpapiereigenschaft. | — | 5 | 0 |
+| `hgb-commercial-sale-extensions-one-sided-security-purchase` | Der Wertpapierkauf ist nur für die Käuferin ein Handelsgeschäft. | Die Handelskaufvorschriften sind für den Wertpapierkauf eröffnet · Gegenstand und Handelsgeschäft liegen im Anwendungsbereich von § 373 HGB | 3 | 0 |
+| `hgb-commercial-sale-extensions-manufactured-item` | Der Betrieb liefert eine für die Käuferin noch anzufertigende bewegliche Maschine. | Die Handelskaufvorschriften sind für die Lieferung der herzustellenden oder zu erzeugenden beweglichen Sache eröffnet · Gegenstand und Handelsgeschäft liegen im Anwendungsbereich von § 373 HGB · Gegenstand und beiderseitiges Handelsgeschäft liegen im Anwendungsbereich von § 377 HGB · Gegenstand und beiderseitiges Handelsgeschäft liegen im Anwendungsbereich von § 379 HGB | 1 | 0 |
+| `hgb-commercial-sale-extensions-parts-before-installation` | Die vertraglich zu liefernden, noch herzustellenden Teile sind bei Lieferung beweglich. | Die Handelskaufvorschriften sind für die Lieferung der herzustellenden oder zu erzeugenden beweglichen Sache eröffnet · Gegenstand und Handelsgeschäft liegen im Anwendungsbereich von § 373 HGB · Gegenstand und beiderseitiges Handelsgeschäft liegen im Anwendungsbereich von § 377 HGB · Gegenstand und beiderseitiges Handelsgeschäft liegen im Anwendungsbereich von § 379 HGB | 1 | 0 |
+| `hgb-commercial-sale-extensions-installation-primary` | Ein fest eingebautes Gesamtwerk ist der Schwerpunkt der geschuldeten Leistung. | — | 5 | 0 |
+| `hgb-commercial-sale-extensions-manufacture-duty-disputed` | Die vertragliche Herstellungspflicht ist streitig. | — | 1 | 4 |
+| `hgb-commercial-sale-extensions-immovable-at-delivery` | Bei Lieferung ist der einheitlich geschuldete Gegenstand unbeweglich. | — | 5 | 0 |
+| `hgb-commercial-sale-extensions-movement-open` | Die Beweglichkeit bei Lieferung bleibt offen. | — | 1 | 4 |
+| `hgb-commercial-sale-extensions-already-finished` | Die Herstellung der bereits fertigen Sache ist nicht geschuldet. | — | 5 | 0 |
+| `hgb-commercial-sale-extensions-one-sided-manufacturing-deal` | Der Herstellungsauftrag ist nur für den Lieferanten ein Handelsgeschäft. | Die Handelskaufvorschriften sind für die Lieferung der herzustellenden oder zu erzeugenden beweglichen Sache eröffnet · Gegenstand und Handelsgeschäft liegen im Anwendungsbereich von § 373 HGB | 3 | 0 |
+| `hgb-commercial-sale-extensions-private-deal` | Das Geschäft gehört zu keinem Handelsgewerbe. | — | 5 | 0 |
+| `hgb-commercial-sale-extensions-merchant-private-deal` | Die Käuferin ist Kaufmann, handelt aber erwiesenermaßen privat. | Die Handelskaufvorschriften sind für die Lieferung der herzustellenden oder zu erzeugenden beweglichen Sache eröffnet · Gegenstand und Handelsgeschäft liegen im Anwendungsbereich von § 373 HGB | 3 | 0 |
+| `hgb-commercial-sale-extensions-buyer-status-open` | Die Kaufmannseigenschaft der Käuferin bleibt offen. | Die Handelskaufvorschriften sind für die Lieferung der herzustellenden oder zu erzeugenden beweglichen Sache eröffnet · Gegenstand und Handelsgeschäft liegen im Anwendungsbereich von § 373 HGB | 1 | 2 |
+| `hgb-commercial-sale-extensions-version-inapplicable` | Die geprüfte Normfassung ist für den Vertrag zeitlich nicht anwendbar. | — | 5 | 0 |
+| `hgb-commercial-sale-extensions-subject-open` | Der Vertragsgegenstand ist rechtlich noch nicht eingeordnet. | — | 0 | 5 |
+| `hgb-commercial-sale-extensions-direct-purchase` | Der Kauf beweglicher Lagerware fällt unmittelbar unter den Handelskauf. | Gegenstand und Handelsgeschäft liegen im Anwendungsbereich von § 373 HGB · Gegenstand und beiderseitiges Handelsgeschäft liegen im Anwendungsbereich von § 377 HGB · Gegenstand und beiderseitiges Handelsgeschäft liegen im Anwendungsbereich von § 379 HGB | 2 | 0 |
 
 ## Hinterlegung und Selbsthilfeverkauf bei Annahmeverzug nach § 373 HGB
 

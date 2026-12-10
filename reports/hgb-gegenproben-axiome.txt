@@ -372,3 +372,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_three_eighty_default_weight_does_not_by_itself_grant_any_extra_adjustment' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_eighty_one_a_sale_and_an_issued_security_are_both_necessary' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_eighty_one_extended_subject_matter_does_not_establish_a_weight_price' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_eighty_one_manufacture_extension_does_not_establish_urgent_disposal' depends on axioms: [propext,
+ Quot.sound]

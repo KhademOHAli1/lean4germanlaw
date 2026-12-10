@@ -182,3 +182,5 @@ Prüfdatum 2026-12-10. § 377 HGB. Der inkrementelle Prüflauf bestätigt 65 Nor
 Prüfdatum 2026-12-10. § 379 HGB. Der inkrementelle Prüflauf bestätigt 66 Normpakete, 261 Lean-Nachweise, 1780 ausgeführte Fälle und 184 gesonderte Gegenproben. Die Prüfung umfasst 2 inventarisierte Aussagen, 23 neue Fälle und 3 zusätzliche unabhängige Gegenproben.
 
 Prüfdatum 2026-12-10. § 380 HGB. Der inkrementelle Prüflauf bestätigt 67 Normpakete, 266 Lean-Nachweise, 1800 ausgeführte Fälle und 187 gesonderte Gegenproben. Die Prüfung umfasst 4 inventarisierte Aussagen, 20 neue Fälle und 3 zusätzliche unabhängige Gegenproben.
+
+Prüfdatum 2026-12-10. § 381 HGB und Abschluss des Abschnitts Handelskauf. Der inkrementelle Prüflauf und der Neuaufbau mit --clean --section 040020 bestätigen acht vollständig modellierte Paragraphen im Abschnitt, 68 Normpakete, 270 Lean-Nachweise, 1821 ausgeführte Fälle und 190 gesonderte Gegenproben. Die Prüfung umfasst 2 inventarisierte Aussagen, 21 neue Fälle und 3 zusätzliche unabhängige Gegenproben. Alle acht generierten Berichte wurden bytegleich reproduziert. §§ 378 und 382 sind in der amtlichen Fassung als weggefallen verzeichnet.
