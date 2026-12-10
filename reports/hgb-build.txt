@@ -32,3 +32,7 @@ Für alle 13 inventarisierten Aussagen des § 9a sind gestützte und widerlegte 
 Europäisches System der Registervernetzung
 Prüfdatum 2026-12-10. § 9b HGB. python3 scripts/verify_hgb.py --clean mit Lean 4.19.0 auf macOS arm64 und Apples Linker. Die zwölf HGB-Normpakete umfassen 44 Lean-Nachweise, 281 ausgeführte Fälle und 24 gesonderte Gegenproben. Acht erzeugte Berichte stimmen mit dem vorangegangenen Lauf bytegleich überein.
 Für alle 28 inventarisierten Aussagen des § 9b sind gestützte und widerlegte Folgenbefunde dokumentiert. Die Prüfung umfasst 98 neue Fälle und vier neue Gegenproben. Der Fassungsvergleich weist weiterhin keine Änderung der Einzelparagraphen aus.
+
+BRIS-Ersuchen über disqualifizierte Personen
+Prüfdatum 2026-12-10. § 9c HGB. python3 scripts/verify_hgb.py --clean mit Lean 4.19.0 auf macOS arm64 und Apples Linker. Die 13 HGB-Normpakete umfassen 50 Lean-Nachweise, 331 ausgeführte Fälle und 28 gesonderte Gegenproben. Acht erzeugte Berichte stimmen mit dem vorangegangenen Lauf bytegleich überein.
+Für alle 22 inventarisierten Aussagen des § 9c sind gestützte und widerlegte Folgenbefunde dokumentiert. Die Prüfung umfasst 50 neue Fälle und vier neue Gegenproben. Der Fassungsvergleich weist weiterhin keine Änderung der Einzelparagraphen aus.

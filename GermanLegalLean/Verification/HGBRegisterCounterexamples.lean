@@ -4,6 +4,7 @@ import GermanLegalLean.Statutes.HGB.CompanyRegisterCases
 import GermanLegalLean.Statutes.HGB.CommercialRegisterAccessCases
 import GermanLegalLean.Statutes.HGB.CompanyRegisterAuthorityCases
 import GermanLegalLean.Statutes.HGB.EuropeanRegisterNetworkCases
+import GermanLegalLean.Statutes.HGB.DirectorDisqualificationExchangeCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -172,5 +173,44 @@ theorem section_nine_b_outgoing_amendment_cannot_count_a_transmission_before_dis
 #print axioms section_nine_b_outgoing_amendment_cannot_count_a_transmission_before_disclosure
 
 end EuropeanRegisterNetwork
+
+section DirectorDisqualificationExchange
+
+open DirectorDisqualificationExchange
+open DirectorDisqualificationExchange.Examples
+
+theorem section_nine_c_a_verified_record_does_not_always_mean_disqualification :
+    let unrelatedBusiness := { directorBanned.trade with impediments := [.officialOccupationalBan .yes .no] }
+    let differentCompany := { directorBanned with trade := unrelatedBusiness }
+    let inconsistent := { directorBanned.trade with relevantInformation := .no }
+    let contradictory := { directorBanned with trade := inconsistent }
+    differentCompany.response = some ⟨false,true⟩ ∧ contradictory.response = none := by decide
+
+theorem section_nine_c_forwarding_requires_a_response_after_the_actual_query :
+    let premature := { DirectorDisqualificationExchange.Examples.reply with received := .occurred ⟨date("2026-01-01"),0⟩ }
+    (courtRequest.forward premature).established false ∧
+    (({ courtRequest with sent := .unknown } : Outgoing).forward DirectorDisqualificationExchange.Examples.reply).established = false :=
+  by decide
+
+theorem section_nine_c_unrelated_and_still_needed_data_do_not_share_a_retention_result :
+    let wrongFile := { noLongerNeeded with requestId := "Vorgang B" }
+    let otherPurpose := { noLongerNeeded with neededForConducting := .yes }
+    wrongFile.erasePromptly.established false ∧
+    otherPurpose.erasePromptly.established false ∧ (otherPurpose.processing .conducting).established := by decide
+
+theorem section_nine_c_ordinance_power_applies_before_individual_requests :
+    let time : BGB.AvoidanceGrounds.Moment := ⟨date("2023-07-31"),86399⟩
+    let made := BGB.AvoidanceGrounds.Observation.occurred ⟨date("2022-10-01"),0⟩
+    let atTime := { ordinance.subject.ordinance with assessment := { review with asOf := time }, enacted := made }
+    let subject := { ordinance.subject with ordinance := atTime }
+    let proposal := { ordinance with subject := subject }
+    proposal.authorised.established ∧ early.responsible.established false := by decide
+
+#print axioms section_nine_c_a_verified_record_does_not_always_mean_disqualification
+#print axioms section_nine_c_forwarding_requires_a_response_after_the_actual_query
+#print axioms section_nine_c_unrelated_and_still_needed_data_do_not_share_a_retention_result
+#print axioms section_nine_c_ordinance_power_applies_before_individual_requests
+
+end DirectorDisqualificationExchange
 
 end GermanLegalLean.HGB.Verification

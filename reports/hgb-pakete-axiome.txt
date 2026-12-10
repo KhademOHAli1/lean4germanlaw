@@ -297,6 +297,33 @@ gllProof
  Quot.sound]
 'GermanLegalLean.HGB.CompanyRegisterAuthority.OrdinanceSubject.stateTransfer' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.CompanyRegisterAuthority.StateDeviation.prohibited' depends on axioms: [propext, Quot.sound]
+gllRule GermanLegalLean.HGB.DirectorDisqualificationExchange.Erasure.fulfilled : Unit
+gllRule GermanLegalLean.HGB.DirectorDisqualificationExchange.ExchangeOrdinance.authorised : Unit
+gllRule GermanLegalLean.HGB.DirectorDisqualificationExchange.Impediment.disqualifies : Unit
+gllRule GermanLegalLean.HGB.DirectorDisqualificationExchange.Incoming.procedure : Unit
+gllRule GermanLegalLean.HGB.DirectorDisqualificationExchange.Incoming.responsible : Unit
+gllRule GermanLegalLean.HGB.DirectorDisqualificationExchange.OrdinanceTopic.item : Unit
+gllRule GermanLegalLean.HGB.DirectorDisqualificationExchange.OrdinanceTopic.sources : Unit
+gllRule GermanLegalLean.HGB.DirectorDisqualificationExchange.Outgoing.conduct : Unit
+gllRule GermanLegalLean.HGB.DirectorDisqualificationExchange.Outgoing.forward : Unit
+gllRule GermanLegalLean.HGB.DirectorDisqualificationExchange.Outgoing.procedure : Unit
+gllRule GermanLegalLean.HGB.DirectorDisqualificationExchange.PersonalRecord.erasePromptly : Unit
+gllRule GermanLegalLean.HGB.DirectorDisqualificationExchange.PersonalRecord.processing : Unit
+gllRule GermanLegalLean.HGB.DirectorDisqualificationExchange.PersonalRecord.withinSection : Unit
+gllRule GermanLegalLean.HGB.DirectorDisqualificationExchange.Protocol.complies : Unit
+gllRule GermanLegalLean.HGB.DirectorDisqualificationExchange.RegisterOrigin.accessSource : Unit
+gllRule GermanLegalLean.HGB.DirectorDisqualificationExchange.RegisterQuery.access : Unit
+gllRule GermanLegalLean.HGB.DirectorDisqualificationExchange.RegistryReport.safeForAssessment : Unit
+gllRule GermanLegalLean.HGB.DirectorDisqualificationExchange.RequestScope.operative : Unit
+gllRule GermanLegalLean.HGB.DirectorDisqualificationExchange.ResponseAssessment.assessable : Unit
+gllRule GermanLegalLean.HGB.DirectorDisqualificationExchange.ResponseAssessment.canStateDisqualification : Unit
+gllRule GermanLegalLean.HGB.DirectorDisqualificationExchange.ResponseAssessment.canStateRegisterInformation : Unit
+gllRule GermanLegalLean.HGB.DirectorDisqualificationExchange.ResponseAssessment.disqualificationStatus : Unit
+gllRule GermanLegalLean.HGB.DirectorDisqualificationExchange.ResponseAssessment.registerInformationStatus : Unit
+gllRule GermanLegalLean.HGB.DirectorDisqualificationExchange.ResponseAssessment.releaseAllowed : Unit
+gllRule GermanLegalLean.HGB.DirectorDisqualificationExchange.ResponseAssessment.response : Unit
+gllRule GermanLegalLean.HGB.DirectorDisqualificationExchange.Role.inScope : Unit
+gllRule GermanLegalLean.HGB.DirectorDisqualificationExchange.Role.responseSource : Unit
 gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.AccountingAmendment.acknowledgeReceipt : Unit
 gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.AccountingAmendment.scope : Unit
 gllRule GermanLegalLean.HGB.EuropeanRegisterNetwork.AccountingAmendment.sendPromptly : Unit
@@ -336,6 +363,18 @@ gllRule GermanLegalLean.HGB.RegisteredMerchant.DeletionApplication.qualifies : U
 gllRule GermanLegalLean.HGB.RegisteredMerchant.Entry.active : Unit
 gllRule GermanLegalLean.HGB.RegisteredMerchant.RegisterFile.active : Unit
 gllProof
+  GermanLegalLean.HGB.DirectorDisqualificationExchange.Examples.data_processing_and_deletion_depend_on_the_purpose_of_each_record : Unit
+gllProof
+  GermanLegalLean.HGB.DirectorDisqualificationExchange.Examples.incoming_requests_are_role_specific_and_valid_from_the_applicable_date : Unit
+gllProof
+  GermanLegalLean.HGB.DirectorDisqualificationExchange.Examples.only_needed_authorised_queries_to_the_listed_registers_are_permitted : Unit
+gllProof
+  GermanLegalLean.HGB.DirectorDisqualificationExchange.Examples.ordinance_topics_preserve_the_statutory_reply_limits : Unit
+gllProof
+  GermanLegalLean.HGB.DirectorDisqualificationExchange.Examples.procedure_distinguishes_competence_protocol_and_court_forwarding : Unit
+gllProof
+  GermanLegalLean.HGB.DirectorDisqualificationExchange.Examples.restricted_response_checks_identity_and_separates_status_from_information : Unit
+gllProof
   GermanLegalLean.HGB.EuropeanRegisterNetwork.Examples.accounting_update_and_receipt_follow_different_cross_border_conditions : Unit
 gllProof
   GermanLegalLean.HGB.EuropeanRegisterNetwork.Examples.data_traffic_uses_the_state_system_subject_to_company_register_competence : Unit
@@ -360,6 +399,57 @@ gllProof
   GermanLegalLean.HGB.RegisteredMerchant.Examples.only_the_active_entry_of_the_identified_firm_supports_section_two : Unit
 gllProof
   GermanLegalLean.HGB.RegisteredMerchant.Examples.optional_registration_does_not_depend_on_an_existing_entry : Unit
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.Erasure.fulfilled' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.Examples.data_processing_and_deletion_depend_on_the_purpose_of_each_record' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.Examples.incoming_requests_are_role_specific_and_valid_from_the_applicable_date' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.Examples.only_needed_authorised_queries_to_the_listed_registers_are_permitted' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.Examples.ordinance_topics_preserve_the_statutory_reply_limits' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.Examples.procedure_distinguishes_competence_protocol_and_court_forwarding' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.Examples.restricted_response_checks_identity_and_separates_status_from_information' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.ExchangeOrdinance.authorised' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.Impediment.disqualifies' does not depend on any axioms
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.Incoming.procedure' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.Incoming.responsible' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.OrdinanceTopic.item' does not depend on any axioms
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.OrdinanceTopic.sources' does not depend on any axioms
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.Outgoing.conduct' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.Outgoing.forward' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.Outgoing.procedure' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.PersonalRecord.erasePromptly' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.PersonalRecord.processing' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.PersonalRecord.withinSection' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.Protocol.complies' does not depend on any axioms
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.RegisterOrigin.accessSource' does not depend on any axioms
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.RegisterQuery.access' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.RegistryReport.safeForAssessment' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.RequestScope.operative' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.ResponseAssessment.assessable' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.ResponseAssessment.canStateDisqualification' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.ResponseAssessment.canStateRegisterInformation' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.ResponseAssessment.disqualificationStatus' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.ResponseAssessment.registerInformationStatus' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.ResponseAssessment.releaseAllowed' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.ResponseAssessment.response' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.Role.inScope' does not depend on any axioms
+'GermanLegalLean.HGB.DirectorDisqualificationExchange.Role.responseSource' does not depend on any axioms
 'GermanLegalLean.HGB.EuropeanRegisterNetwork.AccountingAmendment.acknowledgeReceipt' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.EuropeanRegisterNetwork.AccountingAmendment.scope' depends on axioms: [propext, Quot.sound]

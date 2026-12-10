@@ -33,6 +33,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 9b prüft den öffentlichen Zugang über das Europäische Justizportal, die EUID und die Meldungen zwischen den Registern. Die Gegenproben betreffen unzuständige Übermittlung von Rechnungslegungsdaten, eine gleichlautende Eintragungsnummer in einem anderen Register, die Zuordnung zur inländischen Zweigniederlassung und die zeitliche Reihenfolge der Offenlegung und Übermittlung. Das UmRUG belegt die Erweiterung zum 1. März 2023. EU-Richtlinie und Durchführungsverordnung sind mit amtlichen PDFs und Fundstellen gebunden. [Quellenakte](../sources/hgb-packages/european-register-network.json) · [BGBl. 2023 I Nr. 51](../sources/originals/bgbl-2023-i-51/regelungstext.pdf)
 
+§ 9c unterscheidet Zuständigkeit für ein eingehendes Ersuchen, eigene Ersuchen auf Gerichtsanfrage, die Herkunft der Registerdaten und die gesetzlich beschränkte Antwort. Eine einschlägige Registerinformation und eine weiter wirksame Disqualifikation werden getrennt geprüft. Die Gegenproben betreffen unpassende Tätigkeitsverbote, widersprüchliche Registerbefunde, verfrühte Rückmeldungen, Daten eines anderen Vorgangs und den zeitlichen Beginn der Verordnungsermächtigung. Art. 2 der Durchführungsverordnung (EU) 2021/1042 leitet die im Gesetz verbliebene Bezugnahme auf die aufgehobene Verordnung (EU) 2020/2244 um. [Quellenakte](../sources/hgb-packages/director-disqualification-exchange.json) · [ABl. L 225, S. 7](../sources/originals/eu-32021r1042/32021R1042.pdf)
+
 ## Aufrufe
 
 ```bash

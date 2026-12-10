@@ -46,3 +46,11 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_nine_b_outgoing_amendment_cannot_count_a_transmission_before_disclosure' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_nine_c_a_verified_record_does_not_always_mean_disqualification' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_nine_c_forwarding_requires_a_response_after_the_actual_query' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_nine_c_unrelated_and_still_needed_data_do_not_share_a_retention_result' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_nine_c_ordinance_power_applies_before_individual_requests' depends on axioms: [propext,
+ Quot.sound]

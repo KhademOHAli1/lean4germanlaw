@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-12 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 104 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 12 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 12 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+13 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 126 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 13 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 13 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 44 Beweisterme und 130 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 281 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 50 Beweisterme und 157 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 331 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 104 der 104 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 126 der 126 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 12 | 102 |
+| 1 · Handelsstand | 114 | 13 | 101 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -355,6 +355,95 @@ Für 104 der 104 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-company-register-deposit-certification` | Elektronische Beglaubigung wird für eine nur hinterlegte Unterlage beantragt. | — | 3 | 0 |
 | `hgb-company-register-section-nine-c` | Das Ersuchen fällt unter den gesetzlich geregelten Austausch über Disqualifikationen. | Der nach § 9c qualifizierte Informationsaustausch gehört zur Registerführung | 0 | 0 |
 | `hgb-company-register-other-exchange` | Das Ersuchen fällt außerhalb des Informationsaustauschs nach § 9c. | — | 1 | 0 |
+
+## BRIS-Ersuchen über disqualifizierte Personen nach § 9c HGB
+
+[Quellenzuordnung](../sources/hgb-packages/director-disqualification-exchange.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/DirectorDisqualificationExchangeCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 9c | 22 | 22 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Prüfung bindet jedes Ersuchen an genau eine fiktiv bezeichnete Person, die anfragende und ersuchte Stelle sowie die erfasste Organfunktion. Der Zeitbeginn nach Art. 88 Abs. 1 EGHGB betrifft Abs. 1 bis 5.
+- Behördliches Berufs- oder Gewerbeverbot und qualifizierende Verurteilung werden als unterschiedliche Bestellungshindernisse geprüft. Tatvergleichbarkeit, die Jahresgrenze der Freiheitsstrafe, die noch laufende Frist unter Berücksichtigung der Verwahrung und die Relevanz der Registerauskunft sind als rechtlich erwiesene, negative oder offene Fallangaben geführt.
+- Eine nur allgemeine Einschränkung der Geschäftsfähigkeit und sektorale Eignungsvorgaben ergeben hier keinen positiven Disqualifikationsbefund. Das Vorhandensein einschlägiger Registerinformationen wird gesondert beurteilt.
+- § 9c Abs. 3 nennt Verordnung (EU) 2020/2244. Art. 2 der Nachfolgeverordnung führt diese Verweisung weiter. Anhang Nr. 16 bestimmt das Verfahren. Die Grenze des § 9c Abs. 4 für weitergehende Disqualifikationsinformationen über die Plattform bleibt als eigene Regel geprüft.
+- Ein nationales Zusatzverfahren nach Abs. 6 wird als anwendbar, unanwendbar oder offen geprüft. Der Beispielsachverhalt ohne Zusatzverfahren stellt keine allgemeine Aussage über die Existenz einer solchen Verordnung dar.
+- Die Löschung wird je Datensatz nach dem Wegfall beider Ersuchenszwecke beurteilt. Die Bewertungsakte erfasst die Unverzüglichkeit anhand der konkreten zeitlichen Umstände.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 8b (§ 8b Abs. 5 HGB), § 9a (§ 9a Abs. 3 HGB), § 9b (§ 9b Abs. 1 Satz 2 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- EGHGB Art 88 (Art. 88 Abs. 1 EGHGB). [Archiv](../sources/originals/hgbeg-gii-xml-20261109215504/hgbeg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgbeg/xml.zip)
+- GmbHG § 6 (§ 6 Abs. 2 Satz 2 Nr. 2 und 3, Sätze 3 und 4 GmbHG). [Archiv](../sources/originals/gmbhg-gii-xml-20261202215516/gmbhg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/gmbhg/xml.zip)
+- AktG § 76 (§ 76 Abs. 3 Satz 2 Nr. 2 und 3, Sätze 3 und 4 AktG). [Archiv](../sources/originals/aktg-gii-xml-20261202-215523/aktg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/aktg/xml.zip)
+- BZRG § 57a (§ 57a Abs. 4 Satz 1 bis 3 BZRG). [Archiv](../sources/originals/bzrg-gii-xml-20260930215506/bzrg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bzrg/xml.zip)
+- GewO § 150c (§ 150c Abs. 3 Satz 1 bis 3 GewO). [Archiv](../sources/originals/gewo-gii-xml-20261119-215513/gewo.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/gewo/xml.zip)
+
+### Amtsblatt der Europäischen Union
+
+- Richtlinie (EU) 2019/1151, ABl. L 186 vom 11.7.2019, S. 80, Art. 13i Abs. 3 bis 7 der Richtlinie (EU) 2017/1132. Art. 1 Nr. 5 fügt Art. 13i in die Richtlinie (EU) 2017/1132 ein. [Archiv](../sources/originals/eu-32019l1151/32019L1151.pdf) · [Amt für Veröffentlichungen](https://publications.europa.eu/resource/celex/32019L1151.DEU)
+- Durchführungsverordnung (EU) 2020/2244, ABl. L 439 vom 29.12.2020, S. 1, Ursprünglicher Anhang zum Informationsaustausch über disqualifizierte Personen. Historische Originalquelle der ausdrücklichen HGB-Verweisung. Aufhebung und Ersetzung durch Art. 2 der Durchführungsverordnung (EU) 2021/1042. [Archiv](../sources/originals/eu-32020r2244/32020R2244.pdf) · [Amt für Veröffentlichungen](https://publications.europa.eu/resource/celex/32020R2244.DEU)
+- Durchführungsverordnung (EU) 2021/1042, ABl. L 225 vom 25.6.2021, S. 7, Art. 2 und 3, Aufhebung, Umleitung und Inkrafttreten, Anhang Nr. 16.1 bis 16.2.1, Anwendungsbereich und erste Ebene, Anhang Nr. 16.2.1.2 und 16.2.2, Antwort und zweite Ebene. Art. 2 hebt die ältere Verordnung auf und leitet Verweisungen um. Anhang Nr. 16 steuert das Verfahren einschließlich des derzeitigen deutschen Antwortumfangs nach § 9c Abs. 4. [Archiv](../sources/originals/eu-32021r1042/32021R1042.pdf) · [Amt für Veröffentlichungen](https://publications.europa.eu/resource/celex/32021R1042.DEU)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 19/28177, Entwurf eines Gesetzes zur Umsetzung der Digitalisierungsrichtlinie, S. 90–92, 106. [Archiv](../sources/originals/bt-drs-19-28177/1928177.pdf) · [Bundestag](https://dserver.bundestag.de/btd/19/281/1928177.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-disqualification-exchange-gmbh-incoming` | Eine EU-Behörde ersucht über BRIS um Auskunft zur Bestellung als GmbH-Geschäftsführer. | Unternehmensregister ist für die Antwort auf das konkrete Ersuchen zuständig · Das europäische und gegebenenfalls das ergänzende deutsche Verfahren sind gewahrt | 0 | 0 |
+| `hgb-disqualification-exchange-ag-incoming` | Eine EU-Behörde ersucht über BRIS um Auskunft zur Bestellung als AG-Vorstandsmitglied. | Unternehmensregister ist für die Antwort auf das konkrete Ersuchen zuständig · Das europäische und gegebenenfalls das ergänzende deutsche Verfahren sind gewahrt | 0 | 0 |
+| `hgb-disqualification-exchange-third-state-gmbh` | Das Ersuchen zu einer GmbH kommt von einer Stelle eines Drittstaats. | — | 2 | 0 |
+| `hgb-disqualification-exchange-third-state-ag` | Das Ersuchen zu einer AG kommt von einer Stelle eines Drittstaats. | — | 2 | 0 |
+| `hgb-disqualification-exchange-early-request` | Der Bewertungszeitpunkt liegt unmittelbar vor Anwendbarkeit der Absätze 1 bis 5. | — | 2 | 0 |
+| `hgb-disqualification-exchange-different-role` | Das Ersuchen betrifft eine andere Organfunktion. | — | 2 | 0 |
+| `hgb-disqualification-exchange-role-unresolved` | Die betroffene Organfunktion ist noch nicht identifiziert. | — | 0 | 2 |
+| `hgb-disqualification-exchange-not-encrypted` | Das zulässige Ersuchen soll ohne Ende-zu-Ende-Verschlüsselung beantwortet werden. | Unternehmensregister ist für die Antwort auf das konkrete Ersuchen zuständig | 1 | 0 |
+| `hgb-disqualification-exchange-national-procedure-open` | Anwendbarkeit einer ergänzenden Verordnung bleibt offen. | Unternehmensregister ist für die Antwort auf das konkrete Ersuchen zuständig | 0 | 1 |
+| `hgb-disqualification-exchange-national-procedure-missing` | Eine anwendbare ergänzende Verfahrensverordnung wird nachweislich nicht eingehalten. | Unternehmensregister ist für die Antwort auf das konkrete Ersuchen zuständig | 1 | 0 |
+| `hgb-disqualification-exchange-requested-by-court` | Registergericht fragt an. Die konkrete Antwort trifft aus dem ersuchten EU-Staat ein. | Unternehmensregister führt auf Gerichtsanfrage das Ersuchen durch · Die Durchführung entspricht den maßgeblichen Verfahren · Antwort ist an das anfragende Registergericht weiterzuleiten | 0 | 0 |
+| `hgb-disqualification-exchange-not-requested-by-court` | Für die Abfrage fehlt die vorausgesetzte Anfrage eines Registergerichts. | — | 3 | 0 |
+| `hgb-disqualification-exchange-wrong-court` | Die Rückmeldung soll an ein anderes Gericht weitergegeben werden. | Unternehmensregister führt auf Gerichtsanfrage das Ersuchen durch · Die Durchführung entspricht den maßgeblichen Verfahren | 1 | 0 |
+| `hgb-disqualification-exchange-wrong-person` | Die Antwort bezieht sich auf eine andere Person. | Unternehmensregister führt auf Gerichtsanfrage das Ersuchen durch · Die Durchführung entspricht den maßgeblichen Verfahren | 1 | 0 |
+| `hgb-disqualification-exchange-needed-federal-register` | Eine erforderliche Auskunft aus dem Bundeszentralregister ist rechtlich eröffnet. | Die notwendige Auskunft aus dem bezeichneten Register ist für dieses Ersuchen eröffnet | 0 | 0 |
+| `hgb-disqualification-exchange-needed-trade-register` | Eine erforderliche Auskunft aus dem Gewerbezentralregister ist rechtlich eröffnet. | Die notwendige Auskunft aus dem bezeichneten Register ist für dieses Ersuchen eröffnet | 0 | 0 |
+| `hgb-disqualification-exchange-unneeded-federal-register` | Für die Antwort werden die angefragten BZR-Daten im Einzelfall nicht benötigt. | — | 1 | 0 |
+| `hgb-disqualification-exchange-trade-register-scope-missing` | Voraussetzungen des § 150c Abs. 3 GewO liegen nicht vor. | — | 1 | 0 |
+| `hgb-disqualification-exchange-trade-register-scope-open` | Voraussetzungen des § 150c Abs. 3 GewO sind ungeklärt. | — | 0 | 1 |
+| `hgb-disqualification-exchange-gmbh-banned` | Ein wirksames und sachlich einschlägiges Gewerbeverbot ist im GZR belegt. | Die beantragte Übermittlung beschränkt sich auf die gesetzlich zulässigen Angaben · Die zulässige Angabe zum Bestellungshindernis ist für die konkret angefragte Organfunktion geklärt · Die zulässige Angabe zum Vorhandensein einschlägiger Registerinformationen ist geklärt | 0 | 0 |
+| `hgb-disqualification-exchange-ag-conviction` | Ein Bestellungshindernis für den AG-Vorstand ist aus einer einschlägigen Verurteilung belegt. | Die beantragte Übermittlung beschränkt sich auf die gesetzlich zulässigen Angaben · Die zulässige Angabe zum Bestellungshindernis ist für die konkret angefragte Organfunktion geklärt · Die zulässige Angabe zum Vorhandensein einschlägiger Registerinformationen ist geklärt | 0 | 0 |
+| `hgb-disqualification-exchange-gmbh-reply-scope-mismatch` | GZR-Auskunft betrifft ein anderes Ersuchen. | — | 3 | 0 |
+| `hgb-disqualification-exchange-ag-reply-scope-mismatch` | BZR-Auskunft betrifft eine andere Person. | — | 3 | 0 |
+| `hgb-disqualification-exchange-expired-conviction` | Die Information ist enthalten. Die Rechtswirkung des Ausschlusses ist abgelaufen. | Die beantragte Übermittlung beschränkt sich auf die gesetzlich zulässigen Angaben · Die zulässige Angabe zum Bestellungshindernis ist für die konkret angefragte Organfunktion geklärt · Die zulässige Angabe zum Vorhandensein einschlägiger Registerinformationen ist geklärt | 0 | 0 |
+| `hgb-disqualification-exchange-civil-capacity-only` | Der Sachverhalt betrifft lediglich die allgemeine Geschäftsfähigkeit. | Die beantragte Übermittlung beschränkt sich auf die gesetzlich zulässigen Angaben · Die zulässige Angabe zum Bestellungshindernis ist für die konkret angefragte Organfunktion geklärt · Die zulässige Angabe zum Vorhandensein einschlägiger Registerinformationen ist geklärt | 0 | 0 |
+| `hgb-disqualification-exchange-disqualification-open` | Fortdauer der Ausschlusswirkung einer Verurteilung ist streitig. | Die zulässige Angabe zum Vorhandensein einschlägiger Registerinformationen ist geklärt | 0 | 2 |
+| `hgb-disqualification-exchange-incomplete-register-information` | Die BZR-Auskunft ist noch nicht eingegangen. | — | 3 | 0 |
+| `hgb-disqualification-exchange-unneeded-second-register` | Das Gewerbeverbot ist durch die erforderliche GZR-Auskunft belegt. Eine zusätzliche BZR-Auskunft ist nachweislich entbehrlich. | Die beantragte Übermittlung beschränkt sich auf die gesetzlich zulässigen Angaben · Die zulässige Angabe zum Bestellungshindernis ist für die konkret angefragte Organfunktion geklärt · Die zulässige Angabe zum Vorhandensein einschlägiger Registerinformationen ist geklärt | 0 | 0 |
+| `hgb-disqualification-exchange-second-register-need-open` | Ob eine weitere Auskunft zur vollständigen Beantwortung nötig ist, ist ungeklärt. | — | 0 | 3 |
+| `hgb-disqualification-exchange-contrary-response` | Die vorgeschlagene Antwort widerspricht dem belegten Bestellungshindernis. | Die zulässige Angabe zum Bestellungshindernis ist für die konkret angefragte Organfunktion geklärt · Die zulässige Angabe zum Vorhandensein einschlägiger Registerinformationen ist geklärt | 1 | 0 |
+| `hgb-disqualification-exchange-substantive-details` | Die geplante BRIS-Antwort enthält weitergehende Gründe der Disqualifikation. | Die zulässige Angabe zum Bestellungshindernis ist für die konkret angefragte Organfunktion geklärt · Die zulässige Angabe zum Vorhandensein einschlägiger Registerinformationen ist geklärt | 1 | 0 |
+| `hgb-disqualification-exchange-answer-processing` | Ersuchender Mitgliedstaat lieferte weiterhin notwendige Daten zur Beantwortung. | Verarbeitung ist für den konkreten Ersuchenszweck zugelassen | 2 | 0 |
+| `hgb-disqualification-exchange-conduct-processing` | Registergericht lieferte weiterhin notwendige Daten zur Durchführung. | Verarbeitung ist für den konkreten Ersuchenszweck zugelassen | 2 | 0 |
+| `hgb-disqualification-exchange-other-processing-purpose` | Personenbezogene Daten sollen für einen anderen Zweck verwendet werden. | — | 3 | 0 |
+| `hgb-disqualification-exchange-wrong-person-processing` | Der zu verarbeitende Datensatz betrifft eine andere Person als das Ersuchen. | — | 3 | 0 |
+| `hgb-disqualification-exchange-purpose-ended` | Die Daten werden für beide Ersuchenszwecke nicht mehr benötigt. Die Löschung erfolgt unverzüglich. | Der Datensatz ist unverzüglich zu löschen · Die vorgeschriebene Löschung ist unverzüglich erfolgt | 1 | 0 |
+| `hgb-disqualification-exchange-purpose-ended-data-retained` | Die Daten werden für beide Ersuchenszwecke nicht mehr benötigt und bleiben gespeichert. | Der Datensatz ist unverzüglich zu löschen | 2 | 0 |
+| `hgb-disqualification-exchange-retention-need-disputed` | Die fortbestehende Erforderlichkeit für die Beantwortung ist streitig. | — | 0 | 3 |
+| `hgb-disqualification-exchange-response-content` | Inhalt und Frist der Beantwortung | Verordnungsbestimmung ist von der Ermächtigung erfasst | 0 | 0 |
+| `hgb-disqualification-exchange-response-content-excess` | Die vorgeschlagene Regelung lässt weitergehende Angaben zu. Gegenstand: Inhalt und Frist der Beantwortung | — | 1 | 0 |
+| `hgb-disqualification-exchange-technical-handling` | Technische Einzelheiten des Datenempfangs und der Weitergabe | Verordnungsbestimmung ist von der Ermächtigung erfasst | 0 | 0 |
+| `hgb-disqualification-exchange-technical-handling-excess` | Die vorgeschlagene Regelung lässt weitergehende Angaben zu. Gegenstand: Technische Einzelheiten des Datenempfangs und der Weitergabe | — | 1 | 0 |
+| `hgb-disqualification-exchange-personal-data` | Speicherung, Berichtigung und Löschung personenbezogener Daten | Verordnungsbestimmung ist von der Ermächtigung erfasst | 0 | 0 |
+| `hgb-disqualification-exchange-personal-data-excess` | Die vorgeschlagene Regelung lässt weitergehende Angaben zu. Gegenstand: Speicherung, Berichtigung und Löschung personenbezogener Daten | — | 1 | 0 |
+| `hgb-disqualification-exchange-assess-register-data` | Prüfung der Auskünfte aus Bundes- und Gewerbezentralregister | Verordnungsbestimmung ist von der Ermächtigung erfasst | 0 | 0 |
+| `hgb-disqualification-exchange-assess-register-data-excess` | Die vorgeschlagene Regelung lässt weitergehende Angaben zu. Gegenstand: Prüfung der Auskünfte aus Bundes- und Gewerbezentralregister | — | 1 | 0 |
+| `hgb-disqualification-exchange-request-specifications` | Fristen und Form der Durchführung der Ersuchen | Verordnungsbestimmung ist von der Ermächtigung erfasst | 0 | 0 |
+| `hgb-disqualification-exchange-request-specifications-excess` | Die vorgeschlagene Regelung lässt weitergehende Angaben zu. Gegenstand: Fristen und Form der Durchführung der Ersuchen | — | 1 | 0 |
+| `hgb-disqualification-exchange-other-necessary-rule` | Erforderliche, im Katalog nicht ausdrücklich benannte Verfahrensfrage desselben Ersuchens. | Verordnungsbestimmung ist von der Ermächtigung erfasst | 0 | 0 |
+| `hgb-disqualification-exchange-outside-procedure` | Regelung betrifft keinen Zusammenhang mit der Beantwortung oder Durchführung. | — | 1 | 0 |
 
 ## Zugang und Austausch über das Europäische System der Registervernetzung
 
