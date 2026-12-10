@@ -131,6 +131,10 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 58 prüft die Übertragung einer bestehenden Handlungsvollmacht und die Zustimmung des konkreten Inhabers. Die Fallproben unterscheiden Einwilligung, Genehmigung, Neuerteilung und Untervollmacht. [Quellenakte](../sources/hgb-packages/commercial-authority-transfer.json)
 
+## Handelsmakler
+
+§ 93 bestimmt den Status des Handelsmaklers nach Auftrag, Tätigkeit und Geschäftsgegenstand. Die Fallproben betreffen auch Grundstücksvermittlung, dauernde Betrauung und kleingewerbliche Tätigkeit. [Quellenakte](../sources/hgb-packages/broker-status.json)
+
 ## Aufrufe
 
 ```bash

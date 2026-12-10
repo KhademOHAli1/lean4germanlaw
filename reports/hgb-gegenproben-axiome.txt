@@ -322,3 +322,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_fifty_eight_later_approval_requires_underlying_authority' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_93_small_broker_qualifies_while_standing_agent_does_not' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_93_land_is_excluded_independently_of_business_size' depends on axioms: [propext,
+ Quot.sound]

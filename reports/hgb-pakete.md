@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-59 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 386 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 59 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 59 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+60 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 389 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 60 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 60 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 224 Beweisterme und 679 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1581 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 227 Beweisterme und 683 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1597 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 386 der 386 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 389 der 389 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 59 | 54 |
+| 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -108,6 +108,42 @@ Für 386 der 386 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-agricultural-scale-open` | Art und Umfang des Forstbetriebs sind noch nicht hinreichend beurteilt. | § 1 ist auf den Betrieb nicht anzuwenden · Der Betrieb erlangt die Kaufmannseigenschaft durch die einschlägige Eintragung · Die Löschung der eingetragenen Firma richtet sich nach den allgemeinen Vorschriften für kaufmännische Firmen | 1 | 1 |
 | `hgb-agricultural-ancillary` | Der eingetragene Laden ist nur ein Nebengewerbe des betriebenen Forstbetriebs. | § 1 ist auf den Betrieb nicht anzuwenden · Die Eintragung nach §§ 2 und 3 steht dem Betrieb offen · Der Betrieb erlangt die Kaufmannseigenschaft durch die einschlägige Eintragung · Die Löschung der eingetragenen Firma richtet sich nach den allgemeinen Vorschriften für kaufmännische Firmen · Absätze 1 und 2 gelten für das verbundene Nebengewerbe entsprechend | 0 | 0 |
 | `hgb-agricultural-unrelated` | Die rechtlich maßgebliche Verbindung des Ladens mit dem Forstbetrieb ist ausdrücklich widerlegt. | — | 5 | 0 |
+
+## Begriff und sachlicher Anwendungsbereich des Handelsmaklers nach § 93 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/broker-status.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/BrokerStatusCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 93 | 3 | 3 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Einordnung der ausgeübten Tätigkeit, der Betrauung und sonstiger Handelsgegenstände setzt die tatsächlichen Umstände voraus.
+- Die Rechtsfolgen einzelner Maklergeschäfte, Provisionsansprüche und gewerberechtliche Erlaubnisse sind gesondert zu prüfen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 84 (§ 84 Abs. 1 Satz 1 HGB, ständige Betrauung des Handelsvertreters), § 1 (§ 1 Abs. 2 HGB, kaufmännisch eingerichteter Geschäftsbetrieb). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-broker-status-goods` | Das Maklerhaus übernimmt im Einzelauftrag die Vermittlung eines Warenkaufs. | Die Person hat für dieses Geschäft die Rechte und Pflichten eines Handelsmaklers | 2 | 0 |
+| `hgb-broker-status-securities` | Ein Einzelauftrag betrifft den Verkauf von Wertpapieren. | Die Person hat für dieses Geschäft die Rechte und Pflichten eines Handelsmaklers | 2 | 0 |
+| `hgb-broker-status-insurance` | Der Auftrag umfasst die Vermittlung eines Versicherungsvertrags. | Die Person hat für dieses Geschäft die Rechte und Pflichten eines Handelsmaklers | 2 | 0 |
+| `hgb-broker-status-goods-carriage` | Das Maklerhaus vermittelt einen Güterbeförderungsvertrag. | Die Person hat für dieses Geschäft die Rechte und Pflichten eines Handelsmaklers | 2 | 0 |
+| `hgb-broker-status-ship-hire` | Die Kundin beauftragt das Maklerhaus mit der Vermittlung einer Schiffsmiete. | Die Person hat für dieses Geschäft die Rechte und Pflichten eines Handelsmaklers | 2 | 0 |
+| `hgb-broker-status-other-trade` | Der sonstige Vertragsgegenstand gehört feststellbar zum Handelsverkehr. | Die Person hat für dieses Geschäft die Rechte und Pflichten eines Handelsmaklers | 2 | 0 |
+| `hgb-broker-status-open-object` | Die Einordnung des sonstigen Vertragsgegenstands ist ungeklärt. | — | 1 | 2 |
+| `hgb-broker-status-land` | Das für Warenkäufe tätige Maklerhaus vermittelt diesmal einen Grundstücksverkauf. | Der Gegenstand der Vermittlung schließt die Vorschriften dieses Abschnitts aus | 2 | 0 |
+| `hgb-broker-status-other-excluded` | Das vermittelte Geschäft gehört keiner der genannten Gruppen und keinem sonstigen Handelsgegenstand an. | Der Gegenstand der Vermittlung schließt die Vorschriften dieses Abschnitts aus | 2 | 0 |
+| `hgb-broker-status-standing-mandate` | Das Vertragsverhältnis verpflichtet zur ständigen Vermittlung für diesen Auftraggeber. | — | 3 | 0 |
+| `hgb-broker-status-disputed-mandate` | Eine ständige Betrauung durch den Auftraggeber ist nicht geklärt. | — | 2 | 1 |
+| `hgb-broker-status-own-account` | Die Person kauft für eigene Rechnung. | — | 3 | 0 |
+| `hgb-broker-status-introduction-only` | Der Auftrag beschränkt sich auf den bloßen Nachweis einer Gelegenheit. | — | 3 | 0 |
+| `hgb-broker-status-private-favour` | Ein Bekannter vermittelt einmalig aus privater Gefälligkeit. | — | 3 | 0 |
+| `hgb-broker-status-small-undertaking` | Die Tätigkeit ist gewerbsmäßig und erfordert keine kaufmännische Einrichtung. | Die Person hat für dieses Geschäft die Rechte und Pflichten eines Handelsmaklers · Die Maklervorschriften gelten für dieses kleingewerbliche Unternehmen | 1 | 0 |
+| `hgb-broker-status-uncertain-size` | Die Erforderlichkeit einer kaufmännischen Einrichtung ist nicht geklärt. | Die Person hat für dieses Geschäft die Rechte und Pflichten eines Handelsmaklers | 1 | 1 |
 
 ## Pflichtangaben, Bestellscheine und Zwangsgeld nach § 37a HGB
 
