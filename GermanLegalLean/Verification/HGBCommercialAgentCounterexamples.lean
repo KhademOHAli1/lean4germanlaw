@@ -1,6 +1,7 @@
 import GermanLegalLean.Statutes.HGB.CommercialAgentStatusCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentContractRecordCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentDutiesCases
+import GermanLegalLean.Statutes.HGB.PrincipalAgentSupportCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -59,5 +60,25 @@ theorem section_86_appropriate_efforts_without_deal :
 #print axioms section_86_appropriate_efforts_without_deal
 
 end CommercialAgentDuties
+
+end GermanLegalLean.HGB.Verification
+
+namespace GermanLegalLean.HGB.Verification
+
+section PrincipalAgentSupport
+
+open PrincipalAgentSupport.Examples
+
+theorem section_86a_authorised_conclusion_has_distinct_notice_triggers :
+    closedWithPower.decisionReported.established false ∧ unperformed.nonperformanceReported.established := by decide
+
+#print axioms section_86a_authorised_conclusion_has_distinct_notice_triggers
+
+theorem section_86a_news_without_prompt_decision :
+    late.requiredNewsGiven.established ∧ late.decisionReported.established false := by decide
+
+#print axioms section_86a_news_without_prompt_decision
+
+end PrincipalAgentSupport
 
 end GermanLegalLean.HGB.Verification

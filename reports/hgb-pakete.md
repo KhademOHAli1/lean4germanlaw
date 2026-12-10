@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-62 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 400 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 62 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 62 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+63 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 406 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 63 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 63 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 238 Beweisterme und 693 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1621 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 244 Beweisterme und 699 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1640 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 400 der 400 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 406 der 406 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 62 | 51 |
+| 1 · Handelsstand | 113 | 63 | 50 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -2680,6 +2680,40 @@ Für 400 der 400 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-partner-admission-limited-partner-separate-liability` | Trotz Enthaftung als früherer Inhaber besteht eine unabhängig begründete Kommanditistenhaftung. | Die gesondert begründete Kommanditistenhaftung besteht fort | 0 | 0 |
 | `hgb-partner-admission-no-separate-limited-partner-liability` | Nach den einschlägigen Kommanditistenregeln besteht keine gesonderte Haftung. | — | 1 | 0 |
 | `hgb-partner-admission-separate-liability-facts-unproved` | Die Voraussetzungen einer eigenständigen Kommanditistenhaftung sind noch ungeklärt. | — | 0 | 1 |
+
+## Unterlagen und Mitteilungspflichten des Unternehmers nach § 86a HGB
+
+[Quellenzuordnung](../sources/hgb-packages/principal-agent-support.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/PrincipalAgentSupportCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 86a | 6 | 6 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Der Bedarf an Unterlagen und Nachrichten, die Erheblichkeit einer prognostizierten Mengenabweichung sowie schuldhaftes Zögern sind fallbezogene Beweistatsachen. Das Paket berechnet keine Kosten oder Schadensersatzhöhe.
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-principal-agent-support-base` | Eine erforderliche Preisliste wird bereitgestellt. Die Annahme des vermittelten Geschäfts wird rechtzeitig mitgeteilt. | Der Unternehmer hat die erforderliche Unterlage zur Verfügung gestellt · Eine für die Vertretung erforderliche Nachricht wurde erteilt · Annahme oder Ablehnung wurde unverzüglich mitgeteilt | 3 | 0 |
+| `hgb-principal-agent-support-irrelevant` | Die fragliche Unterlage wird für diese Tätigkeit nicht benötigt. | Eine für die Vertretung erforderliche Nachricht wurde erteilt · Annahme oder Ablehnung wurde unverzüglich mitgeteilt | 4 | 0 |
+| `hgb-principal-agent-support-withheld` | Der Unternehmer hält das benötigte Muster zurück. | Eine für die Vertretung erforderliche Nachricht wurde erteilt · Annahme oder Ablehnung wurde unverzüglich mitgeteilt | 4 | 0 |
+| `hgb-principal-agent-support-other-party` | Der Empfänger ist nur ausnahmsweise tätig. | — | 6 | 0 |
+| `hgb-principal-agent-support-news-unneeded` | Die untersuchte weitere Nachricht ist entbehrlich. | Der Unternehmer hat die erforderliche Unterlage zur Verfügung gestellt · Annahme oder Ablehnung wurde unverzüglich mitgeteilt | 4 | 0 |
+| `hgb-principal-agent-support-wrong-recipient` | Die Nachricht ging einem anderen Vertreter zu. | Der Unternehmer hat die erforderliche Unterlage zur Verfügung gestellt | 5 | 0 |
+| `hgb-principal-agent-support-rejected` | Der Unternehmer lehnt den vollmachtlosen Abschluss ab und teilt das unverzüglich mit. | Der Unternehmer hat die erforderliche Unterlage zur Verfügung gestellt · Eine für die Vertretung erforderliche Nachricht wurde erteilt · Annahme oder Ablehnung wurde unverzüglich mitgeteilt | 3 | 0 |
+| `hgb-principal-agent-support-closed-with-power` | Der Vertreter hat den Vertrag bereits wirksam abgeschlossen. | Der Unternehmer hat die erforderliche Unterlage zur Verfügung gestellt · Eine für die Vertretung erforderliche Nachricht wurde erteilt | 4 | 0 |
+| `hgb-principal-agent-support-late` | Die Mitteilung über die Annahme erfolgt schuldhaft verspätet. | Der Unternehmer hat die erforderliche Unterlage zur Verfügung gestellt · Eine für die Vertretung erforderliche Nachricht wurde erteilt | 4 | 0 |
+| `hgb-principal-agent-support-unperformed` | Ein mit Vollmacht abgeschlossenes Geschäft wird nicht ausgeführt. | Der Unternehmer hat die erforderliche Unterlage zur Verfügung gestellt · Eine für die Vertretung erforderliche Nachricht wurde erteilt · Die Nichtausführung wurde unverzüglich mitgeteilt | 3 | 0 |
+| `hgb-principal-agent-support-unperformed-mediated` | Ein vom Vertreter vermitteltes Geschäft wird nicht ausgeführt. | Der Unternehmer hat die erforderliche Unterlage zur Verfügung gestellt · Eine für die Vertretung erforderliche Nachricht wurde erteilt · Die Nichtausführung wurde unverzüglich mitgeteilt | 3 | 0 |
+| `hgb-principal-agent-support-not-his-deal` | Ein anderer Vertreter hat das Geschäft betreut. | Der Unternehmer hat die erforderliche Unterlage zur Verfügung gestellt · Eine für die Vertretung erforderliche Nachricht wurde erteilt | 4 | 0 |
+| `hgb-principal-agent-support-capacity` | Ein absehbarer Kapazitätsverlust unterschreitet die gewöhnliche Erwartung erheblich. | Der Unternehmer hat die erforderliche Unterlage zur Verfügung gestellt · Eine für die Vertretung erforderliche Nachricht wurde erteilt · Ein erheblicher voraussichtlicher Rückgang gegenüber der gewöhnlichen Erwartung wurde unverzüglich angekündigt | 3 | 0 |
+| `hgb-principal-agent-support-intention` | Der Unternehmer plant, erheblich weniger Aufträge anzunehmen. | Der Unternehmer hat die erforderliche Unterlage zur Verfügung gestellt · Eine für die Vertretung erforderliche Nachricht wurde erteilt · Ein erheblicher voraussichtlicher Rückgang gegenüber der gewöhnlichen Erwartung wurde unverzüglich angekündigt | 3 | 0 |
+| `hgb-principal-agent-support-minor` | Die erwartete Abweichung ist gering. | Der Unternehmer hat die erforderliche Unterlage zur Verfügung gestellt · Eine für die Vertretung erforderliche Nachricht wurde erteilt | 4 | 0 |
+| `hgb-principal-agent-support-late-warning` | Die Warnung über den erheblichen Rückgang ist verspätet. | Der Unternehmer hat die erforderliche Unterlage zur Verfügung gestellt · Eine für die Vertretung erforderliche Nachricht wurde erteilt | 4 | 0 |
+| `hgb-principal-agent-support-size-unknown` | Ob der Rückgang erheblich ist, lässt sich noch nicht beurteilen. | Der Unternehmer hat die erforderliche Unterlage zur Verfügung gestellt · Eine für die Vertretung erforderliche Nachricht wurde erteilt | 3 | 1 |
+| `hgb-principal-agent-support-waive-material` | Der Unternehmer soll von der Pflicht zur Unterlagenbereitstellung befreit werden. | Der Unternehmer hat die erforderliche Unterlage zur Verfügung gestellt · Eine für die Vertretung erforderliche Nachricht wurde erteilt · Annahme oder Ablehnung wurde unverzüglich mitgeteilt · Eine von Absatz 1 oder 2 abweichende Vereinbarung ist unwirksam | 2 | 0 |
+| `hgb-principal-agent-support-waive-news` | Die Parteien wollen eine gesetzliche Nachrichtspflicht ausschließen. | Der Unternehmer hat die erforderliche Unterlage zur Verfügung gestellt · Eine für die Vertretung erforderliche Nachricht wurde erteilt · Annahme oder Ablehnung wurde unverzüglich mitgeteilt · Eine von Absatz 1 oder 2 abweichende Vereinbarung ist unwirksam | 2 | 0 |
 
 ## Erteilung von Einzelprokura und Gesamtprokura nach § 48 HGB
 

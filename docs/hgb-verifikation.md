@@ -139,6 +139,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 86 prüft die Bemühungs- und Interessenpflicht, erforderliche Nachrichten und die unverzügliche Mitteilung einzelner Geschäfte sowie die zwingenden Pflichten nach Absätzen 1 und 2. [Quellenakte](../sources/hgb-packages/agent-duties.json)
 
+§ 86a prüft erforderliche Unterlagen und Nachrichten, die verschiedenen Anlässe zur unverzüglichen Mitteilung sowie die Reichweite des Abweichungsverbots. [Quellenakte](../sources/hgb-packages/principal-agent-support.json)
+
 ## Aufrufe
 
 ```bash
