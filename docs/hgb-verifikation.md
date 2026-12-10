@@ -173,6 +173,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 400 prüft Selbsteintrittsberechtigung, Ausführung durch tatsächliche Leistung, Absendung, Marktpreisnachweis, Schlusskurs, vereinbarten Kurs und amtlichen Preis. [Quellenakte](../sources/hgb-packages/commission-400.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission400Counterexamples.lean)
 
+§ 401 vergleicht den bei kaufmännischer Sorgfalt erzielbaren Preis mit dem abgerechneten Preis. Für ein vorausgegangenes Marktgeschäft prüft das Paket Abschluss und tatsächliche Absendung. [Quellenakte](../sources/hgb-packages/commission-401.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission401Counterexamples.lean)
+
 ## Aufrufe
 
 ```bash

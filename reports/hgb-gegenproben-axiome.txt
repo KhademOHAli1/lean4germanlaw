@@ -400,3 +400,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_400_matching_quote_without_dispatch_evidence_does_not_set_time' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_401_market_trade_does_not_depend_on_diligent_opportunity' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_401_actual_dispatch_cutoff_and_exact_market_identification' depends on axioms: [propext,
+ Quot.sound]

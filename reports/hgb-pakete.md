@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-78 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 451 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 78 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 78 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+79 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 453 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 79 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 79 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 282 Beweisterme und 777 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1846 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 286 Beweisterme und 782 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1859 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 451 der 451 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 453 der 453 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 18 | 132 |
+| 4 · Handelsgeschäfte | 150 | 19 | 131 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -1519,6 +1519,40 @@ Für 451 der 451 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commission-400-below-official-sale-price` | Der Verkaufspreis unterschreitet die amtliche Preisfeststellung. | Der Kommissionär führt den Auftrag durch zulässige Eigenlieferung oder Eigenübernahme aus · Der nachgewiesene Preis zur Zeit der Ausführung ist eingehalten · Der geprüfte Ausführungszeitpunkt entspricht der Abgabe der Anzeige zur Absendung | 3 | 0 |
 | `hgb-commission-400-nonofficial-quote-as-proof` | Zur amtlichen Bewertung wird ein bloß nichtamtlicher Preisbeleg vorgelegt. | Der Kommissionär führt den Auftrag durch zulässige Eigenlieferung oder Eigenübernahme aus · Der nachgewiesene Preis zur Zeit der Ausführung ist eingehalten · Der geprüfte Ausführungszeitpunkt entspricht der Abgabe der Anzeige zur Absendung · Nach Börsen- oder Marktschluss wird der Schlussvergleichspreis eingehalten | 2 | 0 |
 | `hgb-commission-400-official-correspondence-disputed` | Die Zuordnung der amtlichen Feststellung zum relevanten Kurszeitpunkt ist streitig. | Der Kommissionär führt den Auftrag durch zulässige Eigenlieferung oder Eigenübernahme aus · Der nachgewiesene Preis zur Zeit der Ausführung ist eingehalten · Der geprüfte Ausführungszeitpunkt entspricht der Abgabe der Anzeige zur Absendung · Nach Börsen- oder Marktschluss wird der Schlussvergleichspreis eingehalten | 1 | 1 |
+
+## Günstigerer Preis und vorheriges Marktgeschäft beim Selbsteintritt nach § 401 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commission-401.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/Commission401Cases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 401 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Preisvergleichswerte sind für dieselbe Menge, Preisbasis und Währung normalisierte Beweistatsachen. Das Paket erhebt keine Börsenkurse und bewertet deren Vergleichbarkeit oder Erreichbarkeit nicht selbst.
+- § 401 Abs. 2 prüft das konkret angeführte Drittgeschäft und den tatsächlichen Absendungszeitpunkt. Für weitere einschlägige Drittgeschäfte ist dieselbe Prüfung gesondert vorzunehmen.
+- Für den geprüften Selbsteintritt sind die zugrunde liegende Kommission nach § 383 und die Ausführung festgestellt. Die Erlaubnis zum Selbsteintritt ergibt sich aus der gesonderten Prüfung nach §§ 400 und 405.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 384 (§ 384 Abs. 1 HGB, Sorgfalt und Interesse), § 400 (§ 400 Abs. 2 bis 5 HGB, Preismaßstäbe beim Selbsteintritt). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commission-401-sale-at-better-price` | Die Verkaufskommission rechnet den erzielbaren höheren Erlös ab. | Der sorgfaltsgemäß erreichbare günstigere Preis wurde dem Kommittenten gewahrt · Der berechnete Preis wahrt den Preis des einschlägigen früheren Drittgeschäfts | 0 | 0 |
+| `hgb-commission-401-sale-shortfall` | Der Kommissionär schreibt dem Kommittenten weniger als den konkret erzielbaren oder bereits am Markt vereinbarten Erlös gut. | — | 2 | 0 |
+| `hgb-commission-401-purchase-at-better-price` | Bei der Einkaufskommission kommt der niedrigere Preis dem Kommittenten zugute. | Der sorgfaltsgemäß erreichbare günstigere Preis wurde dem Kommittenten gewahrt · Der berechnete Preis wahrt den Preis des einschlägigen früheren Drittgeschäfts | 0 | 0 |
+| `hgb-commission-401-purchase-overcharge` | Der berechnete Einkaufspreis übersteigt den erreichbaren und vorher vereinbarten Marktpreis. | — | 2 | 0 |
+| `hgb-commission-401-no-price-improvement` | Der alternative Preis entspricht dem Ausgangspreis nach § 400. | Der berechnete Preis wahrt den Preis des einschlägigen früheren Drittgeschäfts | 1 | 0 |
+| `hgb-commission-401-offer-unavailable` | Das günstigere Angebot war für diesen Auftrag trotz pflichtmäßiger Sorgfalt nicht erreichbar. | Der berechnete Preis wahrt den Preis des einschlägigen früheren Drittgeschäfts | 1 | 0 |
+| `hgb-commission-401-availability-disputed` | Die Erreichbarkeit des besseren Angebots ist streitig. | Der berechnete Preis wahrt den Preis des einschlägigen früheren Drittgeschäfts | 0 | 1 |
+| `hgb-commission-401-charge-unknown` | Die Abrechnung mit dem berechneten Preis liegt noch nicht vor. | — | 0 | 2 |
+| `hgb-commission-401-trade-after-notice` | Das Drittgeschäft ist erst nach der Absendung der Ausführungsanzeige zustande gekommen. | Der sorgfaltsgemäß erreichbare günstigere Preis wurde dem Kommittenten gewahrt | 1 | 0 |
+| `hgb-commission-401-trade-at-same-time` | Die nachgewiesenen Zeitpunkte von Abschluss und Absendung sind identisch. | Der sorgfaltsgemäß erreichbare günstigere Preis wurde dem Kommittenten gewahrt | 1 | 0 |
+| `hgb-commission-401-trade-unrelated` | Das Geschäft wurde im Rahmen eines anderen Auftrags abgeschlossen. | Der sorgfaltsgemäß erreichbare günstigere Preis wurde dem Kommittenten gewahrt | 1 | 0 |
+| `hgb-commission-401-different-goods` | Das Dritthandelsgeschäft betrifft ein anderes Warenlos. | Der sorgfaltsgemäß erreichbare günstigere Preis wurde dem Kommittenten gewahrt | 1 | 0 |
+| `hgb-commission-401-trade-time-open` | Der Abschlusszeitpunkt des ansonsten passenden Drittgeschäfts ist unbekannt. | Der sorgfaltsgemäß erreichbare günstigere Preis wurde dem Kommittenten gewahrt | 0 | 1 |
 
 ## Beleihung und Verordnungsermächtigungen nach § 9a HGB
 
