@@ -151,6 +151,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 389 verweist bei pflichtwidrig ausbleibender Verfügung auf sichere Hinterlegung und Selbsthilfeverkauf nach § 373 HGB. [Quellenakte](../sources/hgb-packages/commission-389.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission389Counterexamples.lean)
 
+§ 390 trennt Verwahrungsschäden und die Entlastung bei kaufmännischer Sorgfalt von der Haftung bei unterlassener angewiesener Versicherung. [Quellenakte](../sources/hgb-packages/commission-390.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission390Counterexamples.lean)
+
 ## Aufrufe
 
 ```bash

@@ -65,6 +65,7 @@ import GermanLegalLean.Statutes.HGB.Commission386Cases
 import GermanLegalLean.Statutes.HGB.Commission387Cases
 import GermanLegalLean.Statutes.HGB.Commission388Cases
 import GermanLegalLean.Statutes.HGB.Commission389Cases
+import GermanLegalLean.Statutes.HGB.Commission390Cases
 
 namespace GermanLegalLean.HGB
 
@@ -84,6 +85,6 @@ def packages : List BGB.Package :=
    PublicServiceOnCompanies.package, RegistrationByJudgment.package, CommercialFirm.package, FirmNameCriteria.package, FirmLegalForm.package,
    FirmContinuationOnNameChange.package, FirmContinuationOnAcquisition.package, FirmTransferWithBusiness.package,
    FirmContinuationOnPartnerChange.package, AcquirerLiabilityOnFirmContinuation.package,
-   FormerHolderAfterLiability.package, HeirBusinessLiability.package, PartnershipAdmissionLiability.package, InitialFirmRegistration.package, LocalFirmDistinction.package, FirmRegisterChanges.package, InsolvencyRegister.package, LegalEntityRegistration.package, LegalEntityRegisterChanges.package, UnauthorisedFirmUse.package, BusinessLetters.package, ProcurationGrant.package, ProcurationScope.package, ProcurationLimits.package, ProcuristSigning.package, ProcurationLifecycle.package, ProcurationRegistration.package, CommercialAuthority.package, FieldCommercialAuthority.package, ShopAuthority.package, CommercialAgentSigning.package, CommercialAuthorityTransfer.package, CompanyRegisterFine.package, Commission383.package, Commission384.package, Commission385.package, Commission386.package, Commission387.package, Commission388.package, Commission389.package]
+   FormerHolderAfterLiability.package, HeirBusinessLiability.package, PartnershipAdmissionLiability.package, InitialFirmRegistration.package, LocalFirmDistinction.package, FirmRegisterChanges.package, InsolvencyRegister.package, LegalEntityRegistration.package, LegalEntityRegisterChanges.package, UnauthorisedFirmUse.package, BusinessLetters.package, ProcurationGrant.package, ProcurationScope.package, ProcurationLimits.package, ProcuristSigning.package, ProcurationLifecycle.package, ProcurationRegistration.package, CommercialAuthority.package, FieldCommercialAuthority.package, ShopAuthority.package, CommercialAgentSigning.package, CommercialAuthorityTransfer.package, CompanyRegisterFine.package, Commission383.package, Commission384.package, Commission385.package, Commission386.package, Commission387.package, Commission388.package, Commission389.package, Commission390.package]
 
 end GermanLegalLean.HGB

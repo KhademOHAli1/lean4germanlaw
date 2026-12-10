@@ -356,3 +356,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.commission_389_merchant_authority_cannot_substitute_for_principal_omission' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.commission_390_unresolved_entitlement_and_unavoidable_loss_differ' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.commission_390_insurance_instruction_does_not_transfer_to_another_lot' depends on axioms: [propext,
+ Quot.sound]

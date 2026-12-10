@@ -182,3 +182,5 @@ Prüfdatum 2026-12-10. § 387 HGB. Der inkrementelle Prüflauf bestätigt 65 Nor
 Prüfdatum 2026-12-10. § 388 HGB. Der inkrementelle Prüflauf bestätigt 66 Normpakete, 249 Lean-Nachweise, 1688 ausgeführte Fälle und 177 gesonderte Gegenproben. Alle 6 inventarisierten Aussagen dieses Paragraphen haben gestützte und widerlegte Fallbefunde. Das Paket enthält 17 Fälle und 2 Gegenproben.
 
 Prüfdatum 2026-12-10. § 389 HGB. Der inkrementelle Prüflauf bestätigt 67 Normpakete, 251 Lean-Nachweise, 1698 ausgeführte Fälle und 179 gesonderte Gegenproben. Alle 1 inventarisierten Aussagen dieses Paragraphen haben gestützte und widerlegte Fallbefunde. Das Paket enthält 10 Fälle und 2 Gegenproben.
+
+Prüfdatum 2026-12-10. § 390 HGB. Der inkrementelle Prüflauf bestätigt 68 Normpakete, 253 Lean-Nachweise, 1710 ausgeführte Fälle und 181 gesonderte Gegenproben. Alle 2 inventarisierten Aussagen dieses Paragraphen haben gestützte und widerlegte Fallbefunde. Das Paket enthält 12 Fälle und 2 Gegenproben.
