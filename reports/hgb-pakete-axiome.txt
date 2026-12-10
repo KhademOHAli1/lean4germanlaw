@@ -1037,6 +1037,9 @@ gllRule GermanLegalLean.HGB.FirmNameCriteria.NameReview.registerBarForMisleading
 gllRule GermanLegalLean.HGB.FirmNameCriteria.NameReview.remainingIssues : Unit
 gllRule GermanLegalLean.HGB.FirmNameCriteria.Representation.apparentlyMisleads : Unit
 gllRule GermanLegalLean.HGB.FirmNameCriteria.Representation.materiallyMisleads : Unit
+gllRule GermanLegalLean.HGB.FirmTransferWithBusiness.Disposition.alienatesFirm : Unit
+gllRule GermanLegalLean.HGB.FirmTransferWithBusiness.FirmDisposition.isolatedTransferProhibited : Unit
+gllRule GermanLegalLean.HGB.FirmTransferWithBusiness.FirmDisposition.transfersBusinessWithFirm : Unit
 gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.applicant : Unit
 gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.branchData : Unit
 gllRule GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.existence : Unit
@@ -1155,8 +1158,6 @@ gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceNotice.periodValid :
 gllRule GermanLegalLean.HGB.PublicTradeRestrictions.Assessment.merchantRulesRemainApplicable : Unit
 gllRule GermanLegalLean.HGB.PublicTradeRestrictions.MerchantBasis.support : Unit
 gllRule GermanLegalLean.HGB.PublicTradeRestrictions.Restriction.established : Unit
-gllRule GermanLegalLean.HGB.RegisteredFirmReliance.Assessment.denialPrecluded : Unit
-gllRule GermanLegalLean.HGB.RegisteredFirmReliance.Reliance.matches : Unit
 gllProof
   GermanLegalLean.HGB.FirmNameCriteria.Examples.descriptive_terms_and_domain_endings_do_not_supply_inherent_distinctiveness : Unit
 gllProof
@@ -1164,6 +1165,8 @@ gllProof
 gllProof GermanLegalLean.HGB.FirmNameCriteria.Examples.naming_capacity_depends_on_articulation_as_a_name : Unit
 gllProof
   GermanLegalLean.HGB.FirmNameCriteria.Examples.register_threshold_does_not_remove_the_substantive_prohibition : Unit
+gllProof
+  GermanLegalLean.HGB.FirmTransferWithBusiness.Examples.a_firm_cannot_be_alienated_separately_from_the_business_it_identifies : Unit
 gllProof
   GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Examples.application_matches_corporate_form_court_and_required_information : Unit
 gllProof
@@ -1212,10 +1215,6 @@ gllProof
   GermanLegalLean.HGB.PublicTradeRestrictions.Examples.prohibition_and_authorisation_conditions_leave_the_merchant_routes_applicable : Unit
 gllProof
   GermanLegalLean.HGB.PublicTradeRestrictions.Examples.the_public_restriction_does_not_establish_the_antecedent : Unit
-gllProof
-  GermanLegalLean.HGB.RegisteredFirmReliance.Examples.reliance_is_specific_to_the_firm_entry_and_concrete_person : Unit
-gllProof
-  GermanLegalLean.HGB.RegisteredFirmReliance.Examples.the_objection_is_precluded_even_though_commercial_organisation_is_unnecessary : Unit
 'GermanLegalLean.HGB.FirmNameCriteria.DistinctiveContent.distinguishes' does not depend on any axioms
 'GermanLegalLean.HGB.FirmNameCriteria.Examples.descriptive_terms_and_domain_endings_do_not_supply_inherent_distinctiveness' depends on axioms: [propext,
  Quot.sound]
@@ -1234,6 +1233,13 @@ gllProof
 'GermanLegalLean.HGB.FirmNameCriteria.NameReview.remainingIssues' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.FirmNameCriteria.Representation.apparentlyMisleads' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.FirmNameCriteria.Representation.materiallyMisleads' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.FirmTransferWithBusiness.Disposition.alienatesFirm' does not depend on any axioms
+'GermanLegalLean.HGB.FirmTransferWithBusiness.Examples.a_firm_cannot_be_alienated_separately_from_the_business_it_identifies' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.FirmTransferWithBusiness.FirmDisposition.isolatedTransferProhibited' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.FirmTransferWithBusiness.FirmDisposition.transfersBusinessWithFirm' depends on axioms: [propext,
+ Quot.sound]
 'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.applicant' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.branchData' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.ForeignCapitalCompanyBranch.Application.existence' depends on axioms: [propext, Quot.sound]
@@ -1458,12 +1464,8 @@ gllProof
  Quot.sound]
 'GermanLegalLean.HGB.PublicTradeRestrictions.MerchantBasis.support' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.PublicTradeRestrictions.Restriction.established' does not depend on any axioms
-'GermanLegalLean.HGB.RegisteredFirmReliance.Assessment.denialPrecluded' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.RegisteredFirmReliance.Examples.reliance_is_specific_to_the_firm_entry_and_concrete_person' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.RegisteredFirmReliance.Examples.the_objection_is_precluded_even_though_commercial_organisation_is_unnecessary' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.RegisteredFirmReliance.Reliance.matches' depends on axioms: [propext, Quot.sound]
+gllRule GermanLegalLean.HGB.RegisteredFirmReliance.Assessment.denialPrecluded : Unit
+gllRule GermanLegalLean.HGB.RegisteredFirmReliance.Reliance.matches : Unit
 gllRule GermanLegalLean.HGB.RegisteredMerchant.Assessment.commercialBusiness : Unit
 gllRule GermanLegalLean.HGB.RegisteredMerchant.Assessment.deletionAvailable : Unit
 gllRule GermanLegalLean.HGB.RegisteredMerchant.Assessment.merchant : Unit
@@ -1485,6 +1487,10 @@ gllRule GermanLegalLean.HGB.RegistrationByJudgment.ProhibitionObjection.prohibit
 gllRule GermanLegalLean.HGB.RegistrationByJudgment.RevocationApplication.correctlyRecorded : Unit
 gllRule GermanLegalLean.HGB.RegistrationByJudgment.RevocationApplication.recordRequired : Unit
 gllProof
+  GermanLegalLean.HGB.RegisteredFirmReliance.Examples.reliance_is_specific_to_the_firm_entry_and_concrete_person : Unit
+gllProof
+  GermanLegalLean.HGB.RegisteredFirmReliance.Examples.the_objection_is_precluded_even_though_commercial_organisation_is_unnecessary : Unit
+gllProof
   GermanLegalLean.HGB.RegisteredMerchant.Examples.deletion_requires_the_matching_application_and_continued_small_trade : Unit
 gllProof
   GermanLegalLean.HGB.RegisteredMerchant.Examples.only_the_active_entry_of_the_identified_firm_supports_section_two : Unit
@@ -1498,6 +1504,12 @@ gllProof
   GermanLegalLean.HGB.RegistrationByJudgment.Examples.later_reversal_is_noted_on_request_for_the_existing_entry : Unit
 gllProof
   GermanLegalLean.HGB.RegistrationByJudgment.Examples.only_a_qualifying_ruling_on_the_same_matter_substitutes_for_the_missing_party : Unit
+'GermanLegalLean.HGB.RegisteredFirmReliance.Assessment.denialPrecluded' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.RegisteredFirmReliance.Examples.reliance_is_specific_to_the_firm_entry_and_concrete_person' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.RegisteredFirmReliance.Examples.the_objection_is_precluded_even_though_commercial_organisation_is_unnecessary' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.RegisteredFirmReliance.Reliance.matches' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.RegisteredMerchant.Assessment.commercialBusiness' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.RegisteredMerchant.Assessment.deletionAvailable' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.RegisteredMerchant.Assessment.merchant' depends on axioms: [propext, Quot.sound]

@@ -186,3 +186,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_twenty_two_a_successor_suffix_does_not_replace_permission_for_the_lease' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_twenty_three_the_transferees_identity_links_the_firm_and_business' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_twenty_three_a_temporary_permission_does_not_transfer_the_firm_right' depends on axioms: [propext,
+ Quot.sound]

@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-34 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 288 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 34 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 34 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+35 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 289 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 35 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 35 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 131 Beweisterme und 457 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 996 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 132 Beweisterme und 460 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1006 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 288 der 288 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 289 der 289 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 34 | 80 |
+| 1 · Handelsstand | 114 | 35 | 79 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -1465,6 +1465,41 @@ Für 288 der 288 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-firm-name-false-claim-among-true-statements` | Eine neben einer wahren Angabe verwendete zweite Angabe ist ersichtlich wesentlich irreführend. | Die Gesamtfirma enthält eine wesentlich irreführende Angabe · Die Eignung zur wesentlichen Irreführung wird im Registerverfahren berücksichtigt | 0 | 0 |
 | `hgb-firm-name-claim-in-another-name` | Die irreführende Angabe betrifft nachweislich eine andere Firma. | — | 2 | 0 |
 | `hgb-firm-name-institute-in-full-context` | Der Zusatz zu Institut vermittelt bei der Gesamtbezeichnung keine wissenschaftliche oder öffentlich beaufsichtigte Tätigkeit. | — | 2 | 0 |
+
+## Bindung der Handelsfirma an das Handelsgeschäft nach § 23 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/firm-transfer-with-business.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/FirmTransferWithBusiness.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 23 | 1 | 1 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Geprüft wird das Verbot der isolierten Firmenveräußerung, einschließlich der Zuordnung des veräußerten Betriebs zu Firma und Erwerber.
+- Ein entfallendes Verbot nach § 23 HGB ersetzt weder die Einwilligung nach § 22 HGB noch weitere Regeln für die Wirksamkeit des Geschäfts.
+- Die Zulässigkeit einer befristeten Gestattung oder Doppelverwendung ist außerhalb der Frage nach einer isolierten Firmenveräußerung eigenständig zu beurteilen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 17 (§ 17 Abs. 1 HGB, Name des Kaufmanns), § 22 (§ 22 Abs. 1 HGB, Fortführung bei Geschäftserwerb). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- BGH, Beschluss vom 26. November 2019 – II ZB 21/17, Entscheidungsabdruck DNotI, II ZB 21/17, Rn. 19, Verbot der Leerübertragung und vorübergehende Weiternutzung für die Abwicklung. [Archiv](../sources/originals/bgh-ii-zb-21-17/II_ZB_21-17.pdf) · [Gericht](https://www.dnoti.de/download/?cHash=2ff76ebd49641c5919504402947668fe&tx_dnotionlineplusapi_download%5Bnodeid%5D=0cdb6ca3-3257-4924-b679-1c79eeca1a89)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-firm-transfer-firm-only` | Der Inhaber veräußert den Firmennamen und behält das Handelsgeschäft. | Die isolierte Veräußerung der Firma ist nach § 23 HGB unzulässig | 0 | 0 |
+| `hgb-firm-transfer-firm-and-associated-business` | Die Firma wird mit dem Handelsgeschäft an dieselbe Person veräußert. | — | 1 | 0 |
+| `hgb-firm-transfer-different-business-bundled` | Eine andere Niederlassung ohne Zuordnung zur geprüften Firma soll übertragen werden. | Die isolierte Veräußerung der Firma ist nach § 23 HGB unzulässig | 0 | 0 |
+| `hgb-firm-transfer-different-recipients` | Der Erwerber der Firma und der Erwerber des zugehörigen Handelsgeschäfts sind verschieden. | Die isolierte Veräußerung der Firma ist nach § 23 HGB unzulässig | 0 | 0 |
+| `hgb-firm-transfer-inventory-without-business` | Mit der Firma wechseln einzelne Vermögensgegenstände ohne den Kern des betriebenen Geschäfts. | Die isolierte Veräußerung der Firma ist nach § 23 HGB unzulässig | 0 | 0 |
+| `hgb-firm-transfer-other-identifier` | Gegenstand der Übertragung ist ein reines Produktkennzeichen. | — | 1 | 0 |
+| `hgb-firm-transfer-temporary-winding-down-permission` | Der Erwerber gestattet eine vorübergehende Nutzung zur Abwicklung ohne Übertragung des Firmenrechts. | — | 1 | 0 |
+| `hgb-firm-transfer-bundle-open` | Ob das unter dieser Firma geführte Handelsgeschäft mitübertragen wird, bleibt offen. | — | 0 | 1 |
+| `hgb-firm-transfer-type-unresolved` | Die Vereinbarung lässt offen, ob das Recht übertragen oder seine Nutzung gestattet werden soll. | — | 0 | 1 |
+| `hgb-firm-transfer-same-trader` | Eine interne Neuordnung lässt den Inhaber des Handelsgeschäfts und der Firma unverändert. | — | 1 | 0 |
 
 ## Inländische Zweigniederlassungen ausländischer Kapitalgesellschaften nach § 13e HGB
 

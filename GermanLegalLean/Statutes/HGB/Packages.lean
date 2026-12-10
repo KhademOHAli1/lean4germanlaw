@@ -32,6 +32,7 @@ import GermanLegalLean.Statutes.HGB.FirmNameCriteriaCases
 import GermanLegalLean.Statutes.HGB.FirmLegalForm
 import GermanLegalLean.Statutes.HGB.FirmContinuationOnNameChange
 import GermanLegalLean.Statutes.HGB.FirmContinuationOnAcquisition
+import GermanLegalLean.Statutes.HGB.FirmTransferWithBusiness
 
 namespace GermanLegalLean.HGB
 
@@ -49,6 +50,6 @@ def packages : List BGB.Package :=
    ForeignCompanyBranchRegistration.package, ForeignCapitalCompanyBranch.package, ForeignStockCompanyBranch.package, ForeignLimitedCompanyBranch.package,
    DomesticSeatRelocation.package, CommercialRegisterCoercion.package, CommercialRegisterPublicity.package,
    PublicServiceOnCompanies.package, RegistrationByJudgment.package, CommercialFirm.package, FirmNameCriteria.package, FirmLegalForm.package,
-   FirmContinuationOnNameChange.package, FirmContinuationOnAcquisition.package]
+   FirmContinuationOnNameChange.package, FirmContinuationOnAcquisition.package, FirmTransferWithBusiness.package]
 
 end GermanLegalLean.HGB

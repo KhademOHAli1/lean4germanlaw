@@ -79,6 +79,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 22 prüft den Erwerb des bestehenden Handelsgeschäfts unter Lebenden oder von Todes wegen, die wirksame ausdrückliche Zustimmung des bisherigen Inhabers oder der verfügungsbefugten Erben und die Fortführung mit oder ohne Nachfolgezusatz. Die entsprechende Anwendung erfasst Pacht, Nießbrauch und vergleichbare wirksame Überlassungen. Die Gegenproben betreffen Einzelgegenstände ohne Betrieb, einen anderen Erwerber und einen Nachfolgezusatz trotz fehlender Einwilligung in die Fortführung durch den Pächter. [Quellenakte](../sources/hgb-packages/firm-continuation-on-acquisition.json) · [BGH, II ZB 21/17](../sources/originals/bgh-ii-zb-21-17/II_ZB_21-17.pdf)
 
+§ 23 prüft, ob die Firma isoliert veräußert wird. Mitübertragung setzt das konkret zugeordnete Handelsgeschäft und denselben Erwerber voraus. Die Fälle unterscheiden den Übergang einzelner Vermögensgegenstände und eine vorübergehende Nutzungsgestattung zur Abwicklung. [Quellenakte](../sources/hgb-packages/firm-transfer-with-business.json) · [BGH, II ZB 21/17, Rn. 19](../sources/originals/bgh-ii-zb-21-17/II_ZB_21-17.pdf)
+
 ## Aufrufe
 
 ```bash

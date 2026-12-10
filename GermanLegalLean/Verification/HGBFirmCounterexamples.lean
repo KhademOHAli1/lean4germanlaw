@@ -3,6 +3,7 @@ import GermanLegalLean.Statutes.HGB.FirmNameCriteriaCases
 import GermanLegalLean.Statutes.HGB.FirmLegalForm
 import GermanLegalLean.Statutes.HGB.FirmContinuationOnNameChange
 import GermanLegalLean.Statutes.HGB.FirmContinuationOnAcquisition
+import GermanLegalLean.Statutes.HGB.FirmTransferWithBusiness
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -104,5 +105,19 @@ theorem section_twenty_two_a_successor_suffix_does_not_replace_permission_for_th
 #print axioms section_twenty_two_consent_cannot_make_an_assets_only_transfer_a_business_sale
 #print axioms section_twenty_two_another_acquirer_cannot_rely_on_the_named_acquirers_consent
 #print axioms section_twenty_two_a_successor_suffix_does_not_replace_permission_for_the_lease
+
+open FirmTransferWithBusiness
+open FirmTransferWithBusiness.Examples
+
+theorem section_twenty_three_the_transferees_identity_links_the_firm_and_business :
+    together.transfersBusinessWithFirm.established ∧ otherAcquirer.transfersBusinessWithFirm.established false ∧
+    otherAcquirer.isolatedTransferProhibited.established := by decide
+
+theorem section_twenty_three_a_temporary_permission_does_not_transfer_the_firm_right :
+    isolated.disposition.alienatesFirm.established ∧ transitionalPermission.disposition.alienatesFirm.established false ∧
+    transitionalPermission.isolatedTransferProhibited.established false := by decide
+
+#print axioms section_twenty_three_the_transferees_identity_links_the_firm_and_business
+#print axioms section_twenty_three_a_temporary_permission_does_not_transfer_the_firm_right
 
 end GermanLegalLean.HGB.Verification
