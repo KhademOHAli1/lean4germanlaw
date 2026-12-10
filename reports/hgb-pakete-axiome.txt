@@ -2340,6 +2340,12 @@ gllRule GermanLegalLean.HGB.SilentPartnershipAnnual.Review.replenishmentCents : 
 gllRule GermanLegalLean.HGB.SilentPartnershipAnnual.Review.retentionIncreasesByAgreement : Unit
 gllRule GermanLegalLean.HGB.SilentPartnershipAnnual.Review.retentionWithoutIncrease : Unit
 gllRule GermanLegalLean.HGB.SilentPartnershipAnnual.Review.unwithdrawnProfitCents : Unit
+gllRule GermanLegalLean.HGB.SilentPartnershipInformation.Clause.ineffective : Unit
+gllRule GermanLegalLean.HGB.SilentPartnershipInformation.MembershipNeed.required : Unit
+gllRule GermanLegalLean.HGB.SilentPartnershipInformation.Relationship.scope : Unit
+gllRule GermanLegalLean.HGB.SilentPartnershipInformation.Request.annualCopy : Unit
+gllRule GermanLegalLean.HGB.SilentPartnershipInformation.Request.inspectSupportingRecords : Unit
+gllRule GermanLegalLean.HGB.SilentPartnershipInformation.Request.managementInformation : Unit
 gllRule GermanLegalLean.HGB.SilentPartnershipSharing.Terms.appropriateShareControls : Unit
 gllRule GermanLegalLean.HGB.SilentPartnershipSharing.Terms.effectiveFraction : Unit
 gllRule GermanLegalLean.HGB.SilentPartnershipSharing.Terms.mayExcludeLoss : Unit
@@ -2385,6 +2391,14 @@ gllProof
   GermanLegalLean.HGB.SilentPartnershipAnnual.Examples.payout_applies_to_the_proven_profit_share_remaining_after_loss_coverage : Unit
 gllProof
   GermanLegalLean.HGB.SilentPartnershipAnnual.Examples.unwithdrawn_profit_changes_contribution_only_under_an_effective_agreement : Unit
+gllProof
+  GermanLegalLean.HGB.SilentPartnershipInformation.Examples.copy_is_owed_to_entitled_silent_partner_by_business_owner : Unit
+gllProof
+  GermanLegalLean.HGB.SilentPartnershipInformation.Examples.inspection_requires_records_related_to_verifying_annual_statements : Unit
+gllProof
+  GermanLegalLean.HGB.SilentPartnershipInformation.Examples.necessary_membership_information_does_not_require_mismanagement : Unit
+gllProof
+  GermanLegalLean.HGB.SilentPartnershipInformation.Examples.statutory_rights_cannot_be_excluded_or_restricted_impermissibly : Unit
 gllProof
   GermanLegalLean.HGB.SilentPartnershipSharing.Examples.agreed_loss_exclusion_can_yield_zero_without_excluding_profit : Unit
 gllProof
@@ -2491,6 +2505,22 @@ gllProof
  Quot.sound]
 'GermanLegalLean.HGB.SilentPartnershipAnnual.Review.retentionWithoutIncrease' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.SilentPartnershipAnnual.Review.unwithdrawnProfitCents' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipInformation.Clause.ineffective' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipInformation.Examples.copy_is_owed_to_entitled_silent_partner_by_business_owner' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipInformation.Examples.inspection_requires_records_related_to_verifying_annual_statements' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipInformation.Examples.necessary_membership_information_does_not_require_mismanagement' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipInformation.Examples.statutory_rights_cannot_be_excluded_or_restricted_impermissibly' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipInformation.MembershipNeed.required' does not depend on any axioms
+'GermanLegalLean.HGB.SilentPartnershipInformation.Relationship.scope' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipInformation.Request.annualCopy' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipInformation.Request.inspectSupportingRecords' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipInformation.Request.managementInformation' depends on axioms: [propext,
+ Quot.sound]
 'GermanLegalLean.HGB.SilentPartnershipSharing.Examples.agreed_loss_exclusion_can_yield_zero_without_excluding_profit' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.SilentPartnershipSharing.Examples.profit_exclusion_is_not_enforceable_and_no_replacement_fraction_is_presumed' depends on axioms: [propext,

@@ -1,3 +1,4 @@
+import GermanLegalLean.Statutes.HGB.SilentPartnershipInformationCases
 import GermanLegalLean.Statutes.HGB.SilentPartnershipAnnualCases
 import GermanLegalLean.Statutes.HGB.SilentPartnershipSharingCases
 import GermanLegalLean.Statutes.HGB.SilentPartnershipCases
@@ -68,5 +69,25 @@ theorem section_two_hundred_thirty_two_capitalisation_differs_from_retention :
 #print axioms section_two_hundred_thirty_two_capitalisation_differs_from_retention
 
 end SilentPartnershipAnnual
+
+section SilentPartnershipInformation
+
+open SilentPartnershipInformation.Examples
+
+theorem section_two_hundred_thirty_three_retains_copy_without_inspection_of_unrelated_documents :
+    (request.annualCopy accounts).established ∧
+    (request.inspectSupportingRecords accounts .no).established false ∧
+    (request.managementInformation .yes ordinary).established := by decide
+
+theorem section_two_hundred_thirty_three_right_and_clauses_are_assessed_against_the_business_owner :
+    (wrongRespondent.managementInformation .yes mismanagement).established false ∧
+    (normalScheduling.ineffective request).established false ∧
+    (restriction.ineffective request).established ∧
+    !(disputedRestriction.ineffective request).established false := by decide
+
+#print axioms section_two_hundred_thirty_three_retains_copy_without_inspection_of_unrelated_documents
+#print axioms section_two_hundred_thirty_three_right_and_clauses_are_assessed_against_the_business_owner
+
+end SilentPartnershipInformation
 
 end GermanLegalLean.HGB.Verification

@@ -344,3 +344,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_two_hundred_thirty_two_capitalisation_differs_from_retention' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_two_hundred_thirty_three_retains_copy_without_inspection_of_unrelated_documents' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_two_hundred_thirty_three_right_and_clauses_are_assessed_against_the_business_owner' depends on axioms: [propext,
+ Quot.sound]

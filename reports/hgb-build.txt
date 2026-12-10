@@ -174,3 +174,5 @@ Prüfdatum 2026-12-10. § 230 HGB. Der inkrementelle Prüflauf bestätigt 61 Nor
 Prüfdatum 2026-12-10. § 231 HGB. Der inkrementelle Prüflauf bestätigt 62 Normpakete, 235 Lean-Nachweise, 1647 ausgeführte Fälle und 170 gesonderte Gegenproben. Die Prüfung umfasst 14 neue Fälle und zwei neue Gegenproben zu den Voraussetzungen der gesetzlichen Quotenbestimmung und den Grenzen des Verlust- und Gewinnausschlusses.
 
 Prüfdatum 2026-12-10. § 232 HGB. Der inkrementelle Prüflauf bestätigt 63 Normpakete, 241 Lean-Nachweise, 1668 ausgeführte Fälle und 173 gesonderte Gegenproben. Das Paket umfasst 21 neue Fälle mit gestützten, widerlegten und offenen Befunden sowie 3 neue Gegenproben.
+
+Prüfdatum 2026-12-10. § 233 HGB. Der inkrementelle Prüflauf bestätigt 64 Normpakete, 245 Lean-Nachweise, 1686 ausgeführte Fälle und 175 gesonderte Gegenproben. Das Paket umfasst 18 neue Fälle mit gestützten, widerlegten und offenen Befunden sowie 2 neue Gegenproben.

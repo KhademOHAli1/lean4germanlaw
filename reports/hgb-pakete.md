@@ -2,16 +2,16 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-63 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 400 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 63 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 63 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+64 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 404 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 64 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 64 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 241 Beweisterme und 708 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1668 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 245 Beweisterme und 714 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1686 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 400 der 400 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 404 der 404 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
-| 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 3 | 71 |
+| 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 4 | 70 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
 | 5 · Seehandel | 144 | 0 | 144 |
@@ -3217,6 +3217,49 @@ Für 400 der 400 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-silent-partnership-annual-loss-share-disputed` | Die Parteien streiten über die anzuwendende Verlustquote. | Gewinn und Verlust sind zum Schluss des bezeichneten Geschäftsjahrs zu berechnen · Der spätere Verlust begründet keine Pflicht zur Rückzahlung des bereits bezogenen Gewinns | 4 | 1 |
 | `hgb-silent-partnership-annual-ledger-open` | Die Beträge der gezahlten und rückständigen Einlage sind noch nicht nachgewiesen. | Gewinn und Verlust sind zum Schluss des bezeichneten Geschäftsjahrs zu berechnen | 4 | 2 |
 | `hgb-silent-partnership-annual-inconsistent-ledger` | Der angegebene frühere Verlust übersteigt bereits die ganze Einlage. | Gewinn und Verlust sind zum Schluss des bezeichneten Geschäftsjahrs zu berechnen · Der spätere Verlust begründet keine Pflicht zur Rückzahlung des bereits bezogenen Gewinns | 5 | 0 |
+
+## Informationsrecht des stillen Gesellschafters nach §§ 233, 166 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/silent-partnership-information.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/SilentPartnershipInformationCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 233 | 4 | 4 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Zugehörigkeit zur stillen Gesellschaft und der richtige Inhaber sind Tatsacheneingaben. In der Abwicklung fortbestehende Befugnisse bedürfen einer eigenen Feststellung.
+- Aufstellungspflichten, konkrete Unterlagen, Erforderlichkeit, praktische Modalitäten und die Auslegung einzelner Vertragsklauseln werden außerhalb der Regeln festgestellt.
+- Die Regeln betreffen das handelsrechtliche Informationsrecht. Vertragliche Zusatzrechte und die prozessuale Durchsetzung werden gesondert beurteilt.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 166 (§ 166 Abs. 1 Satz 1 und 2, Abs. 2 HGB, Umfang und zwingender Schutz der Informationsrechte), § 230 (§ 230 Abs. 1 HGB, Zuordnung der stillen Beteiligung zum Handelsgeschäft), § 242 (§ 242 Abs. 3 und 4 HGB, Gegenstand des Jahresabschlusses und Ausnahme für bestimmte Einzelkaufleute). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 19/27635, Entwurf eines Gesetzes zur Modernisierung des Personengesellschaftsrechts, S. 259. [Archiv](../sources/originals/bt-drs-19-27635/1927635.pdf) · [Bundestag](https://dserver.bundestag.de/btd/19/276/1927635.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-silent-partnership-information-copy-and-inspection` | Der stille Gesellschafter verlangt vom Geschäftsinhaber den Jahresabschluss und zugehörige Buchungsunterlagen. | Der stille Gesellschafter kann vom Inhaber eine Abschrift des Jahresabschlusses verlangen · Der stille Gesellschafter darf zur Abschlussprüfung in die zugehörigen Unterlagen einsehen · Der stille Gesellschafter kann die erforderliche Auskunft verlangen | 1 | 0 |
+| `hgb-silent-partnership-information-third-party` | Ein Darlehensgeber ohne stille Beteiligung verlangt denselben Jahresabschluss. | — | 4 | 0 |
+| `hgb-silent-partnership-information-wrong-respondent` | Die Ansprüche werden gegen einen Mitarbeiter statt gegen die Inhaberin gerichtet. | — | 4 | 0 |
+| `hgb-silent-partnership-information-disputed-participation` | Ob eine stille Beteiligung mit Informationsberechtigung besteht, ist streitig. | — | 1 | 3 |
+| `hgb-silent-partnership-information-different-accounts` | Verlangt wird ein Abschluss ohne Bezug zu der Beteiligung. | Der stille Gesellschafter kann die erforderliche Auskunft verlangen | 3 | 0 |
+| `hgb-silent-partnership-information-account-classification-open` | Ob die angeforderten Unterlagen ein einschlägiger Jahresabschluss sind, ist offen. | Der stille Gesellschafter kann die erforderliche Auskunft verlangen | 1 | 2 |
+| `hgb-silent-partnership-information-unrelated-records` | Die zusätzlich verlangten Unterlagen gehören nicht zur Prüfung des Jahresabschlusses. | Der stille Gesellschafter kann vom Inhaber eine Abschrift des Jahresabschlusses verlangen · Der stille Gesellschafter kann die erforderliche Auskunft verlangen | 2 | 0 |
+| `hgb-silent-partnership-information-records-open` | Der Bezug der verlangten Unterlagen zur Abschlussprüfung ist ungeklärt. | Der stille Gesellschafter kann vom Inhaber eine Abschrift des Jahresabschlusses verlangen · Der stille Gesellschafter kann die erforderliche Auskunft verlangen | 1 | 1 |
+| `hgb-silent-partnership-information-ordinary-membership-information` | Die Auskunft ist für die Ausübung eines Mitgliedschaftsrechts erforderlich. | Der stille Gesellschafter kann vom Inhaber eine Abschrift des Jahresabschlusses verlangen · Der stille Gesellschafter darf zur Abschlussprüfung in die zugehörigen Unterlagen einsehen · Der stille Gesellschafter kann die erforderliche Auskunft verlangen | 1 | 0 |
+| `hgb-silent-partnership-information-mismanagement` | Begründete Anzeichen unredlicher Geschäftsführung machen die einschlägige Auskunft erforderlich. | Der stille Gesellschafter kann vom Inhaber eine Abschrift des Jahresabschlusses verlangen · Der stille Gesellschafter darf zur Abschlussprüfung in die zugehörigen Unterlagen einsehen · Der stille Gesellschafter kann die erforderliche Auskunft verlangen | 1 | 0 |
+| `hgb-silent-partnership-information-unsupported-speculation` | Es gibt keine Anhaltspunkte für den behaupteten Verdacht. Die Auskunft wird nur deswegen verlangt. | Der stille Gesellschafter kann vom Inhaber eine Abschrift des Jahresabschlusses verlangen · Der stille Gesellschafter darf zur Abschlussprüfung in die zugehörigen Unterlagen einsehen | 2 | 0 |
+| `hgb-silent-partnership-information-inquiry-unrelated-to-suspicion` | Die begehrte Information dient der Prüfung des begründeten Verdachts nicht. | Der stille Gesellschafter kann vom Inhaber eine Abschrift des Jahresabschlusses verlangen · Der stille Gesellschafter darf zur Abschlussprüfung in die zugehörigen Unterlagen einsehen | 2 | 0 |
+| `hgb-silent-partnership-information-unrelated-matter` | Die Information betrifft eine private Angelegenheit außerhalb der stillen Gesellschaft. | Der stille Gesellschafter kann vom Inhaber eine Abschrift des Jahresabschlusses verlangen · Der stille Gesellschafter darf zur Abschlussprüfung in die zugehörigen Unterlagen einsehen | 2 | 0 |
+| `hgb-silent-partnership-information-information-not-needed` | Die Auskunft ist zur Wahrnehmung von Mitgliedschaftsrechten nicht erforderlich. | Der stille Gesellschafter kann vom Inhaber eine Abschrift des Jahresabschlusses verlangen · Der stille Gesellschafter darf zur Abschlussprüfung in die zugehörigen Unterlagen einsehen | 2 | 0 |
+| `hgb-silent-partnership-information-necessity-open` | Ob die Information für das benannte Mitgliedschaftsrecht erforderlich ist, steht noch nicht fest. | Der stille Gesellschafter kann vom Inhaber eine Abschrift des Jahresabschlusses verlangen · Der stille Gesellschafter darf zur Abschlussprüfung in die zugehörigen Unterlagen einsehen | 1 | 1 |
+| `hgb-silent-partnership-information-exclusion` | Der Gesellschaftsvertrag schließt das Recht auf Abschrift des Jahresabschlusses aus. | Der stille Gesellschafter kann vom Inhaber eine Abschrift des Jahresabschlusses verlangen · Der stille Gesellschafter darf zur Abschlussprüfung in die zugehörigen Unterlagen einsehen · Der stille Gesellschafter kann die erforderliche Auskunft verlangen · Die ausschließende oder gesetzeswidrig beschränkende Vertragsklausel ist unwirksam | 0 | 0 |
+| `hgb-silent-partnership-information-impermissible-limitation` | Eine Vertragsklausel beschränkt das erforderliche Auskunftsrecht entgegen dem Gesetz. | Der stille Gesellschafter kann vom Inhaber eine Abschrift des Jahresabschlusses verlangen · Der stille Gesellschafter darf zur Abschlussprüfung in die zugehörigen Unterlagen einsehen · Der stille Gesellschafter kann die erforderliche Auskunft verlangen · Die ausschließende oder gesetzeswidrig beschränkende Vertragsklausel ist unwirksam | 0 | 0 |
+| `hgb-silent-partnership-information-limitation-disputed` | Die Parteien streiten über den beschränkenden Inhalt einer Klausel. | Der stille Gesellschafter kann vom Inhaber eine Abschrift des Jahresabschlusses verlangen · Der stille Gesellschafter darf zur Abschlussprüfung in die zugehörigen Unterlagen einsehen · Der stille Gesellschafter kann die erforderliche Auskunft verlangen | 0 | 1 |
 
 ## Gewinn- und Verlustbeteiligung der stillen Gesellschafter nach § 231 HGB
 

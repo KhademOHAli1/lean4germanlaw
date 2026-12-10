@@ -143,6 +143,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 232 prüft den Jahresabschluss der Beteiligung, den auszahlbaren Gewinnanteil, die begrenzte Verlustbeteiligung, die Deckung früherer Verluste und die vereinbarte Einlageerhöhung aus nicht erhobenem Gewinn. [Quellenakte](../sources/hgb-packages/silent-partnership-annual.json) · [BFH, I R 62/08](../sources/originals/bfh-i-r-62-08/entscheidung.pdf#page=3)
 
+§ 233 wendet § 166 HGB auf die stille Gesellschaft an. Das Paket prüft die Abschrift des Jahresabschlusses, die Einsicht in zugehörige Geschäftsunterlagen, die für Mitgliedschaftsrechte erforderliche Auskunft sowie die Wirksamkeit vertraglicher Einschränkungen. Der Inhaber des Handelsgeschäfts ist Anspruchsgegner. [Quellenakte](../sources/hgb-packages/silent-partnership-information.json) · [BT-Drs. 19/27635, S. 259](../sources/originals/bt-drs-19-27635/1927635.pdf#page=259)
+
 ## Aufrufe
 
 ```bash
