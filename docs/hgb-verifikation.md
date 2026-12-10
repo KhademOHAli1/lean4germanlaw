@@ -149,6 +149,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 348 HGB sperrt die Herabsetzung nach § 343 BGB bei einem betrieblichen Strafversprechen des Kaufmanns. Ein außerordentliches Missverhältnis kann gesondert nach § 242 BGB geprüft werden. [Quellenakte](../sources/hgb-packages/commercial-penalty-reduction.json)
 
+§ 349 HGB unterscheidet Handelsbürgschaft und kaufmännischen Kreditauftrag. Die Ausnahme nach § 303 Abs. 3 AktG und die allgemeinen Voraussetzungen der Einrede werden unabhängig geprüft. [Quellenakte](../sources/hgb-packages/commercial-guarantee-defence.json)
+
 ## Aufrufe
 
 ```bash

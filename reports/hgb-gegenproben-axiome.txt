@@ -352,3 +352,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_348_extraordinary_control_needs_no_application_for_ordinary_reduction' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_349_lack_of_an_existing_obligation_defeats_both_findings' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_349_open_commercial_character_matters_only_after_the_aktg_exception' depends on axioms: [propext,
+ Quot.sound]

@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-66 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 399 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 66 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 66 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+67 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 401 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 67 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 67 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 245 Beweisterme und 713 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1686 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 248 Beweisterme und 716 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1696 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 399 der 399 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 401 der 401 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 6 | 144 |
+| 4 · Handelsgeschäfte | 150 | 7 | 143 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -409,6 +409,38 @@ Für 399 der 399 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commercial-firm-brand-as-defendant` | Ein bloßes Produktkennzeichen wird als Beklagtenbezeichnung verwendet. | — | 1 | 0 |
 | `hgb-commercial-firm-former-owner-as-defendant` | Bezeichnet ist die aktuelle Firma, der behauptete Beklagte war jedoch ihr früherer Inhaber. | — | 1 | 0 |
 | `hgb-commercial-firm-defendant-identified-otherwise` | Die Klageschrift samt Anlagen bezeichnet inhaltlich eine andere Person. | — | 1 | 0 |
+
+## Einrede der Vorausklage nach § 349 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-guarantee-defence.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialGuaranteeDefenceCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 349 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Bürgschaft und Haftung aus Kreditauftrag nach § 778 BGB sowie die Anwendbarkeit des § 303 Abs. 3 AktG werden für die geprüfte Haftung als Sachverhalte vorgegeben.
+- Versuchte Vollstreckung, weitere Ausschluss- und Rückausnahmetatbestände sowie die Hemmung der Verjährung werden nicht einzeln modelliert. Die allgemeine Verfügbarkeit der Einrede aus §§ 771 bis 773 BGB ist eine gesonderte Eingabe.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 343 (§ 343 Abs. 1 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 771 (§ 771 Satz 1 BGB), § 772 (§ 772 Abs. 1 BGB), § 773 (§ 773 Abs. 1 und 2 BGB), § 778 (§ 778 BGB). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+- AktG § 303 (§ 303 Abs. 3 Sätze 1 und 2 AktG). [Archiv](../sources/originals/aktg-gii-xml-20261202-215523/aktg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/aktg/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commercial-guarantee-defence-commercial-guarantee` | Ein Kaufmann übernimmt eine wirksame Bürgschaft in seinem Handelsgewerbe. | Die Handelsbürgschaft schließt die Einrede der Vorausklage aus | 2 | 0 |
+| `hgb-commercial-guarantee-defence-commercial-credit-order` | Ein Kaufmann haftet aus einem in seinem Handelsgewerbe erteilten Kreditauftrag. | Der kaufmännische Kreditauftrag schließt die Einrede der Vorausklage aus | 2 | 0 |
+| `hgb-commercial-guarantee-defence-private-guarantee` | Der Kaufmann übernimmt die Bürgschaft außerhalb seines Handelsgewerbes. | Der Bürge kann im geprüften Fall die Einrede der Vorausklage erheben | 2 | 0 |
+| `hgb-commercial-guarantee-defence-private-credit-order` | Der Kaufmann erteilt den Kreditauftrag außerhalb seines Handelsgewerbes. | Der Bürge kann im geprüften Fall die Einrede der Vorausklage erheben | 2 | 0 |
+| `hgb-commercial-guarantee-defence-aktg-security` | Ein Bürge wird nach § 303 Abs. 3 AktG anstelle einer Sicherheitsleistung gestellt. | Der Bürge kann im geprüften Fall die Einrede der Vorausklage erheben | 2 | 0 |
+| `hgb-commercial-guarantee-defence-other-statutory-exclusion` | Die Bürgschaft fällt unter § 303 Abs. 3 AktG. Ein Ausschlussgrund nach dem BGB liegt vor. | — | 3 | 0 |
+| `hgb-commercial-guarantee-defence-other-basis` | Die geprüfte Haftung beruht weder auf Bürgschaft noch auf Kreditauftrag. | — | 3 | 0 |
+| `hgb-commercial-guarantee-defence-no-guarantee-obligation` | Eine Haftung als Bürge ist aus dem erklärten Geschäft nicht entstanden. | — | 3 | 0 |
+| `hgb-commercial-guarantee-defence-basis-open` | Der rechtliche Grund der vermuteten Bürgenhaftung ist offen. | — | 0 | 3 |
+| `hgb-commercial-guarantee-defence-aktg-exception-open` | Ob die Bürgschaft nach § 303 Abs. 3 AktG anstelle einer Sicherheit gestellt wurde, ist ungeklärt. | — | 1 | 2 |
 
 ## Vertragsstrafen im Handelsgewerbe nach § 348 HGB
 
