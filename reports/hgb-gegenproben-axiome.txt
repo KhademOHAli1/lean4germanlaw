@@ -354,3 +354,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_two_hundred_thirty_four_timing_of_dissolution_and_death_are_separate' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_two_hundred_thirty_five_close_counts_annual_rights_before_final_account' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_two_hundred_thirty_five_cutoff_distinguishes_same_day_events' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_two_hundred_thirty_five_nonbusiness_deal_supports_no_annual_claim' depends on axioms: [propext,
+ Quot.sound]

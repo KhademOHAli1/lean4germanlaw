@@ -147,6 +147,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 234 prüft anhand von §§ 132 und 133 HGB die ordentliche und außerordentliche Kündigung durch Gesellschafter, die Kündigung durch Privatgläubiger des stillen Gesellschafters und den Fortbestand beim Tod des stillen Gesellschafters. Die Fälle unterscheiden Kündigungserklärung, Fristablauf zum Geschäftsjahresende, Schadensersatz wegen Kündigung zur Unzeit und vertragliche Einschränkungen. [Quellenakte](../sources/hgb-packages/silent-partnership-termination.json) · [BT-Drs. 19/27635, S. 259–260](../sources/originals/bt-drs-19-27635/1927635.pdf#page=259)
 
+§ 235 prüft die Auseinandersetzung nach Auflösung, die Zahlung eines fälligen Guthabens in Geld, die Abwicklung schwebender Betriebsgeschäfte und die daraus folgenden Rechte zum Geschäftsjahresschluss. [Quellenakte](../sources/hgb-packages/silent-partnership-settlement.json) · [BGH, II ZR 140/15](../sources/originals/bgh-ii-zr-140-15/entscheidung.html#rd_16) · [OLG Köln, 18 U 204/13](../sources/originals/olg-koeln-18-u-204-13/entscheidung.html)
+
 ## Aufrufe
 
 ```bash

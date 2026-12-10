@@ -2324,10 +2324,6 @@ gllRule GermanLegalLean.HGB.ShopAuthority.Review.apparentReceiptAuthority : Unit
 gllRule GermanLegalLean.HGB.ShopAuthority.Review.apparentSaleAuthority : Unit
 gllRule GermanLegalLean.HGB.ShopAuthority.Review.relianceAllowed : Unit
 gllRule GermanLegalLean.HGB.ShopAuthority.Review.scope : Unit
-gllRule GermanLegalLean.HGB.SilentPartnership.Participation.inScope : Unit
-gllRule GermanLegalLean.HGB.SilentPartnership.Participation.mustContributeToProprietor : Unit
-gllRule GermanLegalLean.HGB.SilentPartnership.Performance.transfersToProprietor : Unit
-gllRule GermanLegalLean.HGB.SilentPartnership.Transaction.proprietorAloneThroughBusiness : Unit
 gllRule GermanLegalLean.HGB.SilentPartnershipAnnual.Ledger.contributionCents : Unit
 gllRule GermanLegalLean.HGB.SilentPartnershipAnnual.Review.calculationRequired : Unit
 gllRule GermanLegalLean.HGB.SilentPartnershipAnnual.Review.chargeableLossCents : Unit
@@ -2346,6 +2342,16 @@ gllRule GermanLegalLean.HGB.SilentPartnershipInformation.Relationship.scope : Un
 gllRule GermanLegalLean.HGB.SilentPartnershipInformation.Request.annualCopy : Unit
 gllRule GermanLegalLean.HGB.SilentPartnershipInformation.Request.inspectSupportingRecords : Unit
 gllRule GermanLegalLean.HGB.SilentPartnershipInformation.Request.managementInformation : Unit
+gllRule GermanLegalLean.HGB.SilentPartnershipSettlement.FinalBalance.creditPayableInMoney : Unit
+gllRule GermanLegalLean.HGB.SilentPartnershipSettlement.FiscalClose.afterDissolution : Unit
+gllRule GermanLegalLean.HGB.SilentPartnershipSettlement.FiscalClose.paymentMayBeDemanded : Unit
+gllRule GermanLegalLean.HGB.SilentPartnershipSettlement.PendingDeal.accountsMayBeDemanded : Unit
+gllRule GermanLegalLean.HGB.SilentPartnershipSettlement.PendingDeal.completedInSpan : Unit
+gllRule GermanLegalLean.HGB.SilentPartnershipSettlement.PendingDeal.informationMayBeDemanded : Unit
+gllRule GermanLegalLean.HGB.SilentPartnershipSettlement.PendingDeal.pendingAtDissolution : Unit
+gllRule GermanLegalLean.HGB.SilentPartnershipSettlement.PendingDeal.stillSharesInResult : Unit
+gllRule GermanLegalLean.HGB.SilentPartnershipSettlement.PendingDeal.windingUpRequired : Unit
+gllRule GermanLegalLean.HGB.SilentPartnershipSettlement.Review.settlementRequired : Unit
 gllRule GermanLegalLean.HGB.SilentPartnershipSharing.Terms.appropriateShareControls : Unit
 gllRule GermanLegalLean.HGB.SilentPartnershipSharing.Terms.effectiveFraction : Unit
 gllRule GermanLegalLean.HGB.SilentPartnershipSharing.Terms.mayExcludeLoss : Unit
@@ -2381,12 +2387,6 @@ gllProof
 gllProof GermanLegalLean.HGB.ShopAuthority.Examples.customary_sales_require_qualifying_premises_and_owner_assent : Unit
 gllProof GermanLegalLean.HGB.ShopAuthority.Examples.knowledge_or_chargeable_ignorance_defeats_apparent_authority : Unit
 gllProof
-  GermanLegalLean.HGB.SilentPartnership.Examples.business_transactions_bind_only_proprietor_under_silent_participation : Unit
-gllProof
-  GermanLegalLean.HGB.SilentPartnership.Examples.performance_transfers_the_promised_asset_into_the_right_proprietors_assets : Unit
-gllProof
-  GermanLegalLean.HGB.SilentPartnership.Examples.undertaking_requires_distinct_investor_and_qualifying_business : Unit
-gllProof
   GermanLegalLean.HGB.SilentPartnershipAnnual.Examples.a_subsequent_loss_does_not_require_repayment_of_received_profit : Unit
 gllProof
   GermanLegalLean.HGB.SilentPartnershipAnnual.Examples.allocation_to_prior_loss_precedes_any_payout_and_is_limited_to_the_deficit : Unit
@@ -2406,6 +2406,16 @@ gllProof
   GermanLegalLean.HGB.SilentPartnershipInformation.Examples.necessary_membership_information_does_not_require_mismanagement : Unit
 gllProof
   GermanLegalLean.HGB.SilentPartnershipInformation.Examples.statutory_rights_cannot_be_excluded_or_restricted_impermissibly : Unit
+gllProof
+  GermanLegalLean.HGB.SilentPartnershipSettlement.Examples.dissolution_establishes_settlement_but_only_a_due_credit_requires_money_payment : Unit
+gllProof
+  GermanLegalLean.HGB.SilentPartnershipSettlement.Examples.fiscal_close_requires_accounts_for_newly_completed_deals_and_only_pays_credit : Unit
+gllProof
+  GermanLegalLean.HGB.SilentPartnershipSettlement.Examples.information_concerns_deals_still_pending_at_the_fiscal_cutoff : Unit
+gllProof
+  GermanLegalLean.HGB.SilentPartnershipSettlement.Examples.only_pending_deal_results_enter_continued_participation : Unit
+gllProof
+  GermanLegalLean.HGB.SilentPartnershipSettlement.Examples.pending_deals_require_existing_open_third_party_business_at_dissolution : Unit
 gllProof
   GermanLegalLean.HGB.SilentPartnershipSharing.Examples.agreed_loss_exclusion_can_yield_zero_without_excluding_profit : Unit
 gllProof
@@ -2479,18 +2489,6 @@ gllProof
 'GermanLegalLean.HGB.ShopAuthority.Review.apparentSaleAuthority' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.ShopAuthority.Review.relianceAllowed' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.ShopAuthority.Review.scope' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.SilentPartnership.Examples.business_transactions_bind_only_proprietor_under_silent_participation' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.SilentPartnership.Examples.performance_transfers_the_promised_asset_into_the_right_proprietors_assets' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.SilentPartnership.Examples.undertaking_requires_distinct_investor_and_qualifying_business' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.SilentPartnership.Participation.inScope' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.SilentPartnership.Participation.mustContributeToProprietor' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.SilentPartnership.Performance.transfersToProprietor' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.SilentPartnership.Transaction.proprietorAloneThroughBusiness' depends on axioms: [propext,
- Quot.sound]
 'GermanLegalLean.HGB.SilentPartnershipAnnual.Examples.a_subsequent_loss_does_not_require_repayment_of_received_profit' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.SilentPartnershipAnnual.Examples.allocation_to_prior_loss_precedes_any_payout_and_is_limited_to_the_deficit' depends on axioms: [propext,
@@ -2534,6 +2532,32 @@ gllProof
  Quot.sound]
 'GermanLegalLean.HGB.SilentPartnershipInformation.Request.managementInformation' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipSettlement.Examples.dissolution_establishes_settlement_but_only_a_due_credit_requires_money_payment' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipSettlement.Examples.fiscal_close_requires_accounts_for_newly_completed_deals_and_only_pays_credit' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipSettlement.Examples.information_concerns_deals_still_pending_at_the_fiscal_cutoff' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipSettlement.Examples.only_pending_deal_results_enter_continued_participation' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipSettlement.Examples.pending_deals_require_existing_open_third_party_business_at_dissolution' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipSettlement.FinalBalance.creditPayableInMoney' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipSettlement.FiscalClose.afterDissolution' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipSettlement.FiscalClose.paymentMayBeDemanded' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipSettlement.PendingDeal.accountsMayBeDemanded' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipSettlement.PendingDeal.completedInSpan' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipSettlement.PendingDeal.informationMayBeDemanded' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipSettlement.PendingDeal.pendingAtDissolution' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipSettlement.PendingDeal.stillSharesInResult' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipSettlement.PendingDeal.windingUpRequired' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SilentPartnershipSettlement.Review.settlementRequired' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.SilentPartnershipSharing.Examples.agreed_loss_exclusion_can_yield_zero_without_excluding_profit' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.SilentPartnershipSharing.Examples.profit_exclusion_is_not_enforceable_and_no_replacement_fraction_is_presumed' depends on axioms: [propext,
@@ -2574,11 +2598,21 @@ gllProof
  Quot.sound]
 'GermanLegalLean.HGB.SilentPartnershipTermination.Notice.scope' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.SilentPartnershipTermination.Notice.whenComingOfAge' depends on axioms: [propext, Quot.sound]
+gllRule GermanLegalLean.HGB.SilentPartnership.Participation.inScope : Unit
+gllRule GermanLegalLean.HGB.SilentPartnership.Participation.mustContributeToProprietor : Unit
+gllRule GermanLegalLean.HGB.SilentPartnership.Performance.transfersToProprietor : Unit
+gllRule GermanLegalLean.HGB.SilentPartnership.Transaction.proprietorAloneThroughBusiness : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PenaltyReview.mayImpose : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.cessation : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.damagesPreserved : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.ProhibitionOrder.mayProceed : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.Use.unlawful : Unit
+gllProof
+  GermanLegalLean.HGB.SilentPartnership.Examples.business_transactions_bind_only_proprietor_under_silent_participation : Unit
+gllProof
+  GermanLegalLean.HGB.SilentPartnership.Examples.performance_transfers_the_promised_asset_into_the_right_proprietors_assets : Unit
+gllProof
+  GermanLegalLean.HGB.SilentPartnership.Examples.undertaking_requires_distinct_investor_and_qualifying_business : Unit
 gllProof
   GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.civil_claim_needs_direct_impact_and_is_independent_of_register_enforcement : Unit
 gllProof
@@ -2587,6 +2621,18 @@ gllProof
   GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.penalty_requires_effective_notice_resolution_of_objection_and_later_misuse : Unit
 gllProof
   GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.register_court_may_proceed_against_firm_use_without_entitlement : Unit
+'GermanLegalLean.HGB.SilentPartnership.Examples.business_transactions_bind_only_proprietor_under_silent_participation' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnership.Examples.performance_transfers_the_promised_asset_into_the_right_proprietors_assets' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnership.Examples.undertaking_requires_distinct_investor_and_qualifying_business' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnership.Participation.inScope' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SilentPartnership.Participation.mustContributeToProprietor' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.SilentPartnership.Performance.transfersToProprietor' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.SilentPartnership.Transaction.proprietorAloneThroughBusiness' depends on axioms: [propext,
+ Quot.sound]
 'GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.civil_claim_needs_direct_impact_and_is_independent_of_register_enforcement' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.independent_damages_can_remain_without_a_cessation_claim' depends on axioms: [propext,

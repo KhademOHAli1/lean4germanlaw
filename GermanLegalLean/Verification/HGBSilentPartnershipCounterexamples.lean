@@ -1,3 +1,4 @@
+import GermanLegalLean.Statutes.HGB.SilentPartnershipSettlementCases
 import GermanLegalLean.Statutes.HGB.SilentPartnershipTerminationCases
 import GermanLegalLean.Statutes.HGB.SilentPartnershipInformationCases
 import GermanLegalLean.Statutes.HGB.SilentPartnershipAnnualCases
@@ -116,5 +117,37 @@ theorem section_two_hundred_thirty_four_timing_of_dissolution_and_death_are_sepa
 #print axioms section_two_hundred_thirty_four_timing_of_dissolution_and_death_are_separate
 
 end SilentPartnershipTermination
+
+section SilentPartnershipSettlement
+
+open SilentPartnershipSettlement.Examples
+
+theorem section_two_hundred_thirty_five_close_counts_annual_rights_before_final_account :
+    (noAccount.creditPayableInMoney dissolved).established false ∧
+    (completed.accountsMayBeDemanded dissolved firstFiscalClose).established ∧
+    (firstFiscalClose.paymentMayBeDemanded dissolved [completed]).established ∧
+    (openDeal.informationMayBeDemanded dissolved firstFiscalClose).established := by decide
+
+theorem section_two_hundred_thirty_five_cutoff_distinguishes_same_day_events :
+    let laterThatDay := { atDissolution with second := 1 }
+    let prior := { openDeal with completed := .occurred atDissolution }
+    let subsequent := { openDeal with completed := .occurred laterThatDay }
+    (prior.windingUpRequired dissolved).established false ∧
+    (subsequent.windingUpRequired dissolved).established ∧
+    (subsequent.accountsMayBeDemanded dissolved firstFiscalClose).established ∧
+    (subsequent.informationMayBeDemanded dissolved firstFiscalClose).established false := by decide
+
+theorem section_two_hundred_thirty_five_nonbusiness_deal_supports_no_annual_claim :
+    let transaction := { openDeal.trade with partOfBusiness := .no }
+    let deal := { completed with trade := transaction }
+    (deal.stillSharesInResult dissolved).established false ∧
+    (deal.accountsMayBeDemanded dissolved firstFiscalClose).established false ∧
+    (firstFiscalClose.paymentMayBeDemanded dissolved [deal]).established false := by decide
+
+#print axioms section_two_hundred_thirty_five_close_counts_annual_rights_before_final_account
+#print axioms section_two_hundred_thirty_five_cutoff_distinguishes_same_day_events
+#print axioms section_two_hundred_thirty_five_nonbusiness_deal_supports_no_annual_claim
+
+end SilentPartnershipSettlement
 
 end GermanLegalLean.HGB.Verification
