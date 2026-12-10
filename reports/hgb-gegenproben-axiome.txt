@@ -376,3 +376,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.Storage475b.a_title_without_control_does_not_preserve_lien' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_475c_sollangaben_and_authentic_form_are_distinct' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_475c_integrity_alone_neither_proves_equivalence_nor_rulemaking_authority' depends on axioms: [propext,
+ Quot.sound]

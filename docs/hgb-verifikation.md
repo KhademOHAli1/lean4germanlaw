@@ -157,6 +157,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 475b erfasst gesicherte Forderungen aus dem Lagervertrag und anderen genannten Verträgen, Versicherungsforderungen und Begleitpapiere, den Schutz nach Indossament und den Fortbestand bei Besitz oder Verfügungsbefugnis. [Quellenakte](../sources/hgb-packages/storage-lien.json)
 
+§ 475c prüft Ausstellung nach Übernahme, Sollangaben, eigenhändige oder reproduzierte Unterschrift sowie die funktionsgleiche authentische und integre elektronische Aufzeichnung und den Umfang der Verordnungsermächtigung. [Quellenakte](../sources/hgb-packages/warehouse-receipt-issue.json)
+
 ## Aufrufe
 
 ```bash

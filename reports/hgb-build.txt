@@ -190,3 +190,5 @@ Prüfdatum 2026-12-10. § 475 HGB. Der inkrementelle Prüflauf bestätigt 69 Nor
 Prüfdatum 2026-12-10. § 475a HGB. Der inkrementelle Prüflauf bestätigt 70 Normpakete, 261 Lean-Nachweise, 1754 ausgeführte Fälle und 187 gesonderte Gegenproben. Alle inventarisierten Aussagen haben gestützte und widerlegte Fallbefunde. Das Paket enthält offene Fallbefunde.
 
 Prüfdatum 2026-12-10. § 475b HGB. Der inkrementelle Prüflauf bestätigt 71 Normpakete, 266 Lean-Nachweise, 1773 ausgeführte Fälle und 189 gesonderte Gegenproben. Alle inventarisierten Aussagen haben gestützte und widerlegte Fallbefunde. Das Paket enthält offene Fallbefunde.
+
+Prüfdatum 2026-12-10. § 475c HGB. Der inkrementelle Prüflauf bestätigt 72 Normpakete, 272 Lean-Nachweise, 1791 ausgeführte Fälle und 191 gesonderte Gegenproben. Alle inventarisierten Aussagen haben gestützte und widerlegte Fallbefunde. Das Paket enthält offene Fallbefunde.
