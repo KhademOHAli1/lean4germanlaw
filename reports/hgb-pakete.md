@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-70 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 452 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 70 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 70 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+71 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 459 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 71 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 71 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 290 Beweisterme und 745 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1797 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 294 Beweisterme und 752 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1812 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 452 der 452 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 459 der 459 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 70 | 43 |
+| 1 · Handelsstand | 113 | 71 | 42 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -401,6 +401,41 @@ Für 452 der 452 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-agent-ordinary-expenses-unrelated` | Der Vertreter hat den Aufwand für einen anderen Unternehmer getragen. | — | 1 | 0 |
 | `hgb-agent-ordinary-expenses-unknown-custom` | Zur Branchenübung liegen noch keine ausreichenden Belege vor. | — | 0 | 1 |
 | `hgb-agent-ordinary-expenses-future-expense` | Die Aufwendung fällt erst nach dem Stichtag an. | — | 1 | 0 |
+
+## Ordentliche Kündigung und Fortsetzung nach § 89 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/agent-ordinary-notice.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialAgentOrdinaryNoticeCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 89 | 7 | 7 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Geprüft wird die ordentliche Beendigung des Hauptberufsvertrags. Zugang und wirksame Terminabreden werden vorausgesetzt. Für Nebenberufsvertreter ist § 92b HGB gesondert anzuwenden.
+- Fristverlängerungen werden in vollen Kalendermonaten angegeben. Die Auslegung abweichender Vertragseinheiten und die Umdeutung einer verfrühten Kündigung sind gesondert zu prüfen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 92b (§ 92b Abs. 1 HGB, Sonderregel für Nebenberufsvertreter). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-agent-ordinary-notice-ordinary` | Im ersten Vertragsjahr wird mit einem Monat zum Monatsende gekündigt. | Eine der gesetzlichen Fristen der ersten fünf Vertragsjahre gilt · Der Endtermin entspricht der maßgeblichen Terminregel | 5 | 0 |
+| `hgb-agent-ordinary-notice-second` | Am Beginn des zweiten Vertragsjahrs beträgt die Frist zwei Monate. | Eine der gesetzlichen Fristen der ersten fünf Vertragsjahre gilt · Der Endtermin entspricht der maßgeblichen Terminregel | 5 | 0 |
+| `hgb-agent-ordinary-notice-third` | Mit Beginn des dritten Jahres werden drei Monate verlangt. | Eine der gesetzlichen Fristen der ersten fünf Vertragsjahre gilt · Der Endtermin entspricht der maßgeblichen Terminregel | 5 | 0 |
+| `hgb-agent-ordinary-notice-fifth` | Am letzten Tag des fünften Jahres genügt die Dreimonatsfrist. | Eine der gesetzlichen Fristen der ersten fünf Vertragsjahre gilt · Der Endtermin entspricht der maßgeblichen Terminregel | 5 | 0 |
+| `hgb-agent-ordinary-notice-sixth` | Am fünften Jahrestag beginnt die Sechsmonatsstufe. | Die gesetzliche Sechsmonatsfrist gilt · Der Endtermin entspricht der maßgeblichen Terminregel | 5 | 0 |
+| `hgb-agent-ordinary-notice-late` | Die Kündigung lässt nur fünf Monate bis zum Endtermin. | Die gesetzliche Sechsmonatsfrist gilt · Der Endtermin entspricht der maßgeblichen Terminregel | 5 | 0 |
+| `hgb-agent-ordinary-notice-midMonth` | Die Kündigung soll ohne Terminabrede zur Monatsmitte wirken. | Eine der gesetzlichen Fristen der ersten fünf Vertragsjahre gilt | 6 | 0 |
+| `hgb-agent-ordinary-notice-agreedDay` | Der fünfzehnte Monatstag ist vertraglich als Endtermin vereinbart. | Eine der gesetzlichen Fristen der ersten fünf Vertragsjahre gilt · Der Endtermin entspricht der maßgeblichen Terminregel | 5 | 0 |
+| `hgb-agent-ordinary-notice-parity` | Die kürzere Unternehmerfrist wird auf die Vertreterfrist verlängert. | Eine der gesetzlichen Fristen der ersten fünf Vertragsjahre gilt · Der Endtermin entspricht der maßgeblichen Terminregel · Der Kündigende hat eine verlängerte Frist · Für den Unternehmer gilt die längere Vertreterfrist | 3 | 0 |
+| `hgb-agent-ordinary-notice-shorter` | Der Unternehmer hält nur seine eigene kürzere Vertragsfrist ein. | Eine der gesetzlichen Fristen der ersten fünf Vertragsjahre gilt · Der Endtermin entspricht der maßgeblichen Terminregel · Der Kündigende hat eine verlängerte Frist · Für den Unternehmer gilt die längere Vertreterfrist | 3 | 0 |
+| `hgb-agent-ordinary-notice-extendedAgent` | Die Vertreterin hält ihre vertraglich verlängerte Frist ein. | Eine der gesetzlichen Fristen der ersten fünf Vertragsjahre gilt · Der Endtermin entspricht der maßgeblichen Terminregel · Der Kündigende hat eine verlängerte Frist | 4 | 0 |
+| `hgb-agent-ordinary-notice-rolled` | Der befristete Vertrag wurde einvernehmlich fortgesetzt. | Die gesetzliche Sechsmonatsfrist gilt · Der Endtermin entspricht der maßgeblichen Terminregel · Die Fortsetzung begründet einen unbefristeten Vertrag · Der Endtermin wahrt die Frist aus der Gesamtdauer des fortgesetzten Vertrags | 3 | 0 |
+| `hgb-agent-ordinary-notice-unilateral` | Nur der Vertreter setzt den Vertrag nach Ablauf fort. | — | 7 | 0 |
+| `hgb-agent-ordinary-notice-disputed` | Die Mitwirkung an der Fortsetzung ist streitig. | — | 3 | 4 |
+| `hgb-agent-ordinary-notice-fixedBeforeEnd` | Die feste Laufzeit ist bei Kündigungszugang noch nicht abgelaufen. | — | 7 | 0 |
 
 ## Zurückbehaltungsrechte des Handelsvertreters nach § 88a HGB
 

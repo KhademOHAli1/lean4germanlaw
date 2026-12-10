@@ -361,3 +361,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_88a_advance_waiver_does_not_remove_existing_right' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.CommercialAgentOrdinaryNotice.Counterchecks.continued_term_does_not_restart_clock' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.CommercialAgentOrdinaryNotice.Counterchecks.parity_operates_only_against_principal' depends on axioms: [propext,
+ Quot.sound]

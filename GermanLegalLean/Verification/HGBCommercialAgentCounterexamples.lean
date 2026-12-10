@@ -9,6 +9,7 @@ import GermanLegalLean.Statutes.HGB.AgentCommissionAmountCases
 import GermanLegalLean.Statutes.HGB.AgentCommissionAccountsCases
 import GermanLegalLean.Statutes.HGB.AgentOrdinaryExpensesCases
 import GermanLegalLean.Statutes.HGB.AgentRetentionCases
+import GermanLegalLean.Statutes.HGB.CommercialAgentOrdinaryNoticeCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -234,3 +235,21 @@ theorem section_88a_advance_waiver_does_not_remove_existing_right :
 end AgentRetention
 
 end GermanLegalLean.HGB.Verification
+
+namespace GermanLegalLean.HGB.CommercialAgentOrdinaryNotice.Counterchecks
+
+open Examples
+set_option maxHeartbeats 600000
+set_option maxRecDepth 8192
+
+theorem continued_term_does_not_restart_clock :
+    rolled.minimumMonths = 6 ∧ ({ rolled with target := date("2025-03-31") }).permittedTermination.established false := by decide
+
+#print axioms continued_term_does_not_restart_clock
+
+theorem parity_operates_only_against_principal :
+    parity.principalSteppedUp.established ∧ extendedAgent.principalSteppedUp.established false ∧ extendedAgent.effectiveMonths = 4 := by decide
+
+#print axioms parity_operates_only_against_principal
+
+end GermanLegalLean.HGB.CommercialAgentOrdinaryNotice.Counterchecks

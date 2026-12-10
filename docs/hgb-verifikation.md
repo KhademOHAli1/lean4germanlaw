@@ -157,6 +157,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 88a prüft die Grenzen des Vorausverzichts auf gesetzliche Rechte und die nachvertragliche Beschränkung an bereitgestellten Unterlagen. Der Standardfall ruft die bestehende Regel des § 273 BGB auf. [Quellenakte](../sources/hgb-packages/agent-retention.json)
 
+§ 89 HGB. Friststufen, Monatsendtermin, Mindest- und Gleichlauffristen sowie beiderseitige Fortsetzung werden am Zugangsdatum berechnet. [Quellenakte](../sources/hgb-packages/agent-ordinary-notice.json)
+
 ## Aufrufe
 
 ```bash
