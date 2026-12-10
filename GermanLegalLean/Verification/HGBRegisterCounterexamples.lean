@@ -10,6 +10,7 @@ import GermanLegalLean.Statutes.HGB.CommercialRegisterPublicationCases
 import GermanLegalLean.Statutes.HGB.CommercialRegisterPrivacyCases
 import GermanLegalLean.Statutes.HGB.CommercialRegisterTranslationCases
 import GermanLegalLean.Statutes.HGB.CommercialRegisterFilingCases
+import GermanLegalLean.Statutes.HGB.DomesticBranchRegistrationCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -382,5 +383,32 @@ theorem section_twelve_searchable_scans_preserve_the_separate_attestation_requir
 #print axioms section_twelve_searchable_scans_preserve_the_separate_attestation_requirement
 
 end CommercialRegisterFiling
+
+section DomesticBranchRegistration
+
+open DomesticBranchRegistration
+open DomesticBranchRegistration.Examples
+
+theorem section_thirteen_company_seat_controls_even_when_the_head_office_court_differs :
+    let wrongSeat := { tradingCompany with headOffice := some mainForum, companySeat := some branchForum }
+    let elsewhere := { companyReport with branch := wrongSeat }
+    elsewhere.reportable.established ∧ elsewhere.correctCourt.established false ∧
+    companyReport.correctCourt.established := by decide
+
+theorem section_thirteen_non_establishment_and_name_defects_are_distinct :
+    unlawfulFirm.refuseForObviousNonEstablishment.established false ∧ unlawfulFirm.enter.established false ∧
+    evidentNoOffice.refuseForObviousNonEstablishment.established := by decide
+
+theorem section_thirteen_closure_keeps_the_primary_sheet_and_requires_effective_cessation :
+    let wrongSheet := { closure with targetSheet := branchForum.registerSheet }
+    let noAuthorisedFiling := { closure with report := { closure.report with submittedForOwner := .no } }
+    wrongSheet.report.reportable.established ∧ wrongSheet.enter.established false ∧
+    noAuthorisedFiling.enter.established false ∧ plannedClosure.enter.established false := by decide
+
+#print axioms section_thirteen_company_seat_controls_even_when_the_head_office_court_differs
+#print axioms section_thirteen_non_establishment_and_name_defects_are_distinct
+#print axioms section_thirteen_closure_keeps_the_primary_sheet_and_requires_effective_cessation
+
+end DomesticBranchRegistration
 
 end GermanLegalLean.HGB.Verification

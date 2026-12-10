@@ -9,6 +9,7 @@ import subprocess
 import sys
 import tempfile
 from concurrent.futures import ThreadPoolExecutor
+from html import unescape
 from pathlib import Path
 from xml.etree import ElementTree as ET
 from zipfile import BadZipFile, ZipFile
@@ -26,7 +27,7 @@ HISTORICAL_GAZETTE_PDF = (
     r"(?:https://www\.bundesgerichtshof\.de/SharedDocs/Downloads/DE/Bibliothek/"
     r"Gesetzesmaterialien/[a-zA-Z0-9_/-]+/bgbl[0-9a-z]+\.pdf"
     r"(?:\?__blob=publicationFile(?:&v=[0-9]+)?)?"
-    r"|https://media\.offenegesetze\.de/bgbl1/(?:2017/bgbl1_2017_49|2021/bgbl1_2021_52|2022/bgbl1_2022_26)\.pdf)"
+    r"|https://media\.offenegesetze\.de/bgbl1/(?:2017/bgbl1_2017_49|2021/bgbl1_2021_52|2022/bgbl1_2022_26|2008/bgbl1_2008_48)\.pdf)"
 )
 
 
@@ -103,7 +104,7 @@ def load_packages(source, root):
         verify_promulgation_sources(package)
         package_claims = {claim["id"] for section in package_sections for claim in section["statements"]}
         verify_pdf_passages(package.get("euSources", []), EU_OFFICIAL_PDF, package_claims)
-        verify_pdf_passages(package.get("caseLawSources", []), BGH_DECISION_PDF, package_claims)
+        verify_case_law_sources(package.get("caseLawSources", []), package_claims)
         packages.append(package)
     if not packages:
         raise ValueError("Keine HGB-Normpakete gefunden.")
@@ -115,6 +116,33 @@ def load_packages(source, root):
         })
     verify_pdf_passages(source.get("historicalPublications", []), HISTORICAL_GAZETTE_PDF, statement_ids)
     return packages
+
+
+def verify_case_law_sources(publications, statement_ids):
+    for publication in require_list(publications, "Rechtsprechung"):
+        if publication.get("mediaType") != "text/html":
+            verify_pdf_passages([publication], BGH_DECISION_PDF, statement_ids)
+            continue
+        official = r"https://nrwe\.justiz\.nrw\.de/olgs/[a-z]+/j[0-9]{4}/[A-Z0-9a-z_]+\.html"
+        path = archived_package_source(publication, ".html", official)
+        content = path.read_text(encoding="utf-8")
+        if publication["citation"] not in content:
+            raise ValueError(f"Abweichender ECLI für {publication['id']}.")
+        numbered = {
+            int(number): " ".join(unescape(re.sub(r"<[^>]*>", "", paragraph)).split())
+            for number, paragraph in re.findall(
+                r'<span class="absatzRechts">([0-9]+)</span>\s*<p class="absatzLinks">(.*?)</p>', content, re.S)
+        }
+        locations = require_list(publication["locations"], f"Fundstellen zu {publication['id']}")
+        if not locations:
+            raise ValueError(f"Fehlende Fundstellen für {publication['id']}.")
+        for locator in locations:
+            number = locator["paragraph"]
+            cited = set(require_strings(locator["usedBy"], "HGB-Quellenbezüge"))
+            excerpts = require_strings(locator["excerpts"], "HGB-Quellenauszüge")
+            if (not cited or not cited <= statement_ids or type(number) is not int or number not in numbered
+                    or not excerpts or any(excerpt not in numbered[number] for excerpt in excerpts)):
+                raise ValueError(f"Abweichende Fundstelle {publication['id']} Rn. {number}.")
 
 
 def verify_pdf_passages(publications, official_url, statement_ids):

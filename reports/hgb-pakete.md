@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-18 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 160 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 18 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 18 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+19 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 167 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 19 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 19 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 69 Beweisterme und 217 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 475 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 73 Beweisterme und 227 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 497 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 160 der 160 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 167 der 167 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 18 | 96 |
+| 1 · Handelsstand | 114 | 19 | 95 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -681,6 +681,61 @@ Für 160 der 160 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-disqualification-exchange-request-specifications-excess` | Die vorgeschlagene Regelung lässt weitergehende Angaben zu. Gegenstand: Fristen und Form der Durchführung der Ersuchen | — | 1 | 0 |
 | `hgb-disqualification-exchange-other-necessary-rule` | Erforderliche, im Katalog nicht ausdrücklich benannte Verfahrensfrage desselben Ersuchens. | Verordnungsbestimmung ist von der Ermächtigung erfasst | 0 | 0 |
 | `hgb-disqualification-exchange-outside-procedure` | Regelung betrifft keinen Zusammenhang mit der Beantwortung oder Durchführung. | — | 1 | 0 |
+
+## Anmeldung inländischer Zweigniederlassungen nach § 13 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/domestic-branch-registration.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/DomesticBranchRegistrationCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 13 | 7 | 7 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die neue zentrale Registerführung gilt gemäß EHUG seit dem 1. Januar 2007. Die inländische Geschäftsanschrift ist seit dem MoMiG ab 1. November 2008 für die erfassten Zweigniederlassungsvorgänge anzugeben. Art. 65 EGHGB enthält die Übergangsvorschrift für ältere Registerbestände.
+- Die tatsächliche Errichtung begründet die Anmeldepflicht. Für die gerichtliche Eintragung werden offensichtliche Nichterrichtung und sonstige formelle oder materielle Eintragungshindernisse getrennt geprüft.
+- Die ordnungsgemäße Firmenbildung, die Anmeldebefugnis und § 30 HGB werden in der für das Unternehmen einschlägigen Fassung festgestellt. Die Auslandsfälle und BRIS-Mitteilungen richten sich insbesondere nach §§ 13a und 13d bis 13g HGB.
+- Das angewandte Anmeldeverfahren ruft das Paket zur elektronischen und öffentlich beglaubigten Form nach § 12 HGB auf. Die Wirksamkeit einer bereits vollzogenen Eintragung richtet sich nach § 8a HGB.
+
+### Gelesene Quellen für externe Prämissen
+
+- HRV § 40 (§ 40 Nr. 2 Buchstabe b HRV), § 43 (§ 43 Nr. 2 Buchstabe b HRV). [Archiv](../sources/originals/hdlregvfg-gii-xml-20260506180030/hdlregvfg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hdlregvfg/xml.zip)
+- HGB § 12 (§ 12 Abs. 1 Satz 1 HGB), § 30 (§ 30 Abs. 3 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- EGHGB Art 65 (Art. 65 EGHGB). [Archiv](../sources/originals/hgbeg-gii-xml-20261109215504/hgbeg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgbeg/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 16/2781, S. 80. [Archiv](../sources/originals/bt-drs-16-2781/1602781.pdf) · [Bundestag](https://dserver.bundestag.de/btd/16/027/1602781.pdf)
+- BT-Drs. 16/6140, S. 49. [Archiv](../sources/originals/bt-drs-16-6140/1606140.pdf) · [Bundestag](https://dserver.bundestag.de/btd/16/061/1606140.pdf)
+
+### Veröffentlichte Rechtsprechung
+
+- OLG Düsseldorf, Beschluss vom 7. Oktober 2025 – 3 W 124/25, ECLI:DE:OLGD:2025:1007.3W124.25.00, Rn. 28, Rn. 29, Rn. 32. [Archiv](../sources/originals/olg-duesseldorf-3-w-124-25/3_W_124_25_Beschluss_20251007.html) · [Gericht](https://nrwe.justiz.nrw.de/olgs/duesseldorf/j2025/3_W_124_25_Beschluss_20251007.html)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-domestic-branch-merchant` | Ein Einzelkaufmann meldet den auf Dauer eigenständig organisierten Betriebsteil an. | Die Errichtung dieser inländischen Zweigniederlassung ist anzumelden · Das Hauptniederlassungs- oder Sitzgericht ist als Anmeldegericht gewählt · Die nach § 13 Abs. 1 Satz 1 erforderlichen Angaben und die Anmeldeform sind erfüllt | 0 | 0 |
+| `hgb-domestic-branch-company-seat` | Eine Handelsgesellschaft meldet die Zweigniederlassung beim Gericht ihres Sitzes an. | Die Errichtung dieser inländischen Zweigniederlassung ist anzumelden · Das Hauptniederlassungs- oder Sitzgericht ist als Anmeldegericht gewählt · Die nach § 13 Abs. 1 Satz 1 erforderlichen Angaben und die Anmeldeform sind erfüllt | 0 | 0 |
+| `hgb-domestic-branch-legal-person` | Eine juristische Person meldet die Zweigniederlassung am Ort der Hauptniederlassung an. | Die Errichtung dieser inländischen Zweigniederlassung ist anzumelden · Das Hauptniederlassungs- oder Sitzgericht ist als Anmeldegericht gewählt · Die nach § 13 Abs. 1 Satz 1 erforderlichen Angaben und die Anmeldeform sind erfüllt | 0 | 0 |
+| `hgb-domestic-branch-foreign-head` | Das Unternehmen hat keinen inländischen Sitz oder keine inländische Hauptniederlassung. | — | 3 | 0 |
+| `hgb-domestic-branch-dependent-outlet` | Eine unselbstständige Verkaufsstelle ist auf Dauer nicht zur eigenen Geschäftstätigkeit eingerichtet. | Das Hauptniederlassungs- oder Sitzgericht ist als Anmeldegericht gewählt · Die nach § 13 Abs. 1 Satz 1 erforderlichen Angaben und die Anmeldeform sind erfüllt | 1 | 0 |
+| `hgb-domestic-branch-branch-court` | Der Eingang erfolgt beim Gericht der Zweigniederlassung statt beim Gericht der Hauptniederlassung. | Die Errichtung dieser inländischen Zweigniederlassung ist anzumelden | 2 | 0 |
+| `hgb-domestic-branch-court-open` | Die Zuständigkeit für die Hauptniederlassung ist noch ungeklärt. | Die Errichtung dieser inländischen Zweigniederlassung ist anzumelden | 0 | 2 |
+| `hgb-domestic-branch-suffix-omitted` | Der tatsächlich verwendete Firmenzusatz fehlt in der Anmeldung. | Die Errichtung dieser inländischen Zweigniederlassung ist anzumelden · Das Hauptniederlassungs- oder Sitzgericht ist als Anmeldegericht gewählt | 1 | 0 |
+| `hgb-domestic-branch-no-suffix-used` | Der Firma der Zweigniederlassung wurde kein Zusatz beigefügt. | Die Errichtung dieser inländischen Zweigniederlassung ist anzumelden · Das Hauptniederlassungs- oder Sitzgericht ist als Anmeldegericht gewählt · Die nach § 13 Abs. 1 Satz 1 erforderlichen Angaben und die Anmeldeform sind erfüllt | 0 | 0 |
+| `hgb-domestic-branch-address-omitted` | Der Ort ist bezeichnet. Die Geschäftsanschrift fehlt. | Die Errichtung dieser inländischen Zweigniederlassung ist anzumelden · Das Hauptniederlassungs- oder Sitzgericht ist als Anmeldegericht gewählt | 1 | 0 |
+| `hgb-domestic-branch-primary-sheet` | Die Anmeldung ist formwirksam und der Eintrag gehört auf das Blatt der Hauptniederlassung. | Die Zweigniederlassung ist mit den erforderlichen Angaben auf dem Hauptregisterblatt einzutragen | 1 | 0 |
+| `hgb-domestic-branch-separate-branch-sheet` | Die Angaben sollen auf einem gesonderten Blatt beim Gericht der Zweigniederlassung eingetragen werden. | — | 2 | 0 |
+| `hgb-domestic-branch-obvious-no-branch` | Die Nichterrichtung ist im gerichtlichen Verfahren offensichtlich. | Die offensichtliche Nichterrichtung steht der Eintragung entgegen | 1 | 0 |
+| `hgb-domestic-branch-no-positive-proof` | Mangels organisatorischer Unterlagen ist die Errichtung nicht umfassend aufgeklärt. Ihre Nichterrichtung ist aber nicht offensichtlich. | Die Zweigniederlassung ist mit den erforderlichen Angaben auf dem Hauptregisterblatt einzutragen | 1 | 0 |
+| `hgb-domestic-branch-obviousness-open` | Ob die Zweigniederlassung offensichtlich nicht errichtet wurde, ist streitig. | — | 0 | 2 |
+| `hgb-domestic-branch-other-register-defect` | Die Bildung einer abweichenden Firma erfüllt eine materielle Eintragungsvoraussetzung nicht. | — | 2 | 0 |
+| `hgb-domestic-branch-registrable-change` | Die inländische Geschäftsanschrift der eingetragenen Zweigniederlassung ändert sich. | Die Veränderung ist bei demselben zuständigen Gericht anzumelden · Die Veränderung ist auf demselben Hauptregisterblatt einzutragen | 0 | 0 |
+| `hgb-domestic-branch-non-registrable-change` | Die geänderte Tatsache ist nicht eintragungspflichtig. | — | 2 | 0 |
+| `hgb-domestic-branch-registrability-open` | Die Eintragungspflicht der Änderung ist ungeklärt. | — | 0 | 2 |
+| `hgb-domestic-branch-actual-closure` | Die bisher eingetragene Zweigniederlassung wurde aufgehoben. | Die Veränderung ist bei demselben zuständigen Gericht anzumelden · Die Veränderung ist auf demselben Hauptregisterblatt einzutragen | 0 | 0 |
+| `hgb-domestic-branch-unrelated-closure` | Die Aufhebung betrifft eine andere Zweigniederlassung. | — | 2 | 0 |
+| `hgb-domestic-branch-planned-closure` | Die Aufhebung soll künftig erfolgen. | — | 2 | 0 |
 
 ## Sammelstelle und Übermittlung für ESAP nach § 9d HGB
 

@@ -90,3 +90,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_twelve_searchable_scans_preserve_the_separate_attestation_requirement' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirteen_company_seat_controls_even_when_the_head_office_court_differs' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirteen_non_establishment_and_name_defects_are_distinct' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirteen_closure_keeps_the_primary_sheet_and_requires_effective_cessation' depends on axioms: [propext,
+ Quot.sound]
