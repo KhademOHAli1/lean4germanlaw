@@ -360,3 +360,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_350_fulfilment_of_another_form_resolves_a_dispute_about_its_applicability' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_352_a_promise_does_not_replace_the_bilateral_requirement' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_352_the_hgb_residual_rate_needs_no_recognized_deal_for_either_party' depends on axioms: [propext,
+ Quot.sound]

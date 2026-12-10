@@ -153,6 +153,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 350 HGB behandelt die gesetzlichen Formausnahmen für Handelsbürgschaft, abstraktes Schuldversprechen und abstraktes Schuldanerkenntnis auf der Seite des Erklärenden. Andere Formvorgaben und das Zustandekommen bleiben eigene Prüfpunkte. [Quellenakte](../sources/hgb-packages/commercial-security-form.json)
 
+§ 352 HGB bestimmt den gesetzlichen Handelszins von fünf Prozent für die erfassten Zinsansprüche. Der Prüflauf unterscheidet gesetzliche Zinsen, Zinsversprechen ohne Zinsfuß und die Zinsvorschriften des HGB. [Quellenakte](../sources/hgb-packages/commercial-interest-rate.json)
+
 ## Aufrufe
 
 ```bash

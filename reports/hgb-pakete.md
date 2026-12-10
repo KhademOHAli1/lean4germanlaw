@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-68 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 404 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 68 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 68 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+69 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 407 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 69 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 69 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 251 Beweisterme und 720 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1709 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 254 Beweisterme und 724 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1721 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 404 der 404 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 407 der 407 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 8 | 142 |
+| 4 · Handelsgeschäfte | 150 | 9 | 141 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -441,6 +441,39 @@ Für 404 der 404 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commercial-guarantee-defence-no-guarantee-obligation` | Eine Haftung als Bürge ist aus dem erklärten Geschäft nicht entstanden. | — | 3 | 0 |
 | `hgb-commercial-guarantee-defence-basis-open` | Der rechtliche Grund der vermuteten Bürgenhaftung ist offen. | — | 0 | 3 |
 | `hgb-commercial-guarantee-defence-aktg-exception-open` | Ob die Bürgschaft nach § 303 Abs. 3 AktG anstelle einer Sicherheit gestellt wurde, ist ungeklärt. | — | 1 | 2 |
+
+## Handelsrechtlicher Zinssatz nach § 352 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-interest-rate.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialInterestRateCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 352 | 3 | 3 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Verpflichtung zur Verzinsung, der Verzugszinsgrund und der Inhalt eines Zinsversprechens werden gesondert beurteilt.
+- Fünf Prozent jährlich werden als 500 Basispunkte ausgewiesen. Tageszählung, Kapitalbetrag und Zinsbetrag bleiben eigenständige Berechnungen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 343 (§ 343 Abs. 1 HGB, Geschäftsbezug je Partei). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 246 (§ 246 BGB, allgemeiner gesetzlicher Zinssatz), § 288 (§ 288 Abs. 1 BGB, Zinssatz im Schuldnerverzug). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commercial-interest-rate-both-traders` | Eine gesetzliche Zinsverpflichtung außerhalb des Verzugs besteht aus einem beiderseitigen Handelsgeschäft. | Die gesetzlichen Zinsen betragen fünf Prozent pro Jahr | 2 | 0 |
+| `hgb-commercial-interest-rate-non-merchant` | Das verzinste Geschäft ist nur für eine Partei ein Handelsgeschäft. | — | 3 | 0 |
+| `hgb-commercial-interest-rate-default-interest` | Die Schuld ist wegen Verzugs zu verzinsen. | — | 3 | 0 |
+| `hgb-commercial-interest-rate-no-interest-duty` | Die Schuld ist dem Grunde nach nicht zu verzinsen. | — | 3 | 0 |
+| `hgb-commercial-interest-rate-promised-without-rate` | Die Parteien haben Zinsen ohne Zinsfuß versprochen. | Das Zinsversprechen ohne Zinsfuß führt zu fünf Prozent pro Jahr | 2 | 0 |
+| `hgb-commercial-interest-rate-agreed-rate` | Die Parteien haben die Höhe der versprochenen Zinsen festgelegt. | — | 3 | 0 |
+| `hgb-commercial-interest-rate-agreement-disputed` | Die Parteien streiten über die Vereinbarung eines Zinsfußes. | — | 2 | 1 |
+| `hgb-commercial-interest-rate-hgb-open-rate` | Eine HGB-Vorschrift verpflichtet ohne Höhenangabe zu Zinsen für ein einseitiges Handelsgeschäft. | Die offene HGB-Zinsvorschrift führt zu fünf Prozent pro Jahr | 2 | 0 |
+| `hgb-commercial-interest-rate-hgb-duty-open` | Ob die angeführte HGB-Vorschrift zur Zahlung von Zinsen verpflichtet, bleibt offen. | — | 2 | 1 |
+| `hgb-commercial-interest-rate-hgb-rate-specified` | Die HGB-Zinsvorschrift bestimmt die Höhe selbst. | — | 3 | 0 |
+| `hgb-commercial-interest-rate-business-status-open` | Der betriebliche Bezug auf Gläubigerseite bleibt ungeklärt. | — | 2 | 1 |
+| `hgb-commercial-interest-rate-duty-open` | Ob eine gesetzliche Zinsverpflichtung besteht, bleibt offen. | — | 2 | 1 |
 
 ## Vertragsstrafen im Handelsgewerbe nach § 348 HGB
 
