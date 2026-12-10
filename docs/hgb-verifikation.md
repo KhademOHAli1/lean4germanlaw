@@ -183,6 +183,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 365 HGB bindet die einschlägigen Artikel des Wechselgesetzes ein und prüft das Aufgebotsverfahren bei vernichteter oder abhandengekommener Urkunde. [Quellenakte](../sources/hgb-packages/order-instrument-formalities.json)
 
+§ 365a HGB prüft die funktionale Gleichstellung elektronischer Transportversicherungspolicen, die Sicherung von Authentizität und Integrität und die sachlich begrenzte Verordnungsermächtigung. [Quellenakte](../sources/hgb-packages/electronic-transport-policy.json)
+
 ## Aufrufe
 
 ```bash

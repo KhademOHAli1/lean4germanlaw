@@ -426,3 +426,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_three_hundred_sixty_five_cancellation_eligible_without_provisional_payment' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_hundred_sixty_five_a_equivalence_carries_to_downstream_rights' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_hundred_sixty_five_a_order_does_not_substitute_for_equivalence' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_hundred_sixty_five_a_regulatory_powers_are_enumerated' depends on axioms: [propext,
+ Quot.sound]

@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-83 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 449 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 83 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 83 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+84 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 451 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 84 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 84 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 298 Beweisterme und 794 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1928 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 300 Beweisterme und 800 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1945 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 449 der 449 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 451 der 451 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 23 | 127 |
+| 4 · Handelsgeschäfte | 150 | 24 | 126 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -1973,6 +1973,51 @@ Für 449 der 449 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-seat-relocation-local-name-conflict` | Am neuen Ort innerhalb des Bezirks besteht eine identische eingetragene Firma. | — | 1 | 0 |
 | `hgb-seat-relocation-local-entry` | Dasselbe Gericht trägt die Verlegung auf dem bisherigen Blatt ein. | Die Verlegung ist im bisherigen Register eingetragen | 0 | 0 |
 | `hgb-seat-relocation-local-entry-wrong-sheet` | Die Verlegung innerhalb des Gerichtsbezirks wurde auf einem anderen Registerblatt vermerkt. | — | 1 | 0 |
+
+## Elektronische Transportversicherungspolice nach § 365a HGB
+
+[Quellenzuordnung](../sources/hgb-packages/electronic-transport-policy.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/ElectronicTransportPolicyCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 365a | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Das Modell beurteilt die festgestellten Funktionen sowie die Sicherstellung von Authentizität und Integrität.
+- Die Rechtsverordnungsermächtigung wird als Zuständigkeitsregel geprüft. Der Inhalt oder Erlass einer konkreten Verordnung ist eine eigene Frage.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 363 (§ 363 Abs. 2 HGB, Orderklausel). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- Beschlussempfehlung und Bericht des Rechtsausschusses zum UmRUG, S. S. 90–92, zu § 365a HGB. [Archiv](../sources/originals/bt-drs-20-5237/2005237.pdf) · [Bundestag](https://dserver.bundestag.de/btd/20/052/2005237.pdf)
+
+### Amtliche Verkündung und zeitliche Zuordnung
+
+- BGBl. 2023 I Nr. 51, Art. 6 Nr. 3 UmRUG, Art. 25 Abs. 1 UmRUG. Art. 6 Nr. 3 UmRUG führt § 365a ab dem 1. März 2023 ein (Art. 25 Abs. 1 UmRUG). [Archiv](../sources/originals/bgbl-2023-i-51/regelungstext.pdf) · [Bundesgesetzblatt](https://www.recht.bund.de/bgbl/1/2023/51/regelungstext.pdf?__blob=publicationFile)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-electronic-transport-policy-equivalent` | Funktion, Authentizität und Integrität der elektronischen Orderpolice sind gewährleistet. | Die elektronische Police ist der Transportversicherungspolice gleichgestellt · Die elektronische Police kann durch Indossament übertragen werden · Die Rechtsverordnung kann ohne Zustimmung des Bundesrates erlassen werden | 0 | 0 |
+| `hgb-electronic-transport-policy-paper` | Die Aufzeichnung ist ausschließlich papiergebunden. | Die Rechtsverordnung kann ohne Zustimmung des Bundesrates erlassen werden | 2 | 0 |
+| `hgb-electronic-transport-policy-different-function` | Der Datensatz erfüllt die maßgeblichen Funktionen der Police nicht. | Die Rechtsverordnung kann ohne Zustimmung des Bundesrates erlassen werden | 2 | 0 |
+| `hgb-electronic-transport-policy-missing-legitimation` | Die Aufzeichnung ermöglicht keinen formellen Nachweis der Legitimation. | Die Rechtsverordnung kann ohne Zustimmung des Bundesrates erlassen werden | 2 | 0 |
+| `hgb-electronic-transport-policy-before-enactment` | Geprüft wird eine Aufzeichnung für einen Fall vor dem Inkrafttreten des § 365a HGB. | — | 3 | 0 |
+| `hgb-electronic-transport-policy-integrity-impaired` | Die Integrität der Aufzeichnung ist nicht gesichert. | Die Rechtsverordnung kann ohne Zustimmung des Bundesrates erlassen werden | 2 | 0 |
+| `hgb-electronic-transport-policy-authenticity-open` | Die Authentizität der Aufzeichnung ist ungeklärt. | Die Rechtsverordnung kann ohne Zustimmung des Bundesrates erlassen werden | 0 | 2 |
+| `hgb-electronic-transport-policy-no-order` | Die gleichgestellte elektronische Police lautet nicht an Order. | Die elektronische Police ist der Transportversicherungspolice gleichgestellt · Die Rechtsverordnung kann ohne Zustimmung des Bundesrates erlassen werden | 1 | 0 |
+| `hgb-electronic-transport-policy-wrong-instrument` | Die elektronische Aufzeichnung betrifft einen Lagerschein. | Die Rechtsverordnung kann ohne Zustimmung des Bundesrates erlassen werden | 2 | 0 |
+| `hgb-electronic-transport-policy-issue-regulation` | Die Ministerien regeln die Ausstellung im gesetzlich vorgesehenen Einvernehmen. | Die elektronische Police ist der Transportversicherungspolice gleichgestellt · Die elektronische Police kann durch Indossament übertragen werden · Die Rechtsverordnung kann ohne Zustimmung des Bundesrates erlassen werden | 0 | 0 |
+| `hgb-electronic-transport-policy-present-regulation` | Die zuständigen Ministerien regeln die Vorlage. | Die elektronische Police ist der Transportversicherungspolice gleichgestellt · Die elektronische Police kann durch Indossament übertragen werden · Die Rechtsverordnung kann ohne Zustimmung des Bundesrates erlassen werden | 0 | 0 |
+| `hgb-electronic-transport-policy-return-regulation` | Die zuständigen Ministerien regeln die Rückgabe. | Die elektronische Police ist der Transportversicherungspolice gleichgestellt · Die elektronische Police kann durch Indossament übertragen werden · Die Rechtsverordnung kann ohne Zustimmung des Bundesrates erlassen werden | 0 | 0 |
+| `hgb-electronic-transport-policy-entry-regulation` | Die zuständigen Ministerien regeln nachträgliche Eintragungen. | Die elektronische Police ist der Transportversicherungspolice gleichgestellt · Die elektronische Police kann durch Indossament übertragen werden · Die Rechtsverordnung kann ohne Zustimmung des Bundesrates erlassen werden | 0 | 0 |
+| `hgb-electronic-transport-policy-agreement-missing` | Das Einvernehmen des zuständigen Bundesinnenministeriums fehlt. | Die elektronische Police ist der Transportversicherungspolice gleichgestellt · Die elektronische Police kann durch Indossament übertragen werden | 1 | 0 |
+| `hgb-electronic-transport-policy-agreement-open` | Das Einvernehmen des zuständigen Bundesinnenministeriums ist ungeklärt. | Die elektronische Police ist der Transportversicherungspolice gleichgestellt · Die elektronische Police kann durch Indossament übertragen werden | 0 | 1 |
+| `hgb-electronic-transport-policy-wrong-ministry` | Die Verordnung soll von einem anderen Ressort erlassen werden. | Die elektronische Police ist der Transportversicherungspolice gleichgestellt · Die elektronische Police kann durch Indossament übertragen werden | 1 | 0 |
+| `hgb-electronic-transport-policy-other-subject` | Die Verordnung regelt eine nicht erfasste Frage. | Die elektronische Police ist der Transportversicherungspolice gleichgestellt · Die elektronische Police kann durch Indossament übertragen werden | 1 | 0 |
 
 ## Sammelstelle und Übermittlung für ESAP nach § 9d HGB
 
