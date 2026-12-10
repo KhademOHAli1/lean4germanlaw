@@ -171,6 +171,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 359 prüft bei zweifelhaften saisonalen Leistungsangaben den Handelsgebrauch am Leistungsort und legt eine vereinbarte Acht-Tage-Frist im Zweifel als volle acht Tage aus. Für das rechnerische Fristende übernimmt das Modell die vorgegebene Anfangsgrundlage in die BGB-Fristenberechnung. [Quellenakte](../sources/hgb-packages/commercial-performance-period.json)
 
+§ 360 prüft Gattungsschulden auf der Seite des kaufmännischen Schuldners. Das konkrete Angebot muss zur geschuldeten Gattung gehören und die Kriterien Handelsgut, mittlere Art und mittlere Güte erfüllen. [Quellenakte](../sources/hgb-packages/commercial-generic-quality.json)
+
 ## Aufrufe
 
 ```bash

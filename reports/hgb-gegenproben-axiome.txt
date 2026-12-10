@@ -396,3 +396,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_359_the_default_period_preserves_leap_day_and_requires_an_interpretive_doubt' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_360_even_conforming_goods_do_not_bring_a_nonmerchant_debtor_within_the_rule' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_360_proven_quality_does_not_establish_disputed_kind' depends on axioms: [propext,
+ Quot.sound]
