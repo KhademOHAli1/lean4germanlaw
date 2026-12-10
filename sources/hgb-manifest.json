@@ -230,6 +230,23 @@
             "§ 9 ist entsprechend anwendbar",
             "einem Dritten nicht entgegengehalten werden"
           ]
+        },
+        {
+          "pdfPage": 3,
+          "pinpoint": "Art. 1 Nr. 2 EHUG, Neufassung des § 12 HGB",
+          "usedBy": [
+            "hgb.12.1.1.electronic-application",
+            "hgb.12.1.1.public-authentication",
+            "hgb.12.1.3.same-form-for-power-of-attorney",
+            "hgb.12.1.5.public-evidence-of-succession",
+            "hgb.12.2.1.electronic-submission",
+            "hgb.12.2.2.electronic-record-suffices",
+            "hgb.12.2.2.notarial-document-or-certified-copy"
+          ],
+          "excerpts": [
+            "soweit tunlich durch öffentliche Urkunden nachzuweisen",
+            "einfachen elektronischen Zeugnis (§ 39a des Beurkundungsgesetzes)"
+          ]
         }
       ]
     },
@@ -281,7 +298,9 @@
             "hgb.10a.1.1.copy-through-register-inspection",
             "hgb.10a.1.2.no-individual-recipient-disclosure",
             "hgb.10a.2.1.rectification-through-register-procedures",
-            "hgb.10a.3.1.no-article-twenty-one-objection"
+            "hgb.10a.3.1.no-article-twenty-one-objection",
+            "hgb.12.1.2.video-authentication",
+            "hgb.12.2.1.machine-readable-and-searchable-format"
           ],
           "excerpts": [
             "Dieses Gesetz tritt vorbehaltlich des Absatzes 2 am 1. August 2022 in Kraft"
@@ -300,6 +319,16 @@
           "excerpts": [
             "7. § 10a wird wie folgt geändert",
             "durch die Wörter „in Registerbekanntmachungen“ ersetzt"
+          ]
+        },
+        {
+          "pdfPage": 5,
+          "pinpoint": "Art. 1 Nr. 8 Buchstabe b DiRUG",
+          "usedBy": [
+            "hgb.12.2.1.machine-readable-and-searchable-format"
+          ],
+          "excerpts": [
+            "in einem maschinenlesbaren und durchsuchbaren Datenformat"
           ]
         }
       ]
@@ -353,6 +382,39 @@
           ],
           "excerpts": [
             "Die Artikel 3, 7 bis 17, 19 und 24 treten am 25. Mai 2018 in Kraft"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bgbl-2022-i-26-s1146",
+      "url": "https://media.offenegesetze.de/bgbl1/2022/bgbl1_2022_26.pdf",
+      "retrievedAt": "2026-12-10T10:42:23+00:00",
+      "path": "sources/originals/bgbl-2022-i-26-s1146/bgbl1_2022_26.pdf",
+      "sha256": "a7107e12cfa687a7a6dc0081a5c7d195c024ab64a79aa9ac23dcd0c38e59b773",
+      "citation": "BGBl. I 2022 S. 1146 (Faksimile im Archiv OffeneGesetze.de)",
+      "extraction": "pdftotext -raw",
+      "textPath": "sources/extracts/bgbl-2022-i-26-s1146.txt",
+      "textSha256": "b31c0d347a8a7e4182a62e4d5b010382cdb9c3fe4d3eac870f9ca183dd1e6bc3",
+      "locations": [
+        {
+          "pdfPage": 6,
+          "pinpoint": "Art. 1 DiREG, BGBl. I 2022 S. 1146",
+          "usedBy": [
+            "hgb.12.1.2.video-authentication"
+          ],
+          "excerpts": [
+            "Die öffentliche Beglaubigung mittels Videokommunikation gemäß § 40a des Beurkundungsgesetzes ist zulässig"
+          ]
+        },
+        {
+          "pdfPage": 9,
+          "pinpoint": "Art. 11 Abs. 2 DiREG, Inkrafttreten",
+          "usedBy": [
+            "hgb.12.1.2.video-authentication"
+          ],
+          "excerpts": [
+            "am 1. August 2022 in Kraft"
           ]
         }
       ]

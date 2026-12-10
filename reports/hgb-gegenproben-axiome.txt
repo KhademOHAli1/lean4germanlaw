@@ -82,3 +82,11 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_eleven_proved_knowledge_is_not_the_same_as_a_right_to_oppose_the_translation' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_twelve_qes_does_not_replace_notarial_authentication_or_document_binding' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_twelve_notarial_power_certificate_requires_its_own_scope' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_twelve_online_notarial_execution_cannot_be_cured_by_later_filing' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_twelve_searchable_scans_preserve_the_separate_attestation_requirement' depends on axioms: [propext,
+ Quot.sound]

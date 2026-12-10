@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-17 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 150 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 17 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 17 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+18 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 160 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 18 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 18 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 65 Beweisterme und 201 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 446 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 69 Beweisterme und 217 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 475 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 150 der 150 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 160 der 160 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 17 | 97 |
+| 1 · Handelsstand | 114 | 18 | 96 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -179,6 +179,68 @@ Für 150 der 150 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-register-ordinance-format-unsuitable` | Die vorgesehene Dokumentform eignet sich nachweislich nicht für die gerichtliche Verarbeitung. | — | 3 | 0 |
 | `hgb-register-ordinance-delegation-matched` | Die Landesjustizverwaltung erlässt die Verordnung nach rechtzeitiger Übertragung. | Die Regelung ist von der landesrechtlichen Ermächtigung erfasst · Die Landesjustizverwaltung handelt im Rahmen der übertragenen Ermächtigung | 1 | 0 |
 | `hgb-register-ordinance-delegation-late` | Die Übertragung auf die Landesjustizverwaltung wird erst nach Erlass wirksam. | — | 3 | 0 |
+
+## Anmeldung, Vollmacht und Einreichung nach § 12 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-register-filing.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialRegisterFilingCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 12 | 10 | 10 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die gepinnte Fassung bildet die seit dem 1. August 2022 maßgebliche Digitalisierung ab. Der DiREG ersetzte vor Wirksamwerden des DiRUG die zunächst für bestimmte Rechtsträger vorgesehene Beschränkung der Videobeglaubigung.
+- Art. 3 GesRegRMG ersetzt § 12 Abs. 1 ab dem 1. Januar 2027. Die Fälle zur besonderen Online-Beurkundung von Anmeldevollmachten prüfen den Urkundstag getrennt vom späteren Eingang. Die sonstigen Regelungen über den Inhalt der elektronischen Niederschrift werden über §§ 16a bis 16e BeurkG zugrunde gelegt.
+- Notarieller Amtsbereich, wirksame Urkundstätigkeit und Zuordnung der Anhänge richten sich nach dem Einzelfall. Einzelheiten des gerichtlichen Übermittlungswegs und landesrechtliche Dateivorgaben werden über § 8a Abs. 2 HGB und die einschlägigen Verordnungen geprüft.
+- Die Formprüfung setzt die Zuordnung zum selben Beteiligten und Dokument voraus. Sie entscheidet nicht über die materielle Eintragungsfähigkeit oder über die tatsächliche Durchführung der Eintragung.
+
+### Gelesene Quellen für externe Prämissen
+
+- BGB § 129 (§ 129 Abs. 1 bis 4 BGB). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+- BNotO § 21 (§ 21 Abs. 3 BNotO), § 78p (§ 78p Abs. 1 und 2 BNotO). [Archiv](../sources/originals/bnoto-gii-xml-20260930-215505/bnoto.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bnoto/xml.zip)
+- BeurkG § 39a (§ 39a Abs. 1, 2 und 4 BeurkG), § 40a (§ 40a Abs. 1 bis 5 BeurkG), § 16a (§ 16a Abs. 1 und 2 BeurkG), § 16b (§ 16b Abs. 1 bis 3 BeurkG), § 16c (§ 16c BeurkG), § 16d (§ 16d BeurkG), § 16e (§ 16e BeurkG). [Archiv](../sources/originals/beurkg-gii-xml-20260506-174940/beurkg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/beurkg/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 19/28177, Entwurf eines Gesetzes zur Umsetzung der Digitalisierungsrichtlinie, S. 95–96. [Archiv](../sources/originals/bt-drs-19-28177/1928177.pdf) · [Bundestag](https://dserver.bundestag.de/btd/19/281/1928177.pdf)
+- BT-Drs. 16/960, Entwurf eines Gesetzes über elektronische Handelsregister und Genossenschaftsregister sowie das Unternehmensregister, S. 45–46. [Archiv](../sources/originals/bt-drs-16-960/1600960.pdf) · [Bundestag](https://dserver.bundestag.de/btd/16/009/1600960.pdf)
+
+### Amtliche Verkündung und zeitliche Zuordnung
+
+- BGBl. 2026 I Nr. 361, Art. 3 GesRegRMG, Art. 6 Abs. 1 GesRegRMG. Art. 3 ersetzt § 12 Abs. 1 mit Wirkung zum 1. Januar 2027. Die dort erstmals ausdrücklich geregelte Videobeurkundung von Anmeldevollmachten wird zeitlich getrennt geprüft. [Archiv](../sources/originals/bgbl-2026-i-361/bgbl-2026-361.pdf) · [Bundesgesetzblatt](https://www.recht.bund.de/bgbl/1/2026/361/regelungstext.pdf?__blob=publicationFile&v=1)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-filing-ordinary-notarial-route` | Die öffentlich beglaubigte Anmeldung ist elektronisch eingegangen. | Die Anmeldung ist dem Registergericht elektronisch zugegangen · Die Anmeldung erfüllt die öffentlich beglaubigte Form | 1 | 0 |
+| `hgb-filing-paper-application` | Die Erklärung ist beglaubigt. Sie ist nur auf Papier zugegangen. | Die Anmeldung erfüllt die öffentlich beglaubigte Form | 2 | 0 |
+| `hgb-filing-delivery-open` | Die Beglaubigung ist vorhanden. Der elektronische Zugang steht offen. | Die Anmeldung erfüllt die öffentlich beglaubigte Form | 1 | 1 |
+| `hgb-filing-signature-only` | Eine elektronisch übermittelte Anmeldung trägt nur die gewöhnliche Unterschrift. | Die Anmeldung ist dem Registergericht elektronisch zugegangen | 2 | 0 |
+| `hgb-filing-notarial-deed` | Die Anmeldung ist elektronisch eingegangen und als Erklärung notariell beurkundet. | Die Anmeldung ist dem Registergericht elektronisch zugegangen · Die Anmeldung erfüllt die öffentlich beglaubigte Form | 1 | 0 |
+| `hgb-filing-video-recognition` | Die qualifizierte elektronische Signatur wurde im gesetzlich vorgesehenen Videodienst anerkannt. | Die Anmeldung ist dem Registergericht elektronisch zugegangen · Die Anmeldung erfüllt die öffentlich beglaubigte Form · Die Anmeldung ist nach § 40a BeurkG mittels des vorgeschriebenen Videosystems beglaubigt | 0 | 0 |
+| `hgb-filing-ordinary-video-call` | Die Signatur wurde über einen anderen Videodienst anerkannt. | Die Anmeldung ist dem Registergericht elektronisch zugegangen | 2 | 0 |
+| `hgb-filing-video-identity-open` | Die Identitätsprüfung durch den Notar ist ungeklärt. | Die Anmeldung ist dem Registergericht elektronisch zugegangen | 0 | 2 |
+| `hgb-filing-public-power` | Die formgerechte Vollmacht deckt die konkrete Anmeldung ab. | Die Vollmacht zur Anmeldung ist in der erforderlichen Form eingereicht | 0 | 0 |
+| `hgb-filing-private-power` | Die Vollmacht wurde privatschriftlich erteilt. | — | 1 | 0 |
+| `hgb-filing-wrong-mandate` | Die formgerechte Vollmacht deckt eine andere Handlung ab. | — | 1 | 0 |
+| `hgb-filing-notarial-certificate` | Der Notar hat die öffentliche Vollmachtsurkunde geprüft und Form und Tag vermerkt. | Die notarielle Bescheinigung nach § 21 Abs. 3 BNotO ersetzt die einzureichende Vollmachtsurkunde | 0 | 0 |
+| `hgb-filing-no-inspection` | Der Notar hat die zugrunde liegende Vollmachtsurkunde nicht eingesehen. | — | 1 | 0 |
+| `hgb-filing-inspection-date-open` | Die gesetzlich geforderte Angabe des Vorlagetags ist ungeklärt. | — | 0 | 1 |
+| `hgb-filing-post-reform-online-deed` | Die spezielle Videobeurkundung erfolgt mit Beginn des neuen Rechts. | Die Videobeurkundung der Vollmacht erfüllt die gesondert verkündete Regel ab 1. Januar 2027 | 0 | 0 |
+| `hgb-filing-pre-reform-online-deed` | Die Videobeurkundung liegt noch vor dem Stichtag, obwohl die Vollmacht später eingereicht wird. | — | 1 | 0 |
+| `hgb-filing-public-succession-proof` | Der Einreichende belegt die konkrete Rechtsnachfolge durch öffentliche Urkunden. | Die Rechtsnachfolge ist nach der einschlägigen Nachweisregel belegt | 0 | 0 |
+| `hgb-filing-public-proof-still-practicable` | Die Erbenstellung wird anderweitig erklärt, obwohl ein öffentlicher Nachweis tunlich ist. | — | 1 | 0 |
+| `hgb-filing-alternate-proof` | Ein öffentlicher Nachweis ist untunlich. Das alternative Beweismittel weist die Rechtsnachfolge ausreichend nach. | Die Rechtsnachfolge ist nach der einschlägigen Nachweisregel belegt | 0 | 0 |
+| `hgb-filing-practicability-open` | Die Tunlichkeit öffentlicher Urkunden ist ungeklärt. | — | 0 | 1 |
+| `hgb-filing-searchable-record` | Für die geforderte Urschrift wird ein maschinell lesbarer und durchsuchbarer Scan eingereicht. | Das Dokument wurde elektronisch eingereicht · Das elektronische Format ist maschinenlesbar und durchsuchbar · Eine elektronische Aufzeichnung genügt für diese Vorlagepflicht | 1 | 0 |
+| `hgb-filing-image-only` | Die elektronische Einreichung enthält lediglich einen nicht durchsuchbaren Bildscan. | Das Dokument wurde elektronisch eingereicht | 3 | 0 |
+| `hgb-filing-searchability-open` | Die Durchsuchbarkeit des elektronischen Dokuments ist noch ungeklärt. | Das Dokument wurde elektronisch eingereicht | 1 | 2 |
+| `hgb-filing-paper-document` | Die Unterlage ist allein in Papierform vorgelegt worden. | — | 4 | 0 |
+| `hgb-filing-notarial-document` | Das notarielle Dokument ist mit dem einschlägigen einfachen elektronischen Zeugnis eingereicht. | Das Dokument wurde elektronisch eingereicht · Das elektronische Format ist maschinenlesbar und durchsuchbar · Das erforderliche einfache elektronische Zeugnis deckt diese notarielle Urkunde oder beglaubigte Abschrift ab | 1 | 0 |
+| `hgb-filing-certified-copy` | Die geforderte beglaubigte Abschrift trägt das einfache elektronische Zeugnis. | Das Dokument wurde elektronisch eingereicht · Das elektronische Format ist maschinenlesbar und durchsuchbar · Das erforderliche einfache elektronische Zeugnis deckt diese notarielle Urkunde oder beglaubigte Abschrift ab | 1 | 0 |
+| `hgb-filing-no-e-attestation` | Die elektronische Kopie eines notariellen Dokuments enthält im vollständig geprüften Vorgang kein Zeugnis. | Das Dokument wurde elektronisch eingereicht · Das elektronische Format ist maschinenlesbar und durchsuchbar | 2 | 0 |
+| `hgb-filing-attachment-open` | Der Vorgang ist unvollständig. Ob ein einfaches elektronisches Zeugnis vorliegt, steht offen. | Das Dokument wurde elektronisch eingereicht · Das elektronische Format ist maschinenlesbar und durchsuchbar | 1 | 1 |
+| `hgb-filing-detached-wrong-attestation` | Das elektronische Zeugnis ist einem anderen Dokument zugeordnet. | Das Dokument wurde elektronisch eingereicht · Das elektronische Format ist maschinenlesbar und durchsuchbar | 2 | 0 |
 
 ## Betroffenenrechte im Handelsregister nach § 10a HGB
 

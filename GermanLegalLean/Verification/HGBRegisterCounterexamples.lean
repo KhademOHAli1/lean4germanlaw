@@ -9,6 +9,7 @@ import GermanLegalLean.Statutes.HGB.EuropeanAccessPointCases
 import GermanLegalLean.Statutes.HGB.CommercialRegisterPublicationCases
 import GermanLegalLean.Statutes.HGB.CommercialRegisterPrivacyCases
 import GermanLegalLean.Statutes.HGB.CommercialRegisterTranslationCases
+import GermanLegalLean.Statutes.HGB.CommercialRegisterFilingCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -344,5 +345,42 @@ theorem section_eleven_proved_knowledge_is_not_the_same_as_a_right_to_oppose_the
 #print axioms section_eleven_proved_knowledge_is_not_the_same_as_a_right_to_oppose_the_translation
 
 end CommercialRegisterTranslation
+
+section CommercialRegisterFiling
+
+open CommercialRegisterFiling
+open CommercialRegisterFiling.Examples
+
+theorem section_twelve_qes_does_not_replace_notarial_authentication_or_document_binding :
+    let detached := { videoEvidence filing.item with
+      certificate := { certificate filing.item with validDocumentLink := .no } }
+    let invalid := { video with publicForm := .videoAuthentication detached }
+    ordinarySignature.electronic.established ∧ ordinarySignature.authenticated.established false ∧
+    invalid.videoAuthenticated.established false := by decide
+
+theorem section_twelve_notarial_power_certificate_requires_its_own_scope :
+    let certificateForOtherPower := { qualifiedAuthority with authorityId := "Vollmacht B" }
+    let exceedsMandate := { authorityCertificate with authorisesThisOperation := .no }
+    (authorityCertificate.byNotarialCertificate certificateForOtherPower).established false ∧
+    (exceedsMandate.byNotarialCertificate qualifiedAuthority).established false := by decide
+
+theorem section_twelve_online_notarial_execution_cannot_be_cured_by_later_filing :
+    let futureExecution := { onlineNotarial with notarised := .occurred nextReview.asOf }
+    (onlineIn2027.onlineNotarialInstrument beforeExpansion).established false ∧
+    (onlineIn2027.onlineNotarialInstrument futureExecution).established false ∧
+    (onlineIn2027.onlineNotarialInstrument onlineNotarial).established := by decide
+
+theorem section_twelve_searchable_scans_preserve_the_separate_attestation_requirement :
+    let notaryUnconfirmed := { certificate scan.filing.item with officialProofOfCapacity := .unknown }
+    let document := { notarisedDocument with electronicCertificate := some notaryUnconfirmed }
+    document.formatComplies.established ∧ document.electronicRecordSuffices.established false ∧
+    !(document.simpleElectronicCertificateSuffices.established || document.simpleElectronicCertificateSuffices.established false) := by decide
+
+#print axioms section_twelve_qes_does_not_replace_notarial_authentication_or_document_binding
+#print axioms section_twelve_notarial_power_certificate_requires_its_own_scope
+#print axioms section_twelve_online_notarial_execution_cannot_be_cured_by_later_filing
+#print axioms section_twelve_searchable_scans_preserve_the_separate_attestation_requirement
+
+end CommercialRegisterFiling
 
 end GermanLegalLean.HGB.Verification
