@@ -173,6 +173,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 360 prüft Gattungsschulden auf der Seite des kaufmännischen Schuldners. Das konkrete Angebot muss zur geschuldeten Gattung gehören und die Kriterien Handelsgut, mittlere Art und mittlere Güte erfüllen. [Quellenakte](../sources/hgb-packages/commercial-generic-quality.json)
 
+§ 361 legt bei verbleibendem Auslegungszweifel Maß, Gewicht, Währung, Zeitrechnung und Entfernungen nach dem Maßstab am Erfüllungsort aus. Die Regel verlangt einen Bezug zur geprüften Dimension und zu genau diesem Ort. [Quellenakte](../sources/hgb-packages/commercial-local-standards.json)
+
 ## Aufrufe
 
 ```bash

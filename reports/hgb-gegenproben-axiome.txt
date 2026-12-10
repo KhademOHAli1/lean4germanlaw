@@ -400,3 +400,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_360_proven_quality_does_not_establish_disputed_kind' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_361_identical_currency_names_do_not_replace_the_performance_place' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_361_proved_local_usage_does_not_resolve_disputed_contract_terms' depends on axioms: [propext,
+ Quot.sound]

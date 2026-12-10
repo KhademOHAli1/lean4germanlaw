@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-78 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 430 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 78 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 78 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+79 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 431 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 79 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 79 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 282 Beweisterme und 759 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1829 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 285 Beweisterme und 762 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1842 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 430 der 430 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 431 der 431 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 18 | 132 |
+| 4 · Handelsgeschäfte | 150 | 19 | 131 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -581,6 +581,40 @@ Für 430 der 430 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commercial-interest-rate-hgb-rate-specified` | Die HGB-Zinsvorschrift bestimmt die Höhe selbst. | — | 3 | 0 |
 | `hgb-commercial-interest-rate-business-status-open` | Der betriebliche Bezug auf Gläubigerseite bleibt ungeklärt. | — | 2 | 1 |
 | `hgb-commercial-interest-rate-duty-open` | Ob eine gesetzliche Zinsverpflichtung besteht, bleibt offen. | — | 2 | 1 |
+
+## Vertragsmaßstäbe am Erfüllungsort nach § 361 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-local-standards.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialLocalStandardsCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 361 | 1 | 1 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Das Modell erhält Erfüllungsort, einschlägigen Maßstab und den verbleibenden Auslegungszweifel als Fallprämissen.
+- Einheitenumrechnung, Fremdwährungszahlung und die kalendarische Umsetzung des Zeitmaßstabs liegen außerhalb dieses Pakets.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 343 (§ 343 Abs. 1 HGB · Begriff des Handelsgeschäfts), § 345 (§ 345 HGB · Reichweite einseitiger Handelsgeschäfte und Vorrang spezieller Regeln). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 157 (§ 157 BGB · Vertragsauslegung), § 269 (§ 269 Abs. 1 BGB · Anknüpfung für die Bestimmung des Leistungsorts). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commercial-local-standards-measure` | Für das vereinbarte Volumen ist der am Erfüllungsort geltende Litermaßstab maßgeblich. | Der Maßstab am Erfüllungsort gilt im Zweifel als Vertragsmaßstab · Die geprüfte Angabe stimmt mit diesem Maßstab überein | 0 | 0 |
+| `hgb-commercial-local-standards-weight` | Die Gewichtsangabe folgt dem örtlichen Gewichtsmaßstab. | Der Maßstab am Erfüllungsort gilt im Zweifel als Vertragsmaßstab · Die geprüfte Angabe stimmt mit diesem Maßstab überein | 0 | 0 |
+| `hgb-commercial-local-standards-currency` | Die unbestimmte Währungsangabe folgt der am Erfüllungsort geltenden Währung. | Der Maßstab am Erfüllungsort gilt im Zweifel als Vertragsmaßstab · Die geprüfte Angabe stimmt mit diesem Maßstab überein | 0 | 0 |
+| `hgb-commercial-local-standards-time` | Im Zweifel ist die örtliche Zeitrechnung für die Angabe maßgeblich. | Der Maßstab am Erfüllungsort gilt im Zweifel als Vertragsmaßstab · Die geprüfte Angabe stimmt mit diesem Maßstab überein | 0 | 0 |
+| `hgb-commercial-local-standards-distance` | Der unbestimmte Entfernungsmaßstab folgt dem Erfüllungsort. | Der Maßstab am Erfüllungsort gilt im Zweifel als Vertragsmaßstab · Die geprüfte Angabe stimmt mit diesem Maßstab überein | 0 | 0 |
+| `hgb-commercial-local-standards-other-place` | Der angeführte Maßstab gilt an einem anderen Ort. | — | 2 | 0 |
+| `hgb-commercial-local-standards-other-dimension` | Das Gericht prüft ein Volumen, während nur ein Gewicht belegt ist. | — | 2 | 0 |
+| `hgb-commercial-local-standards-outside-catalogue` | Die Angabe betrifft die Farbe. | — | 2 | 0 |
+| `hgb-commercial-local-standards-definite-contract` | Der Vertrag legt das Maß der geschuldeten Leistung eindeutig fest. | — | 2 | 0 |
+| `hgb-commercial-local-standards-obsolete-standard` | Der vorgeschlagene Maßstab gilt am Erfüllungsort für diesen Vorgang nicht mehr. | — | 2 | 0 |
+| `hgb-commercial-local-standards-value-mismatch` | Der örtliche Litermaßstab gilt, die geprüfte Angabe ist jedoch in Gallonen bestimmt. | Der Maßstab am Erfüllungsort gilt im Zweifel als Vertragsmaßstab | 1 | 0 |
+| `hgb-commercial-local-standards-dimension-open` | Welche Dimension die Streitfrage erfasst, ist noch ungeklärt. | — | 0 | 2 |
+| `hgb-commercial-local-standards-local-rule-disputed` | Welche Maßeinheit am Erfüllungsort gilt, ist streitig. | — | 0 | 2 |
 
 ## Vertragsstrafen im Handelsgewerbe nach § 348 HGB
 
