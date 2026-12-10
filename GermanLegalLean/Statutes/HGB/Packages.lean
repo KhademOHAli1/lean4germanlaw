@@ -13,6 +13,7 @@ import GermanLegalLean.Statutes.HGB.EuropeanRegisterNetworkCases
 import GermanLegalLean.Statutes.HGB.DirectorDisqualificationExchangeCases
 import GermanLegalLean.Statutes.HGB.EuropeanAccessPointCases
 import GermanLegalLean.Statutes.HGB.CommercialRegisterPublicationCases
+import GermanLegalLean.Statutes.HGB.CommercialRegisterPrivacyCases
 
 namespace GermanLegalLean.HGB
 
@@ -24,6 +25,6 @@ def packages : List BGB.Package :=
    CommercialRegister.package, CommercialRegisterEntry.package, CompanyRegister.package, CommercialRegisterAccess.package,
    CompanyRegisterAuthority.package, EuropeanRegisterNetwork.package,
    DirectorDisqualificationExchange.package, EuropeanAccessPoint.package,
-   CommercialRegisterPublication.package]
+   CommercialRegisterPublication.package, CommercialRegisterPrivacy.package]
 
 end GermanLegalLean.HGB

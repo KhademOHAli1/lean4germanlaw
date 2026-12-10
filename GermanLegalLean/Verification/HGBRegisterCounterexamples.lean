@@ -7,6 +7,7 @@ import GermanLegalLean.Statutes.HGB.EuropeanRegisterNetworkCases
 import GermanLegalLean.Statutes.HGB.DirectorDisqualificationExchangeCases
 import GermanLegalLean.Statutes.HGB.EuropeanAccessPointCases
 import GermanLegalLean.Statutes.HGB.CommercialRegisterPublicationCases
+import GermanLegalLean.Statutes.HGB.CommercialRegisterPrivacyCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -276,5 +277,41 @@ theorem section_ten_dirug_rule_cannot_establish_publication_before_its_effective
 #print axioms section_ten_dirug_rule_cannot_establish_publication_before_its_effective_date
 
 end CommercialRegisterPublication
+
+section CommercialRegisterPrivacy
+
+open CommercialRegisterPrivacy
+open CommercialRegisterPrivacy.Examples
+
+theorem section_ten_a_inspection_does_not_substitute_for_access_to_different_data :
+    let incomplete := { inspection with coversRequestedData := .no }
+    let uncertain := { inspection with coversRequestedData := .disputed }
+    incomplete.accessFulfilled.established false ∧ incomplete.copyFulfilled.established false ∧
+    !(uncertain.accessFulfilled.established || uncertain.accessFulfilled.established false) := by decide
+
+theorem section_ten_a_specific_recipient_restriction_requires_an_actual_or_intended_disclosure :
+    let neverShared := { recipientRequest with disclosed := .absent }
+    let stillPossible := { neverShared with plannedDisclosure := .unknown }
+    neverShared.excludesRecipientNotice.established false ∧
+    !(stillPossible.excludesRecipientNotice.established || stillPossible.excludesRecipientNotice.established false) := by decide
+
+theorem section_ten_a_correction_paths_apply_to_the_appropriate_register_material :
+    let documentTypo := { obviousError with request := filedRequest }
+    let substituteEntry := { replacement with request := request }
+    let newEntry := { inadmissibleEntry with targetsSameData := .no }
+    documentTypo.registerRouteAvailable.established false ∧
+    substituteEntry.registerRouteAvailable.established false ∧ newEntry.registerRouteAvailable.established false := by decide
+
+theorem section_ten_a_objection_exclusion_leaves_an_independent_erasure_claim_unanswered :
+    let outsideScope := { filedObjection with targetsRegisterProcessing := .no }
+    filedObjection.excluded.established ∧ differentRemedy.excluded.established false ∧
+    outsideScope.excluded.established false ∧ separateErasure.registerRouteAvailable.established false := by decide
+
+#print axioms section_ten_a_inspection_does_not_substitute_for_access_to_different_data
+#print axioms section_ten_a_specific_recipient_restriction_requires_an_actual_or_intended_disclosure
+#print axioms section_ten_a_correction_paths_apply_to_the_appropriate_register_material
+#print axioms section_ten_a_objection_exclusion_leaves_an_independent_erasure_claim_unanswered
+
+end CommercialRegisterPrivacy
 
 end GermanLegalLean.HGB.Verification

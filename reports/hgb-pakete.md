@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-15 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 139 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 15 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 15 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+16 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 144 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 16 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 16 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 57 Beweisterme und 181 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 389 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 61 Beweisterme und 190 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 418 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 139 der 139 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 144 der 144 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 15 | 99 |
+| 1 · Handelsstand | 114 | 16 | 98 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -179,6 +179,72 @@ Für 139 der 139 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-register-ordinance-format-unsuitable` | Die vorgesehene Dokumentform eignet sich nachweislich nicht für die gerichtliche Verarbeitung. | — | 3 | 0 |
 | `hgb-register-ordinance-delegation-matched` | Die Landesjustizverwaltung erlässt die Verordnung nach rechtzeitiger Übertragung. | Die Regelung ist von der landesrechtlichen Ermächtigung erfasst · Die Landesjustizverwaltung handelt im Rahmen der übertragenen Ermächtigung | 1 | 0 |
 | `hgb-register-ordinance-delegation-late` | Die Übertragung auf die Landesjustizverwaltung wird erst nach Erlass wirksam. | — | 3 | 0 |
+
+## Betroffenenrechte im Handelsregister nach § 10a HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-register-privacy.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialRegisterPrivacyCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 10a | 5 | 5 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die gepinnte, durch das DiRUG geänderte Fassung gilt seit dem 1. August 2022. § 10a wurde erstmals mit Wirkung zum 25. Mai 2018 eingeführt. Die historische Einsicht über das gesonderte Bekanntmachungssystem ist ein eigener Sachverhalt.
+- Das Paket bildet die Reichweite der nationalen Registerregel ab. Die unionsrechtliche Zulässigkeit einer Beschränkung nach Art. 23 DS-GVO und weitere Auskunftsansprüche außerhalb des bezeichneten Registerbezugs sind eigenständig zu beurteilen.
+- Für jedes referenzierte FamFG-Verfahren werden Zuständigkeit, Tatbestandsvoraussetzungen und Verfahrensstand beim konkreten Registergegenstand festgestellt. Berichtigungen nach HRV bleiben als solche nachvollziehbar.
+- Die Berichtigung nach Art. 16 und der Widerspruch nach Art. 21 entscheiden den eigenständigen Löschungsanspruch nach Art. 17 DS-GVO nicht. Der BGH unterscheidet den Austausch eines öffentlich einsehbaren Dokuments wegen überobligatorischer Daten von Eingriffen in die einzutragenden Angaben.
+
+### Gelesene Quellen für externe Prämissen
+
+- HRV § 9 (§ 9 Abs. 1 und 7 HRV), § 17 (§ 17 Abs. 1 bis 3 HRV). [Archiv](../sources/originals/hdlregvfg-gii-xml-20260506180030/hdlregvfg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hdlregvfg/xml.zip)
+- HGB § 9 (§ 9 Abs. 1 Satz 1 HGB), § 10 (§ 10 Abs. 3 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- FamFG § 387 (§ 387 Abs. 2 FamFG), § 393 (§ 393 Abs. 1 bis 5 FamFG), § 394 (§ 394 Abs. 1 bis 4 FamFG), § 395 (§ 395 Abs. 1 bis 3 FamFG), § 397 (§ 397 FamFG), § 398 (§ 398 FamFG), § 399 (§ 399 Abs. 1 bis 4 FamFG). [Archiv](../sources/originals/famfg-gii-xml-20261207-215506/famfg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/famfg/xml.zip)
+
+### Quellen des Europäischen Unionsrechts
+
+- Verordnung (EU) 2016/679 (Datenschutz-Grundverordnung), ABl. L 119 vom 4.5.2016, S. 1, Art. 15 Abs. 1 und 3, Art. 16 DS-GVO, Art. 21 und 23 DS-GVO, Art. 99 Abs. 2 DS-GVO. Die Verordnung gilt seit dem 25. Mai 2018. Art. 23 enthält die unionsrechtlichen Anforderungen an nationale Beschränkungen. [Archiv](../sources/originals/eu-32016r0679/32016R0679.pdf) · [Amt für Veröffentlichungen](https://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0004.01/DOC_1)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 18/12611, Änderung des Bundesversorgungsgesetzes und anderer Vorschriften, S. 67–69. [Archiv](../sources/originals/bt-drs-18-12611/1812611.pdf) · [Bundestag](https://dserver.bundestag.de/btd/18/126/1812611.pdf)
+- BT-Drs. 19/28177, Entwurf eines Gesetzes zur Umsetzung der Digitalisierungsrichtlinie, S. 95. [Archiv](../sources/originals/bt-drs-19-28177/1928177.pdf) · [Bundestag](https://dserver.bundestag.de/btd/19/281/1928177.pdf)
+
+### Veröffentlichte Rechtsprechung
+
+- BGH, Beschluss vom 18. Februar 2026 – II ZB 2/25, ECLI:DE:BGH:2026:180226BIIZB2.25.0, Rn. 20–21, Rn. 38, Rn. 42. [Archiv](../sources/originals/bgh-ii-zb-2-25/II_ZB___2-25.pdf) · [Gericht](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/II_ZS/2025/II_ZB___2-25.pdf?__blob=publicationFile&v=1)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-register-privacy-register-access` | Person A kann die Eintragung mit ihrem Wohnort einsehen. | Die Einsichtsmöglichkeit erfüllt das Auskunftsrecht nach Art. 15 Abs. 1 DS-GVO · Die Einsichtsmöglichkeit erfüllt das Recht auf Kopie nach Art. 15 Abs. 3 DS-GVO | 0 | 0 |
+| `hgb-register-privacy-filing-access` | Die eingereichte Unterlage mit dem erfragten Datum ist einsehbar. | Die Einsichtsmöglichkeit erfüllt das Auskunftsrecht nach Art. 15 Abs. 1 DS-GVO · Die Einsichtsmöglichkeit erfüllt das Recht auf Kopie nach Art. 15 Abs. 3 DS-GVO | 0 | 0 |
+| `hgb-register-privacy-authorised-representative` | Die andere Person handelt für die betroffene Person mit nachgewiesener Vertretungsmacht. | Die Einsichtsmöglichkeit erfüllt das Auskunftsrecht nach Art. 15 Abs. 1 DS-GVO · Die Einsichtsmöglichkeit erfüllt das Recht auf Kopie nach Art. 15 Abs. 3 DS-GVO | 0 | 0 |
+| `hgb-register-privacy-authority-open` | Die Vertretungsmacht der anfragenden Person ist ungeklärt. | — | 0 | 2 |
+| `hgb-register-privacy-no-access` | Die einschlägige Information ist für die betroffene Person gesperrt. | — | 2 | 0 |
+| `hgb-register-privacy-wrong-record` | Die angebotene Unterlage ist einsehbar und gehört zum Register. Sie betrifft einen anderen Gegenstand. | — | 2 | 0 |
+| `hgb-register-privacy-individual-recipient` | Erfragt ist ein konkreter Empfänger eines bereits erfolgten Registerabrufs. | Die nationale Registerregel schließt die Information über diese konkreten Empfänger aus | 0 | 0 |
+| `hgb-register-privacy-planned-recipient` | Erfragt ist ein konkreter Empfänger einer nachweislich beabsichtigten Registeroffenlegung. | Die nationale Registerregel schließt die Information über diese konkreten Empfänger aus | 0 | 0 |
+| `hgb-register-privacy-recipient-categories` | Erfragt sind nur Empfängerkategorien. | — | 1 | 0 |
+| `hgb-register-privacy-external-recipient` | Die Offenlegung stammt aus einem anderen Verarbeitungsvorgang. | — | 1 | 0 |
+| `hgb-register-privacy-origin-open` | Die Herkunft des offengelegten Datums ist ungeklärt. | — | 0 | 1 |
+| `hgb-register-privacy-visible-typo` | Das Gericht ordnet die Berichtigung eines offenbaren Schreibversehens an. Sie ist eindeutig kenntlich gemacht und wird mitgeteilt. | Die Berichtigung nach Art. 16 DS-GVO ist auf dem geprüften Registerweg möglich | 0 | 0 |
+| `hgb-register-privacy-substantive-error` | Ein Sachverhaltsstreit erfüllt den Tatbestand eines offenbaren Schreibversehens nicht. | — | 1 | 0 |
+| `hgb-register-privacy-error-open` | Ob es sich um ein offenbares Versehen handelt, ist offen. | — | 0 | 1 |
+| `hgb-register-privacy-mistaken-mark` | Die versehentliche Rötung wird nachvollziehbar beseitigt. | Die Berichtigung nach Art. 16 DS-GVO ist auf dem geprüften Registerweg möglich | 0 | 0 |
+| `hgb-register-privacy-inadmissible-entry` | Ein wesentlicher Eintragungsmangel und die Verfahrensvoraussetzungen nach § 395 FamFG sind festgestellt. | Die Berichtigung nach Art. 16 DS-GVO ist auf dem geprüften Registerweg möglich | 0 | 0 |
+| `hgb-register-privacy-missing-deletion-ground` | Beim bezeichneten § 395 FamFG fehlt ein wesentlicher Eintragungsmangel. | — | 1 | 0 |
+| `hgb-register-privacy-procedure-open` | Ein Mangel ist festgestellt. Die Verfahrensvoraussetzungen stehen noch offen. | — | 0 | 1 |
+| `hgb-register-privacy-substitute-document` | Die rechtlich zulässige Berichtigung im Ersatzdokument und der Austausch sind vermerkt. | Die Berichtigung nach Art. 16 DS-GVO ist auf dem geprüften Registerweg möglich | 0 | 0 |
+| `hgb-register-privacy-unrecorded-exchange` | Das Dokument wurde ausgetauscht, ohne den Austausch zu vermerken. | — | 1 | 0 |
+| `hgb-register-privacy-direct-overwrite` | Der Anbieter soll die alte Eintragung ohne Nachvollziehbarkeit überschreiben. | — | 1 | 0 |
+| `hgb-register-privacy-independent-erasure` | Der Antrag ist eigenständig auf Art. 17 DS-GVO gestützt. | — | 1 | 0 |
+| `hgb-register-privacy-entry-objection` | Art. 21 DS-GVO wird gegen die Verarbeitung eines Datums in der Eintragung geltend gemacht. | Die nationale Registerregel schließt das Widerspruchsrecht nach Art. 21 DS-GVO für diese Verarbeitung aus | 0 | 0 |
+| `hgb-register-privacy-notice-objection` | Der Widerspruch betrifft ein Datum in der Registerbekanntmachung. | Die nationale Registerregel schließt das Widerspruchsrecht nach Art. 21 DS-GVO für diese Verarbeitung aus | 0 | 0 |
+| `hgb-register-privacy-filing-objection` | Der Widerspruch betrifft ein erforderliches Registerdokument. | Die nationale Registerregel schließt das Widerspruchsrecht nach Art. 21 DS-GVO für diese Verarbeitung aus | 0 | 0 |
+| `hgb-register-privacy-non-register-processing` | Die betroffene Person widerspricht einem rechtlich anderen Verarbeitungsvorgang. | — | 1 | 0 |
+| `hgb-register-privacy-statutory-duty` | Erfüllung einer rechtlichen Pflicht ist als alleinige Verarbeitungsgrundlage festgestellt. Die Voraussetzungen des Widerspruchsrechts nach Art. 21 Abs. 1 fehlen bereits. | — | 1 | 0 |
+| `hgb-register-privacy-other-remedy` | Der Antrag zielt auf ein anderes Datenschutzrecht als Art. 21 DS-GVO. | — | 1 | 0 |
+| `hgb-register-privacy-processing-open` | Die Zuordnung zur erfassten Registerverarbeitung steht offen. | — | 0 | 1 |
 
 ## Abrufbereitstellung und Bekanntmachungszeitpunkt nach § 10 HGB
 

@@ -815,6 +815,12 @@ def markdown(report, json_path, case_archive=None, *, statute="BGB",
                 locators = ", ".join(dict.fromkeys(item["pinpoint"] for item in entry["locations"]))
                 lines.append(f"- {entry['citation']}, {locators}. {entry['temporalApplicability']} "
                              f"[Archiv](../{entry['path']}) · [Bundesgesetzblatt]({entry['url']})")
+        if package.get("caseLawSources"):
+            lines += ["", "### Veröffentlichte Rechtsprechung", ""]
+            for entry in package["caseLawSources"]:
+                locators = ", ".join(dict.fromkeys(item["pinpoint"] for item in entry["locations"]))
+                lines.append(f"- {entry['title']}, {entry['citation']}, {locators}. "
+                             f"[Archiv](../{entry['path']}) · [Gericht]({entry['url']})")
         if package.get("decisionReferences"):
             lines += ["", "### Amtlich veröffentlichte gerichtliche Entscheidungsformeln", ""]
             for entry in package["decisionReferences"]:

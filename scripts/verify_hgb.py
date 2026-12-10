@@ -26,7 +26,13 @@ HISTORICAL_GAZETTE_PDF = (
     r"(?:https://www\.bundesgerichtshof\.de/SharedDocs/Downloads/DE/Bibliothek/"
     r"Gesetzesmaterialien/[a-zA-Z0-9_/-]+/bgbl[0-9a-z]+\.pdf"
     r"(?:\?__blob=publicationFile(?:&v=[0-9]+)?)?"
-    r"|https://media\.offenegesetze\.de/bgbl1/2021/bgbl1_2021_52\.pdf)"
+    r"|https://media\.offenegesetze\.de/bgbl1/(?:2017/bgbl1_2017_49|2021/bgbl1_2021_52)\.pdf)"
+)
+
+
+BGH_DECISION_PDF = (
+    r"https://www\.bundesgerichtshof\.de/SharedDocs/Entscheidungen/DE/Zivilsenate/"
+    r"[A-Z0-9_]+/[0-9]{4}/[A-Z0-9_-]+\.pdf\?__blob=publicationFile(?:&v=[0-9]+)?"
 )
 
 
@@ -95,8 +101,9 @@ def load_packages(source, root):
         verify_external_sources(package)
         verify_interpretive_sources(package)
         verify_promulgation_sources(package)
-        verify_pdf_passages(package.get("euSources", []), EU_OFFICIAL_PDF,
-                            {claim["id"] for section in package_sections for claim in section["statements"]})
+        package_claims = {claim["id"] for section in package_sections for claim in section["statements"]}
+        verify_pdf_passages(package.get("euSources", []), EU_OFFICIAL_PDF, package_claims)
+        verify_pdf_passages(package.get("caseLawSources", []), BGH_DECISION_PDF, package_claims)
         packages.append(package)
     if not packages:
         raise ValueError("Keine HGB-Normpakete gefunden.")

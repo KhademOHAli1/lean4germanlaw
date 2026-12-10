@@ -252,10 +252,83 @@
             "hgb.10.3.1.additional-register-notices",
             "hgb.10.4.1.presumed-publication-at-day-end",
             "hgb.10.4.2.1.proven-earlier-retrievability",
-            "hgb.10.4.2.2.proven-later-first-retrievability"
+            "hgb.10.4.2.2.proven-later-first-retrievability",
+            "hgb.10a.1.1.access-through-register-inspection",
+            "hgb.10a.1.1.copy-through-register-inspection",
+            "hgb.10a.1.2.no-individual-recipient-disclosure",
+            "hgb.10a.2.1.rectification-through-register-procedures",
+            "hgb.10a.3.1.no-article-twenty-one-objection"
           ],
           "excerpts": [
             "Dieses Gesetz tritt vorbehaltlich des Absatzes 2 am 1. August 2022 in Kraft"
+          ]
+        },
+        {
+          "pdfPage": 5,
+          "pinpoint": "Art. 1 Nr. 7 DiRUG, BGBl. I 2021 S. 3341",
+          "usedBy": [
+            "hgb.10a.1.1.access-through-register-inspection",
+            "hgb.10a.1.1.copy-through-register-inspection",
+            "hgb.10a.1.2.no-individual-recipient-disclosure",
+            "hgb.10a.2.1.rectification-through-register-procedures",
+            "hgb.10a.3.1.no-article-twenty-one-objection"
+          ],
+          "excerpts": [
+            "7. § 10a wird wie folgt geändert",
+            "durch die Wörter „in Registerbekanntmachungen“ ersetzt"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bgbl-2017-i-49-s2541",
+      "url": "https://media.offenegesetze.de/bgbl1/2017/bgbl1_2017_49.pdf",
+      "path": "sources/originals/bgbl-2017-i-49-s2541/bgbl1_2017_49.pdf",
+      "retrievedAt": "2026-12-10T10:27:26+00:00",
+      "sha256": "9e47ead1272d07533f6a2394a559a25a59d21b9cbb7e1c41741c0200fd8f6b68",
+      "textPath": "sources/extracts/bgbl-2017-i-49-s2541.txt",
+      "textSha256": "869903bd5bb79533899e985dc4b661d055020427de6589c2c958e9ad20caacb5",
+      "extraction": "pdftotext -raw",
+      "citation": "BGBl. I 2017 S. 2541 (Faksimile im Archiv OffeneGesetze.de)",
+      "locations": [
+        {
+          "pdfPage": 22,
+          "pinpoint": "Art. 7 Nr. 1, BGBl. I 2017 S. 2542",
+          "usedBy": [
+            "hgb.10a.1.1.access-through-register-inspection",
+            "hgb.10a.1.1.copy-through-register-inspection"
+          ],
+          "excerpts": [
+            "Nach § 10 wird folgender § 10a eingefügt"
+          ]
+        },
+        {
+          "pdfPage": 23,
+          "pinpoint": "Art. 7 Nr. 1, BGBl. I 2017 S. 2543",
+          "usedBy": [
+            "hgb.10a.1.1.access-through-register-inspection",
+            "hgb.10a.1.1.copy-through-register-inspection",
+            "hgb.10a.1.2.no-individual-recipient-disclosure",
+            "hgb.10a.2.1.rectification-through-register-procedures",
+            "hgb.10a.3.1.no-article-twenty-one-objection"
+          ],
+          "excerpts": [
+            "die betroffene Person Einsicht in das Handelsregister",
+            "Das Widerspruchsrecht gemäß Artikel 21"
+          ]
+        },
+        {
+          "pdfPage": 53,
+          "pinpoint": "Art. 31 Abs. 4, Inkrafttreten",
+          "usedBy": [
+            "hgb.10a.1.1.access-through-register-inspection",
+            "hgb.10a.1.1.copy-through-register-inspection",
+            "hgb.10a.1.2.no-individual-recipient-disclosure",
+            "hgb.10a.2.1.rectification-through-register-procedures",
+            "hgb.10a.3.1.no-article-twenty-one-objection"
+          ],
+          "excerpts": [
+            "Die Artikel 3, 7 bis 17, 19 und 24 treten am 25. Mai 2018 in Kraft"
           ]
         }
       ]

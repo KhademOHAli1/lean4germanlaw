@@ -68,3 +68,11 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_ten_dirug_rule_cannot_establish_publication_before_its_effective_date' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_ten_a_inspection_does_not_substitute_for_access_to_different_data' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_ten_a_specific_recipient_restriction_requires_an_actual_or_intended_disclosure' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_ten_a_correction_paths_apply_to_the_appropriate_register_material' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_ten_a_objection_exclusion_leaves_an_independent_erasure_claim_unanswered' depends on axioms: [propext,
+ Quot.sound]

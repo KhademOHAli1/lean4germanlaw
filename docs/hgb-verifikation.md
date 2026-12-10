@@ -39,6 +39,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 10 prüft den Zeitpunkt der Bekanntmachung im bestimmten Registersystem und die unverzügliche Bereitstellung. Die Vermutung zum Tagesablauf wird durch belegte frühere Abrufbarkeit oder belegte spätere erstmalige Abrufbarkeit widerlegt. Die Gegenproben betreffen ein anderes Portal, einen Abruf vor Wirksamkeit der Eintragung, einen offenen Erstzeitpunkt und das Inkrafttreten der Neuregelung am 1. August 2022. Die Fallbelege geben den ermittelten Bekanntmachungszeitpunkt an. [Quellenakte](../sources/hgb-packages/commercial-register-publication.json) · [BGBl. I 2021 S. 3338](../sources/originals/bgbl-2021-i-52-s3338/bgbl1_2021_52.pdf) · [BT-Drs. 19/28177, S. 94–95](../sources/originals/bt-drs-19-28177/1928177.pdf)
 
+§ 10a prüft die mögliche Einsicht als Erfüllungsform für Auskunft und Kopie sowie die Reichweite der Registerausnahmen für konkrete Empfänger, Berichtigung und Widerspruch. Die Gegenproben betreffen unvollständige Einsicht, eine Offenlegung ohne nachgewiesenen Bezug, die Zuordnung eines Berichtigungsverfahrens zum Gegenstand und selbständige Löschungsbegehren nach Art. 17 DS-GVO. Der BGH-Beschluss zum Austausch von Dokumenten belegt die Trennung von Registerberichtigung und unionsrechtlicher Löschung. Die amtlichen Texte belegen die Einführung 2018 und die Anpassung an die Registerbekanntmachung 2022. [Quellenakte](../sources/hgb-packages/commercial-register-privacy.json) · [BGH, II ZB 2/25](../sources/originals/bgh-ii-zb-2-25/II_ZB___2-25.pdf) · [BGBl. I 2017 S. 2541](../sources/originals/bgbl-2017-i-49-s2541/bgbl1_2017_49.pdf)
+
 ## Aufrufe
 
 ```bash
