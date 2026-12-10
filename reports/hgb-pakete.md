@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-62 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 404 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 62 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 62 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+63 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 407 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 63 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 63 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 236 Beweisterme und 715 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1646 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 239 Beweisterme und 723 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1660 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 404 der 404 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 407 der 407 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 2 | 148 |
+| 4 · Handelsgeschäfte | 150 | 3 | 147 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -3253,6 +3253,44 @@ Für 404 der 404 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-storage-depositor-duties-consumer-fault` | Der Verbraucher unterlässt schuldhaft eine gebotene allgemeine Warnung. | Der Lagerhalter erfüllt die Verpackungs- und Kennzeichnungspflicht gegenüber dem Verbraucher · Der Lagerhalter hat den Verbraucher über seine Pflicht und die einschlägigen Verwaltungsvorschriften unterrichtet · Der Lagerhalter kann Ersatz wegen unterlassener gebotener Gefahrmitteilung verlangen · Der Verbraucher haftet wegen eines von ihm zu vertretenden Fehlers | 6 | 0 |
 | `hgb-storage-depositor-duties-consumer-no-fault` | Der Verbraucher hat die unterlassene Warnung nicht zu vertreten. | Der Lagerhalter erfüllt die Verpackungs- und Kennzeichnungspflicht gegenüber dem Verbraucher · Der Lagerhalter hat den Verbraucher über seine Pflicht und die einschlägigen Verwaltungsvorschriften unterrichtet | 8 | 0 |
 | `hgb-storage-depositor-duties-consumer-fault-open` | Die Vorwerfbarkeit der unterbliebenen Warnung ist streitig. | Der Lagerhalter erfüllt die Verpackungs- und Kennzeichnungspflicht gegenüber dem Verbraucher · Der Lagerhalter hat den Verbraucher über seine Pflicht und die einschlägigen Verwaltungsvorschriften unterrichtet | 6 | 2 |
+
+## Vermischung, Bruchteilseigentum und Auslieferung nach § 469 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/storage-pooling.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/StoragePoolingCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 469 | 3 | 3 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Lose eines Bestands werden mit einheitlichen Mengeneinheiten erfasst. Zur Quotenbildung werden die Mengen der bereits zu diesem Bestand eingelagerten gleichartigen und gleichwertigen Lose addiert.
+- Zeitpunkt, Rechtsinhaberschaft bei Einlagerung und der für die konkrete Auslieferung aktuell gebührende Anteil sind belegte Sachverhaltsprämissen. Gesonderte spätere Anteilsübertragungen oder Herausgabeansprüche werden nicht festgestellt.
+
+### Gelesene Quellen für externe Prämissen
+
+- BGB § 91 (§ 91 BGB), § 948 (§ 948 BGB), § 1011 (§ 1011 BGB). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 13/8445, Entwurf eines Transportrechtsreformgesetzes, S. 119. [Archiv](../sources/originals/bt-drs-13-8445/1308445.pdf) · [Bundestag](https://dserver.bundestag.de/btd/13/084/1308445.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-storage-pooling-permitted` | Zwei gleichartige Weizenlose gleicher Güte wurden mit ausdrücklicher Zustimmung eingelagert. | Die bezeichneten Lose dürfen vermischt werden · Der bezeichnete Eigentümer hat seit der Einlagerung einen Bruchteil am Sammelbestand · Die geprüfte Menge darf ohne weitere Genehmigung ausgeliefert werden | 0 | 0 |
+| `hgb-storage-pooling-different-grade` | Die Qualität des zweiten Loses weicht ab. | — | 3 | 0 |
+| `hgb-storage-pooling-different-kind` | Die Lagerware des zweiten Loses ist Roggen. | — | 3 | 0 |
+| `hgb-storage-pooling-not-fungible` | Das zweite Los besteht aus nicht vertretbarem Gut. | — | 3 | 0 |
+| `hgb-storage-pooling-tacit` | Ein Einlagerer stimmt der Vermischung lediglich durch Schweigen zu. | — | 3 | 0 |
+| `hgb-storage-pooling-consent-disputed` | Die ausdrückliche Zustimmung eines Einlagerers ist streitig. | — | 0 | 3 |
+| `hgb-storage-pooling-future-deposit` | Die Vermischung ist vereinbart, das zweite Los kommt erst nach dem Stichtag ins Lager. | Die bezeichneten Lose dürfen vermischt werden | 2 | 0 |
+| `hgb-storage-pooling-existing-pool-with-future-lot` | Zwei Lose sind bereits eingelagert. Ein weiteres Los kommt erst nach dem Stichtag ins Lager. | Die bezeichneten Lose dürfen vermischt werden · Der bezeichnete Eigentümer hat seit der Einlagerung einen Bruchteil am Sammelbestand · Die geprüfte Menge darf ohne weitere Genehmigung ausgeliefert werden | 0 | 0 |
+| `hgb-storage-pooling-deposit-uncertain` | Ob das zweite Los bereits eingelagert wurde, bleibt offen. | Die bezeichneten Lose dürfen vermischt werden | 0 | 2 |
+| `hgb-storage-pooling-depositor-not-owner` | Der Einlagerer des Loses ist nicht dessen Eigentümer. Sein gebührender Lieferanteil steht fest. | Die bezeichneten Lose dürfen vermischt werden · Die geprüfte Menge darf ohne weitere Genehmigung ausgeliefert werden | 1 | 0 |
+| `hgb-storage-pooling-same-owner-two-lots` | Beide Lose sind demselben Eigentümer zuzurechnen. | Die bezeichneten Lose dürfen vermischt werden · Der bezeichnete Eigentümer hat seit der Einlagerung einen Bruchteil am Sammelbestand · Die geprüfte Menge darf ohne weitere Genehmigung ausgeliefert werden | 0 | 0 |
+| `hgb-storage-pooling-excessive-release` | Der Einlagerer verlangt eine Einheit mehr als die ihm gebührende Menge. | Die bezeichneten Lose dürfen vermischt werden · Der bezeichnete Eigentümer hat seit der Einlagerung einen Bruchteil am Sammelbestand | 1 | 0 |
+| `hgb-storage-pooling-owner-not-depositor` | Der Eigentümer des ersten Loses verlangt die Auslieferung, ist aber kein Einlagerer. | Die bezeichneten Lose dürfen vermischt werden · Der bezeichnete Eigentümer hat seit der Einlagerung einen Bruchteil am Sammelbestand | 1 | 0 |
+| `hgb-storage-pooling-entitlement-open` | Die dem Empfänger gebührende Menge ist noch ungeklärt. | Die bezeichneten Lose dürfen vermischt werden · Der bezeichnete Eigentümer hat seit der Einlagerung einen Bruchteil am Sammelbestand | 0 | 1 |
 
 ## Registerverfahren und privatrechtliche Ansprüche bei unbefugtem Firmengebrauch nach § 37 HGB
 

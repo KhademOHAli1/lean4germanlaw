@@ -139,6 +139,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 468 prüft Gefahrmitteilung, Verpackung, Kennzeichnung und Unterlagen bei gewerblichen und privaten Einlagerern. Die Ersatzprüfung berücksichtigt Kausalität, Mitverursachung des Lagerhalters und die Verschuldensschwelle für Verbraucher. [Quellenakte](../sources/hgb-packages/storage-depositor-duties.json)
 
+§ 469 prüft ausdrückliche Zustimmung, Gleichartigkeit und Güte bei der Vermischung. Der Einlagerungsstand entscheidet über Bruchteilseigentum und die Befugnis zur anteiligen Auslieferung. [Quellenakte](../sources/hgb-packages/storage-pooling.json)
+
 ## Aufrufe
 
 ```bash

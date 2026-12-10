@@ -338,3 +338,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.causal_packaging_loss_and_the_warehouses_contribution_are_independent' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.qualified_pooling_has_distinct_ownership_and_delivery_inquiries' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.common_grade_and_explicit_consent_must_coincide' depends on axioms: [propext,
+ Quot.sound]

@@ -2351,6 +2351,14 @@ gllRule GermanLegalLean.HGB.StorageDepositorDuties.Review.properConsumerNotice :
 gllRule GermanLegalLean.HGB.StorageDepositorDuties.Review.properDetailedNotice : Unit
 gllRule GermanLegalLean.HGB.StorageDepositorDuties.Review.requiredConsumerNotice : Unit
 gllRule GermanLegalLean.HGB.StorageDepositorDuties.Review.requiredDetailedNotice : Unit
+gllRule GermanLegalLean.HGB.StoragePooling.Delivery.mayDeliverWithoutAdditionalConsent : Unit
+gllRule GermanLegalLean.HGB.StoragePooling.Lot.matches : Unit
+gllRule GermanLegalLean.HGB.StoragePooling.Pool.coowner : Unit
+gllRule GermanLegalLean.HGB.StoragePooling.Pool.depositedLots : Unit
+gllRule GermanLegalLean.HGB.StoragePooling.Pool.mayMix : Unit
+gllRule GermanLegalLean.HGB.StoragePooling.Pool.ownerShare : Unit
+gllRule GermanLegalLean.HGB.StoragePooling.Pool.recordedDeposits : Unit
+gllRule GermanLegalLean.HGB.StoragePooling.Pool.recordedParty : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PenaltyReview.mayImpose : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.cessation : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.damagesPreserved : Unit
@@ -2385,6 +2393,10 @@ gllProof
   GermanLegalLean.HGB.StorageDepositorDuties.Examples.only_listed_causal_failures_support_section_468_compensation : Unit
 gllProof
   GermanLegalLean.HGB.StorageDepositorDuties.Examples.role_determines_preparation_and_consumer_warning_duties : Unit
+gllProof GermanLegalLean.HGB.StoragePooling.Examples.delivery_permission_is_limited_to_due_share_of_depositor : Unit
+gllProof GermanLegalLean.HGB.StoragePooling.Examples.homogeneous_and_fungible_lots_require_every_express_consent : Unit
+gllProof
+  GermanLegalLean.HGB.StoragePooling.Examples.ownership_starts_at_deposit_and_uses_ownership_not_depositor_identity : Unit
 gllProof
   GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.civil_claim_needs_direct_impact_and_is_independent_of_register_enforcement : Unit
 gllProof
@@ -2487,6 +2499,21 @@ gllProof
 'GermanLegalLean.HGB.StorageDepositorDuties.Review.properDetailedNotice' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.StorageDepositorDuties.Review.requiredConsumerNotice' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.StorageDepositorDuties.Review.requiredDetailedNotice' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StoragePooling.Delivery.mayDeliverWithoutAdditionalConsent' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StoragePooling.Examples.delivery_permission_is_limited_to_due_share_of_depositor' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StoragePooling.Examples.homogeneous_and_fungible_lots_require_every_express_consent' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StoragePooling.Examples.ownership_starts_at_deposit_and_uses_ownership_not_depositor_identity' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StoragePooling.Lot.matches' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StoragePooling.Pool.coowner' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StoragePooling.Pool.depositedLots' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StoragePooling.Pool.mayMix' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StoragePooling.Pool.ownerShare' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StoragePooling.Pool.recordedDeposits' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StoragePooling.Pool.recordedParty' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.civil_claim_needs_direct_impact_and_is_independent_of_register_enforcement' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.independent_damages_can_remain_without_a_cessation_claim' depends on axioms: [propext,
