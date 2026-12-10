@@ -111,6 +111,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 48 prüft den Kaufmann und den für ihn befugten gesetzlichen Vertreter, die ausdrückliche und zugegangene Erklärung sowie die Bestellung mehrerer verschiedener Personen zur Gesamtprokura. Die Fallprüfung unterscheidet den materiellen Erteilungsakt, die Registereintragung und die Handlungsvollmacht. [Quellenakte](../sources/hgb-packages/procuration-grant.json) · [§ 48 HGB](https://www.gesetze-im-internet.de/hgb/__48.html)
 
+§ 49 prüft den sachlichen Umfang der Prokura bei gerichtlichen und außergerichtlichen Geschäften sowie die besondere Befugnis zur Veräußerung oder Belastung von Grundstücken. Fälle prüfen Grundstück, Geschäft, Vertretungsbefugte und zeitliche Wirksamkeit der Ermächtigung. Für Fremdgrundstücke sind die Auslegungen des KG und des OLG Hamm getrennt ausführbar. [Quellenakte](../sources/hgb-packages/procuration-scope.json) · [KG, 1 W 26/21](../sources/originals/kg-1-w-26-21/1_W_26-21.pdf) · [OLG Hamm, I-15 Wx 117/11](https://nrwe.justiz.nrw.de/olgs/hamm/j2011/I_15_Wx_117_11beschluss20111013.html)
+
 ## Aufrufe
 
 ```bash

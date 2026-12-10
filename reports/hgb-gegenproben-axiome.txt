@@ -270,3 +270,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_forty_eight_collective_grant_does_not_establish_individual_procuration' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_forty_nine_purchase_and_encumbrance_have_distinct_authority_requirements' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_forty_nine_a_grant_for_another_plot_does_not_authorise_this_sale' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_forty_nine_third_party_plot_outcome_depends_on_governing_interpretation' depends on axioms: [propext,
+ Quot.sound]

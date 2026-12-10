@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-49 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 359 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 49 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 49 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+50 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 361 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 50 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 50 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 190 Beweisterme und 610 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1384 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 193 Beweisterme und 617 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1410 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 359 der 359 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 361 der 361 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 49 | 65 |
+| 1 · Handelsstand | 114 | 50 | 64 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -2470,6 +2470,58 @@ Für 359 der 359 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-procuration-grant-owner-in-list` | Die gemeinsam zu bestellende Gruppe bezeichnet den Inhaber selbst als Prokuristen. | Die erklärende Person ist zur Prokuraerteilung befugt | 3 | 0 |
 | `hgb-procuration-grant-grantee-ineligible` | Die bestellten Personen erfüllen eine gesetzliche Voraussetzung für die Bestellung nicht. | Die erklärende Person ist zur Prokuraerteilung befugt | 3 | 0 |
 | `hgb-procuration-grant-mode-unresolved` | Ob die Erklärung Einzel- oder Gesamtprokura erteilt, bleibt offen. | Die erklärende Person ist zur Prokuraerteilung befugt | 0 | 3 |
+
+## Umfang der Prokura und besondere Grundstücksbefugnis nach § 49 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/procuration-scope.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/ProcurationScopeCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 49 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Einordnung als Betriebs-, Grundlagen-, Privat- oder besonderes Grundstücksgeschäft ist eine rechtlich zu belegende Sachverhaltsprämisse.
+- Die Prüfung erfasst die im jeweiligen Geschäft mitwirkenden Einzel- und Gesamtprokuristen. Sonstige Vertretungsformen und eigenständige Einzelvollmachten sind separat zu prüfen.
+- Die handelsrechtliche Vertretungsmacht und die besonderen formellen Nachweise etwa für das Grundbuch sind getrennte Prüfgegenstände.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 48 (§ 48 Abs. 2 HGB, gemeinschaftliche Prokura), § 52 (§ 52 Abs. 1 HGB, Widerruflichkeit der Prokura). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- KG, Beschluss vom 5. Juli 2021 – 1 W 26/21, 1 W 26/21, Rn. 6, Anwendung auf Grundstücke unabhängig vom Eigentümer, Rn. 8, Bestimmtheit und Reichweite der besonderen Befugnis. [Archiv](../sources/originals/kg-1-w-26-21/1_W_26-21.pdf) · [Gericht](https://www.dnoti.de/download/?cHash=97a74c99e5481fe41352d9b22dcd315c&tx_dnotionlineplusapi_download%5Bnodeid%5D=f97f3e33-c1d8-4baa-accd-9b0890917daf&tx_dnotionlineplusapi_download%5Bpreview%5D=1)
+- OLG Hamm, Beschluss vom 13. Oktober 2011 – I-15 Wx 117/11, I-15 Wx 117/11, Rn. 24, abweichende Auslegung für Fremdgrundstücke. [Archiv](../sources/originals/olg-hamm-i-15-wx-117-11/I_15_Wx_117_11beschluss20111013.html) · [Gericht](https://nrwe.justiz.nrw.de/olgs/hamm/j2011/I_15_Wx_117_11beschluss20111013.html)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-procuration-scope-extrajudicial` | Der Prokurist schließt für den Kaufmann einen betrieblichen Liefervertrag. | Die wirksame Prokura erfasst die geschäftliche Handlung dem Grunde nach · Die Prokura deckt das konkrete Geschäft | 2 | 0 |
+| `hgb-procuration-scope-judicial` | Die Prokuristin ergreift für den Kaufmann eine gerichtliche Maßnahme in einer Geschäftsangelegenheit. | Die wirksame Prokura erfasst die geschäftliche Handlung dem Grunde nach · Die Prokura deckt das konkrete Geschäft | 2 | 0 |
+| `hgb-procuration-scope-land-purchase` | Der Prokurist erwirbt ein Grundstück ohne gleichzeitige Veräußerung oder Belastung. | Die wirksame Prokura erfasst die geschäftliche Handlung dem Grunde nach · Die Prokura deckt das konkrete Geschäft | 2 | 0 |
+| `hgb-procuration-scope-corporate-foundation` | Das konkrete Geschäft ist ein Grundlagengeschäft des vertretenen Unternehmensträgers. | — | 4 | 0 |
+| `hgb-procuration-scope-personal` | Der Prokurist soll ein privates Geschäft des Inhabers vornehmen. | — | 4 | 0 |
+| `hgb-procuration-scope-classification-open` | Die rechtliche Klassifikation des Geschäfts ist offen. | — | 1 | 3 |
+| `hgb-procuration-scope-other-principal` | Der Prokurist handelt im Namen eines anderen Unternehmens. | — | 4 | 0 |
+| `hgb-procuration-scope-before-grant` | Das Geschäft erfolgt noch vor Zugang der Prokuraerteilung. | — | 4 | 0 |
+| `hgb-procuration-scope-revoked` | Die Prokura war beim Rechtsgeschäft erloschen. | — | 4 | 0 |
+| `hgb-procuration-scope-not-commercial` | Das Geschäft gehört zu keinem betrieblichen Vorgang eines Handelsgewerbes. | — | 4 | 0 |
+| `hgb-procuration-scope-both-procurists` | Beide zur Gesamtvertretung benötigten Prokuristen handeln. | Die wirksame Prokura erfasst die geschäftliche Handlung dem Grunde nach · Die Prokura deckt das konkrete Geschäft | 2 | 0 |
+| `hgb-procuration-scope-one-procurist-only` | Nur eine von zwei gemeinschaftlich bestellten Personen handelt. | — | 4 | 0 |
+| `hgb-procuration-scope-sale-no-special-grant` | Die Prokuristin soll ein Grundstück des Kaufmanns ohne besondere Befugnis veräußern. | Die wirksame Prokura erfasst die geschäftliche Handlung dem Grunde nach · Eine besondere Grundstücksbefugnis ist erforderlich | 2 | 0 |
+| `hgb-procuration-scope-mortgage-no-special-grant` | Ein Grundstück des Kaufmanns soll ohne besondere Befugnis belastet werden. | Die wirksame Prokura erfasst die geschäftliche Handlung dem Grunde nach · Eine besondere Grundstücksbefugnis ist erforderlich | 2 | 0 |
+| `hgb-procuration-scope-plot-unidentified` | Bei einer Grundstücksbelastung ist das einzelne Grundstück noch unbestimmt. | Die wirksame Prokura erfasst die geschäftliche Handlung dem Grunde nach · Eine besondere Grundstücksbefugnis ist erforderlich | 2 | 0 |
+| `hgb-procuration-scope-third-party-land-kg-view` | Der Prinzipal handelt für einen Dritten, das Grundstück gehört dem Dritten. Die Auslegung des KG wird angewandt. | Die wirksame Prokura erfasst die geschäftliche Handlung dem Grunde nach · Eine besondere Grundstücksbefugnis ist erforderlich | 2 | 0 |
+| `hgb-procuration-scope-third-party-land-alternative` | Bei demselben Drittgrundstück wird die Gegenauffassung zum Eigentum des Prinzipals geprüft. | Die wirksame Prokura erfasst die geschäftliche Handlung dem Grunde nach · Die Prokura deckt das konkrete Geschäft | 2 | 0 |
+| `hgb-procuration-scope-third-party-land-view-open` | Die Auslegung des Grundstücksvorbehalts bei Drittgrundstücken ist noch ungeklärt. | Die wirksame Prokura erfasst die geschäftliche Handlung dem Grunde nach | 1 | 2 |
+| `hgb-procuration-scope-specific-sale-grant` | Die besondere Befugnis deckt den Verkauf genau dieses Grundstücks. | Die wirksame Prokura erfasst die geschäftliche Handlung dem Grunde nach · Die Prokura deckt das konkrete Geschäft · Eine besondere Grundstücksbefugnis ist erforderlich · Die wirksame besondere Grundstücksbefugnis deckt das konkrete Geschäft | 0 | 0 |
+| `hgb-procuration-scope-incorrect-act` | Eine Befugnis zur Veräußerung wird zur Belastung eingesetzt. | Die wirksame Prokura erfasst die geschäftliche Handlung dem Grunde nach · Eine besondere Grundstücksbefugnis ist erforderlich | 2 | 0 |
+| `hgb-procuration-scope-incorrect-plot` | Die Ermächtigung bezeichnet ein anderes Grundstück. | Die wirksame Prokura erfasst die geschäftliche Handlung dem Grunde nach · Eine besondere Grundstücksbefugnis ist erforderlich | 2 | 0 |
+| `hgb-procuration-scope-special-grant-other-principal` | Die Grundstücksbefugnis stammt von einem anderen Prinzipal. | Die wirksame Prokura erfasst die geschäftliche Handlung dem Grunde nach · Eine besondere Grundstücksbefugnis ist erforderlich | 2 | 0 |
+| `hgb-procuration-scope-special-grant-too-late` | Die Grundstücksbefugnis wird erst nach dem Grundstücksgeschäft wirksam. | Die wirksame Prokura erfasst die geschäftliche Handlung dem Grunde nach · Eine besondere Grundstücksbefugnis ist erforderlich | 2 | 0 |
+| `hgb-procuration-scope-special-grant-attribution-open` | Die Zuordnung der behaupteten besonderen Ermächtigung zum Prinzipal ist ungeklärt. | Die wirksame Prokura erfasst die geschäftliche Handlung dem Grunde nach · Eine besondere Grundstücksbefugnis ist erforderlich | 0 | 2 |
+| `hgb-procuration-scope-general-disposition-grant` | Die erteilte besondere Befugnis erfasst Grundstücksveräußerungen und -belastungen ohne Beschränkung auf einzelne Grundstücke. | Die wirksame Prokura erfasst die geschäftliche Handlung dem Grunde nach · Die Prokura deckt das konkrete Geschäft · Eine besondere Grundstücksbefugnis ist erforderlich · Die wirksame besondere Grundstücksbefugnis deckt das konkrete Geschäft | 0 | 0 |
+| `hgb-procuration-scope-third-party-land-special-grant` | Die besondere Grundstücksbefugnis erstreckt sich auf das Geschäft mit dem Drittgrundstück. | Die wirksame Prokura erfasst die geschäftliche Handlung dem Grunde nach · Die Prokura deckt das konkrete Geschäft · Eine besondere Grundstücksbefugnis ist erforderlich · Die wirksame besondere Grundstücksbefugnis deckt das konkrete Geschäft | 0 | 0 |
 
 ## Öffentliche Zustellung an juristische Personen nach § 15a HGB
 

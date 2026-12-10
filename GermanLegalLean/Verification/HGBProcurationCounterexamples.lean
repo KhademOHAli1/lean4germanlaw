@@ -1,4 +1,5 @@
 import GermanLegalLean.Statutes.HGB.ProcurationGrantCases
+import GermanLegalLean.Statutes.HGB.ProcurationScopeCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -21,5 +22,27 @@ theorem section_forty_eight_collective_grant_does_not_establish_individual_procu
 #print axioms section_forty_eight_registration_alone_does_not_grant_procuration
 #print axioms section_forty_eight_a_procurist_cannot_grant_procuration_merely_as_procurist
 #print axioms section_forty_eight_collective_grant_does_not_establish_individual_procuration
+
+section ProcurationScope
+
+open ProcurationScope
+open ProcurationScope.Examples
+
+theorem section_forty_nine_purchase_and_encumbrance_have_distinct_authority_requirements :
+    ordinaryPurchase.authorised.established ∧ mortgage.authorised.established false ∧
+    generalLandGrant.authorised.established := by decide
+
+theorem section_forty_nine_a_grant_for_another_plot_does_not_authorise_this_sale :
+    authorisedSale.authorised.established ∧ wrongPlot.authorised.established false := by decide
+
+theorem section_forty_nine_third_party_plot_outcome_depends_on_governing_interpretation :
+    thirdPartyLand.authorised.established false ∧ thirdPartyAlternative.authorised.established ∧
+    unidentifiedPlot.authorised.established false := by decide
+
+#print axioms section_forty_nine_purchase_and_encumbrance_have_distinct_authority_requirements
+#print axioms section_forty_nine_a_grant_for_another_plot_does_not_authorise_this_sale
+#print axioms section_forty_nine_third_party_plot_outcome_depends_on_governing_interpretation
+
+end ProcurationScope
 
 end GermanLegalLean.HGB.Verification
