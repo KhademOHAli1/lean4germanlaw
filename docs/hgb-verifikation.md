@@ -173,6 +173,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 92 unterscheidet den Versicherungs- und Bausparkassenvertrieb, die Zurechnung des einzelnen Geschäfts und den Eingang der provisionsbegründenden Zahlung. [Quellenakte](../sources/hgb-packages/insurance-agency.json)
 
+§ 92a prüft die Einfirmenbindung, den Erlass und die Bindungswirkung einer Mindestleistungsverordnung sowie Schuldnerschaft und Innenausgleich bei verbundenen Versicherern. [Quellenakte](../sources/hgb-packages/dependent-agent-minimum.json)
+
 ## Aufrufe
 
 ```bash

@@ -17,6 +17,7 @@ import GermanLegalLean.Statutes.HGB.CommercialAgentNonCompetitionCases
 import GermanLegalLean.Statutes.HGB.AgentStatutoryAuthorityCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentRatificationCases
 import GermanLegalLean.Statutes.HGB.InsuranceAgencyCases
+import GermanLegalLean.Statutes.HGB.DependentAgentMinimumCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -425,3 +426,22 @@ theorem a_receipt_for_a_different_customer_does_not_trigger_accrual :
 #print axioms a_receipt_for_a_different_customer_does_not_trigger_accrual
 
 end GermanLegalLean.HGB.Verification.InsuranceAgencyChecks
+
+namespace GermanLegalLean.HGB.Verification.DependentAgentMinimumChecks
+
+open GermanLegalLean.HGB.DependentAgentMinimum GermanLegalLean.HGB.DependentAgentMinimum.Examples
+
+set_option maxRecDepth 8192
+set_option maxHeartbeats 600000
+
+theorem contractual_minimum_requires_a_rule_in_force :
+    noOrder.maySetMinimum.established ∧ noOrder.minimumApplies.established false ∧
+    single.contractualReductionBarred.established := by decide
+
+theorem two_contracts_with_the_same_insurer_do_not_make_a_network :
+    ({ networkCase with network := some { group with insurers := ["Nord","Nord"] } }).connectedInsuranceMandates.established false := by decide
+
+#print axioms contractual_minimum_requires_a_rule_in_force
+#print axioms two_contracts_with_the_same_insurer_do_not_make_a_network
+
+end GermanLegalLean.HGB.Verification.DependentAgentMinimumChecks

@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-78 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 512 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 78 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 78 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+79 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 518 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 79 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 79 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 337 Beweisterme und 809 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1964 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 341 Beweisterme und 816 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1978 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 512 der 512 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 518 der 518 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 78 | 35 |
+| 1 · Handelsstand | 113 | 79 | 34 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -1707,6 +1707,44 @@ Für 512 der 512 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-company-register-deposit-certification` | Elektronische Beglaubigung wird für eine nur hinterlegte Unterlage beantragt. | — | 3 | 0 |
 | `hgb-company-register-section-nine-c` | Das Ersuchen fällt unter den gesetzlich geregelten Austausch über Disqualifikationen. | Der nach § 9c qualifizierte Informationsaustausch gehört zur Registerführung | 0 | 0 |
 | `hgb-company-register-other-exchange` | Das Ersuchen fällt außerhalb des Informationsaustauschs nach § 9c. | — | 1 | 0 |
+
+## Mindestleistungen für gebundene Handelsvertreter nach § 92a HGB
+
+[Quellenzuordnung](../sources/hgb-packages/dependent-agent-minimum.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/DependentAgentMinimumCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 92a | 6 | 6 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Ermächtigung begründet allein keine bezifferte Mindestleistung. Verordnungsinhalte und ihre Anwendbarkeit sind im jeweiligen Fall zu belegen. Die Beispiele verwenden hypothetische Festsetzungen.
+- Die schuldnerbezogene Anteilsprüfung verwendet positive, in Basispunkten ausgedrückte Anteile an derselben Leistung. Die konkrete Ausgleichshöhe und die gerichtliche Zuständigkeit nach dem ArbGG werden gesondert beurteilt.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 92 (§ 92 Abs. 1 HGB, Versicherungsvertreter). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 1/3856, Entwurf eines Gesetzes zur Änderung des Handelsgesetzbuches (Recht der Handelsvertreter), S. 39–42. [Archiv](../sources/originals/bt-drs-1-3856/0103856.pdf) · [Bundestag](https://dserver.bundestag.de/btd/01/038/0103856.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-dependent-agent-minimum-contractually-exclusive` | Der Vertrag untersagt weitere Vertretungen. Eine wirksame Untergrenze wird vertraglich beschränkt. | Ein vertraglich oder tatsächlich gebundener Einfirmenvertreter ist erfasst. · Die Untergrenze kann durch Rechtsverordnung ohne Zustimmung des Bundesrates festgesetzt werden. · Die Klausel schließt die festgesetzte Mindestleistung aus oder beschränkt sie. | 3 | 0 |
+| `hgb-dependent-agent-minimum-full-workload` | Die verlangte Tätigkeit lässt nach ihrer Art und ihrem Umfang tatsächlich keinen weiteren Auftrag zu. | Ein vertraglich oder tatsächlich gebundener Einfirmenvertreter ist erfasst. · Die Untergrenze kann durch Rechtsverordnung ohne Zustimmung des Bundesrates festgesetzt werden. · Die Klausel schließt die festgesetzte Mindestleistung aus oder beschränkt sie. | 3 | 0 |
+| `hgb-dependent-agent-minimum-voluntarily-exclusive` | Ein freiwillig allein tätiger Vertreter könnte weitere Aufträge übernehmen. | — | 6 | 0 |
+| `hgb-dependent-agent-minimum-unknown-workload` | Die tatsächliche Auslastung ist ungeklärt. | — | 3 | 3 |
+| `hgb-dependent-agent-minimum-without-ministerial-agreement` | Das Wirtschaftsressort hat kein Einvernehmen erklärt. | Ein vertraglich oder tatsächlich gebundener Einfirmenvertreter ist erfasst. | 5 | 0 |
+| `hgb-dependent-agent-minimum-without-agent-hearing` | Die Verbände der Handelsvertreter wurden nicht angehört. | Ein vertraglich oder tatsächlich gebundener Einfirmenvertreter ist erfasst. | 5 | 0 |
+| `hgb-dependent-agent-minimum-no-effective-regulation` | Die Verordnungsermächtigung liegt vor. Es fehlt eine wirksame Festsetzung für die Gruppe. | Ein vertraglich oder tatsächlich gebundener Einfirmenvertreter ist erfasst. · Die Untergrenze kann durch Rechtsverordnung ohne Zustimmung des Bundesrates festgesetzt werden. | 4 | 0 |
+| `hgb-dependent-agent-minimum-contract-above-floor` | Die vereinbarten Leistungen erreichen die festgesetzte Untergrenze. | Ein vertraglich oder tatsächlich gebundener Einfirmenvertreter ist erfasst. · Die Untergrenze kann durch Rechtsverordnung ohne Zustimmung des Bundesrates festgesetzt werden. | 4 | 0 |
+| `hgb-dependent-agent-minimum-insurance-group` | Die Verträge mit zwei Konzernversicherern enden im Zweifel zusammen. Eine wirksame Verordnung sieht Gesamtschuld und Innenausgleich vor. | Die Untergrenze kann durch Rechtsverordnung ohne Zustimmung des Bundesrates festgesetzt werden. · Die Klausel schließt die festgesetzte Mindestleistung aus oder beschränkt sie. · Die Versicherungsverträge erfüllen den Erweiterungstatbestand. · Die Verordnung regelt die Schuldnerschaft der beteiligten Versicherer. · Die Verordnung regelt den Ausgleich zwischen den Versicherern. | 1 | 0 |
+| `hgb-dependent-agent-minimum-organisational-community` | Die Versicherer bilden eine Organisationsgemeinschaft. | Die Untergrenze kann durch Rechtsverordnung ohne Zustimmung des Bundesrates festgesetzt werden. · Die Klausel schließt die festgesetzte Mindestleistung aus oder beschränkt sie. · Die Versicherungsverträge erfüllen den Erweiterungstatbestand. · Die Verordnung regelt die Schuldnerschaft der beteiligten Versicherer. · Die Verordnung regelt den Ausgleich zwischen den Versicherern. | 1 | 0 |
+| `hgb-dependent-agent-minimum-unrelated-termination` | Die Verträge mit den Konzernversicherern enden voneinander unabhängig. | — | 6 | 0 |
+| `hgb-dependent-agent-minimum-pro-rata` | Die Verordnung weist sechzig und vierzig Prozent den beiden Versicherern zu. | Die Untergrenze kann durch Rechtsverordnung ohne Zustimmung des Bundesrates festgesetzt werden. · Die Klausel schließt die festgesetzte Mindestleistung aus oder beschränkt sie. · Die Versicherungsverträge erfüllen den Erweiterungstatbestand. · Die Verordnung regelt die Schuldnerschaft der beteiligten Versicherer. | 2 | 0 |
+| `hgb-dependent-agent-minimum-sole-insurer` | Die Verordnung bestimmt einen einzelnen vertretenen Versicherer zum Schuldner. | Die Untergrenze kann durch Rechtsverordnung ohne Zustimmung des Bundesrates festgesetzt werden. · Die Klausel schließt die festgesetzte Mindestleistung aus oder beschränkt sie. · Die Versicherungsverträge erfüllen den Erweiterungstatbestand. · Die Verordnung regelt die Schuldnerschaft der beteiligten Versicherer. | 2 | 0 |
+| `hgb-dependent-agent-minimum-unrelated-insurer` | Die angegebene Verteilung benennt einen Dritten. | Die Untergrenze kann durch Rechtsverordnung ohne Zustimmung des Bundesrates festgesetzt werden. · Die Klausel schließt die festgesetzte Mindestleistung aus oder beschränkt sie. · Die Versicherungsverträge erfüllen den Erweiterungstatbestand. | 3 | 0 |
 
 ## BRIS-Ersuchen über disqualifizierte Personen nach § 9c HGB
 

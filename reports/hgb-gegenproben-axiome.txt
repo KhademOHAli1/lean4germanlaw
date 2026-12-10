@@ -402,3 +402,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.InsuranceAgencyChecks.a_receipt_for_a_different_customer_does_not_trigger_accrual' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.DependentAgentMinimumChecks.contractual_minimum_requires_a_rule_in_force' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.DependentAgentMinimumChecks.two_contracts_with_the_same_insurer_do_not_make_a_network' depends on axioms: [propext,
+ Quot.sound]
