@@ -158,3 +158,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_sixteen_an_objection_cannot_expand_the_judgments_holding' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_seventeen_another_holders_register_entry_does_not_assign_the_name' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_seventeen_same_words_do_not_determine_identity_of_party' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_seventeen_civil_name_and_firm_designations_do_not_create_two_holders' depends on axioms: [propext,
+ Quot.sound]

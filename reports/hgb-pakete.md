@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-29 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 271 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 29 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 29 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+30 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 274 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 30 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 30 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 114 Beweisterme und 416 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 885 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 117 Beweisterme und 422 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 910 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 271 der 271 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 274 der 274 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 29 | 85 |
+| 1 · Handelsstand | 114 | 30 | 84 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -79,6 +79,62 @@ Für 271 der 271 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-companies-classification-open` | Die Stellung als Handelsgesellschaft ist festgestellt. Die gesonderte gesetzliche Einordnung bleibt offen. | Die kaufmännischen Vorschriften gelten für diese Handelsgesellschaft | 0 | 1 |
 | `hgb-companies-dependent-classification` | Die vorgelegte Einordnung gilt nachweislich nur abhängig von der ausgeübten Tätigkeit. | Die kaufmännischen Vorschriften gelten für diese Handelsgesellschaft | 1 | 0 |
 | `hgb-companies-no-company` | Die Einordnung als Handelsgesellschaft ist ausdrücklich widerlegt. | — | 1 | 1 |
+
+## Handelsfirma und Parteibezeichnung nach § 17 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-firm.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialFirmCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 17 | 3 | 3 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Prüfung betrifft die Namensfunktion der konkreten Bezeichnung und die Bezeichnung ihres Rechtsträgers in einem bestimmten Verfahren im geprüften Normenstand.
+- Die Zulässigkeit der Firmenbildung, Änderungen und Nachfolge beurteilen sich nach den weiteren Vorschriften. Aus der Namensfunktion folgt keine selbständige Rechts- oder Parteifähigkeit der Firma.
+- Der Befund nach Absatz 2 prüft die Bezeichnung mittels Firma. Die übrigen Zulässigkeitsvoraussetzungen, weitere Bezeichnungsmöglichkeiten und eine Berichtigung des Rubrums werden eigenständig geprüft.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 1 (§ 1 Abs. 1 und 2 HGB), § 2 (§ 2 Satz 1 HGB), § 3 (§ 3 Abs. 2 HGB), § 6 (§ 6 Abs. 1 und 2 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- GmbHG § 13 (§ 13 Abs. 1 und 3 GmbHG). [Archiv](../sources/originals/gmbhg-gii-xml-20261202215516/gmbhg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/gmbhg/xml.zip)
+- ZPO § 50 (§ 50 ZPO), § 253 (§ 253 Abs. 2 Nr. 1 ZPO). [Archiv](../sources/originals/zpo-gii-xml-20261130-215505/zpo.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/zpo/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 13/8444, Entwurf des Handelsrechtsreformgesetzes, S. 52. [Archiv](../sources/originals/bt-drs-13-8444/1308444.pdf) · [Bundestag](https://dserver.bundestag.de/btd/13/084/1308444.pdf)
+
+### Veröffentlichte Rechtsprechung
+
+- OLG Düsseldorf, Beschluss vom 29. Oktober 2009 – I-24 W 44/09, ECLI:DE:OLGD:2009:1029.I24W44.09.00, Gründe 2, Wahl der Bezeichnung und Identität des Kaufmanns. [Archiv](../sources/originals/olg-duesseldorf-i-24-w-44-09/I_24_W_44_09beschluss20091029.html) · [Gericht](https://nrwe.justiz.nrw.de/olgs/duesseldorf/j2009/I_24_W_44_09beschluss20091029.html)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commercial-firm-merchant-adopts-firm` | Ein Istkaufmann führt den Namen für seine Geschäfte und als Unterschriftsnamen. | Die Bezeichnung ist die Firma des bezeichneten Kaufmanns | 0 | 0 |
+| `hgb-commercial-firm-registered-elective-merchant` | Der Name steht im wirksamen Registereintrag des Kannkaufmanns. | Die Bezeichnung ist die Firma des bezeichneten Kaufmanns | 0 | 0 |
+| `hgb-commercial-firm-statutory-company` | Die GmbH führt ihren Namen im Geschäftsverkehr und ist kraft Rechtsform ein Formkaufmann. | Die Bezeichnung ist die Firma des bezeichneten Kaufmanns | 0 | 0 |
+| `hgb-commercial-firm-optional-registration-absent` | Die für die Kaufmannseigenschaft des Kleingewerbes notwendige Eintragung fehlt. | — | 1 | 0 |
+| `hgb-commercial-firm-another-names-entry` | Der Registerauszug belegt eine andere Bezeichnung als die geprüfte. | — | 1 | 0 |
+| `hgb-commercial-firm-advertising-brand` | Ein Werbekennzeichen wird ausschließlich für eine Produktlinie verwendet. | — | 1 | 0 |
+| `hgb-commercial-firm-civil-name-only` | Der private Name wird für diesen Betrieb nicht als Firmenname geführt. | — | 1 | 0 |
+| `hgb-commercial-firm-nonmerchant-trade` | Eine Person ohne Kaufmannseigenschaft verwendet eine namensähnliche Werbebezeichnung. | — | 1 | 0 |
+| `hgb-commercial-firm-ceased-name` | Die bisherige Namensführung endet mit einer wirksamen Umfirmierung. | — | 1 | 0 |
+| `hgb-commercial-firm-future-name` | Die wirksame Annahme der Bezeichnung erfolgt erst nach dem Stichtag. | — | 1 | 0 |
+| `hgb-commercial-firm-empty-name` | Die vorgelegte Bezeichnung besteht aus Leerzeichen. | — | 1 | 0 |
+| `hgb-commercial-firm-assignment-open` | Die Bezeichnung ist bekannt, ihre Funktion im Geschäftsverkehr bleibt offen. | — | 0 | 1 |
+| `hgb-commercial-firm-status-open` | Die Geschäftsbezeichnung ist belegt, die Kaufmannseigenschaft bleibt offen. | — | 0 | 1 |
+| `hgb-commercial-firm-firm-as-plaintiff` | Der Einzelkaufmann klagt unter seiner eindeutig zugeordneten Firma. | Der Unternehmensträger kann in diesem Verfahren unter seinem Firmennamen klagen | 0 | 0 |
+| `hgb-commercial-firm-company-as-plaintiff` | Die GmbH klagt unter der Firma, die sie als Rechtsträger bezeichnet. | Der Unternehmensträger kann in diesem Verfahren unter seinem Firmennamen klagen | 0 | 0 |
+| `hgb-commercial-firm-wrong-side-for-plaintiff` | Die benannte Person steht in der Klageschrift auf der Beklagtenseite. | — | 1 | 0 |
+| `hgb-commercial-firm-civil-name-plaintiff` | Die Klageschrift verwendet allein den bürgerlichen Namen des Einzelkaufmanns. | — | 1 | 0 |
+| `hgb-commercial-firm-plaintiff-identity-disputed` | Die Unterlagen lassen die Zuordnung der Klägerfirma zum behaupteten Unternehmensträger streitig. | — | 0 | 1 |
+| `hgb-commercial-firm-firm-as-defendant` | Die Klageschrift bezeichnet den eindeutig ermittelbaren Einzelkaufmann mit seiner Firma. | Der Unternehmensträger kann in diesem Verfahren unter seinem Firmennamen verklagt werden | 0 | 0 |
+| `hgb-commercial-firm-registered-defendant` | Der eingetragene Kannkaufmann ist unter seiner eigenen Firma bezeichnet. | Der Unternehmensträger kann in diesem Verfahren unter seinem Firmennamen verklagt werden | 0 | 0 |
+| `hgb-commercial-firm-wrong-side-for-defendant` | Die benannte Person steht in der Klageschrift auf der Klägerseite. | — | 1 | 0 |
+| `hgb-commercial-firm-civil-name-defendant` | Die Klageschrift verwendet den bürgerlichen Namen des eindeutig identifizierten Einzelkaufmanns. | — | 1 | 0 |
+| `hgb-commercial-firm-brand-as-defendant` | Ein bloßes Produktkennzeichen wird als Beklagtenbezeichnung verwendet. | — | 1 | 0 |
+| `hgb-commercial-firm-former-owner-as-defendant` | Bezeichnet ist die aktuelle Firma, der behauptete Beklagte war jedoch ihr früherer Inhaber. | — | 1 | 0 |
+| `hgb-commercial-firm-defendant-identified-otherwise` | Die Klageschrift samt Anlagen bezeichnet inhaltlich eine andere Person. | — | 1 | 0 |
 
 ## Einsicht, Abschrift und Bescheinigung nach § 9 HGB
 

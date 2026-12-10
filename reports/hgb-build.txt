@@ -102,3 +102,8 @@ Abschluss des zweiten Abschnitts Handelsregister und Unternehmensregister
 Prüfdatum 2026-12-10. § 16 HGB. Der saubere Neuaufbau mit python3 scripts/verify_hgb.py --clean --section 010020 bestätigt die Abdeckung aller 23 Paragraphen mit Normtext in diesem Abschnitt. §§ 13b und 13c sind als weggefallene Sammelposition in der Inventur erfasst.
 Der Lauf bestätigt für das HGB insgesamt 29 Normpakete, 271 modellierte Aussagen, 114 Lean-Nachweise, 885 ausgeführte Fälle und 80 gesonderte Gegenproben. Acht erzeugte Berichte stimmen mit dem vorangegangenen Lauf bytegleich überein.
 Für alle vier Aussagen des § 16 sind gestützte und widerlegte Folgenbefunde dokumentiert. Die Prüfung umfasst 40 neue Fälle und drei neue Gegenproben. Der Fassungsvergleich weist weiterhin keine Änderung der Einzelparagraphen aus.
+
+Beginn des dritten Abschnitts Handelsfirma
+
+Prüfdatum 2026-12-10. § 17 HGB. Der saubere Neuaufbau mit python3 scripts/verify_hgb.py --clean --section 010020 bestätigt 30 Normpakete, 117 Lean-Nachweise, 910 ausgeführte Fälle und 83 gesonderte Gegenproben. Acht erzeugte Berichte stimmen mit dem vorangegangenen Lauf bytegleich überein.
+Für alle drei inventarisierten Aussagen des § 17 sind gestützte und widerlegte Folgenbefunde dokumentiert. Die Prüfung umfasst 25 neue Fälle und drei neue Gegenproben. Das Fassungsvergleichsprotokoll weist weiterhin keine Änderung der Einzelparagraphen aus.

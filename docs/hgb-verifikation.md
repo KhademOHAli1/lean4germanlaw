@@ -67,6 +67,10 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 16 prüft, wann eine rechtskräftige oder vollstreckbare Entscheidung des Prozessgerichts die Mitwirkung einer bestimmten Person ersetzt. Die übrigen Beteiligten melden den Gegenstand elektronisch in öffentlich beglaubigter Form an. Für eine bereits auf den Titel gestützte Eintragung wird die spätere Aufhebung auf Antrag eines Beteiligten in derselben Spalte vermerkt. Eine Amtslöschung beurteilt sich nach § 395 FamFG. Absatz 2 prüft den rechtzeitigen, fortbestehenden Widerspruch der Person, die die Unzulässigkeitsentscheidung erwirkt hat. Die Gegenproben betreffen den später aufgehobenen Titel, verspätete oder doppelte Anmeldungen sowie Widersprüche, die über den Entscheidungsausspruch hinausgehen. [Quellenakte](../sources/hgb-packages/registration-by-judgment.json) · [KG, 22 W 84/21](../sources/originals/kg-22-w-84-21/22_W_84-21.pdf) · [KG, 22 W 38/23, Rn. 24–28](https://recht.nulegal.eu/rechtsprechung/kg/2023-10-19/22-w-38-23#rd_24)
 
+## Handelsfirma
+
+§ 17 ordnet die Firma dem Kaufmann zu, der den Namen für seine Geschäfte und als Unterschriftsnamen führt. Die Fälle unterscheiden den eingetragenen oder tatsächlich geführten Namen von einem Werbekennzeichen, einem früheren Namen und einer Bezeichnung ohne geklärte Zuordnung. Absatz 2 prüft die Bezeichnung des Unternehmensträgers auf Kläger- und Beklagtenseite. Die Gegenproben betreffen den Registereintrag eines fremden Inhabers, dieselbe Bezeichnung bei verschiedenen Unternehmensträgern und die Bezeichnung desselben Einzelkaufmanns unter Firma oder bürgerlichem Namen. [Quellenakte](../sources/hgb-packages/commercial-firm.json) · [BGBl. I 1998 S. 1474](../sources/originals/bgbl-1998-i-38-s1474/bgbl1_1998_38.pdf) · [OLG Düsseldorf, I-24 W 44/09](https://nrwe.justiz.nrw.de/olgs/duesseldorf/j2009/I_24_W_44_09beschluss20091029.html)
+
 ## Aufrufe
 
 ```bash

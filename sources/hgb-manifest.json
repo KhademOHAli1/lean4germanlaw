@@ -15,7 +15,8 @@
   ],
   "countercheckFiles": [
     "GermanLegalLean/Verification/HGBMerchantCounterexamples.lean",
-    "GermanLegalLean/Verification/HGBRegisterCounterexamples.lean"
+    "GermanLegalLean/Verification/HGBRegisterCounterexamples.lean",
+    "GermanLegalLean/Verification/HGBFirmCounterexamples.lean"
   ],
   "comparison": {
     "id": "hgb-gii-xml-20261209-215502",
@@ -1037,6 +1038,39 @@
           ],
           "excerpts": [
             "1. September 2009 in Kraft"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bgbl-1998-i-38-s1474",
+      "url": "https://media.offenegesetze.de/bgbl1/1998/bgbl1_1998_38.pdf",
+      "citation": "BGBl. I 1998 S. 1474, Handelsrechtsreformgesetz",
+      "path": "sources/originals/bgbl-1998-i-38-s1474/bgbl1_1998_38.pdf",
+      "retrievedAt": "2026-12-10T12:26:06+00:00",
+      "sha256": "9b30cf9c83326939bb16b3cd93d8a00124546ea64c6ced71feeca78b046c9313",
+      "extraction": "pdftotext -raw",
+      "textPath": "sources/extracts/bgbl-1998-i-38-s1474.txt",
+      "textSha256": "30e5befbc6fc92085edca9d7f0e2bae5e151a4b1195ae951c11f2e93ece4e693",
+      "locations": [
+        {
+          "pdfPage": 3,
+          "pinpoint": "Art. 3 Nr. 10 HRefG, BGBl. I 1998 S. 1475",
+          "usedBy": [
+            "hgb.17.1.1.firm-is-the-merchants-business-and-signature-name"
+          ],
+          "excerpts": [
+            "In § 17 Abs. 1 werden die Wörter „im Handel“ gestrichen."
+          ]
+        },
+        {
+          "pdfPage": 12,
+          "pinpoint": "Art. 29 Abs. 4 HRefG, BGBl. I 1998 S. 1484",
+          "usedBy": [
+            "hgb.17.1.1.firm-is-the-merchants-business-and-signature-name"
+          ],
+          "excerpts": [
+            "Im übrigen tritt dieses Gesetz am 1. J uli 1998 in Kraft."
           ]
         }
       ]
