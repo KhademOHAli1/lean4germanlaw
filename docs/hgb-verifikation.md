@@ -115,6 +115,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 50 prüft die Außenwirkung interner Weisungen, ausdrücklich beschränkte Niederlassungsprokura und den tatsächlich geführten Niederlassungszusatz. Fälle zu Kollusion und evidentem Missbrauch unterscheiden den Umfang der Vertretungsmacht von der Bindung des Geschäftsherrn. [Quellenakte](../sources/hgb-packages/procuration-limits.json) · [BVerwG, 6 P 4.07](../sources/originals/bverwg-6-p-4-07/100108B6P4.07.0.pdf)
 
+§ 51 prüft Firmenwortlaut, Namen und Prokurazusatz bei schriftlicher Zeichnung. Die Fälle prüfen die tatsächliche Vertretungsmacht und die Mitwirkung bei Gesamtprokura gesondert. [Quellenakte](../sources/hgb-packages/procurist-signing.json) · [BAG, 2 AZR 567/13](../sources/originals/bag-2-azr-567-13/2-AZR-567-13.pdf)
+
 ## Aufrufe
 
 ```bash

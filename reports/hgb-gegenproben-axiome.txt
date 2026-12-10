@@ -282,3 +282,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_fifty_collusion_keeps_the_internal_limit_ineffective_but_bars_binding' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_fifty_one_omission_of_indicator_alone_does_not_defeat_representation' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_fifty_one_indicator_cannot_replace_missing_joint_authority' depends on axioms: [propext,
+ Quot.sound]

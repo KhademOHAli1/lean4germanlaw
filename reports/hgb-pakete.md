@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-51 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 365 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 51 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 51 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+52 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 366 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 52 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 52 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 197 Beweisterme und 628 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1433 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 199 Beweisterme und 631 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1447 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 365 der 365 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 366 der 366 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 51 | 62 |
+| 1 · Handelsstand | 113 | 52 | 61 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -2570,6 +2570,46 @@ Für 365 der 365 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-procuration-scope-special-grant-attribution-open` | Die Zuordnung der behaupteten besonderen Ermächtigung zum Prinzipal ist ungeklärt. | Die wirksame Prokura erfasst die geschäftliche Handlung dem Grunde nach · Eine besondere Grundstücksbefugnis ist erforderlich | 0 | 2 |
 | `hgb-procuration-scope-general-disposition-grant` | Die erteilte besondere Befugnis erfasst Grundstücksveräußerungen und -belastungen ohne Beschränkung auf einzelne Grundstücke. | Die wirksame Prokura erfasst die geschäftliche Handlung dem Grunde nach · Die Prokura deckt das konkrete Geschäft · Eine besondere Grundstücksbefugnis ist erforderlich · Die wirksame besondere Grundstücksbefugnis deckt das konkrete Geschäft | 0 | 0 |
 | `hgb-procuration-scope-third-party-land-special-grant` | Die besondere Grundstücksbefugnis erstreckt sich auf das Geschäft mit dem Drittgrundstück. | Die wirksame Prokura erfasst die geschäftliche Handlung dem Grunde nach · Die Prokura deckt das konkrete Geschäft · Eine besondere Grundstücksbefugnis ist erforderlich · Die wirksame besondere Grundstücksbefugnis deckt das konkrete Geschäft | 0 | 0 |
+
+## Firmenzeichnung des Prokuristen nach § 51 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/procurist-signing.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/ProcuristSigningCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 51 | 1 | 1 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Das Paket beurteilt die handelsrechtliche Zeichnung bei schriftlich niedergelegten Erklärungen. Gesetzliche Schriftform, elektronische Form und die Zurückweisung einseitiger Rechtsgeschäfte nach § 174 BGB werden gesondert geprüft.
+- Die Zugehörigkeit der Firma zum Vertretenen und der konkrete Bedeutungsgehalt eines ungewöhnlichen Zusatzes werden als Tatsachen festgestellt.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 17 (§ 17 Abs. 1 HGB, Firma und Unterschrift), § 48 (§ 48 Abs. 2 HGB, Gesamtprokura). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 164 (§ 164 Abs. 1 BGB, Handeln innerhalb der Vertretungsmacht im fremden Namen). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- BAG, Urteil vom 25. September 2014 – 2 AZR 567/13, 2 AZR 567/13, Rn. 28, Zweck des Prokurazusatzes. [Archiv](../sources/originals/bag-2-azr-567-13/2-AZR-567-13.pdf) · [Gericht](https://www.bundesarbeitsgericht.de/wp-content/uploads/2021/01/2-AZR-567-13.pdf)
+- LAG Hamm, Urteil vom 16. Mai 2013 – 17 Sa 310/13, 17 Sa 310/13, Rn. 149, Zeichnung als Ordnungsvorschrift. [Archiv](../sources/originals/lag-hamm-17-sa-310-13/17-Sa-310-13.pdf) · [Gericht](https://nrwe.justiz.nrw.de/pdfdownload/downloadEntscheidung.php?entscheidung=%2Fnrwe%2Farbgs%2Fhamm%2Flag_hamm%2Fj2013%2F17_Sa_310_13_Urteil_20130516.html)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-procurist-signing-ppa` | Die Prokuristin fügt der Firma ihren Namen mit ppa bei. | Die Zeichnung weist Firma, Namen und Prokurazusatz ordnungsgemäß aus | 1 | 0 |
+| `hgb-procurist-signing-long-form` | Die Prokuristin verwendet den ausgeschriebenen Hinweis per Prokura. | Die Zeichnung weist Firma, Namen und Prokurazusatz ordnungsgemäß aus | 1 | 0 |
+| `hgb-procurist-signing-no-firm` | Das Schreiben lässt die Firma des vertretenen Inhabers weg. | Der Zeichnungsmangel lässt die Bindung im geprüften Vertretungsumfang unberührt | 1 | 0 |
+| `hgb-procurist-signing-wrong-firm` | Die bezeichnete Firma stimmt mit der Firma des Inhabers nicht überein. | Der Zeichnungsmangel lässt die Bindung im geprüften Vertretungsumfang unberührt | 1 | 0 |
+| `hgb-procurist-signing-missing-name` | Ein Name fehlt in der Zeichnung. | Der Zeichnungsmangel lässt die Bindung im geprüften Vertretungsumfang unberührt | 1 | 0 |
+| `hgb-procurist-signing-wrong-name` | Der im Schreiben hinzugefügte Name bezeichnet eine andere Person. | Der Zeichnungsmangel lässt die Bindung im geprüften Vertretungsumfang unberührt | 1 | 0 |
+| `hgb-procurist-signing-no-suffix` | Der Prokurazusatz fehlt bei bestehender und ausgeübter Vertretungsmacht. | Der Zeichnungsmangel lässt die Bindung im geprüften Vertretungsumfang unberührt | 1 | 0 |
+| `hgb-procurist-signing-generic-authority` | Der Zusatz i.V. weist allein auf eine Vertretung hin. | Der Zeichnungsmangel lässt die Bindung im geprüften Vertretungsumfang unberührt | 1 | 0 |
+| `hgb-procurist-signing-uncertain-suffix` | Ob die gebrauchte Abkürzung auf Prokura hinweist, ist ungeklärt. | — | 0 | 2 |
+| `hgb-procurist-signing-oral` | Die Erklärung wird ausschließlich mündlich abgegeben. | — | 2 | 0 |
+| `hgb-procurist-signing-expired-grant` | Der Unterzeichner verwendet ppa nach Erlöschen der Prokura. | — | 2 | 0 |
+| `hgb-procurist-signing-both-procurists` | Die erforderlichen Gesamtprokuristen zeichnen mit Namen und eindeutigen Zusätzen. | Die Zeichnung weist Firma, Namen und Prokurazusatz ordnungsgemäß aus | 1 | 0 |
+| `hgb-procurist-signing-joint-suffix-missing` | Beide erforderlichen Gesamtprokuristen handeln, einer lässt den Zusatz weg. | Der Zeichnungsmangel lässt die Bindung im geprüften Vertretungsumfang unberührt | 1 | 0 |
+| `hgb-procurist-signing-joint-procurist-missing` | Nur ein Gesamtprokurist wirkt mit und verwendet ppa. | — | 2 | 0 |
 
 ## Öffentliche Zustellung an juristische Personen nach § 15a HGB
 

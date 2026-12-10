@@ -1,6 +1,7 @@
 import GermanLegalLean.Statutes.HGB.ProcurationGrantCases
 import GermanLegalLean.Statutes.HGB.ProcurationScopeCases
 import GermanLegalLean.Statutes.HGB.ProcurationLimitsCases
+import GermanLegalLean.Statutes.HGB.ProcuristSigningCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -66,5 +67,21 @@ theorem section_fifty_collusion_keeps_the_internal_limit_ineffective_but_bars_bi
 #print axioms section_fifty_collusion_keeps_the_internal_limit_ineffective_but_bars_binding
 
 end ProcurationLimits
+
+section ProcuristSigning
+
+open ProcuristSigning.Examples
+
+theorem section_fifty_one_omission_of_indicator_alone_does_not_defeat_representation :
+    noSuffix.properlySigned.established false ∧ noSuffix.bindingDespiteSignatureDefect.established := by decide
+
+theorem section_fifty_one_indicator_cannot_replace_missing_joint_authority :
+    collective.properlySigned.established ∧ missingCoSigner.properlySigned.established false ∧
+    missingCoSigner.bindingDespiteSignatureDefect.established false := by decide
+
+#print axioms section_fifty_one_omission_of_indicator_alone_does_not_defeat_representation
+#print axioms section_fifty_one_indicator_cannot_replace_missing_joint_authority
+
+end ProcuristSigning
 
 end GermanLegalLean.HGB.Verification
