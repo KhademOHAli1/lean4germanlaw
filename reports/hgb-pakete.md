@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-72 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 437 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 72 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 72 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+73 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 440 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 73 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 73 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 265 Beweisterme und 741 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1725 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 268 Beweisterme und 746 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1738 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 437 der 437 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 440 der 440 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 72 | 41 |
+| 1 · Handelsstand | 113 | 73 | 40 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -1502,6 +1502,42 @@ Für 437 der 437 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-employee-covenant-waiver-wrong-person` | Die Erklärung bezeichnet eine andere Person. | — | 2 | 0 |
 | `hgb-employee-covenant-waiver-no-pay` | Eine zugrunde liegende Entschädigungspflicht fehlt. | Der Verzicht des Prinzipals auf das bezeichnete Verbot ist wirksam | 1 | 0 |
 | `hgb-employee-covenant-waiver-leap-year` | Auf den Zugang am 29. Februar folgt das Fristende am 28. Februar des Folgejahres. | Der Verzicht des Prinzipals auf das bezeichnete Verbot ist wirksam · Der Verzicht befreit ab dem Prüfzeitpunkt von der Entschädigungspflicht | 0 | 0 |
+
+## Rechte des vermittelnden Handlungsgehilfen nach § 75g HGB
+
+[Quellenzuordnung](../sources/hgb-packages/employee-mediation-authority.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/EmployeeMediationAuthorityCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 75g | 3 | 3 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Eine Abschluss- oder Inkassovollmacht folgt aus dem Verweis auf § 55 Abs. 4 nicht. Rechtsträgerschaft des Prinzipals und Kennenmüssen des Dritten bedürfen der rechtlichen Einordnung für das konkrete Geschäft.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 55 (§ 55 Abs. 4 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 1/3856, Entwurf eines Gesetzes zur Änderung des Handelsgesetzbuches (Recht der Handelsvertreter), S. 44. [Archiv](../sources/originals/bt-drs-1-3856/0103856.pdf) · [Bundestag](https://dserver.bundestag.de/btd/01/038/0103856.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-employee-mediation-authority-defect` | Der Außendienstgehilfe nimmt eine Mängelanzeige entgegen. | Der vermittelnde Außendienstgehilfe darf die bezeichnete Mängelerklärung entgegennehmen | 2 | 0 |
+| `hgb-employee-mediation-authority-disposal` | Der Käufer stellt die mangelhafte Ware zur Verfügung. | Der vermittelnde Außendienstgehilfe darf die bezeichnete Mängelerklärung entgegennehmen | 2 | 0 |
+| `hgb-employee-mediation-authority-reservation` | Die ähnliche Erklärung behält Rechte wegen mangelhafter Leistung vor. | Der vermittelnde Außendienstgehilfe darf die bezeichnete Mängelerklärung entgegennehmen | 2 | 0 |
+| `hgb-employee-mediation-authority-other-notice` | Die Erklärung betrifft einen anderen Gegenstand. | — | 3 | 0 |
+| `hgb-employee-mediation-authority-conclusion` | Der Vermittler will allein aus § 75g einen Vertrag schließen. | — | 3 | 0 |
+| `hgb-employee-mediation-authority-preserve` | Der Vermittler sichert Beweise für seinen berechtigten Prinzipal. | Der vermittelnde Außendienstgehilfe darf das Beweissicherungsrecht des Prinzipals geltend machen | 2 | 0 |
+| `hgb-employee-mediation-authority-no-right` | Das beanspruchte Beweissicherungsrecht steht dem Prinzipal nicht zu. | — | 3 | 0 |
+| `hgb-employee-mediation-authority-inside` | Der Gehilfe vermittelt nur im Betrieb. | — | 3 | 0 |
+| `hgb-employee-mediation-authority-known` | Die Käuferin kennt die konkrete Beschränkung. | Der vermittelnde Außendienstgehilfe darf die bezeichnete Mängelerklärung entgegennehmen · Die Beschränkung wirkt gegenüber dem bezeichneten Dritten | 1 | 0 |
+| `hgb-employee-mediation-authority-negligence` | Die Käuferin muss die konkrete Beschränkung kennen. | Der vermittelnde Außendienstgehilfe darf das Beweissicherungsrecht des Prinzipals geltend machen · Die Beschränkung wirkt gegenüber dem bezeichneten Dritten | 1 | 0 |
+| `hgb-employee-mediation-authority-different` | Die bekannte Beschränkung betrifft eine andere Handlung. | Der vermittelnde Außendienstgehilfe darf das Beweissicherungsrecht des Prinzipals geltend machen | 2 | 0 |
+| `hgb-employee-mediation-authority-open` | Kennenmüssen ist ungeklärt. | Der vermittelnde Außendienstgehilfe darf die bezeichnete Mängelerklärung entgegennehmen | 1 | 1 |
+| `hgb-employee-mediation-authority-wrong-principal` | Das Geschäft gehört zu einem anderen Prinzipal. | — | 3 | 0 |
 
 ## Reichweite und Nichtigkeit nach § 74a HGB
 

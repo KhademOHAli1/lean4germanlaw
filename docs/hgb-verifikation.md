@@ -159,6 +159,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 75f erfasst unbedingte und bedingte Einstellungssperren, den freien Rücktritt beider Arbeitgeber sowie Klage und Einrede. Die Gegenproben zu BGH I ZR 245/12 unterscheiden einfache Abwerbeverbote, strafbewehrte Unterlassung nach unlauterer Abwerbung und Nebenabreden eines gemeinsamen Vertriebs. Für den gewöhnlichen Nachschutz berechnet das Modell zwei Kalenderjahre ab Kooperationsende. [Quellenakte](../sources/hgb-packages/inter-employer-hiring-restraints.json)
 
+§ 75g nutzt die Handlungstypen des § 55 Abs. 4 für den Außendienstvermittler und das bestehende Modell der Beschränkungen einer Handlungsvollmacht. Die Fälle unterscheiden Mängelerklärung, Zurverfügungstellung, Beweissicherung und Geschäftsabschluss. Eine Beschränkung muss die geprüfte Handlung treffen und dem Dritten bekannt oder erkennbar sein. [Quellenakte](../sources/hgb-packages/employee-mediation-authority.json)
+
 ## Aufrufe
 
 ```bash

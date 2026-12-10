@@ -372,3 +372,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.employee_75f_scope_and_aftereffect_are_separate' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.employee_75g_restrictions_do_not_expand_mediators_powers' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.employee_75g_irrelevant_restriction_and_negligence' depends on axioms: [propext,
+ Quot.sound]
