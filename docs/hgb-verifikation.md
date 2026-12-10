@@ -147,6 +147,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 74a prüft die Reichweite für eine bezeichnete Tätigkeit und einen konkreten Tag. Die Beispiele prüfen die kalendarische Zweijahresgrenze, Teilunverbindlichkeit, die Nichtigkeitsgründe bei Abschluss und die zusätzliche Sittenwidrigkeitskontrolle. [Quellenakte](../sources/hgb-packages/employee-noncompete-limits.json)
 
+§ 74b ermittelt den Monatsendtermin und berechnet die Bemessungsgrundlage aus festen Bezügen, Provisionen und anderen wechselnden Vergütungen. Der exakte Bruch berücksichtigt die Laufzeit der bei Beendigung maßgeblichen Vergütungsregel und schließt besonderen dienstbedingten Auslagenersatz aus. [Quellenakte](../sources/hgb-packages/employee-compensation-basis.json)
+
 ## Aufrufe
 
 ```bash

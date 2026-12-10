@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-66 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 417 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 66 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 66 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+67 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 421 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 67 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 67 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 247 Beweisterme und 715 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1667 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 251 Beweisterme und 719 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1676 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 417 der 417 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 421 der 421 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 66 | 47 |
+| 1 · Handelsstand | 113 | 67 | 46 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -1278,6 +1278,35 @@ Für 417 der 417 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-seat-relocation-local-name-conflict` | Am neuen Ort innerhalb des Bezirks besteht eine identische eingetragene Firma. | — | 1 | 0 |
 | `hgb-seat-relocation-local-entry` | Dasselbe Gericht trägt die Verlegung auf dem bisherigen Blatt ein. | Die Verlegung ist im bisherigen Register eingetragen | 0 | 0 |
 | `hgb-seat-relocation-local-entry-wrong-sheet` | Die Verlegung innerhalb des Gerichtsbezirks wurde auf einem anderen Registerblatt vermerkt. | — | 1 | 0 |
+
+## Fälligkeit und Bemessung der Karenzentschädigung nach § 74b HGB
+
+[Quellenzuordnung](../sources/hgb-packages/employee-compensation-basis.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/EmployeeCompensationBasisCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 74b | 4 | 4 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Feste Vertragsbezüge sind bereits in einen vergleichbaren Monatswert umgerechnet. Die zeitliche Zuordnung von Provisionen, Sachbezügen und der Anteil einer angebrochenen Periode werden als bewertete Eingaben übernommen.
+- Der Monatsendtermin bildet die gesetzliche Regel ab. Verzug und eine etwaige Verschiebung des Leistungstags nach allgemeinen Regeln werden nicht beurteilt.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 74 (§ 74 Abs. 2 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-employee-compensation-basis-leap-month-end` | Der 29. Februar schließt den Bezugsmonat ab. Zwölf hohe und 24 niedrigere Bezüge ergeben den Dreijahresdurchschnitt. | Der gesetzliche Monatsendtermin der geschuldeten Rate ist erreicht · Der variable Ansatz ist als Dreijahresdurchschnitt richtig · Die Vergleichsbasis lässt besonderen Auslagenersatz außer Ansatz | 1 | 0 |
+| `hgb-employee-compensation-basis-older-earnings` | Vor den letzten drei Jahren fiel eine einmalig besonders hohe Provision an. | Der gesetzliche Monatsendtermin der geschuldeten Rate ist erreicht · Der variable Ansatz ist als Dreijahresdurchschnitt richtig · Die Vergleichsbasis lässt besonderen Auslagenersatz außer Ansatz | 1 | 0 |
+| `hgb-employee-compensation-basis-before-month-end` | Am 28. Februar des Schaltjahrs ist das Monatsende noch nicht erreicht. | Der variable Ansatz ist als Dreijahresdurchschnitt richtig · Die Vergleichsbasis lässt besonderen Auslagenersatz außer Ansatz | 2 | 0 |
+| `hgb-employee-compensation-basis-no-entitlement` | Für den geprüften Monat besteht kein Entschädigungsanspruch. | Der variable Ansatz ist als Dreijahresdurchschnitt richtig · Die Vergleichsbasis lässt besonderen Auslagenersatz außer Ansatz | 2 | 0 |
+| `hgb-employee-compensation-basis-overstated-average` | Der angesetzte variable Monatsdurchschnitt liegt über den belegten Bezügen. | Der gesetzliche Monatsendtermin der geschuldeten Rate ist erreicht · Die Vergleichsbasis lässt besonderen Auslagenersatz außer Ansatz | 2 | 0 |
+| `hgb-employee-compensation-basis-recent-variation` | Die Vergütungsbestimmung galt einen vollen und einen halben Monat. | Der gesetzliche Monatsendtermin der geschuldeten Rate ist erreicht · Der variable Ansatz ist für die kürzere Vertragsdauer richtig · Die Vergleichsbasis lässt besonderen Auslagenersatz außer Ansatz | 1 | 0 |
+| `hgb-employee-compensation-basis-wrong-divisor` | Eine erst seit anderthalb Monaten geltende Klausel wurde mit 36 Monaten angesetzt. | Der gesetzliche Monatsendtermin der geschuldeten Rate ist erreicht · Die Vergleichsbasis lässt besonderen Auslagenersatz außer Ansatz | 2 | 0 |
+| `hgb-employee-compensation-basis-expenses-added` | Die Berechnung schlägt den durchschnittlichen besonderen Auslagenersatz der Vergütung zu. | Der gesetzliche Monatsendtermin der geschuldeten Rate ist erreicht · Der variable Ansatz ist als Dreijahresdurchschnitt richtig | 2 | 0 |
+| `hgb-employee-compensation-basis-history-open` | Die Vollständigkeit des Bezugsverlaufs ist ungeklärt. | Der gesetzliche Monatsendtermin der geschuldeten Rate ist erreicht | 1 | 2 |
 
 ## Rechtsfolgen unerlaubter Konkurrenz nach § 61 HGB
 

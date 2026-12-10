@@ -349,3 +349,7 @@
 'GermanLegalLean.HGB.Verification.hgb74a_additional_promise_is_not_substitution' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.Verification.hgb74a_subject_hardship_independent_of_place' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.Verification.hgb74b_uneven_month_has_exact_fractional_average' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.hgb74b_first_excluded_month_changes_neither_basis_nor_entitlement' depends on axioms: [propext,
+ Quot.sound]
