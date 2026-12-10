@@ -998,7 +998,8 @@
           "pinpoint": "Art. 51 Nr. 2 MoPeG, § 30 Abs. 1 HGB, BGBl. I 2021 S. 3457",
           "usedBy": [
             "hgb.13h.2.3.new-court-checks-substantive-move-and-name",
-            "hgb.13h.3.1.same-court-checks-move-and-name"
+            "hgb.13h.3.1.same-court-checks-move-and-name",
+            "hgb.30.1.1.distinct-from-all-prior-local-registered-names"
           ],
           "excerpts": [
             "In § 30 Absatz 1 werden die Wörter",
@@ -1011,7 +1012,8 @@
           "usedBy": [
             "hgb.13h.1.1.file-with-previous-court",
             "hgb.13h.2.3.new-court-checks-substantive-move-and-name",
-            "hgb.13h.3.1.same-court-checks-move-and-name"
+            "hgb.13h.3.1.same-court-checks-move-and-name",
+            "hgb.30.1.1.distinct-from-all-prior-local-registered-names"
           ],
           "excerpts": [
             "1. Januar 2024 in Kraft"

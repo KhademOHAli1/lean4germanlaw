@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-41 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 316 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 41 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 41 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+42 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 320 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 42 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 42 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 159 Beweisterme und 543 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1192 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 163 Beweisterme und 554 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1220 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 316 der 316 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 320 der 320 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 41 | 73 |
+| 1 · Handelsstand | 114 | 42 | 72 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -2062,6 +2062,60 @@ Für 316 der 316 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-initial-firm-registration-ordinary-signature` | Die Anmeldung geht elektronisch mit einfacher Unterschrift ein. | Der Kaufmann ist zur Anmeldung zur Eintragung verpflichtet · Die Anmeldung ist an das zuständige Registergericht gerichtet · Die Anmeldung bezeichnet die Firma des Kaufmanns · Die Anmeldung bezeichnet den Ort der Handelsniederlassung · Die Anmeldung enthält die inländische Geschäftsanschrift | 1 | 0 |
 | `hgb-initial-firm-registration-official-video` | Die Anmeldung geht nach ordnungsgemäßer Videobeglaubigung elektronisch ein. | Der Kaufmann ist zur Anmeldung zur Eintragung verpflichtet · Die Anmeldepflicht ist am Prüfzeitpunkt formgerecht erfüllt · Die Anmeldung ist an das zuständige Registergericht gerichtet · Die Anmeldung bezeichnet die Firma des Kaufmanns · Die Anmeldung bezeichnet den Ort der Handelsniederlassung · Die Anmeldung enthält die inländische Geschäftsanschrift | 0 | 0 |
 | `hgb-initial-firm-registration-future-filing` | Der elektronisch beglaubigte Antrag geht erst nach dem Prüfzeitpunkt ein. | Der Kaufmann ist zur Anmeldung zur Eintragung verpflichtet · Die Anmeldung ist an das zuständige Registergericht gerichtet · Die Anmeldung bezeichnet die Firma des Kaufmanns · Die Anmeldung bezeichnet den Ort der Handelsniederlassung · Die Anmeldung enthält die inländische Geschäftsanschrift | 1 | 0 |
+
+## Örtliche Unterscheidbarkeit neuer Firmen nach § 30 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/local-firm-distinction.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/LocalFirmDistinctionCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 30 | 4 | 4 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Prüfung setzt belegte Registertreffer, Feststellungen zum Fortbestand und belegte geographische Einheiten voraus. Sie fragt keine Register oder Landesverordnungen ab.
+- Der deutlich unterscheidende Gesamteindruck und die tatsächliche Eigenschaft einer Angabe als Zusatz werden als fallbezogene Beweise abgebildet.
+- Die Aussagen zu Zusätzen prüfen eine jeweils bezeichnete örtliche Voreintragung. Die allgemeine Unterscheidbarkeitsprüfung erfasst alle vorgelegten Voreintragungen.
+- Die marken-, namens- und wettbewerbsrechtliche Zulässigkeit sowie originäre Unterscheidungskraft und Irreführung nach § 18 HGB folgen eigenen Regeln.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 13 (§ 13 Abs. 1 HGB, Firmierung und Zusatz der Zweigniederlassung), § 17 (§ 17 Abs. 1 HGB, Geschäfts- und Unterschriftsname), § 18 (§ 18 Abs. 1 HGB, originäre Unterscheidungskraft). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- BGH, Beschluss vom 26. November 2019 – II ZB 21/17, Entscheidungsabdruck DNotI, II ZB 21/17, Rn. 20, örtlicher Anwendungsbereich und Eintragungshindernis. [Archiv](../sources/originals/bgh-ii-zb-21-17/II_ZB_21-17.pdf) · [Gericht](https://www.dnoti.de/download/?cHash=2ff76ebd49641c5919504402947668fe&tx_dnotionlineplusapi_download%5Bnodeid%5D=0cdb6ca3-3257-4924-b679-1c79eeca1a89)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-local-firm-distinction-distinct` | Der prägende Zusatz unterscheidet die Gesamtfirma von der älteren Firma in derselben Gemeinde. | Die neue Firma unterscheidet sich deutlich von allen örtlich maßgeblichen Voreintragungen · Wegen gleicher Personennamen ist ein unterscheidender Zusatz erforderlich · Der Zusatz zur gleichnamigen Personenfirma unterscheidet deutlich | 3 | 0 |
+| `hgb-local-firm-distinction-identical` | Der Name der angemeldeten Firma stimmt mit der örtlichen Voreintragung überein. | Wegen gleicher Personennamen ist ein unterscheidender Zusatz erforderlich | 5 | 0 |
+| `hgb-local-firm-distinction-must-distinguish-from-every-entry` | Der Name unterscheidet sich von der ersten, jedoch nicht von einer weiteren örtlichen Voreintragung. | Wegen gleicher Personennamen ist ein unterscheidender Zusatz erforderlich · Der Zusatz zur gleichnamigen Personenfirma unterscheidet deutlich | 4 | 0 |
+| `hgb-local-firm-distinction-different-neighbouring-municipality` | Die gleichnamige Firma ist in einer benachbarten Gemeinde eingetragen, beide Gemeinden werden getrennt beurteilt. | Die neue Firma unterscheidet sich deutlich von allen örtlich maßgeblichen Voreintragungen | 5 | 0 |
+| `hgb-local-firm-distinction-two-places-one-municipality` | Verschiedene Orte liegen in derselben Gemeinde, eine zusätzliche Landesbestimmung ist ungeklärt. | Wegen gleicher Personennamen ist ein unterscheidender Zusatz erforderlich | 4 | 1 |
+| `hgb-local-firm-distinction-cooperative-register` | Der örtliche Vergleichstreffer steht im Genossenschaftsregister. | — | 6 | 0 |
+| `hgb-local-firm-distinction-civil-company-register` | Der örtliche Vergleichstreffer steht im Gesellschaftsregister. | — | 6 | 0 |
+| `hgb-local-firm-distinction-partnership-register` | Der örtliche Vergleichstreffer steht im Partnerschaftsregister. | — | 6 | 0 |
+| `hgb-local-firm-distinction-association-register` | Der örtliche Vergleichstreffer steht im Vereinsregister. | — | 6 | 0 |
+| `hgb-local-firm-distinction-unlisted-register` | Die andere Bezeichnung stammt aus einem Register außerhalb des Katalogs. | Die neue Firma unterscheidet sich deutlich von allen örtlich maßgeblichen Voreintragungen | 5 | 0 |
+| `hgb-local-firm-distinction-entry-ended` | Die andere Firma ist am Prüfzeitpunkt erloschen. | Die neue Firma unterscheidet sich deutlich von allen örtlich maßgeblichen Voreintragungen | 5 | 0 |
+| `hgb-local-firm-distinction-not-registered` | Die andere örtliche Firma ist am Prüfzeitpunkt noch nicht eingetragen. | Die neue Firma unterscheidet sich deutlich von allen örtlich maßgeblichen Voreintragungen | 5 | 0 |
+| `hgb-local-firm-distinction-later-entry` | Die andere Eintragung erfolgt erst nach dem Prüfzeitpunkt. | Die neue Firma unterscheidet sich deutlich von allen örtlich maßgeblichen Voreintragungen | 5 | 0 |
+| `hgb-local-firm-distinction-same-holder` | Der Treffer betrifft eine Eintragung derselben Unternehmensträgerin. | Die neue Firma unterscheidet sich deutlich von allen örtlich maßgeblichen Voreintragungen | 5 | 0 |
+| `hgb-local-firm-distinction-search-incomplete` | Die vorgelegte Suche deckt die örtlichen Register noch nicht vollständig ab. | — | 5 | 1 |
+| `hgb-local-firm-distinction-similarity-open` | Die Firmen lauten verschieden, die rechtliche Bewertung der deutlichen Unterscheidbarkeit ist ungeklärt. | Wegen gleicher Personennamen ist ein unterscheidender Zusatz erforderlich | 3 | 2 |
+| `hgb-local-firm-distinction-namesake-without-addition` | Beide örtlichen Kaufleute führen alle gleichen Vornamen und denselben Familiennamen, die neue Firma enthält keinen Zusatz. | Wegen gleicher Personennamen ist ein unterscheidender Zusatz erforderlich | 5 | 0 |
+| `hgb-local-firm-distinction-namesake-weak-addition` | Der Zusatz zur gleichnamigen Personenfirma unterscheidet die Gesamtfirmen nicht hinreichend. | Wegen gleicher Personennamen ist ein unterscheidender Zusatz erforderlich | 5 | 0 |
+| `hgb-local-firm-distinction-one-given-name-different` | Die Kaufleute haben unterschiedliche Vornamen, der besondere Namensgleichheitstatbestand greift nicht. | Die neue Firma unterscheidet sich deutlich von allen örtlich maßgeblichen Voreintragungen | 5 | 0 |
+| `hgb-local-firm-distinction-branch-with-addition` | Die Zweigniederlassung erhält einen deutlich unterscheidenden Zusatz zur gleichlautenden eingetragenen Firma. | Die neue Firma unterscheidet sich deutlich von allen örtlich maßgeblichen Voreintragungen · Die Zweigniederlassung benötigt wegen gleichlautender Voreintragung einen Zusatz · Der Zusatz in der Zweigniederlassungsfirma unterscheidet deutlich | 3 | 0 |
+| `hgb-local-firm-distinction-branch-no-addition` | Die Zweigniederlassung soll am Ort der Voreintragung unter gleichem Wortlaut ohne Zusatz auftreten. | Die Zweigniederlassung benötigt wegen gleichlautender Voreintragung einen Zusatz | 5 | 0 |
+| `hgb-local-firm-distinction-branch-only-similar` | Der Wortlaut der anderen Firma ist ähnlich, aber verschieden. | — | 6 | 0 |
+| `hgb-local-firm-distinction-land-designation-in-force` | Eine wirksame Landesbestimmung verbindet beide benachbarten Gemeinden am Prüfzeitpunkt. | Wegen gleicher Personennamen ist ein unterscheidender Zusatz erforderlich · Eine wirksame Landesbestimmung verbindet beide Vergleichsorte | 4 | 0 |
+| `hgb-local-firm-distinction-land-designation-future` | Die Landesbestimmung tritt erst nach dem Prüfzeitpunkt in Kraft. | Die neue Firma unterscheidet sich deutlich von allen örtlich maßgeblichen Voreintragungen | 5 | 0 |
+| `hgb-local-firm-distinction-land-designation-repealed` | Die frühere Landesbestimmung ist am Prüfzeitpunkt außer Kraft. | Die neue Firma unterscheidet sich deutlich von allen örtlich maßgeblichen Voreintragungen | 5 | 0 |
+| `hgb-local-firm-distinction-land-designation-wrong-pair` | Die Landesbestimmung erfasst nur ein anderes Paar von Orten. | Die neue Firma unterscheidet sich deutlich von allen örtlich maßgeblichen Voreintragungen | 5 | 0 |
+| `hgb-local-firm-distinction-land-designation-not-neighbours` | Der Vorlage fehlt die Voraussetzung benachbarter Orte. | Die neue Firma unterscheidet sich deutlich von allen örtlich maßgeblichen Voreintragungen | 5 | 0 |
+| `hgb-local-firm-distinction-land-designation-unresolved` | Eine mögliche Landesbestimmung für die beiden Orte ist noch ungeklärt. | — | 3 | 3 |
 
 ## Haftung bei Eintritt in das Geschäft eines Einzelkaufmanns nach § 28 HGB
 

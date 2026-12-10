@@ -74,6 +74,12 @@ def load_source():
     return source, root
 
 
+def repealed_placeholder(node, body):
+    return "(weggefallen)" in node.findtext("metadaten/titel", "") and (
+        body is None or normalized_text(body) in {"", "-"}
+    )
+
+
 def load_packages(source, root):
     nodes = sections(root)
     packages, statement_ids = [], set()
@@ -98,7 +104,7 @@ def load_packages(source, root):
                     or section["sha256"] != section_digest(node) or type(section["inventoryComplete"]) is not bool):
                 raise ValueError(f"Ungültiger HGB-Quellanker für § {number} in {path.name}.")
             body = node.find("textdaten/text")
-            if body is None or not normalized_text(body):
+            if body is None or not normalized_text(body) or repealed_placeholder(node, body):
                 raise ValueError(f"§ {number} hat keinen Normtext im geprüften HGB-Stand.")
             numbers.add(number)
             statements = require_list(section["statements"], f"Aussagen § {number}")
@@ -236,10 +242,10 @@ def inventory(source, root, packages):
                 raise ValueError(f"Doppelter HGB-Paragraph {label}.")
             seen_numbers.add(number)
             body = node.find("textdaten/text")
-            if body is not None and normalized_text(body):
-                status = "complete" if number in complete else "partial" if number in modeled else "pending"
-            elif "(weggefallen)" in node.findtext("metadaten/titel", ""):
+            if repealed_placeholder(node, body):
                 status = "repealed"
+            elif body is not None and normalized_text(body):
+                status = "complete" if number in complete else "partial" if number in modeled else "pending"
             else:
                 raise ValueError(f"HGB-Norm ohne erkennbare Einordnung: {label}.")
             marker = {"paragraph": number, "label": label, "status": status}

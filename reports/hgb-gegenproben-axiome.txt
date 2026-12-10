@@ -224,3 +224,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_twenty_nine_an_incomplete_address_does_not_displace_the_duty' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirty_a_distinct_comparison_does_not_clear_a_second_conflict' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirty_a_branch_addition_must_change_the_confusing_name' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirty_only_an_effective_land_designation_extends_the_comparison' depends on axioms: [propext,
+ Quot.sound]

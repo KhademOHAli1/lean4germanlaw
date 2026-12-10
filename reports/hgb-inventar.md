@@ -1,13 +1,13 @@
 # Strukturelles Inventar des Handelsgesetzbuchs
 
-Geprüfter Normenstand `hgb-gii-xml-20261204-215503` mit 814 XML-Datensätzen und 665 Paragraphen mit Normtext.
+Geprüfter Normenstand `hgb-gii-xml-20261204-215503` mit 814 XML-Datensätzen und 663 Paragraphen mit Normtext.
 [Vollständiges Inventar](hgb-inventar.json) · [Quellenmanifest](../sources/hgb-manifest.json)
 
 | Buch und Abschnitt | Titel | Normtext | Modelliert | Teilweise | Ausstehend |
 |---|---|---:|---:|---:|---:|
 | `010010` | Kaufleute | 6 | 6 | 0 | 0 |
 | `010020` | Handelsregister; Unternehmensregister | 23 | 23 | 0 | 0 |
-| `010030` | Handelsfirma | 20 | 12 | 0 | 8 |
+| `010030` | Handelsfirma | 19 | 13 | 0 | 6 |
 | `010040` | Handelsbücher | 0 | 0 | 0 | 0 |
 | `010050` | Prokura und Handlungsvollmacht | 11 | 0 | 0 | 11 |
 | `010060` | Handlungsgehilfen und Handlungslehrlinge | 19 | 0 | 0 | 19 |
@@ -15,7 +15,7 @@ Geprüfter Normenstand `hgb-gii-xml-20261204-215503` mit 814 XML-Datensätzen un
 | `010080` | Handelsmakler | 12 | 0 | 0 | 12 |
 | `010090` | Bußgeldvorschriften | 1 | 0 | 0 | 1 |
 | `020010` | Offene Handelsgesellschaft | 48 | 0 | 0 | 48 |
-| `020020` | Kommanditgesellschaft | 20 | 0 | 0 | 20 |
+| `020020` | Kommanditgesellschaft | 19 | 0 | 0 | 19 |
 | `020030` | Stille Gesellschaft | 7 | 0 | 0 | 7 |
 | `030010` | Vorschriften für alle Kaufleute | 27 | 0 | 0 | 27 |
 | `030020` | Ergänzende Vorschriften für Kapitalgesellschaften (Aktiengesellschaften, Kommanditgesellschaften auf Aktien und Gesellschaften mit beschränkter Haftung) sowie bestimmte Personenhandelsgesellschaften | 90 | 0 | 0 | 90 |

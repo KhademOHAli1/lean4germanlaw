@@ -10,6 +10,7 @@ import GermanLegalLean.Statutes.HGB.FormerHolderAfterLiabilityCases
 import GermanLegalLean.Statutes.HGB.HeirBusinessLiabilityCases
 import GermanLegalLean.Statutes.HGB.PartnershipAdmissionLiabilityCases
 import GermanLegalLean.Statutes.HGB.InitialFirmRegistrationCases
+import GermanLegalLean.Statutes.HGB.LocalFirmDistinctionCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -259,5 +260,29 @@ theorem section_twenty_nine_an_incomplete_address_does_not_displace_the_duty :
 #print axioms section_twenty_nine_an_incomplete_address_does_not_displace_the_duty
 
 end InitialFirmRegistration
+
+section LocalFirmDistinction
+
+open LocalFirmDistinction
+open LocalFirmDistinction.Examples
+
+theorem section_thirty_a_distinct_comparison_does_not_clear_a_second_conflict :
+    (review proposal [older]).distinctFromAllLocalEntries.established ∧
+    (review proposal [LocalFirmDistinction.Examples.older,stillConfusable]).distinctFromAllLocalEntries.established false := by decide
+
+theorem section_thirty_a_branch_addition_must_change_the_confusing_name :
+    (older.needsBranchAddition undifferentiatedBranch).established ∧
+    (older.branchAdditionSuffices undifferentiatedBranch).established false ∧
+    (older.branchAdditionSuffices branchProposal).established := by decide
+
+theorem section_thirty_only_an_effective_land_designation_extends_the_comparison :
+    (review clash [joinedInFuture]).distinctFromAllLocalEntries.established ∧
+    (review clash [joined]).distinctFromAllLocalEntries.established false := by decide
+
+#print axioms section_thirty_a_distinct_comparison_does_not_clear_a_second_conflict
+#print axioms section_thirty_a_branch_addition_must_change_the_confusing_name
+#print axioms section_thirty_only_an_effective_land_designation_extends_the_comparison
+
+end LocalFirmDistinction
 
 end GermanLegalLean.HGB.Verification
