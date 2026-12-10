@@ -194,3 +194,5 @@ Prüfdatum 2026-12-10. § 354 HGB. Der inkrementelle Prüflauf bestätigt 71 Nor
 Prüfdatum 2026-12-10. § 354a HGB. Der inkrementelle Prüflauf bestätigt 72 Normpakete, 264 Lean-Nachweise, 1756 ausgeführte Fälle und 189 gesonderte Gegenproben.
 
 Prüfdatum 2026-12-10. § 355 HGB. Der inkrementelle Prüflauf bestätigt 73 Normpakete, 268 Lean-Nachweise, 1770 ausgeführte Fälle und 191 gesonderte Gegenproben.
+
+Prüfdatum 2026-12-10. § 356 HGB. Der inkrementelle Prüflauf bestätigt 74 Normpakete, 271 Lean-Nachweise, 1783 ausgeführte Fälle und 193 gesonderte Gegenproben.

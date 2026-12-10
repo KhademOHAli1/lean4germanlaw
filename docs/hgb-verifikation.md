@@ -163,6 +163,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 355 HGB erfasst Kontokorrent, Verzinsung des Saldos, Regelabschluss und Kündigung mit Anspruch auf Zahlung des abschließenden Saldos. [Quellenakte](../sources/hgb-packages/current-account.json)
 
+§ 356 HGB prüft die fortbestehende Befriedigung aus einer Sicherheit oder gegen einen Gesamtschuldner in Höhe der Deckung von Einzelforderung und Guthaben. [Quellenakte](../sources/hgb-packages/current-account-securities.json)
+
 ## Aufrufe
 
 ```bash

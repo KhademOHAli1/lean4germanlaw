@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-73 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 421 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 73 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 73 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+74 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 423 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 74 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 74 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 268 Beweisterme und 744 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1770 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 271 Beweisterme und 748 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1783 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 421 der 421 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 423 der 423 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 13 | 137 |
+| 4 · Handelsgeschäfte | 150 | 14 | 136 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -1437,6 +1437,40 @@ Für 421 der 421 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-company-register-deposit-certification` | Elektronische Beglaubigung wird für eine nur hinterlegte Unterlage beantragt. | — | 3 | 0 |
 | `hgb-company-register-section-nine-c` | Das Ersuchen fällt unter den gesetzlich geregelten Austausch über Disqualifikationen. | Der nach § 9c qualifizierte Informationsaustausch gehört zur Registerführung | 0 | 0 |
 | `hgb-company-register-other-exchange` | Das Ersuchen fällt außerhalb des Informationsaustauschs nach § 9c. | — | 1 | 0 |
+
+## Sicherheiten und Gesamtschuld im Kontokorrent nach § 356 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/current-account-securities.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CurrentAccountSecuritiesCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 356 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Wirksamkeit von Sicherheiten, Anerkenntnis und Gesamtschuldnerhaftung sowie die Anwendbarkeit des Sicherungsrechts sind gesondert zu beurteilen.
+- Die Deckungsgrenze verwendet Beträge derselben Rechnungseinheit. Verwertung, Rang, gesamtschuldnerischer Ausgleich und Insolvenzfolgen bleiben eigenständige Prüfungen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 355 (§ 355 Abs. 1 HGB, laufende Rechnung und Abschlusssaldo). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 421 (§ 421 BGB, Begriff der Gesamtschuld). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-current-account-securities-pledge-and-joint-debtor` | Ein Pfand sichert die eingestellte Forderung. Ein Dritter haftet außerdem als Gesamtschuldner. | Die Sicherheit bleibt im Umfang der Deckung trotz Saldoanerkennung verwertbar · Die Forderung bleibt im Umfang der Deckung gegen den dritten Gesamtschuldner durchsetzbar | 0 | 0 |
+| `hgb-current-account-securities-limited-security-cover` | Die Sicherheit hat einen geringeren Deckungsbetrag als der Überschuss. | Die Sicherheit bleibt im Umfang der Deckung trotz Saldoanerkennung verwertbar · Die Forderung bleibt im Umfang der Deckung gegen den dritten Gesamtschuldner durchsetzbar | 0 | 0 |
+| `hgb-current-account-securities-claim-smaller-than-balance` | Die gesicherte Forderung liegt unter dem anerkannten Überschuss. | Die Sicherheit bleibt im Umfang der Deckung trotz Saldoanerkennung verwertbar · Die Forderung bleibt im Umfang der Deckung gegen den dritten Gesamtschuldner durchsetzbar | 0 | 0 |
+| `hgb-current-account-securities-surety` | Eine Bürgschaft sichert die eingestellte Forderung. | Die Sicherheit bleibt im Umfang der Deckung trotz Saldoanerkennung verwertbar | 1 | 0 |
+| `hgb-current-account-securities-other-security` | Die eingestellte Forderung ist in anderer Weise wirksam gesichert. | Die Sicherheit bleibt im Umfang der Deckung trotz Saldoanerkennung verwertbar · Die Forderung bleibt im Umfang der Deckung gegen den dritten Gesamtschuldner durchsetzbar | 0 | 0 |
+| `hgb-current-account-securities-bare-joint-liability` | Ein dritter Gesamtschuldner haftet für die ansonsten ungesicherte Forderung. | Die Forderung bleibt im Umfang der Deckung gegen den dritten Gesamtschuldner durchsetzbar | 1 | 0 |
+| `hgb-current-account-securities-security-for-a-different-claim` | Die Sicherheit ist für eine andere Forderung bestellt. | Die Forderung bleibt im Umfang der Deckung gegen den dritten Gesamtschuldner durchsetzbar | 1 | 0 |
+| `hgb-current-account-securities-closing-not-recognized` | Der Rechnungsabschluss wurde noch nicht anerkannt. | — | 2 | 0 |
+| `hgb-current-account-securities-not-in-the-closing` | Die konkrete Forderung steht außerhalb des anerkannten Abschlusses. | — | 2 | 0 |
+| `hgb-current-account-securities-no-positive-balance` | Der anerkannte Abschluss ergibt kein Guthaben für den Forderungsinhaber. | — | 2 | 0 |
+| `hgb-current-account-securities-balance-amount-open` | Ob und in welcher Höhe ein Guthaben verbleibt, ist offen. | — | 0 | 2 |
+| `hgb-current-account-securities-account-participant-is-not-a-third-party` | Die als Dritter bezeichnete Person ist selbst Kontokorrentbeteiligter. | Die Sicherheit bleibt im Umfang der Deckung trotz Saldoanerkennung verwertbar | 1 | 0 |
+| `hgb-current-account-securities-joint-liability-disputed` | Die Gesamtschuldnerhaftung des Dritten ist streitig. | Die Sicherheit bleibt im Umfang der Deckung trotz Saldoanerkennung verwertbar | 0 | 1 |
 
 ## Kontokorrent, Saldozinsen und Kündigung nach § 355 HGB
 
