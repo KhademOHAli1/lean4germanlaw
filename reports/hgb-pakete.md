@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-65 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 409 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 65 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 65 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+66 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 415 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 66 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 66 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 245 Beweisterme und 716 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1671 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 249 Beweisterme und 723 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1688 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 409 der 409 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 415 der 415 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 5 | 145 |
+| 4 · Handelsgeschäfte | 150 | 6 | 144 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -1045,6 +1045,43 @@ Für 409 der 409 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commission-387-operative-terms-open` | Ob die angegebene Preisgrenze für den Vorgang verbindlich war, bleibt offen. | — | 0 | 2 |
 | `hgb-commission-387-unlike-price-basis` | Der Angebotspreis bezieht sich auf eine andere Menge. | — | 2 | 0 |
 | `hgb-commission-387-price-missing` | Der tatsächliche Preis ist noch ungeklärt. | — | 0 | 2 |
+
+## Transportschaden und Notverkauf nach § 388 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commission-388.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/Commission388Cases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 388 | 6 | 6 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Wahrung konkreter Ansprüche gegen den Beförderer und die ausreichende Beweissicherung werden im Paket als Befunde einbezogen. Befördererhaftung und Ersatzumfang sind eigenständige Prüfungen.
+- Der Notverkaufszweig prüft Verkaufsbefugnis, Methode, Vorwarnung und Rechnungszuordnung. Die Folgen unterlassener Verkaufsmitteilungen und eine eigenständige Prüfung des gesetzlichen Mitbietrechts sind außerhalb des Zulässigkeitszweigs zu beurteilen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 373 (§ 373 Abs. 2 HGB, Versteigerung, freihändiger Verkauf und Androhung). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commission-388-obvious-damage-preserved` | Bei der Ablieferung werden erkennbare Schäden dokumentiert und dem Kommittenten mitgeteilt. | Der Kommissionär hat die Rechte gegen den Beförderer gewahrt · Der Kommissionär hat den feststellbaren Ablieferungszustand gesichert · Der Kommittent wurde unverzüglich vom Ablieferungszustand benachrichtigt · Der Notverkauf ist nach §§ 388 Abs. 2 und 373 HGB zulässig · Der Kommissionär erfüllt die Informationspflichten zum Notverkauf | 1 | 0 |
+| `hgb-commission-388-protection-omitted` | Bei erkennbarer Beschädigung bleiben alle drei gebotenen Schritte aus und ein Schaden entsteht. | Eine Pflichtunterlassung hat einen ersatzfähigen Schaden verursacht · Der Notverkauf ist nach §§ 388 Abs. 2 und 373 HGB zulässig · Der Kommissionär erfüllt die Informationspflichten zum Notverkauf | 3 | 0 |
+| `hgb-commission-388-hidden-damage` | Der Schaden war bei der Ablieferung äußerlich nicht erkennbar. | Der Notverkauf ist nach §§ 388 Abs. 2 und 373 HGB zulässig · Der Kommissionär erfüllt die Informationspflichten zum Notverkauf | 4 | 0 |
+| `hgb-commission-388-no-causal-loss` | Die unterlassenen Maßnahmen bleiben nachweislich ohne Schaden. | Der Notverkauf ist nach §§ 388 Abs. 2 und 373 HGB zulässig · Der Kommissionär erfüllt die Informationspflichten zum Notverkauf | 4 | 0 |
+| `hgb-commission-388-defect-disputed` | Ob der Mangel bereits bei Ablieferung äußerlich erkennbar war, ist streitig. | Der Notverkauf ist nach §§ 388 Abs. 2 und 373 HGB zulässig · Der Kommissionär erfüllt die Informationspflichten zum Notverkauf | 1 | 3 |
+| `hgb-commission-388-different-good` | Das abgelieferte Gut gehört nicht zum konkreten Kommissionsauftrag. | — | 6 | 0 |
+| `hgb-commission-388-await-instructions` | Der Kommittent kann trotz Verderbsgefahr rechtzeitig entscheiden. | Der Kommissionär hat die Rechte gegen den Beförderer gewahrt · Der Kommissionär hat den feststellbaren Ablieferungszustand gesichert · Der Kommittent wurde unverzüglich vom Ablieferungszustand benachrichtigt | 3 | 0 |
+| `hgb-commission-388-no-threat` | Das Gut bleibt im bestehenden Zustand haltbar und wertstabil. | Der Kommissionär hat die Rechte gegen den Beförderer gewahrt · Der Kommissionär hat den feststellbaren Ablieferungszustand gesichert · Der Kommittent wurde unverzüglich vom Ablieferungszustand benachrichtigt | 3 | 0 |
+| `hgb-commission-388-later-depreciation` | Eine spätere Veränderung gefährdet den Wert und der Kommittent ist säumig. | Der Kommissionär hat die Rechte gegen den Beförderer gewahrt · Der Kommissionär hat den feststellbaren Ablieferungszustand gesichert · Der Kommittent wurde unverzüglich vom Ablieferungszustand benachrichtigt · Der Notverkauf ist nach §§ 388 Abs. 2 und 373 HGB zulässig · Der Kommissionär erfüllt die Informationspflichten zum Notverkauf | 1 | 0 |
+| `hgb-commission-388-private-sale-at-market-price` | Eine öffentlich ermächtigte Person verkauft die börsenpreisfähige Ware zum laufenden Preis. | Der Kommissionär hat die Rechte gegen den Beförderer gewahrt · Der Kommissionär hat den feststellbaren Ablieferungszustand gesichert · Der Kommittent wurde unverzüglich vom Ablieferungszustand benachrichtigt · Der Notverkauf ist nach §§ 388 Abs. 2 und 373 HGB zulässig · Der Kommissionär erfüllt die Informationspflichten zum Notverkauf | 1 | 0 |
+| `hgb-commission-388-seller-not-authorised` | Der freihändige Verkauf erfolgt ohne erforderliche öffentliche Ermächtigung. | Der Kommissionär hat die Rechte gegen den Beförderer gewahrt · Der Kommissionär hat den feststellbaren Ablieferungszustand gesichert · Der Kommittent wurde unverzüglich vom Ablieferungszustand benachrichtigt | 3 | 0 |
+| `hgb-commission-388-available-time-disputed` | Ob noch Zeit für eine Verfügung bestand, ist ungeklärt. | Der Kommissionär hat die Rechte gegen den Beförderer gewahrt · Der Kommissionär hat den feststellbaren Ablieferungszustand gesichert · Der Kommittent wurde unverzüglich vom Ablieferungszustand benachrichtigt | 1 | 2 |
+| `hgb-commission-388-warning-omitted` | Trotz möglicher und gebotener Androhung wird ohne Warnung versteigert. | Der Kommissionär hat die Rechte gegen den Beförderer gewahrt · Der Kommissionär hat den feststellbaren Ablieferungszustand gesichert · Der Kommittent wurde unverzüglich vom Ablieferungszustand benachrichtigt | 3 | 0 |
+| `hgb-commission-388-sale-for-own-account` | Der Kommissionär verkauft auf eigene Rechnung. | Der Kommissionär hat die Rechte gegen den Beförderer gewahrt · Der Kommissionär hat den feststellbaren Ablieferungszustand gesichert · Der Kommittent wurde unverzüglich vom Ablieferungszustand benachrichtigt | 3 | 0 |
+| `hgb-commission-388-sale-report-missing` | Der Notverkauf war zulässig, sein Vollzug wurde gleichwohl nicht mitgeteilt. | Der Kommissionär hat die Rechte gegen den Beförderer gewahrt · Der Kommissionär hat den feststellbaren Ablieferungszustand gesichert · Der Kommittent wurde unverzüglich vom Ablieferungszustand benachrichtigt · Der Notverkauf ist nach §§ 388 Abs. 2 und 373 HGB zulässig | 2 | 0 |
+| `hgb-commission-388-sale-report-disputed` | Ob der Kommittent unverzüglich vom vollzogenen Verkauf erfuhr, ist streitig. | Der Kommissionär hat die Rechte gegen den Beförderer gewahrt · Der Kommissionär hat den feststellbaren Ablieferungszustand gesichert · Der Kommittent wurde unverzüglich vom Ablieferungszustand benachrichtigt · Der Notverkauf ist nach §§ 388 Abs. 2 und 373 HGB zulässig | 1 | 1 |
+| `hgb-commission-388-auction-details-missing` | Die Androhung erfolgt, aber die näheren gesetzlichen Angaben zur Versteigerung fehlen. | Der Kommissionär hat die Rechte gegen den Beförderer gewahrt · Der Kommissionär hat den feststellbaren Ablieferungszustand gesichert · Der Kommittent wurde unverzüglich vom Ablieferungszustand benachrichtigt · Der Notverkauf ist nach §§ 388 Abs. 2 und 373 HGB zulässig | 2 | 0 |
 
 ## Beleihung und Verordnungsermächtigungen nach § 9a HGB
 

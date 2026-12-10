@@ -147,6 +147,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 387 berechnet bessere Preise nach Kauf- oder Verkaufsrichtung und erfasst auch belegte Vorteile aus anderen Abschlussbedingungen. [Quellenakte](../sources/hgb-packages/commission-387.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission387Counterexamples.lean)
 
+§ 388 prüft die Rechte gegen den Beförderer, Beweissicherung, Nachricht, verursachten Schaden und die Voraussetzungen und Mitteilungen zum Notverkauf nach § 373 HGB. [Quellenakte](../sources/hgb-packages/commission-388.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission388Counterexamples.lean)
+
 ## Aufrufe
 
 ```bash
