@@ -181,6 +181,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 364 HGB behandelt den Übergang der Rechte aus dem Papier, Einwendungen gegenüber dem legitimierten Besitzer und die Leistung gegen Aushändigung der quittierten Urkunde. [Quellenakte](../sources/hgb-packages/order-instrument-effects.json)
 
+§ 365 HGB bindet die einschlägigen Artikel des Wechselgesetzes ein und prüft das Aufgebotsverfahren bei vernichteter oder abhandengekommener Urkunde. [Quellenakte](../sources/hgb-packages/order-instrument-formalities.json)
+
 ## Aufrufe
 
 ```bash

@@ -420,3 +420,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_three_hundred_sixty_four_endorsement_does_not_substitute_for_surrender' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_hundred_sixty_five_blank_authority_requires_an_operating_appearance' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_hundred_sixty_five_signature_evidence_not_debtor_review' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_hundred_sixty_five_cancellation_eligible_without_provisional_payment' depends on axioms: [propext,
+ Quot.sound]
