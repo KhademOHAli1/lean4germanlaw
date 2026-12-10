@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-22 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 202 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 22 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 22 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+23 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 223 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 23 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 23 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 84 Beweisterme und 278 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 599 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 89 Beweisterme und 310 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 648 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 202 der 202 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 223 der 223 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 22 | 92 |
+| 1 · Handelsstand | 114 | 23 | 91 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -1133,6 +1133,84 @@ Für 202 der 202 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-foreign-head-stock-corporation` | Die Zweigniederlassung ist einer ausländischen Aktiengesellschaft zugeordnet. | Die Gesellschaftsform ist von der allgemeinen entsprechenden Anwendung nach Abs. 3 ausgenommen | 2 | 0 |
 | `hgb-foreign-head-partnership-limited-by-shares` | Die Zweigniederlassung ist einer ausländischen Kommanditgesellschaft auf Aktien zugeordnet. | Die Gesellschaftsform ist von der allgemeinen entsprechenden Anwendung nach Abs. 3 ausgenommen | 2 | 0 |
 | `hgb-foreign-head-limited-liability-company` | Die Zweigniederlassung ist einer ausländischen Gesellschaft mit beschränkter Haftung zugeordnet. | Die Gesellschaftsform ist von der allgemeinen entsprechenden Anwendung nach Abs. 3 ausgenommen | 2 | 0 |
+
+## Inländische Zweigniederlassungen ausländischer AG und KGaA nach § 13f HGB
+
+[Quellenzuordnung](../sources/hgb-packages/foreign-stock-company-branch.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/ForeignStockCompanyBranchCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 13f | 21 | 21 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Geprüft wird die archivierte Fassung nach dem DiRUG. Der Sitzstaat, das anwendbare ausländische Recht und nötige Abweichungen werden als Fallbefunde festgestellt.
+- Die Prüfung der zweijährigen Offenlegungsgrenze verwendet die einschlägigen kalendarischen Fristregeln und den tatsächlichen gerichtlichen Zugang der Anmeldung.
+- Über § 68 Abs. 1 Satz 2 VAG können die §§ 13d bis 13f entsprechend gelten. Die versicherungsaufsichtlichen Voraussetzungen der Verweisung sind Gegenstand des VAG.
+- Die Entsprechung einer Einzelanforderung für die Aufhebung oder für eine KGaA wird nach dem konkreten Verfahrensgegenstand geprüft. Die zugrunde liegenden gesellschaftsrechtlichen Feststellungen stammen aus dem konkreten Fall.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 13d (§ 13d Abs. 1 und 2 HGB), § 13e (§ 13e Abs. 2, 4 und 5 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- AktG § 23 (§ 23 Abs. 3 und 4 AktG), § 26 (§ 26 Abs. 1 und 2 AktG), § 27 (§ 27 Abs. 1 AktG), § 37 (§ 37 Abs. 2 und 3 AktG), § 39 (§ 39 Abs. 1 und 2 AktG), § 76 (§ 76 Abs. 3 Satz 2 Nr. 2 und 3 sowie Satz 3 und 4 AktG), § 81 (§ 81 Abs. 1 bis 3 AktG), § 181 (§ 181 Abs. 1 und 2 AktG), § 263 (§ 263 Satz 1 AktG), § 266 (§ 266 Abs. 1 und 2 AktG), § 273 (§ 273 Abs. 1 Satz 1 AktG), § 278 (§ 278 Abs. 1 bis 3 AktG), § 283 (§ 283 Nr. 1 AktG). [Archiv](../sources/originals/aktg-gii-xml-20261202-215523/aktg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/aktg/xml.zip)
+- BGB § 187 (§ 187 Abs. 1 BGB), § 188 (§ 188 Abs. 2 und 3 BGB). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+- VAG § 68 (§ 68 Abs. 1 Satz 2 VAG). [Archiv](../sources/originals/vag-gii-xml-20261126215504/vag.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/vag_2016/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 19/28177, Entwurf eines Gesetzes zur Umsetzung der Digitalisierungsrichtlinie, S. 99. [Archiv](../sources/originals/bt-drs-19-28177/1928177.pdf) · [Bundestag](https://dserver.bundestag.de/btd/19/281/1928177.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-stock-branch-foreign-ag` | Eine österreichische AG errichtet eine inländische Zweigniederlassung. | Die AG-Regeln gelten unmittelbar | 0 | 0 |
+| `hgb-stock-branch-foreign-gmbh` | Die ausländische Gesellschaft ist eine GmbH. | — | 1 | 0 |
+| `hgb-stock-branch-certified-articles` | Satzung und passende beglaubigte deutsche Übersetzung sind beigefügt. | Eine geeignete öffentlich beglaubigte Satzungsabschrift ist nachgewiesen · Die erforderliche beglaubigte deutsche Übersetzung gehört zur Satzung | 0 | 0 |
+| `hgb-stock-branch-uncertified-copy` | Die Satzungsabschrift ist nicht öffentlich beglaubigt. | Die erforderliche beglaubigte deutsche Übersetzung gehört zur Satzung | 1 | 0 |
+| `hgb-stock-branch-wrong-translation` | Die beglaubigte Übersetzung bezieht sich auf eine ältere Fassung. | Eine geeignete öffentlich beglaubigte Satzungsabschrift ist nachgewiesen | 1 | 0 |
+| `hgb-stock-branch-chosen-register` | Beglaubigte Abschrift und Übersetzung sind beim gewählten anderen Zweigniederlassungsregister hinterlegt, auf das die Anmeldung verweist. | Eine geeignete öffentlich beglaubigte Satzungsabschrift ist nachgewiesen · Die erforderliche beglaubigte deutsche Übersetzung gehört zur Satzung | 0 | 0 |
+| `hgb-stock-branch-uncertified-chosen-register` | Der Verweis trifft zu, doch die im gewählten Register hinterlegten Dokumente sind nicht beglaubigt. | — | 2 | 0 |
+| `hgb-stock-branch-german-articles` | Die Satzung ist bereits in deutscher Sprache erstellt. | Eine geeignete öffentlich beglaubigte Satzungsabschrift ist nachgewiesen | 1 | 0 |
+| `hgb-stock-branch-third-country-board` | Ein Drittstaatenvorstand versichert nach erteilter Belehrung. | Die vorgeschriebene Versicherung mit Belehrung liegt vor · Anschrift und Vertretungsbefugnisse sind angegeben | 1 | 0 |
+| `hgb-stock-branch-eu-board` | Die AG unterliegt EU-Recht und gibt die Vorstandsvertretungsbefugnisse an. | Die Versicherung ist nach der EU- oder EWR-Ausnahme entbehrlich · Anschrift und Vertretungsbefugnisse sind angegeben | 1 | 0 |
+| `hgb-stock-branch-eea-board` | Die AG unterliegt dem Recht eines EWR-Vertragsstaats. | Die Versicherung ist nach der EU- oder EWR-Ausnahme entbehrlich · Anschrift und Vertretungsbefugnisse sind angegeben | 1 | 0 |
+| `hgb-stock-branch-missing-advice` | Der Drittstaatenvorstand hat die vorgeschriebene Belehrung nicht erhalten. | Anschrift und Vertretungsbefugnisse sind angegeben | 2 | 0 |
+| `hgb-stock-branch-missing-board-powers` | Bei der EU-AG fehlt die Angabe der Vorstandsvertretungsbefugnisse. | Die Versicherung ist nach der EU- oder EWR-Ausnahme entbehrlich | 2 | 0 |
+| `hgb-stock-branch-all-fields` | Die gesetzlichen Satzungsangaben sind vollständig. | Die Angaben sind in der regelmäßigen Form erforderlich und enthalten | 0 | 0 |
+| `hgb-stock-branch-foreign-law-deviation` | Für die Satzungsangaben ist eine Abweichung wegen Auslandsrechts nötig. | — | 1 | 0 |
+| `hgb-stock-branch-missing-share-classes` | Angaben zu Aktiengattungen fehlen. | — | 1 | 0 |
+| `hgb-stock-branch-anniversary` | Die Anmeldung geht am zweiten Jahrestag der Eintragung am Sitz ein. | Die im Zweijahreszeitraum erforderlichen Gründungsangaben liegen vor | 0 | 0 |
+| `hgb-stock-branch-after-anniversary` | Die Anmeldung geht erst nach dem zweiten Jahrestag ein. | — | 1 | 0 |
+| `hgb-stock-branch-founders-missing` | Die Anmeldung im Zweijahreszeitraum nennt die Gründer nicht vollständig. | — | 1 | 0 |
+| `hgb-stock-branch-home-date-open` | Der Eintragungszeitpunkt am Sitz ist noch nicht ermittelt. | — | 0 | 1 |
+| `hgb-stock-branch-another-company-date` | Der beigebrachte Nachweis stammt vom Registerblatt einer anderen Gesellschaft. | — | 1 | 0 |
+| `hgb-stock-branch-official-notice` | Die Bekanntmachung des Gerichts am Sitz ist dieser Anmeldung beigefügt. | Die erforderliche gerichtliche Bekanntmachung liegt vor | 0 | 0 |
+| `hgb-stock-branch-private-notice` | Die Gesellschaft legt eine private Veröffentlichung vor. | — | 1 | 0 |
+| `hgb-stock-branch-complete-entry` | Die Eintragung nennt alle Aktiengesellschafts- und Zweigniederlassungsangaben. | Die Angaben nach § 39 AktG sind enthalten · Die Angaben nach § 13e Abs. 2 Satz 3 bis 5 HGB sind enthalten | 0 | 0 |
+| `hgb-stock-branch-capital-not-entered` | Im Eintrag fehlt die Höhe des Grundkapitals. | Die Angaben nach § 13e Abs. 2 Satz 3 bis 5 HGB sind enthalten | 1 | 0 |
+| `hgb-stock-branch-branch-purpose-missing` | Der Gegenstand der Zweigniederlassung fehlt im Eintrag. | Die Angaben nach § 39 AktG sind enthalten | 1 | 0 |
+| `hgb-stock-branch-third-country-law-missing` | Das Drittstaatenrecht fehlt im Eintrag. | Die Angaben nach § 39 AktG sind enthalten | 1 | 0 |
+| `hgb-stock-branch-amended-articles` | Der Vorstand meldet die Satzungsänderung mit vollständig bescheinigtem Wortlaut. | Der Vorstand hat die Satzungsänderung angemeldet · Der vollständige Wortlaut ist in beiden Teilen bescheinigt · Für die Eintragung genügt der Verweis auf die eingereichten Urkunden | 0 | 0 |
+| `hgb-stock-branch-wrong-amendment-applicant` | Die Anmeldung ist dem Vorstand nicht zuzuordnen. | — | 3 | 0 |
+| `hgb-stock-branch-previous-text-mismatch` | Die unveränderten Bestimmungen sind nicht mit der zuletzt eingereichten Satzung abgeglichen. | Der Vorstand hat die Satzungsänderung angemeldet · Für die Eintragung genügt der Verweis auf die eingereichten Urkunden | 1 | 0 |
+| `hgb-stock-branch-register-field-change` | Die Satzungsänderung ändert ein Registerdatenfeld nach § 39 AktG. | Der Vorstand hat die Satzungsänderung angemeldet · Der vollständige Wortlaut ist in beiden Teilen bescheinigt | 1 | 0 |
+| `hgb-stock-branch-foreign-amendment-form` | Das anwendbare Auslandsrecht erfordert eine Abweichung bei der Form der Satzungsanmeldung. | Der Vorstand hat die Satzungsänderung angemeldet | 2 | 0 |
+| `hgb-stock-branch-board-change` | Der Vorstand weist die Bestellung eines neuen Drittstaatenvorstands nach. | Die Änderung von Vorstand oder Befugnis wurde nachgewiesen | 4 | 0 |
+| `hgb-stock-branch-board-change-unsupported` | Die Urkunden zum Vorstandswechsel wurden ohne den erforderlichen Nachweis vorgelegt. | — | 5 | 0 |
+| `hgb-stock-branch-eu-new-board` | Ein neu bestellter Vorstand einer dem EU-Recht unterliegenden AG meldet den Wechsel mit Nachweisen an. | Die Änderung von Vorstand oder Befugnis wurde nachgewiesen · Neue Vorstandsmitglieder fallen unter die EU- oder EWR-Ausnahme | 3 | 0 |
+| `hgb-stock-branch-authority-change-only` | Die Befugnis eines bestehenden Vorstandsmitglieds wird geändert. | Die Änderung von Vorstand oder Befugnis wurde nachgewiesen | 4 | 0 |
+| `hgb-stock-branch-dissolved` | Der Vorstand meldet die Auflösung. | Die Auflösung wurde durch den Vorstand angemeldet | 4 | 0 |
+| `hgb-stock-branch-wrong-dissolution-organ` | Die Auflösung wird von einem Abwickler angemeldet. | — | 5 | 0 |
+| `hgb-stock-branch-first-liquidators` | Der Vorstand meldet die ersten Abwickler und deren Befugnisse an. | Die Abwickler und ihre Befugnisse wurden durch das zuständige Organ angemeldet | 4 | 0 |
+| `hgb-stock-branch-later-liquidator` | Die amtierenden Abwickler melden ihren Wechsel an. | Die Abwickler und ihre Befugnisse wurden durch das zuständige Organ angemeldet | 4 | 0 |
+| `hgb-stock-branch-wrong-liquidator-organ` | Den späteren Wechsel meldet der Vorstand. | — | 5 | 0 |
+| `hgb-stock-branch-liquidation-complete` | Die Abwickler melden den Abschluss mit gelegter Schlussrechnung. | Die Abwicklung ist beendet und die Schlussrechnung vorgelegt | 4 | 0 |
+| `hgb-stock-branch-accounts-not-presented` | Die Abwickler haben die Schlussrechnung noch nicht gelegt. | — | 5 | 0 |
+| `hgb-stock-branch-branch-closure` | Die Zweigniederlassung wurde aufgehoben und das entsprechend erforderliche Verfahren durchgeführt. | Die Aufhebung wurde ordnungsgemäß angemeldet | 0 | 0 |
+| `hgb-stock-branch-closure-other-branch` | Die Unterlagen betreffen die Aufhebung einer anderen Zweigniederlassung. | — | 1 | 0 |
+| `hgb-stock-branch-stock-partnership` | Die Regel wird ohne organbedingte Abweichung auf eine ausländische KGaA angewandt. | Die AG-Regel gilt für diesen Vorgang entsprechend | 0 | 0 |
+| `hgb-stock-branch-general-partner` | Für die KGaA handelt der vertretungsbefugte persönlich haftende Gesellschafter. | Der zuständige persönlich haftende Gesellschafter kann entsprechend anmelden | 0 | 0 |
+| `hgb-stock-branch-partnership-specific-rule` | Die besondere KGaA-Regelung schließt die geprüfte Anmeldung aus. | — | 1 | 0 |
+| `hgb-stock-branch-partnership-rule-for-gmbh` | Der Antrag betrifft eine GmbH. | — | 1 | 0 |
 
 ## Öffentlich-rechtliche Gewerbebeschränkungen nach § 7 HGB
 

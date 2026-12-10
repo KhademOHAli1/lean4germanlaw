@@ -14,6 +14,7 @@ import GermanLegalLean.Statutes.HGB.DomesticBranchRegistrationCases
 import GermanLegalLean.Statutes.HGB.EuropeanBranchRegistrationCases
 import GermanLegalLean.Statutes.HGB.ForeignCompanyBranchRegistrationCases
 import GermanLegalLean.Statutes.HGB.ForeignCapitalCompanyBranchCases
+import GermanLegalLean.Statutes.HGB.ForeignStockCompanyBranchCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -499,5 +500,38 @@ theorem section_thirteen_e_a_filing_between_the_two_receipts_can_satisfy_the_rul
 #print axioms section_thirteen_e_a_filing_between_the_two_receipts_can_satisfy_the_rule
 
 end ForeignCapitalCompanyBranch
+
+section ForeignStockCompanyBranch
+
+open ForeignStockCompanyBranch
+open ForeignStockCompanyBranch.Examples
+
+theorem section_thirteen_f_leap_day_filing_boundary_uses_the_last_day_of_february :
+    let leap := BGB.AvoidanceGrounds.Moment.mk date("2024-02-29") 0
+    let atEnd := BGB.AvoidanceGrounds.Moment.mk date("2026-02-28") 86399
+    let nextDay := BGB.AvoidanceGrounds.Moment.mk date("2026-03-01") 0
+    let inside := { filing with homeRegistration := .occurred leap, filingReceived := .occurred atEnd }
+    let outside := { inside with filingReceived := .occurred nextDay }
+    inside.inFirstTwoYears.established ∧ outside.inFirstTwoYears.established false := by decide
+
+theorem section_thirteen_f_a_central_reference_does_not_replace_certification_or_the_correct_company :
+    let anotherCompany := { eu.branch with statutoryBranch := { eu.branch.statutoryBranch with ownerId := "Gesellschaft B" } }
+    let wrongChoice := { centralChoice with branch := anotherCompany }
+    let wrongRef := { centralReference with choice := wrongChoice }
+    let wrong := { deposited with depositAtSelectedRegister := some wrongRef }
+    deposited.copyComplies.established ∧ referencedButUncertified.copyComplies.established false ∧
+    wrong.copyComplies.established false := by decide
+
+theorem section_thirteen_f_the_assurance_exception_does_not_remove_other_board_filing_conditions :
+    let noCopy := { euNewBoard with changeDocumentsAuthentic := .no }
+    let newEeaBoard := { euNewBoard with filing := { filing with stock := eea } }
+    noCopy.newBoardAssuranceException.established ∧ noCopy.boardChange.established false ∧
+    newEeaBoard.newBoardAssuranceException.established ∧ newEeaBoard.boardChange.established := by decide
+
+#print axioms section_thirteen_f_leap_day_filing_boundary_uses_the_last_day_of_february
+#print axioms section_thirteen_f_a_central_reference_does_not_replace_certification_or_the_correct_company
+#print axioms section_thirteen_f_the_assurance_exception_does_not_remove_other_board_filing_conditions
+
+end ForeignStockCompanyBranch
 
 end GermanLegalLean.HGB.Verification

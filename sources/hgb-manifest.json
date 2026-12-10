@@ -290,6 +290,21 @@
           "excerpts": [
             "§ 13d Abs. 1 und 3 wird jeweils nach dem Wort „Anmeldungen“"
           ]
+        },
+        {
+          "pdfPage": 4,
+          "pinpoint": "Art. 1 Nr. 6 EHUG, § 13f HGB, BGBl. I 2006 S. 2556",
+          "usedBy": [
+            "hgb.13f.2.4.mandatory-articles-fields",
+            "hgb.13f.2.4.early-filing-founder-and-capital-disclosures",
+            "hgb.13f.2.2.address-and-board-powers",
+            "hgb.13f.5.1.board-or-authority-change",
+            "hgb.13f.5.1.register-liquidators-and-powers"
+          ],
+          "excerpts": [
+            "erfolgt die Anmeldung in den ersten zwei Jahren",
+            "Ausgabebetrag der Aktien sowie Name und Wohnort der Gründer"
+          ]
         }
       ]
     },
@@ -372,7 +387,28 @@
             "hgb.13e.5.2.report-selected-register-and-number",
             "hgb.13e.6.1.forward-foreign-company-bris-data",
             "hgb.13e.7.1.acknowledge-incoming-bris-data",
-            "hgb.13e.7.2.request-missing-change-application"
+            "hgb.13e.7.2.request-missing-change-application",
+            "hgb.13f.1.1.supplementary-stock-corporation-rules",
+            "hgb.13f.2.1.authenticated-articles",
+            "hgb.13f.2.1.certified-german-translation",
+            "hgb.13f.2.2.board-assurance",
+            "hgb.13f.2.2.address-and-board-powers",
+            "hgb.13f.2.3.eu-eea-exemption-from-assurance",
+            "hgb.13f.2.4.mandatory-articles-fields",
+            "hgb.13f.2.4.early-filing-founder-and-capital-disclosures",
+            "hgb.13f.2.5.home-court-notice",
+            "hgb.13f.3.1.stock-company-register-data",
+            "hgb.13f.3.1.branch-register-data",
+            "hgb.13f.4.1.board-files-articles-amendment",
+            "hgb.13f.4.2.authenticated-complete-amended-articles",
+            "hgb.13f.4.2.reference-to-filed-documents",
+            "hgb.13f.5.1.board-or-authority-change",
+            "hgb.13f.5.1.board-files-dissolution",
+            "hgb.13f.5.1.register-liquidators-and-powers",
+            "hgb.13f.5.1.liquidators-file-end-of-liquidation",
+            "hgb.13f.5.2.eu-eea-exemption-from-new-board-assurance",
+            "hgb.13f.6.1.corresponding-branch-closure-procedure",
+            "hgb.13f.7.1.corresponding-application-to-stock-partnerships"
           ],
           "excerpts": [
             "Dieses Gesetz tritt vorbehaltlich des Absatzes 2 am 1. August 2022 in Kraft"
@@ -443,6 +479,18 @@
           "excerpts": [
             "gelten für die gesetzlichen Vertreter der Gesellschaft in Bezug auf die Zweigniederlassung",
             "zum Zeitpunkt des Dateneingangs bei dem Registergericht"
+          ]
+        },
+        {
+          "pdfPage": 6,
+          "pinpoint": "Art. 1 Nr. 11 DiRUG, § 13f Abs. 2 Satz 3 und Abs. 5 Satz 2 HGB, BGBl. I 2021 S. 3342",
+          "usedBy": [
+            "hgb.13f.2.3.eu-eea-exemption-from-assurance",
+            "hgb.13f.5.2.eu-eea-exemption-from-new-board-assurance"
+          ],
+          "excerpts": [
+            "§ 37 Absatz 2 des Aktiengesetzes ist nicht anzuwenden",
+            "§ 81 Absatz 3 des Aktiengesetzes ist nicht anzuwenden"
           ]
         }
       ]
@@ -602,6 +650,19 @@
             "dass die fehlende Empfangsberechtigung dem Dritten bekannt war",
             "Unabhängig hiervon können die Abgabe und die Zustellung"
           ]
+        },
+        {
+          "pdfPage": 17,
+          "pinpoint": "Art. 3 Nr. 4 MoMiG, § 13f Abs. 2, 3 und 5 HGB, BGBl. I 2008 S. 2033",
+          "usedBy": [
+            "hgb.13f.2.2.board-assurance",
+            "hgb.13f.3.1.branch-register-data",
+            "hgb.13f.5.1.board-or-authority-change"
+          ],
+          "excerpts": [
+            "§ 13f wird wie folgt geändert",
+            "Angaben nach § 13e Abs. 2 Satz 3 bis 5"
+          ]
         }
       ]
     },
@@ -680,6 +741,26 @@
             "unter Angabe ihrer Befugnisse",
             "nach Wahl der Gesellschaft nur zum Handelsregister",
             "welches Register die Gesellschaft gewählt hat"
+          ]
+        },
+        {
+          "pdfPage": 4,
+          "pinpoint": "Art. 1 Nr. 2 des Gesetzes zur Durchführung der Elften gesellschaftsrechtlichen Richtlinie, § 13f HGB",
+          "usedBy": [
+            "hgb.13f.1.1.supplementary-stock-corporation-rules",
+            "hgb.13f.2.1.authenticated-articles",
+            "hgb.13f.2.1.certified-german-translation",
+            "hgb.13f.2.5.home-court-notice",
+            "hgb.13f.3.1.stock-company-register-data",
+            "hgb.13f.4.1.board-files-articles-amendment",
+            "hgb.13f.4.2.authenticated-complete-amended-articles",
+            "hgb.13f.6.1.corresponding-branch-closure-procedure",
+            "hgb.13f.7.1.corresponding-application-to-stock-partnerships"
+          ],
+          "excerpts": [
+            "Der Anmeldung ist die Satzung in öffentlich beglaubigter Abschrift",
+            "die für den Sitz der Gesellschaft ergangene gerichtliche Bekanntmachung",
+            "Die Vorschriften über Zweigniederlassungen von Aktiengesellschaften"
           ]
         }
       ]

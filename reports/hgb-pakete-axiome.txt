@@ -732,6 +732,38 @@ gllRule GermanLegalLean.HGB.ForeignCompanyBranchRegistration.EstablishmentRecord
 gllRule GermanLegalLean.HGB.ForeignCompanyBranchRegistration.ForeignHeadOffice.foreignLocation : Unit
 gllRule GermanLegalLean.HGB.ForeignCompanyBranchRegistration.ForeignHeadOffice.scope : Unit
 gllRule GermanLegalLean.HGB.ForeignCompanyBranchRegistration.ForeignHeadOffice.specialCapitalCompany : Unit
+gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.ArticlesAmendment.boardFiling : Unit
+gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.ArticlesAmendment.completeTextCertified : Unit
+gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.ArticlesAmendment.domesticProcedure : Unit
+gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.ArticlesAmendment.referenceSuffices : Unit
+gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.ArticlesAttachment.copyComplies : Unit
+gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.ArticlesAttachment.correctReference : Unit
+gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.ArticlesAttachment.translationComplies : Unit
+gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.ArticlesAttachment.translationRequired : Unit
+gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.ArticlesFields.supplied : Unit
+gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.BranchFiling.inFirstTwoYears : Unit
+gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.ClaimedBranchEntry.branchFields : Unit
+gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.ClaimedBranchEntry.inScope : Unit
+gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.ClaimedBranchEntry.stockFields : Unit
+gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.ClosureFiling.complies : Unit
+gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.CorrespondingStockRule.directAnalogy : Unit
+gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.CorrespondingStockRule.generalPartnerFiles : Unit
+gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.HomeCourtNotice.complies : Unit
+gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.InitialDisclosure.complies : Unit
+gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.InitialDisclosure.required : Unit
+gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.LaterFiling.boardChange : Unit
+gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.LaterFiling.completion : Unit
+gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.LaterFiling.dissolution : Unit
+gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.LaterFiling.liquidatorChange : Unit
+gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.LaterFiling.newBoardAssuranceComplies : Unit
+gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.LaterFiling.newBoardAssuranceException : Unit
+gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.LaterFiling.newBoardCase : Unit
+gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.OriginalBoardFiling.addressAndPowers : Unit
+gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.OriginalBoardFiling.assuranceComplies : Unit
+gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.OriginalBoardFiling.assuranceException : Unit
+gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.OriginalBoardFiling.assuranceRequired : Unit
+gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.StockBranch.inScope : Unit
+gllRule GermanLegalLean.HGB.ForeignStockCompanyBranch.StockBranch.partnershipInScope : Unit
 gllRule GermanLegalLean.HGB.PublicTradeRestrictions.Assessment.merchantRulesRemainApplicable : Unit
 gllRule GermanLegalLean.HGB.PublicTradeRestrictions.MerchantBasis.support : Unit
 gllRule GermanLegalLean.HGB.PublicTradeRestrictions.Restriction.established : Unit
@@ -771,6 +803,16 @@ gllProof
   GermanLegalLean.HGB.ForeignCompanyBranchRegistration.Examples.the_establishment_entry_records_domestic_address_and_any_existing_suffix : Unit
 gllProof
   GermanLegalLean.HGB.ForeignCompanyBranchRegistration.Examples.venue_depends_on_the_domestic_branch_and_the_correct_foreign_location : Unit
+gllProof
+  GermanLegalLean.HGB.ForeignStockCompanyBranch.Examples.closure_and_partnership_require_their_specific_corresponding_application : Unit
+gllProof
+  GermanLegalLean.HGB.ForeignStockCompanyBranch.Examples.formalities_match_the_company_its_articles_and_the_applicable_board_rules : Unit
+gllProof
+  GermanLegalLean.HGB.ForeignStockCompanyBranch.Examples.later_applications_follow_the_event_and_the_responsible_organ : Unit
+gllProof
+  GermanLegalLean.HGB.ForeignStockCompanyBranch.Examples.the_entry_and_amendment_apply_distinct_disclosure_and_document_rules : Unit
+gllProof
+  GermanLegalLean.HGB.ForeignStockCompanyBranch.Examples.time_for_initial_disclosures_runs_from_the_correct_home_registration : Unit
 gllProof
   GermanLegalLean.HGB.PublicTradeRestrictions.Examples.prohibition_and_authorisation_conditions_leave_the_merchant_routes_applicable : Unit
 gllProof
@@ -908,6 +950,62 @@ gllProof
 'GermanLegalLean.HGB.ForeignCompanyBranchRegistration.ForeignHeadOffice.scope' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.ForeignCompanyBranchRegistration.ForeignHeadOffice.specialCapitalCompany' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.ArticlesAmendment.boardFiling' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.ArticlesAmendment.completeTextCertified' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.ArticlesAmendment.domesticProcedure' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.ArticlesAmendment.referenceSuffices' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.ArticlesAttachment.copyComplies' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.ArticlesAttachment.correctReference' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.ArticlesAttachment.translationComplies' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.ArticlesAttachment.translationRequired' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.ArticlesFields.supplied' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.BranchFiling.inFirstTwoYears' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.ClaimedBranchEntry.branchFields' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.ClaimedBranchEntry.inScope' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.ClaimedBranchEntry.stockFields' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.ClosureFiling.complies' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.CorrespondingStockRule.directAnalogy' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.CorrespondingStockRule.generalPartnerFiles' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.Examples.closure_and_partnership_require_their_specific_corresponding_application' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.Examples.formalities_match_the_company_its_articles_and_the_applicable_board_rules' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.Examples.later_applications_follow_the_event_and_the_responsible_organ' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.Examples.the_entry_and_amendment_apply_distinct_disclosure_and_document_rules' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.Examples.time_for_initial_disclosures_runs_from_the_correct_home_registration' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.HomeCourtNotice.complies' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.InitialDisclosure.complies' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.InitialDisclosure.required' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.LaterFiling.boardChange' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.LaterFiling.completion' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.LaterFiling.dissolution' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.LaterFiling.liquidatorChange' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.LaterFiling.newBoardAssuranceComplies' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.LaterFiling.newBoardAssuranceException' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.LaterFiling.newBoardCase' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.OriginalBoardFiling.addressAndPowers' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.OriginalBoardFiling.assuranceComplies' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.OriginalBoardFiling.assuranceException' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.OriginalBoardFiling.assuranceRequired' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.StockBranch.inScope' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ForeignStockCompanyBranch.StockBranch.partnershipInScope' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.PublicTradeRestrictions.Assessment.merchantRulesRemainApplicable' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.PublicTradeRestrictions.Examples.prohibition_and_authorisation_conditions_leave_the_merchant_routes_applicable' depends on axioms: [propext,

@@ -114,3 +114,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_thirteen_e_a_filing_between_the_two_receipts_can_satisfy_the_rule' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirteen_f_leap_day_filing_boundary_uses_the_last_day_of_february' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirteen_f_a_central_reference_does_not_replace_certification_or_the_correct_company' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirteen_f_the_assurance_exception_does_not_remove_other_board_filing_conditions' depends on axioms: [propext,
+ Quot.sound]
