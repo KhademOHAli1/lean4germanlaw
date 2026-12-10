@@ -187,6 +187,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 366 HGB unterscheidet den guten Glauben an die Verfügungsbefugnis und den guten Glauben an die Befugnis zur Verfügung ohne Vorbehalt eines konkreten Drittrechts. Das Paket prüft außerdem den Gutglaubensschutz für die bezeichneten gesetzlichen Pfandrechte und dessen Grenze bei Gut aus einem anderen Vertrag. Die übrigen Erwerbsvoraussetzungen nach BGB sind gesonderte Eingaben. [Quellenakte](../sources/hgb-packages/commercial-good-faith.json)
 
+§ 367 HGB prüft den Ausschluss guten Glaubens beim Erwerb oder der Verpfändung abhandengekommener Papiere an Bankiers und Geldwechsler. Erfasst sind die Bekanntmachungsfrist bis zum Ende des Folgejahres, der historische Papier-Bundesanzeiger, Gleichstellung durch Blankoindossament, entschuldbare Unkenntnis und die ausgenommenen Papierarten. [Quellenakte](../sources/hgb-packages/lost-bearer-instruments.json)
+
 ## Aufrufe
 
 ```bash

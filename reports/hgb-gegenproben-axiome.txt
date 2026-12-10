@@ -436,3 +436,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_366_cross_contract_exception_is_separate_from_good_faith' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_367_expiry_occurs_at_the_end_of_the_calendar_year_after_publication' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_367_paper_exception_only_removes_the_exclusion_by_publication' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_367_a_sale_on_the_publication_day_before_publication_is_too_early' depends on axioms: [propext,
+ Quot.sound]

@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-85 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 455 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 85 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 85 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+86 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 462 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 86 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 86 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 303 Beweisterme und 806 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1959 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 308 Beweisterme und 817 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1985 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 455 der 455 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 462 der 462 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 25 | 125 |
+| 4 · Handelsgeschäfte | 150 | 26 | 124 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -3365,6 +3365,53 @@ Für 455 der 455 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-local-firm-distinction-land-designation-wrong-pair` | Die Landesbestimmung erfasst nur ein anderes Paar von Orten. | Die neue Firma unterscheidet sich deutlich von allen örtlich maßgeblichen Voreintragungen | 5 | 0 |
 | `hgb-local-firm-distinction-land-designation-not-neighbours` | Der Vorlage fehlt die Voraussetzung benachbarter Orte. | Die neue Firma unterscheidet sich deutlich von allen örtlich maßgeblichen Voreintragungen | 5 | 0 |
 | `hgb-local-firm-distinction-land-designation-unresolved` | Eine mögliche Landesbestimmung für die beiden Orte ist noch ungeklärt. | — | 3 | 3 |
+
+## Veröffentlichter Verlust von Inhaberpapieren nach § 367 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/lost-bearer-instruments.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/LostBearerInstrumentsCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 367 | 7 | 7 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Regel prüft ausschließlich die Wirkung der Verlustbekanntmachung auf den guten Glauben zum Zeitpunkt des konkreten Erwerbsgeschäfts. Fehlender Ausschluss aufgrund von § 367 HGB begründet für sich keinen guten Glauben.
+- Die Zugehörigkeit zur Wertpapierart, Fälligkeit bis zum nächsten Einlösungstermin, qualifizierte Bekanntmachung und Vorgehen des Erwerbers sind Eingaben. Allgemeine Voraussetzungen des Erwerbs und sonstige Gutglaubenshindernisse werden gesondert geprüft.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 1 (§ 1 Abs. 1 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 932 (§ 932 Abs. 2 BGB), § 935 (§ 935 Abs. 2 BGB). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-lost-bearer-instruments-bank-sale` | Eine Bank kauft das abhandengekommene, rechtzeitig im Bundesanzeiger bezeichnete Papier. | Die Verlustbekanntmachung schließt den guten Glauben des Erwerbers aus | 6 | 0 |
+| `hgb-lost-bearer-instruments-bank-pledge` | Eine Bank erhält das abhandengekommene Papier zur Verpfändung. | Die Verlustbekanntmachung schließt den guten Glauben des Erwerbers aus | 6 | 0 |
+| `hgb-lost-bearer-instruments-late-notice` | Der Verlust wird erst nach dem Erwerb veröffentlicht. | — | 7 | 0 |
+| `hgb-lost-bearer-instruments-expired-notice` | Seit dem Ablauf des Bekanntmachungsjahres ist mehr als ein Jahr verstrichen. | — | 7 | 0 |
+| `hgb-lost-bearer-instruments-wrong-paper` | Die Veröffentlichung bezeichnet ein anderes Papier. | — | 7 | 0 |
+| `hgb-lost-bearer-instruments-notice-open` | Der Veröffentlichungszeitpunkt steht noch nicht fest. | — | 5 | 2 |
+| `hgb-lost-bearer-instruments-no-banking-business` | Der Erwerber ist Kaufmann und betreibt weder Bankier- noch Geldwechslergeschäfte. | — | 7 | 0 |
+| `hgb-lost-bearer-instruments-no-involuntary-loss` | Der Eigentümer hat das Papier freiwillig aus der Hand gegeben. | — | 7 | 0 |
+| `hgb-lost-bearer-instruments-historic-paper-gazette` | Die Bekanntmachung erfolgte 2006 in der Papierausgabe. Der Erwerb liegt am letzten Tag des Folgejahres. | Die Verlustbekanntmachung schließt den guten Glauben des Erwerbers aus · Für die Bekanntmachung ist der Bundesanzeiger in Papierform maßgeblich | 5 | 0 |
+| `hgb-lost-bearer-instruments-historic-wrong-medium` | Für die Bekanntmachung im Jahr 2006 ist lediglich das andere Medium belegt. | Für die Bekanntmachung ist der Bundesanzeiger in Papierform maßgeblich | 6 | 0 |
+| `hgb-lost-bearer-instruments-current-paper-medium` | Für das Jahr 2025 liegt allein ein Nachweis in Papierform vor. | — | 7 | 0 |
+| `hgb-lost-bearer-instruments-blank-registered-share` | Die Namensaktie ist blankoindossiert. | Die Verlustbekanntmachung schließt den guten Glauben des Erwerbers aus · Das mit Blankoindossament versehene Papier steht einem Inhaberpapier gleich | 5 | 0 |
+| `hgb-lost-bearer-instruments-blank-order-bond` | Die an Order lautende Anleiheschuldverschreibung ist blankoindossiert. | Die Verlustbekanntmachung schließt den guten Glauben des Erwerbers aus · Das mit Blankoindossament versehene Papier steht einem Inhaberpapier gleich | 5 | 0 |
+| `hgb-lost-bearer-instruments-blank-interim-certificate` | Der Zwischenschein ist blankoindossiert. | Die Verlustbekanntmachung schließt den guten Glauben des Erwerbers aus · Das mit Blankoindossament versehene Papier steht einem Inhaberpapier gleich | 5 | 0 |
+| `hgb-lost-bearer-instruments-not-blank-endorsement` | Die an Order lautende Anleiheschuldverschreibung trägt kein Blankoindossament. | — | 7 | 0 |
+| `hgb-lost-bearer-instruments-endorsement-open` | Für die an Order lautende Anleiheschuldverschreibung ist das Blankoindossament nicht festgestellt. | — | 5 | 2 |
+| `hgb-lost-bearer-instruments-excused-unawareness` | Besondere Umstände hindern die Kenntnis. Grobe Fahrlässigkeit liegt nicht vor. | Besondere Umstände entschuldigen die Unkenntnis der Bekanntmachung | 6 | 0 |
+| `hgb-lost-bearer-instruments-grossly-negligent-unawareness` | Die Unkenntnis beruht trotz besonderer Umstände auf grober Fahrlässigkeit. | Die Verlustbekanntmachung schließt den guten Glauben des Erwerbers aus | 6 | 0 |
+| `hgb-lost-bearer-instruments-excuse-open` | Grobe Fahrlässigkeit hinsichtlich der Unkenntnis ist streitig. | — | 5 | 2 |
+| `hgb-lost-bearer-instruments-interest-coupon-next-date` | Der Zinsschein ist am nächsten Einlösungstermin fällig. | Der Schein ist wegen Fälligkeit bis zum nächsten Einlösungstermin ausgenommen | 6 | 0 |
+| `hgb-lost-bearer-instruments-annuity-coupon-next-date` | Der Rentenschein wird spätestens am nächsten Einlösungstermin fällig. | Der Schein ist wegen Fälligkeit bis zum nächsten Einlösungstermin ausgenommen | 6 | 0 |
+| `hgb-lost-bearer-instruments-dividend-coupon-later` | Der Gewinnanteilschein wird erst nach dem nächsten Einlösungstermin fällig. | Die Verlustbekanntmachung schließt den guten Glauben des Erwerbers aus | 6 | 0 |
+| `hgb-lost-bearer-instruments-coupon-maturity-open` | Der Fälligkeitszeitpunkt des Gewinnanteilscheins ist im Verhältnis zum nächsten Einlösungstermin ungeklärt. | — | 5 | 2 |
+| `hgb-lost-bearer-instruments-bearer-on-demand` | Das unverzinsliche Inhaberpapier ist auf Sicht zahlbar. | Das unverzinsliche, auf Sicht zahlbare Inhaberpapier ist ausgenommen | 6 | 0 |
+| `hgb-lost-bearer-instruments-banknote` | Der Erwerb betrifft eine verlorene Banknote. | Banknoten sind ausgenommen | 6 | 0 |
+| `hgb-lost-bearer-instruments-instrument-kind-open` | Die rechtliche Art des konkret bezeichneten Papiers bleibt offen. | — | 2 | 5 |
 
 ## Wirkungen des Indossaments nach § 364 HGB
 
