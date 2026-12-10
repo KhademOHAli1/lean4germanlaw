@@ -168,3 +168,5 @@ Prüfdatum 2026-12-10. § 57 HGB. Der inkrementelle Prüflauf bestätigt 58 Norm
 Prüfdatum 2026-12-10. § 58 HGB und Abschluss des Abschnitts Prokura und Handlungsvollmacht. Der inkrementelle Prüflauf und der Neuaufbau mit --clean --section 010050 bestätigen elf vollständig modellierte Paragraphen im Abschnitt, 59 Normpakete, 224 Lean-Nachweise, 1581 ausgeführte Fälle und 162 gesonderte Gegenproben. Die Aussage des § 58 hat gestützte und widerlegte Fallbefunde. Die Prüfung umfasst zwölf neue Fälle und zwei neue Gegenproben. Alle acht generierten Berichte wurden bytegleich reproduziert.
 
 Prüfdatum 2026-12-10. § 59 HGB. Der inkrementelle Prüflauf bestätigt 60 Normpakete, 228 Lean-Nachweise, 1594 ausgeführte Fälle und 164 gesonderte Gegenproben.
+
+Prüfdatum 2026-12-10. § 60 HGB. Der inkrementelle Prüflauf bestätigt 61 Normpakete, 231 Lean-Nachweise, 1607 ausgeführte Fälle und 166 gesonderte Gegenproben.

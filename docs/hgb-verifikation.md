@@ -135,6 +135,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 59 prüft die Anstellung zu entgeltlichen kaufmännischen Diensten und den Vorrang besonderer Vereinbarungen für Dienstleistungsart, Umfang und Vergütung. Die Fallproben unterscheiden einen festgestellten, fehlenden oder ungeklärten Ortsgebrauch. [Quellenakte](../sources/hgb-packages/commercial-employee-terms.json)
 
+§ 60 prüft das Wettbewerbsverbot im bestehenden Dienstverhältnis und den Umfang einer bei Einstellung vermuteten Einwilligung. Die Fälle unterscheiden Wettbewerbsgeschäfte, Vorbereitung und Hilfstätigkeiten. [BAG, 10 AZR 8/19, Rn. 54](../sources/originals/bag-10-azr-8-19/10-AZR-8-19.pdf#page=18) [Quellenakte](../sources/hgb-packages/employee-competition.json)
+
 ## Aufrufe
 
 ```bash

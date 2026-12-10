@@ -326,3 +326,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.employee59_salary_agreement_leaves_other_service_terms_to_local_custom' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.Employee60.changing_sector_changes_the_result' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.Employee60.later_knowledge_does_not_create_deemed_consent_at_hiring' depends on axioms: [propext,
+ Quot.sound]

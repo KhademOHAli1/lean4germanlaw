@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-60 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 390 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 60 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 60 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+61 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 393 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 61 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 61 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 228 Beweisterme und 684 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1594 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 231 Beweisterme und 688 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1607 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 390 der 390 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 393 der 393 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 60 | 53 |
+| 1 · Handelsstand | 113 | 61 | 52 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -1278,6 +1278,42 @@ Für 390 der 390 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-seat-relocation-local-name-conflict` | Am neuen Ort innerhalb des Bezirks besteht eine identische eingetragene Firma. | — | 1 | 0 |
 | `hgb-seat-relocation-local-entry` | Dasselbe Gericht trägt die Verlegung auf dem bisherigen Blatt ein. | Die Verlegung ist im bisherigen Register eingetragen | 0 | 0 |
 | `hgb-seat-relocation-local-entry-wrong-sheet` | Die Verlegung innerhalb des Gerichtsbezirks wurde auf einem anderen Registerblatt vermerkt. | — | 1 | 0 |
+
+## Wettbewerbsverbot im bestehenden Dienstverhältnis nach § 60 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/employee-competition.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/EmployeeCompetitionCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 60 | 3 | 3 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die fallbezogene Wettbewerbslage und der Umfang einer Einwilligung sind festzustellen. Nachvertragliche Verbote und Ansprüche nach § 61 HGB werden gesondert beurteilt.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 59 (§ 59 HGB, Handlungsgehilfe). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- BAG, Urteil vom 24. Februar 2021 – 10 AZR 8/19, 10 AZR 8/19, Rn. 54, wettbewerbliche Gefahr bei einem Handelsgewerbe. [Archiv](../sources/originals/bag-10-azr-8-19/10-AZR-8-19.pdf) · [Gericht](https://www.bundesarbeitsgericht.de/wp-content/uploads/2021/07/10-AZR-8-19.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-employee-competition-rival-business` | Der Gehilfe betreibt unmittelbar ein konkurrierendes Handelsgewerbe. | Der Betrieb des Handelsgewerbes verletzt das Wettbewerbsverbot | 2 | 0 |
+| `hgb-employee-competition-own-deal` | Der Gehilfe schließt ein konkurrierendes Geschäft für sich ab. | Die Tätigkeit für eigene oder fremde Rechnung verletzt das Wettbewerbsverbot | 2 | 0 |
+| `hgb-employee-competition-foreign-deal` | Der Gehilfe schließt ein konkurrierendes Geschäft für einen Dritten ab. | Die Tätigkeit für eigene oder fremde Rechnung verletzt das Wettbewerbsverbot | 2 | 0 |
+| `hgb-employee-competition-employment` | Die Nebentätigkeit unterstützt unmittelbar einen Wettbewerber. | Die Tätigkeit für eigene oder fremde Rechnung verletzt das Wettbewerbsverbot | 2 | 0 |
+| `hgb-employee-competition-known-existing` | Der bei Einstellung bekannte Betrieb wird unverändert weitergeführt. | Die Einwilligung in den bei Anstellung bekannten Betrieb gilt als erteilt | 2 | 0 |
+| `hgb-employee-competition-agreed-closure` | Beide Seiten haben die Aufgabe des bisherigen Betriebs ausdrücklich vereinbart. | Der Betrieb des Handelsgewerbes verletzt das Wettbewerbsverbot | 2 | 0 |
+| `hgb-employee-competition-expanded` | Die neue Tätigkeit überschreitet den Umfang des bekannten Betriebs. | Der Betrieb des Handelsgewerbes verletzt das Wettbewerbsverbot · Die Einwilligung in den bei Anstellung bekannten Betrieb gilt als erteilt | 1 | 0 |
+| `hgb-employee-competition-different-sector` | Das Nebengewerbe gehört zu einem anderen Handelszweig. | — | 3 | 0 |
+| `hgb-employee-competition-no-danger` | Es fehlt die Gefährdung der Wettbewerbsinteressen. | — | 3 | 0 |
+| `hgb-employee-competition-preparation` | Die Gründung wird ohne Eingriff in die Wettbewerbsinteressen bloß vorbereitet. | — | 3 | 0 |
+| `hgb-employee-competition-helper` | Die Hilfstätigkeit hat keinen Wettbewerbsbezug. | — | 3 | 0 |
+| `hgb-employee-competition-consent` | Der Prinzipal hat vorab wirksam eingewilligt. | — | 3 | 0 |
+| `hgb-employee-competition-knowledge-disputed` | Kenntnis des Prinzipals bei der Einstellung ist streitig. | — | 1 | 2 |
 
 ## Sammelstelle und Übermittlung für ESAP nach § 9d HGB
 
