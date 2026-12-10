@@ -159,6 +159,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 393 unterscheidet Erlaubnis, Ortsgebrauch und eigenes Kreditrisiko. Bei unbefugtem Kreditverkauf berechnet das Paket den maßgeblichen Preis und gegebenenfalls die Differenz nach § 386. [Quellenakte](../sources/hgb-packages/commission-393.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission393Counterexamples.lean)
 
+§ 394 trennt übernommenes oder ortsübliches Delkredere, Fälligkeit, Durchsetzbarkeit und besondere Vergütung. [Quellenakte](../sources/hgb-packages/commission-394.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission394Counterexamples.lean)
+
 ## Aufrufe
 
 ```bash

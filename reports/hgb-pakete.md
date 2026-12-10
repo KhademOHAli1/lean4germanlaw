@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-71 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 431 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 71 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 71 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+72 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 434 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 72 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 72 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 261 Beweisterme und 746 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1752 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 264 Beweisterme und 749 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1761 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 431 der 431 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 434 der 434 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 11 | 139 |
+| 4 · Handelsgeschäfte | 150 | 12 | 138 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -1256,6 +1256,40 @@ Für 431 der 431 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commission-393-above-minimum` | Der niedrigere Barverkaufspreis liegt noch über dem vereinbarten Mindestpreis. | Der Kommissionär trägt die Gefahr des unbefugten Vorschusses oder Kredits · Der Kommissionär schuldet dem Kommittenten sofort den maßgeblichen Kaufpreis (10000 ct) · Der niedrigere Barverkaufspreis ist als Kaufpreis anzusetzen (10000 ct) | 2 | 0 |
 | `hgb-commission-393-no-minimum` | Ein niedrigerer Barverkaufspreis ist belegt, ein Mindestpreis wurde nicht gesetzt. | Der Kommissionär trägt die Gefahr des unbefugten Vorschusses oder Kredits · Der Kommissionär schuldet dem Kommittenten sofort den maßgeblichen Kaufpreis (10000 ct) · Der niedrigere Barverkaufspreis ist als Kaufpreis anzusetzen (10000 ct) | 2 | 0 |
 | `hgb-commission-393-minimum-disputed` | Die Geltung eines behaupteten Mindestpreises bleibt offen. | Der Kommissionär trägt die Gefahr des unbefugten Vorschusses oder Kredits · Der Kommissionär schuldet dem Kommittenten sofort den maßgeblichen Kaufpreis (10000 ct) · Der niedrigere Barverkaufspreis ist als Kaufpreis anzusetzen (10000 ct) | 1 | 1 |
+
+## Einstehen für Drittverbindlichkeit und Delkredereprovision nach § 394 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commission-394.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/Commission394Cases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 394 | 3 | 3 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Eine im Einzelfall wirksame Aufhebung des Ausführungsgeschäfts kann die durchsetzbare Drittverbindlichkeit entfallen lassen. Börsen- und Verwaltungsrecht der Aufhebung bleiben gesonderte Prüfungen.
+- Die Höhe der Delkredereprovision und die Bewertung einzelner Leistungs- und Ersatzpositionen bleiben gesonderte Prüfungen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 383 (Kommissionär und Rechnung des Kommittenten), § 346 (Handelsgebrauch), § 396 (Allgemeine Kommissionsprovision). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 271 (Leistungszeit des Ausführungsgeschäfts). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- BGH, Urteil vom 22. September 2020 – XI ZR 39/19, XI ZR 39/19, Rn. 17–20, Akzessorietät und wirksames Ausführungsgeschäft. [Archiv](../sources/originals/bgh-xi-zr-39-19/XI_ZR__39-19.pdf) · [Gericht](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XI_ZS/2019/XI_ZR__39-19.pdf?__blob=publicationFile&v=1)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commission-394-undertaken` | Der Kommissionär übernimmt die Garantie für die nun fällige und durchsetzbare Drittverbindlichkeit. | Der Kommissionär hat für die konkrete Drittverbindlichkeit einzustehen · Der Kommittent kann die fällige und noch durchsetzbare Leistung unmittelbar vom Kommissionär verlangen · Der Kommissionär kann eine besondere Delkredereprovision beanspruchen | 0 | 0 |
+| `hgb-commission-394-customary` | Das Einstehen entspricht dem Handelsgebrauch am Ort der Niederlassung des Kommissionärs. | Der Kommissionär hat für die konkrete Drittverbindlichkeit einzustehen · Der Kommittent kann die fällige und noch durchsetzbare Leistung unmittelbar vom Kommissionär verlangen · Der Kommissionär kann eine besondere Delkredereprovision beanspruchen | 0 | 0 |
+| `hgb-commission-394-no-guarantee` | Weder eine Übernahme des Delkredere noch ein einschlägiger Handelsgebrauch liegen vor. | — | 3 | 0 |
+| `hgb-commission-394-disputed-custom` | Die Parteien streiten über den Handelsgebrauch am Niederlassungsort. | — | 0 | 3 |
+| `hgb-commission-394-cancelled-execution-contract` | Das nach Börsenregeln aufgehobene Ausführungsgeschäft begründet keine durchsetzbare Drittverbindlichkeit. | — | 3 | 0 |
+| `hgb-commission-394-not-yet-due` | Die Garantie ist übernommen, die gesicherte Forderung wird erst nach dem Stichtag fällig. | Der Kommissionär hat für die konkrete Drittverbindlichkeit einzustehen · Der Kommissionär kann eine besondere Delkredereprovision beanspruchen | 1 | 0 |
+| `hgb-commission-394-already-performed` | Der Dritte hat vollständig erfüllt. Das Delkredere war bis zur Erfüllung übernommen. | Der Kommissionär hat für die konkrete Drittverbindlichkeit einzustehen · Der Kommissionär kann eine besondere Delkredereprovision beanspruchen | 1 | 0 |
+| `hgb-commission-394-enforceability-open` | Die Durchsetzbarkeit der behaupteten Leistung gegenüber dem Dritten bleibt offen. | Der Kommissionär hat für die konkrete Drittverbindlichkeit einzustehen · Der Kommissionär kann eine besondere Delkredereprovision beanspruchen | 0 | 1 |
+| `hgb-commission-394-no-third-party` | Der Kommissionär benennt sich selbst als Schuldner des angeblichen Drittgeschäfts. | — | 3 | 0 |
 
 ## Beleihung und Verordnungsermächtigungen nach § 9a HGB
 
