@@ -332,3 +332,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.commission383_disclosed_principal_must_still_be_distinguished_from_direct_agency' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.commission384_late_but_complete_notification_separates_duties' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.commission384_same_name_in_other_notice_does_not_establish_disclosure' depends on axioms: [propext,
+ Quot.sound]

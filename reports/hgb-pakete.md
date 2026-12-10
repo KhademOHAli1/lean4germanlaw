@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-61 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 392 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 61 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 61 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+62 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 400 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 62 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 62 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 232 Beweisterme und 691 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1628 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 236 Beweisterme und 701 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1638 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 392 der 392 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 400 der 400 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 1 | 149 |
+| 4 · Handelsgeschäfte | 150 | 2 | 148 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -911,6 +911,41 @@ Für 392 der 392 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commission-383-section-349-excluded` | Die Anwendbarkeit von § 349 wird aufgrund der besonderen Verweisung geprüft. | Das Geschäft ist eine Kommission nach § 383 Abs. 1 · Der Abschnitt erfasst auch dieses nicht eingetragene Kleingewerbe | 1 | 0 |
 | `hgb-commission-383-section-350-excluded` | Die Anwendbarkeit von § 350 wird aufgrund der besonderen Verweisung geprüft. | Das Geschäft ist eine Kommission nach § 383 Abs. 1 · Der Abschnitt erfasst auch dieses nicht eingetragene Kleingewerbe | 1 | 0 |
 | `hgb-commission-383-section-373-outside` | Die besondere Verweisung wird für eine Vorschrift des Handelskaufabschnitts geprüft. | Das Geschäft ist eine Kommission nach § 383 Abs. 1 · Der Abschnitt erfasst auch dieses nicht eingetragene Kleingewerbe | 1 | 0 |
+
+## Ausführung, Auskunft und Erfüllungshaftung nach § 384 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commission-384.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/Commission384Cases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 384 | 8 | 8 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Welche Nachrichten erforderlich sind, ob schuldhaftes Zögern vorliegt und welche Vorteile aus der Geschäftsbesorgung erlangt wurden, wird fallbezogen festgestellt.
+- Die gesetzliche Erfüllungshaftung und die Pflicht zur unverzüglichen Anzeige werden gesondert beurteilt. § 394 und vertragliche Haftungsgründe können daneben relevant sein.
+
+### Gelesene Quellen für externe Prämissen
+
+- BGB § 121 (§ 121 Abs. 1 Satz 1 BGB, unverzüglich), § 666 (§ 666 BGB, Auskunft und Rechenschaft), § 667 (§ 667 BGB, Herausgabepflicht). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- BGH, Urteil vom 21. Juli 2016 – I ZR 229/15, I ZR 229/15, Rn. 37. [Archiv](../sources/originals/bgh-i-zr-229-15/I_ZR_229-15.pdf) · [Gericht](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2015/I_ZR_229-15.pdf?__blob=publicationFile&v=1)
+- BGH, Urteil vom 26. Juni 2012 – XI ZR 316/11, XI ZR 316/11, Rn. 41. [Archiv](../sources/originals/bgh-xi-zr-316-11/XI_ZR_316-11.pdf) · [Gericht](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XI_ZS/2011/XI_ZR_316-11.pdf?__blob=publicationFile&v=1)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commission-384-compliant` | Das Geschäft wird sorgfaltsgemäß ausgeführt und der Kommittent erhält umgehend alle Informationen sowie den Erlös. | Die Ausführung wahrt die kaufmännische Sorgfalt · Der Kommissionär nimmt die Interessen des Kommittenten wahr · Die maßgeblichen Weisungen werden eingehalten · Der Kommittent erhält die erforderlichen Nachrichten · Der Kommittent erhält unverzüglich die Ausführungsanzeige · Der Kommissionär legt Rechenschaft ab · Der Kommissionär gibt das aus der Geschäftsbesorgung Erlangte heraus | 1 | 0 |
+| `hgb-commission-384-obligations-breached` | Der Kommissionär missachtet Weisungen und Interessen und behält den Erlös ein. | Der Kommissionär haftet für die Erfüllung wegen fehlender gleichzeitiger Benennung | 7 | 0 |
+| `hgb-commission-384-accounting-disputed` | Ob die Abrechnung vollständig ist, bleibt streitig. | Die Ausführung wahrt die kaufmännische Sorgfalt · Der Kommissionär nimmt die Interessen des Kommittenten wahr · Die maßgeblichen Weisungen werden eingehalten · Der Kommittent erhält die erforderlichen Nachrichten · Der Kommittent erhält unverzüglich die Ausführungsanzeige · Der Kommissionär gibt das aus der Geschäftsbesorgung Erlangte heraus | 1 | 1 |
+| `hgb-commission-384-counterparty-unidentified` | Die erste Ausführungsanzeige enthält keinen Namen des Dritten. | Die Ausführung wahrt die kaufmännische Sorgfalt · Der Kommissionär nimmt die Interessen des Kommittenten wahr · Die maßgeblichen Weisungen werden eingehalten · Der Kommittent erhält die erforderlichen Nachrichten · Der Kommittent erhält unverzüglich die Ausführungsanzeige · Der Kommissionär legt Rechenschaft ab · Der Kommissionär gibt das aus der Geschäftsbesorgung Erlangte heraus · Der Kommissionär haftet für die Erfüllung wegen fehlender gleichzeitiger Benennung | 0 | 0 |
+| `hgb-commission-384-wrong-counterparty` | Die Ausführungsanzeige bezeichnet eine andere Gesellschaft. | Die Ausführung wahrt die kaufmännische Sorgfalt · Der Kommissionär nimmt die Interessen des Kommittenten wahr · Die maßgeblichen Weisungen werden eingehalten · Der Kommittent erhält die erforderlichen Nachrichten · Der Kommittent erhält unverzüglich die Ausführungsanzeige · Der Kommissionär legt Rechenschaft ab · Der Kommissionär gibt das aus der Geschäftsbesorgung Erlangte heraus · Der Kommissionär haftet für die Erfüllung wegen fehlender gleichzeitiger Benennung | 0 | 0 |
+| `hgb-commission-384-late-full-report` | Die Ausführungsanzeige mit dem richtigen Namen erfolgt schuldhaft verspätet. | Die Ausführung wahrt die kaufmännische Sorgfalt · Der Kommissionär nimmt die Interessen des Kommittenten wahr · Die maßgeblichen Weisungen werden eingehalten · Der Kommittent erhält die erforderlichen Nachrichten · Der Kommissionär legt Rechenschaft ab · Der Kommissionär gibt das aus der Geschäftsbesorgung Erlangte heraus | 2 | 0 |
+| `hgb-commission-384-wrong-transaction` | Die Mitteilung bezieht sich auf ein anderes Geschäft. | Die Ausführung wahrt die kaufmännische Sorgfalt · Der Kommissionär nimmt die Interessen des Kommittenten wahr · Die maßgeblichen Weisungen werden eingehalten · Der Kommittent erhält die erforderlichen Nachrichten · Der Kommissionär legt Rechenschaft ab · Der Kommissionär gibt das aus der Geschäftsbesorgung Erlangte heraus · Der Kommissionär haftet für die Erfüllung wegen fehlender gleichzeitiger Benennung | 1 | 0 |
+| `hgb-commission-384-premature` | Die vermeintliche Ausführungsanzeige geht vor dem Abschluss zu. | Die Ausführung wahrt die kaufmännische Sorgfalt · Der Kommissionär nimmt die Interessen des Kommittenten wahr · Die maßgeblichen Weisungen werden eingehalten · Der Kommittent erhält die erforderlichen Nachrichten · Der Kommissionär legt Rechenschaft ab · Der Kommissionär gibt das aus der Geschäftsbesorgung Erlangte heraus · Der Kommissionär haftet für die Erfüllung wegen fehlender gleichzeitiger Benennung | 1 | 0 |
+| `hgb-commission-384-notice-absent` | Bis zum Prüfzeitpunkt ist keine Ausführungsanzeige zugegangen. | Die Ausführung wahrt die kaufmännische Sorgfalt · Der Kommissionär nimmt die Interessen des Kommittenten wahr · Die maßgeblichen Weisungen werden eingehalten · Der Kommittent erhält die erforderlichen Nachrichten · Der Kommissionär legt Rechenschaft ab · Der Kommissionär gibt das aus der Geschäftsbesorgung Erlangte heraus · Der Kommissionär haftet für die Erfüllung wegen fehlender gleichzeitiger Benennung | 1 | 0 |
+| `hgb-commission-384-notice-open` | Zugang und Inhalt der ersten Ausführungsanzeige sind ungeklärt. | Die Ausführung wahrt die kaufmännische Sorgfalt · Der Kommissionär nimmt die Interessen des Kommittenten wahr · Die maßgeblichen Weisungen werden eingehalten · Der Kommittent erhält die erforderlichen Nachrichten · Der Kommissionär legt Rechenschaft ab · Der Kommissionär gibt das aus der Geschäftsbesorgung Erlangte heraus | 0 | 2 |
 
 ## Beleihung und Verordnungsermächtigungen nach § 9a HGB
 

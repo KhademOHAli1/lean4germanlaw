@@ -139,6 +139,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 383 prüft Waren- und Wertpapierkommission im eigenen Namen und für fremde Rechnung. Für nicht eingetragene Kleingewerbe prüft das Paket die Sonderverweisung und ihre Ausnahmen. [Quellenakte](../sources/hgb-packages/commission-383.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission383Counterexamples.lean)
 
+§ 384 trennt die Pflichten bei Ausführung und Unterrichtung, die Abrechnung und Herausgabe, sowie die Erfüllungshaftung bei fehlender gleichzeitiger Benennung des Dritten. [Quellenakte](../sources/hgb-packages/commission-384.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission384Counterexamples.lean)
+
 ## Aufrufe
 
 ```bash
