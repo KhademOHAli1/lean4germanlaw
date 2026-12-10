@@ -344,3 +344,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.commission386_silence_without_execution_notice_does_not_approve' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.commission387_better_payment_terms_can_benefit_without_better_price' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.commission387_same_numeric_difference_reverses_for_purchase' depends on axioms: [propext,
+ Quot.sound]

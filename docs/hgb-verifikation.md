@@ -145,6 +145,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 386 berechnet einen Preislimitverstoß bei Kauf oder Verkauf. Anzeige, Zurückweisung, Genehmigungsfiktion, Deckungsangebot und etwaiger Mehrschaden werden gesondert beurteilt. [Quellenakte](../sources/hgb-packages/commission-386.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission386Counterexamples.lean)
 
+§ 387 berechnet bessere Preise nach Kauf- oder Verkaufsrichtung und erfasst auch belegte Vorteile aus anderen Abschlussbedingungen. [Quellenakte](../sources/hgb-packages/commission-387.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission387Counterexamples.lean)
+
 ## Aufrufe
 
 ```bash

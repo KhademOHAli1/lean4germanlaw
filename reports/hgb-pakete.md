@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-64 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 407 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 64 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 64 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+65 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 409 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 65 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 65 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 243 Beweisterme und 713 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1662 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 245 Beweisterme und 716 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1671 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 407 der 407 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 409 der 409 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 4 | 146 |
+| 4 · Handelsgeschäfte | 150 | 5 | 145 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -1012,6 +1012,39 @@ Für 407 der 407 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commission-386-unrelated-notice` | Die Ausführungsanzeige betrifft ein anderes Geschäft. | — | 4 | 0 |
 | `hgb-commission-386-no-notice` | Eine Ausführungsanzeige ist noch nicht zugegangen. | — | 4 | 0 |
 | `hgb-commission-386-notice-insufficient` | Die Anzeige ermöglicht mangels maßgeblicher Preisangaben keine Prüfung der Preisabweichung. | — | 4 | 0 |
+
+## Vorteilhafter Abschluss für Rechnung des Kommittenten nach § 387 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commission-387.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/Commission387Cases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 387 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Preisverbesserungen werden bei nachweislich vergleichbarer Währung, Bezugsmenge und Berechnungsgrundlage berechnet.
+- Die Gesamtwürdigung anderer Vertragsbedingungen, insbesondere bei gegenläufigen Vor- und Nachteilen, bleibt ein rechtlich ermittelter Befund. Ein Festpreis-Eigengeschäft erfüllt die Kommissionsvoraussetzungen nicht allein aufgrund einer Handelsspanne.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 384 (§ 384 Abs. 2 HGB, Herausgabe des Erlangten). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- BGH, Urteil vom 26. Juni 2012 – XI ZR 316/11, XI ZR 316/11, Rn. 41. [Archiv](../sources/originals/bgh-xi-zr-316-11/XI_ZR_316-11.pdf) · [Gericht](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/XI_ZS/2011/XI_ZR_316-11.pdf?__blob=publicationFile&v=1)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commission-387-higher-sale-price` | Das Warenlos wird über dem wirksamen Mindestpreis verkauft. | Der Vorteil aus den besseren Abschlussbedingungen steht dem Kommittenten zu · Der Preis ist im Vergleich zur Vorgabe für den Kommittenten günstiger | 0 | 0 |
+| `hgb-commission-387-lower-purchase-price` | Die Ware wird unter dem wirksamen Höchstpreis eingekauft. | Der Vorteil aus den besseren Abschlussbedingungen steht dem Kommittenten zu · Der Preis ist im Vergleich zur Vorgabe für den Kommittenten günstiger | 0 | 0 |
+| `hgb-commission-387-higher-purchase-price` | Die Ware wird über dem Höchstpreis eingekauft. | — | 2 | 0 |
+| `hgb-commission-387-same-price` | Der erreichte Preis entspricht den Vorgaben exakt. | — | 2 | 0 |
+| `hgb-commission-387-worse-price` | Der erzielte Verkaufspreis liegt unter dem Mindestpreis. | — | 2 | 0 |
+| `hgb-commission-387-better-nonprice-terms` | Bei gleichem Preis sind die sonstigen Abschlussbedingungen für den Kommittenten besser. | Der Vorteil aus den besseren Abschlussbedingungen steht dem Kommittenten zu | 1 | 0 |
+| `hgb-commission-387-operative-terms-open` | Ob die angegebene Preisgrenze für den Vorgang verbindlich war, bleibt offen. | — | 0 | 2 |
+| `hgb-commission-387-unlike-price-basis` | Der Angebotspreis bezieht sich auf eine andere Menge. | — | 2 | 0 |
+| `hgb-commission-387-price-missing` | Der tatsächliche Preis ist noch ungeklärt. | — | 0 | 2 |
 
 ## Beleihung und Verordnungsermächtigungen nach § 9a HGB
 
