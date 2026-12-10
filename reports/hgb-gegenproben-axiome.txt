@@ -364,3 +364,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.commission_391_concealment_blocks_fiction_not_the_need_for_custody' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.commission_392_internal_protection_does_not_assign_a_claim' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.commission_392_unproved_origin_leaves_creditor_allocation_unresolved' depends on axioms: [propext,
+ Quot.sound]

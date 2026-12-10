@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-69 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 424 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 69 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 69 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+70 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 426 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 70 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 70 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 256 Beweisterme und 736 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1726 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 258 Beweisterme und 739 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1738 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 424 der 424 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 426 der 426 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 9 | 141 |
+| 4 · Handelsgeschäfte | 150 | 10 | 140 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -1185,6 +1185,43 @@ Für 424 der 424 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commission-391-no-imminent-danger` | Die Ware ist verderblich, Gefahr im Verzug wurde widerlegt. | Die einkaufende Kommission ist für beide Parteien Handelsgeschäft · Der Kommittent muss das abgelieferte Gut im ordnungsmäßigen Geschäftsgang untersuchen · Der Kommittent hat den Mangel rechtzeitig gegenüber dem Kommissionär gerügt · Der Kommittent muss das beanstandete Gut einstweilen aufbewahren · Der Anspruch auf Abtretung der bestehenden Drittrechte bleibt von einer verspäteten Rüge unberührt | 2 | 0 |
 | `hgb-commission-391-noncompliant-sale` | Die Durchführung des vorgesehenen Verkaufs missachtet § 373 HGB. | Die einkaufende Kommission ist für beide Parteien Handelsgeschäft · Der Kommittent muss das abgelieferte Gut im ordnungsmäßigen Geschäftsgang untersuchen · Der Kommittent hat den Mangel rechtzeitig gegenüber dem Kommissionär gerügt · Der Kommittent muss das beanstandete Gut einstweilen aufbewahren · Der Anspruch auf Abtretung der bestehenden Drittrechte bleibt von einer verspäteten Rüge unberührt | 2 | 0 |
 | `hgb-commission-391-no-supplier-rights` | Dem Kommissionär stehen gegen seinen Lieferanten keine abtretbaren Rechte mehr zu. | Die einkaufende Kommission ist für beide Parteien Handelsgeschäft · Der Kommittent muss das abgelieferte Gut im ordnungsmäßigen Geschäftsgang untersuchen · Der Kommittent hat den Mangel rechtzeitig gegenüber dem Kommissionär gerügt · Der Kommittent muss das beanstandete Gut einstweilen aufbewahren · Ein Selbsthilfeverkauf des beanstandeten Gutes ist bei drohendem Verderb zulässig | 2 | 0 |
+
+## Abtretung und relative Zuordnung von Forderungen aus dem Ausführungsgeschäft nach § 392 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commission-392.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/Commission392Cases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 392 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Entstehung, Fortbestand und Wirksamkeit der Abtretung sind Fallprämissen.
+- Die Prüfung ermittelt die Befugnis unter § 392 HGB. Fälligkeit, Schuldnereinwendungen, Kollisionen konkurrierender Verfügungen sowie die Folgen in Insolvenz und Zwangsvollstreckung werden gesondert geprüft.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 383 (Kommission im eigenen Namen), § 384 (Herausgabe des Erlangten). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 398 (Abtretung durch Vertrag und Gläubigerwechsel), § 404 (Einwendungen des Schuldners gegen den Zessionar). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- BGH, Urteil vom 21. Juli 2016 – I ZR 229/15, I ZR 229/15, Rn. 12, notwendige Abtretung zur Geltendmachung. [Archiv](../sources/originals/bgh-i-zr-229-15/I_ZR_229-15.pdf) · [Gericht](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2015/I_ZR_229-15.pdf?__blob=publicationFile&v=1)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commission-392-valid-assignment` | Die Forderung aus dem Kommissionskauf ist wirksam an den Kommittenten abgetreten worden. | Der Kommittent kann die Forderung gegenüber dem Drittschuldner nach der Abtretung geltend machen · Im geprüften Verhältnis gilt die Forderung bereits als Forderung des Kommittenten | 0 | 0 |
+| `hgb-commission-392-unassigned` | Ohne Abtretung fehlt die Befugnis gegenüber dem Drittschuldner. Im Verhältnis zum Kommissionär bleibt die Zuordnung bestehen. | Im geprüften Verhältnis gilt die Forderung bereits als Forderung des Kommittenten | 1 | 0 |
+| `hgb-commission-392-agent-creditor` | Ein Gläubiger des Kommissionärs greift auf die noch nicht abgetretene Ausführungsforderung zu. | Im geprüften Verhältnis gilt die Forderung bereits als Forderung des Kommittenten | 1 | 0 |
+| `hgb-commission-392-execution-debtor` | Im Verhältnis zum Drittschuldner des Ausführungsgeschäfts greift die interne Forderungszuordnung nicht. | — | 2 | 0 |
+| `hgb-commission-392-role-open` | Die Stellung der Gegenpartei als Gläubiger des Kommissionärs bleibt ungeklärt. | — | 1 | 1 |
+| `hgb-commission-392-assignment-after-assessment` | Die Abtretung liegt nach dem Bewertungsstichtag. | Im geprüften Verhältnis gilt die Forderung bereits als Forderung des Kommittenten | 1 | 0 |
+| `hgb-commission-392-invalid-assignment` | Den Parteien liegt eine unwirksame Abtretung vor. | Im geprüften Verhältnis gilt die Forderung bereits als Forderung des Kommittenten | 1 | 0 |
+| `hgb-commission-392-assignment-disputed` | Die Wirksamkeit der Abtretung ist streitig. | Im geprüften Verhältnis gilt die Forderung bereits als Forderung des Kommittenten | 0 | 1 |
+| `hgb-commission-392-other-claim` | Die erklärten Abtretungen betreffen eine andere Forderung. | Im geprüften Verhältnis gilt die Forderung bereits als Forderung des Kommittenten | 1 | 0 |
+| `hgb-commission-392-other-assignee` | Die Erklärung benennt eine Bank statt des Kommittenten als Zessionarin. | Im geprüften Verhältnis gilt die Forderung bereits als Forderung des Kommittenten | 1 | 0 |
+| `hgb-commission-392-independent-claim` | Der Anspruch entstammt einem eigenständigen Geschäft des Kommissionärs. | — | 2 | 0 |
+| `hgb-commission-392-discharged-claim` | Die Forderung ist bereits erloschen. | — | 2 | 0 |
 
 ## Beleihung und Verordnungsermächtigungen nach § 9a HGB
 

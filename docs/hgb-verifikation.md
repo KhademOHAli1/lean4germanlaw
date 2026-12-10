@@ -155,6 +155,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 391 prüft beim beiderseitigen Handelsgeschäft Untersuchung, Rüge, Genehmigungsfiktion, Aufbewahrung, Notverkauf und den fortbestehenden Anspruch auf Abtretung. [Quellenakte](../sources/hgb-packages/commission-391.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission391Counterexamples.lean)
 
+§ 392 unterscheidet die Abtretung für die Geltendmachung gegen den Schuldner von der relativen Forderungszuordnung gegenüber Kommissionär und Gläubigern. [Quellenakte](../sources/hgb-packages/commission-392.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission392Counterexamples.lean)
+
 ## Aufrufe
 
 ```bash
