@@ -336,3 +336,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.commission384_same_name_in_other_notice_does_not_establish_disclosure' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.commission385_expectation_does_not_excuse_available_consultation' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.commission385_loss_and_rejection_are_independent' depends on axioms: [propext,
+ Quot.sound]

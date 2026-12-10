@@ -141,6 +141,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 384 trennt die Pflichten bei Ausführung und Unterrichtung, die Abrechnung und Herausgabe, sowie die Erfüllungshaftung bei fehlender gleichzeitiger Benennung des Dritten. [Quellenakte](../sources/hgb-packages/commission-384.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission384Counterexamples.lean)
 
+§ 385 prüft Weisungsverletzung, Schadensersatz, Zurückweisung und die erlaubte Abweichung nach § 665 BGB. [Quellenakte](../sources/hgb-packages/commission-385.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission385Counterexamples.lean)
+
 ## Aufrufe
 
 ```bash

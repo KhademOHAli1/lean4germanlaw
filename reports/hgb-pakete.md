@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-62 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 400 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 62 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 62 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+63 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 403 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 63 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 63 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 236 Beweisterme und 701 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1638 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 239 Beweisterme und 705 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1647 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 400 der 400 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 403 der 403 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 2 | 148 |
+| 4 · Handelsgeschäfte | 150 | 3 | 147 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -946,6 +946,36 @@ Für 400 der 400 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commission-384-premature` | Die vermeintliche Ausführungsanzeige geht vor dem Abschluss zu. | Die Ausführung wahrt die kaufmännische Sorgfalt · Der Kommissionär nimmt die Interessen des Kommittenten wahr · Die maßgeblichen Weisungen werden eingehalten · Der Kommittent erhält die erforderlichen Nachrichten · Der Kommissionär legt Rechenschaft ab · Der Kommissionär gibt das aus der Geschäftsbesorgung Erlangte heraus · Der Kommissionär haftet für die Erfüllung wegen fehlender gleichzeitiger Benennung | 1 | 0 |
 | `hgb-commission-384-notice-absent` | Bis zum Prüfzeitpunkt ist keine Ausführungsanzeige zugegangen. | Die Ausführung wahrt die kaufmännische Sorgfalt · Der Kommissionär nimmt die Interessen des Kommittenten wahr · Die maßgeblichen Weisungen werden eingehalten · Der Kommittent erhält die erforderlichen Nachrichten · Der Kommissionär legt Rechenschaft ab · Der Kommissionär gibt das aus der Geschäftsbesorgung Erlangte heraus · Der Kommissionär haftet für die Erfüllung wegen fehlender gleichzeitiger Benennung | 1 | 0 |
 | `hgb-commission-384-notice-open` | Zugang und Inhalt der ersten Ausführungsanzeige sind ungeklärt. | Die Ausführung wahrt die kaufmännische Sorgfalt · Der Kommissionär nimmt die Interessen des Kommittenten wahr · Die maßgeblichen Weisungen werden eingehalten · Der Kommittent erhält die erforderlichen Nachrichten · Der Kommissionär legt Rechenschaft ab · Der Kommissionär gibt das aus der Geschäftsbesorgung Erlangte heraus | 0 | 2 |
+
+## Weisungsverletzung und erlaubte Abweichung nach § 385 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commission-385.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/Commission385Cases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 385 | 3 | 3 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Der Prüfzweig zum Zurückweisungsrecht erfasst eine eigenständige sonstige Weisungsverletzung. Bei einem isolierten Preisverstoß wird die Zurückweisung in § 386 geprüft.
+- Sorgfalt, Gefahr im Aufschub, eine etwaige spätere Zustimmung und Kausalität verlangen eine konkrete Fallfeststellung. Die Schadenshöhe ist gesondert zu beziffern.
+
+### Gelesene Quellen für externe Prämissen
+
+- BGB § 665 (§ 665 Satz 1 BGB, anzunehmende Billigung), § 280 (§ 280 Abs. 1 BGB, Schadensersatz wegen Pflichtverletzung). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+- HGB § 386 (§ 386 Abs. 1 HGB, abweichender Kommissionspreis). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commission-385-unauthorised` | Der Kommissionär weicht ohne Erlaubnis von einer Weisung über die Lieferart ab und verursacht schuldhaft einen Schaden. | Die nicht gerechtfertigte Weisungsverletzung begründet einen Schadensersatzanspruch · Der Kommittent braucht das nicht preisbedingt weisungswidrige Geschäft nicht für seine Rechnung gelten zu lassen | 1 | 0 |
+| `hgb-commission-385-danger` | Ein Aufschub wäre gefährlich und die Billigung durfte angenommen werden. | Die Abweichung ist unter § 665 BGB erlaubt | 2 | 0 |
+| `hgb-commission-385-notice-and-waiting` | Der Kommissionär zeigt die beabsichtigte Abweichung an und wartet die Entschließung ab. | Die Abweichung ist unter § 665 BGB erlaubt | 2 | 0 |
+| `hgb-commission-385-no-waiting` | Die Abweichung wird zwar angekündigt, aber ohne Gefahr vorzeitig ausgeführt. | Die nicht gerechtfertigte Weisungsverletzung begründet einen Schadensersatzanspruch · Der Kommittent braucht das nicht preisbedingt weisungswidrige Geschäft nicht für seine Rechnung gelten zu lassen | 1 | 0 |
+| `hgb-commission-385-no-loss` | Die Weisungsverletzung verursacht keinen Schaden. | Der Kommittent braucht das nicht preisbedingt weisungswidrige Geschäft nicht für seine Rechnung gelten zu lassen | 2 | 0 |
+| `hgb-commission-385-no-fault` | Der Weisungsverstoß ist nach den konkreten Umständen nicht zu vertreten. | Der Kommittent braucht das nicht preisbedingt weisungswidrige Geschäft nicht für seine Rechnung gelten zu lassen | 2 | 0 |
+| `hgb-commission-385-price-limit-only` | Ausschließlich ein Höchst- oder Mindestpreis wird missachtet. | Die nicht gerechtfertigte Weisungsverletzung begründet einen Schadensersatzanspruch | 2 | 0 |
+| `hgb-commission-385-approval-disputed` | Ob der Kommissionär eine Billigung annehmen durfte, ist streitig. | — | 0 | 3 |
+| `hgb-commission-385-no-governing-instruction` | Eine wirksame Weisung für dieses Geschäft ist ausgeschlossen. | — | 3 | 0 |
 
 ## Beleihung und Verordnungsermächtigungen nach § 9a HGB
 
