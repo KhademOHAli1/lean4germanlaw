@@ -10,3 +10,8 @@ Beginn des zweiten Abschnitts Handelsregister und Unternehmensregister
 Prüfdatum 2026-12-10. python3 scripts/verify_hgb.py mit Lean 4.19.0 auf macOS arm64 und Apples Linker.
 § 8 HGB. Sieben HGB-Normpakete mit 17 Lean-Nachweisen und 43 Fällen sowie sieben gesonderten Gegenproben geprüft.
 Das archivierte EHUG belegt § 8 in Art. 1 Nr. 2 und den allgemeinen Zeitpunkt des Inkrafttretens in Art. 13 Abs. 2.
+
+Wirksamkeit der Eintragung und Verordnungsermächtigung
+Prüfdatum 2026-12-10. python3 scripts/verify_hgb.py mit Lean 4.19.0 auf macOS arm64 und Apples Linker.
+§ 8a HGB. Acht HGB-Normpakete mit 20 Lean-Nachweisen und 54 Fällen sowie neun gesonderten Gegenproben geprüft.
+Der Fassungsvergleich verweist weiterhin auf dieselben Einzelparagraphen. Die Paketquellen binden § 387 Abs. 2 FamFG und den ursprünglichen Wortlaut des § 8a Abs. 1 im EHUG ein.

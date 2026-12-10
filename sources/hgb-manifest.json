@@ -98,6 +98,17 @@
           "excerpts": [
             "tritt dieses Gesetz am 1. Januar 2007 in Kraft"
           ]
+        },
+        {
+          "pdfPage": 1,
+          "pinpoint": "Art. 1 Nr. 2 EHUG, ursprünglicher § 8a Abs. 1 HGB",
+          "usedBy": [
+            "hgb.8a.1.1.effect-from-storage-and-durable-reproduction"
+          ],
+          "excerpts": [
+            "bestimmten Datenspeicher aufgenommen ist",
+            "unverändert in lesbarer Form wiedergegeben"
+          ]
         }
       ]
     }

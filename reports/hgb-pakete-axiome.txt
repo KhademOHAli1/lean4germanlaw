@@ -14,6 +14,16 @@ gllRule GermanLegalLean.HGB.CommercialRegister.Assessment.designationProhibited 
 gllRule GermanLegalLean.HGB.CommercialRegister.Assessment.officialElectronicRegister : Unit
 gllRule GermanLegalLean.HGB.CommercialRegister.Assessment.scope : Unit
 gllRule GermanLegalLean.HGB.CommercialRegister.Designation.protected : Unit
+gllRule GermanLegalLean.HGB.CommercialRegisterEntry.Delegation.covers : Unit
+gllRule GermanLegalLean.HGB.CommercialRegisterEntry.EntryAssessment.effect : Unit
+gllRule GermanLegalLean.HGB.CommercialRegisterEntry.EntryAssessment.effectiveAt : Unit
+gllRule GermanLegalLean.HGB.CommercialRegisterEntry.EntryAssessment.matches : Unit
+gllRule GermanLegalLean.HGB.CommercialRegisterEntry.Matter.isDetail : Unit
+gllRule GermanLegalLean.HGB.CommercialRegisterEntry.OrdinanceAssessment.authorised : Unit
+gllRule GermanLegalLean.HGB.CommercialRegisterEntry.OrdinanceAssessment.delegatedAuthority : Unit
+gllRule GermanLegalLean.HGB.CommercialRegisterEntry.OrdinanceAssessment.detailAuthority : Unit
+gllRule GermanLegalLean.HGB.CommercialRegisterEntry.OrdinanceAssessment.emitterAuthorised : Unit
+gllRule GermanLegalLean.HGB.CommercialRegisterEntry.OrdinanceAssessment.scope : Unit
 gllRule GermanLegalLean.HGB.PublicTradeRestrictions.Assessment.merchantRulesRemainApplicable : Unit
 gllRule GermanLegalLean.HGB.PublicTradeRestrictions.MerchantBasis.support : Unit
 gllRule GermanLegalLean.HGB.PublicTradeRestrictions.Restriction.established : Unit
@@ -43,6 +53,9 @@ gllProof
   GermanLegalLean.HGB.CommercialRegister.Examples.the_designation_prohibition_requires_distribution_of_the_other_collection : Unit
 gllProof
   GermanLegalLean.HGB.CommercialRegister.Examples.the_statutory_register_requires_a_court_and_electronic_operation : Unit
+gllProof GermanLegalLean.HGB.CommercialRegisterEntry.Examples.delegation_must_be_effective_at_enactment : Unit
+gllProof GermanLegalLean.HGB.CommercialRegisterEntry.Examples.effect_requires_both_events_for_the_same_entry : Unit
+gllProof GermanLegalLean.HGB.CommercialRegisterEntry.Examples.federal_priority_and_formats_bound_state_ordinances : Unit
 gllProof
   GermanLegalLean.HGB.PublicTradeRestrictions.Examples.prohibition_and_authorisation_conditions_leave_the_merchant_routes_applicable : Unit
 gllProof
@@ -94,6 +107,25 @@ gllProof
  Quot.sound]
 'GermanLegalLean.HGB.CommercialRegister.Examples.the_statutory_register_requires_a_court_and_electronic_operation' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterEntry.Delegation.covers' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterEntry.EntryAssessment.effect' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterEntry.EntryAssessment.effectiveAt' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterEntry.EntryAssessment.matches' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterEntry.Examples.delegation_must_be_effective_at_enactment' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterEntry.Examples.effect_requires_both_events_for_the_same_entry' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterEntry.Examples.federal_priority_and_formats_bound_state_ordinances' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterEntry.Matter.isDetail' does not depend on any axioms
+'GermanLegalLean.HGB.CommercialRegisterEntry.OrdinanceAssessment.authorised' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterEntry.OrdinanceAssessment.delegatedAuthority' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterEntry.OrdinanceAssessment.detailAuthority' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterEntry.OrdinanceAssessment.emitterAuthorised' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.CommercialRegisterEntry.OrdinanceAssessment.scope' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.PublicTradeRestrictions.Assessment.merchantRulesRemainApplicable' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.PublicTradeRestrictions.Examples.prohibition_and_authorisation_conditions_leave_the_merchant_routes_applicable' depends on axioms: [propext,

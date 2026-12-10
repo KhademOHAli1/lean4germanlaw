@@ -12,3 +12,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_eight_matches_the_official_collection_and_actual_distribution' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_eight_a_cannot_give_effect_before_actual_storage' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_eight_a_rejects_a_delegation_that_belongs_to_another_state' depends on axioms: [propext,
+ Quot.sound]

@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-7 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 15 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 7 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 7 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+8 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 19 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 8 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 8 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 17 Beweisterme und 28 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 43 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 20 Beweisterme und 38 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 54 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 15 der 15 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 19 der 19 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 7 | 107 |
+| 1 · Handelsstand | 114 | 8 | 106 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -79,6 +79,37 @@ Für 15 der 15 modellierten Paketaussagen enthalten die ausdrücklich zugeordnet
 | `hgb-companies-classification-open` | Die Stellung als Handelsgesellschaft ist festgestellt. Die gesonderte gesetzliche Einordnung bleibt offen. | Die kaufmännischen Vorschriften gelten für diese Handelsgesellschaft | 0 | 1 |
 | `hgb-companies-dependent-classification` | Die vorgelegte Einordnung gilt nachweislich nur abhängig von der ausgeübten Tätigkeit. | Die kaufmännischen Vorschriften gelten für diese Handelsgesellschaft | 1 | 0 |
 | `hgb-companies-no-company` | Die Einordnung als Handelsgesellschaft ist ausdrücklich widerlegt. | — | 1 | 1 |
+
+## Wirksamkeit und Verordnungsermächtigung nach § 8a HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-register-entry.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialRegisterEntry.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 8a | 4 | 4 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Der Eintritt der beiden Voraussetzungen bildet den Wirksamkeitszeitpunkt der konkreten Eintragung im Datenspeicher.
+- Die Verordnungsprüfung betrifft § 8a Abs. 2. Erfüllung der sonstigen Erlassvoraussetzungen und Auslegung der konkreten Bundes- und Landesverordnungen verlangen eigene Prüfungen.
+
+### Gelesene Quellen für externe Prämissen
+
+- FamFG § 387 (§ 387 Abs. 2 Satz 1 FamFG). [Archiv](../sources/originals/famfg-gii-xml-20261207-215506/famfg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/famfg/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-register-entry-both-events` | Die gesicherte Lesbarkeit tritt erst am Tag nach der Speicherung ein. | Die konkrete Eintragung ist mit nachgewiesener Speicherung und Wiedergabefähigkeit wirksam geworden | 0 | 0 |
+| `hgb-register-entry-wrong-entry` | Die Wiedergabeprüfung betrifft eine andere Eintragung. | — | 0 | 1 |
+| `hgb-register-entry-temporary-readability` | Die lesbare Wiedergabe ist nachweislich nur vorübergehend möglich. | — | 1 | 0 |
+| `hgb-register-entry-future-readability` | Der Nachweis dauerhafter Lesbarkeit beginnt erst nach dem Stichtag. | — | 1 | 0 |
+| `hgb-register-ordinance-state-government` | Die Landesregierung regelt eine von der Bundesverordnung freigelassene elektronische Anmeldung. | Die Regelung ist von der landesrechtlichen Ermächtigung erfasst | 2 | 0 |
+| `hgb-register-ordinance-federal-priority` | Eine Bundesverordnung regelt bereits genau diese Frage. | — | 3 | 0 |
+| `hgb-register-ordinance-federal-scope-open` | Die Reichweite einer einschlägigen Bundesverordnung bleibt offen. | — | 2 | 1 |
+| `hgb-register-ordinance-format-suitable` | Die näher bestimmte Dokumentform eignet sich für die gerichtliche Verarbeitung. | Die Regelung ist von der landesrechtlichen Ermächtigung erfasst · Die Ermächtigung erfasst das konkrete Übermittlungs- oder Formdetail | 1 | 0 |
+| `hgb-register-ordinance-format-unsuitable` | Die vorgesehene Dokumentform eignet sich nachweislich nicht für die gerichtliche Verarbeitung. | — | 3 | 0 |
+| `hgb-register-ordinance-delegation-matched` | Die Landesjustizverwaltung erlässt die Verordnung nach rechtzeitiger Übertragung. | Die Regelung ist von der landesrechtlichen Ermächtigung erfasst · Die Landesjustizverwaltung handelt im Rahmen der übertragenen Ermächtigung | 1 | 0 |
+| `hgb-register-ordinance-delegation-late` | Die Übertragung auf die Landesjustizverwaltung wird erst nach Erlass wirksam. | — | 3 | 0 |
 
 ## Gerichtliche Registerführung und Bezeichnungsschutz nach § 8 HGB
 

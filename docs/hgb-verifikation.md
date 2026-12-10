@@ -23,6 +23,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 8 prüft die gerichtliche elektronische Führung und den Schutz der Bezeichnung für andere Datensammlungen. Die Gegenprobe prüft eine gerichtlich geführte Kopie und eine erst nach dem Stichtag in Verkehr gebrachte Sammlung. Das archivierte EHUG belegt die Fassung in Art. 1 Nr. 2 sowie das allgemeine Inkrafttreten am 1. Januar 2007 nach Art. 13 Abs. 2. Die konkrete Fassung und ihr zeitlicher Anwendungsbereich bleiben in den Fällen ausgewiesen. [Archiviertes EHUG, BGBl. I 2006 S. 2553](../sources/originals/bgbl-2006-i-52-s2553/bgbl106s2553nd.pdf) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBRegisterCounterexamples.lean)
 
+§ 8a prüft die beiden Wirksamkeitsbedingungen für dieselbe Eintragung und den Vorrang einer inhaltlich einschlägigen Bundesverordnung. Die Gegenproben prüfen die spätere Speicheraufnahme und eine Übertragung aus einem anderen Land. [§ 387 FamFG](https://www.gesetze-im-internet.de/famfg/__387.html) · [Quellenakte](../sources/hgb-packages/commercial-register-entry.json)
+
 ## Aufrufe
 
 ```bash
