@@ -208,3 +208,5 @@ Prüfdatum 2026-12-10. § 400 HGB. Der inkrementelle Prüflauf bestätigt 78 Nor
 Prüfdatum 2026-12-10. § 401 HGB. Der inkrementelle Prüflauf bestätigt 79 Normpakete, 286 Lean-Nachweise, 1859 ausgeführte Fälle und 203 gesonderte Gegenproben. Alle 2 inventarisierten Aussagen dieses Paragraphen haben gestützte und widerlegte Fallbefunde. Das Paket enthält 13 Fälle und 2 Gegenproben.
 
 Prüfdatum 2026-12-10. § 402 HGB. Der inkrementelle Prüflauf bestätigt 80 Normpakete, 288 Lean-Nachweise, 1872 ausgeführte Fälle und 205 gesonderte Gegenproben. Alle 1 inventarisierten Aussagen dieses Paragraphen haben gestützte und widerlegte Fallbefunde. Das Paket enthält 13 Fälle und 2 Gegenproben.
+
+Prüfdatum 2026-12-10. § 403 HGB. Der inkrementelle Prüflauf bestätigt 81 Normpakete, 291 Lean-Nachweise, 1882 ausgeführte Fälle und 207 gesonderte Gegenproben. Alle 2 inventarisierten Aussagen dieses Paragraphen haben gestützte und widerlegte Fallbefunde. Das Paket enthält 10 Fälle und 2 Gegenproben.

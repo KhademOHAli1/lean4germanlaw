@@ -408,3 +408,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_402_unsettled_target_is_not_a_validity_determination' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_403_provision_remains_even_if_separate_cost_exceeds_limit' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_403_self_entry_as_buyer_cannot_satisfy_purchase_order' depends on axioms: [propext,
+ Quot.sound]

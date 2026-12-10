@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-80 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 454 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 80 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 80 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+81 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 456 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 81 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 81 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 288 Beweisterme und 784 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1872 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 291 Beweisterme und 787 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1882 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 454 der 454 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 456 der 456 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 20 | 130 |
+| 4 · Handelsgeschäfte | 150 | 21 | 129 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -1586,6 +1586,36 @@ Für 454 der 454 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commission-402-no-deviation` | Die Preisabrede wiederholt den gesetzlichen Maßstab für dieses Geschäft. | — | 1 | 0 |
 | `hgb-commission-402-unilateral-proposal` | Ein Vertragsvorschlag mit nachteiligem Preis ist noch nicht angenommen. | — | 1 | 0 |
 | `hgb-commission-402-uncertain-scope` | Welche Schutzregel die Abrede ändert, ist ungeklärt. | — | 0 | 1 |
+
+## Gewöhnliche Provision und regelmäßige Kosten beim Selbsteintritt nach § 403 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commission-403.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/Commission403Cases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 403 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Das Modell vergleicht eine konkrete Provision und einen einzelnen Kostenposten mit nachgewiesenen branchenüblichen Vergleichsbeträgen. Es erhebt keine Vergütungssätze und entscheidet keine Auslegungsfrage zur Zusammensetzung der Kosten.
+- Das Paket behandelt nur den ausgeführten, nach §§ 400 und 405 wirksamen Selbsteintritt. Der allgemeine Anspruch auf Provision oder Aufwendungsersatz bei einem Drittgeschäft wird nach § 396 geprüft.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 396 (§ 396 Abs. 1 HGB, Provision bei Ausführung), § 400 (§ 400 Abs. 1 HGB, Kauf oder Lieferung durch den Kommissionär). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commission-403-takes-as-buyer` | Der Kommissionär übernimmt die Ware selbst als Käufer und stellt gewöhnliche Provision und übliche Kosten in Rechnung. | Der Kommissionär ist beim Selbsteintritt zu der abgerechneten gewöhnlichen Provision berechtigt · Der Kommissionär darf den bei vergleichbaren Kommissionsgeschäften üblichen Kostenposten berechnen | 0 | 0 |
+| `hgb-commission-403-supplies-as-seller` | Der Kommissionär liefert selbst als Verkäufer zu den gewöhnlichen Konditionen. | Der Kommissionär ist beim Selbsteintritt zu der abgerechneten gewöhnlichen Provision berechtigt · Der Kommissionär darf den bei vergleichbaren Kommissionsgeschäften üblichen Kostenposten berechnen | 0 | 0 |
+| `hgb-commission-403-excess-commission` | Die Provision um einen Cent über dem gewöhnlichen Betrag wird nach § 403 geprüft. | Der Kommissionär darf den bei vergleichbaren Kommissionsgeschäften üblichen Kostenposten berechnen | 1 | 0 |
+| `hgb-commission-403-commission-unquantified` | Die gewöhnliche Provision ist der Höhe nach ungeklärt. | Der Kommissionär darf den bei vergleichbaren Kommissionsgeschäften üblichen Kostenposten berechnen | 0 | 1 |
+| `hgb-commission-403-unusual-cost` | Der berechnete Kostenposten kommt bei vergleichbaren Kommissionen nicht regelmäßig vor. | Der Kommissionär ist beim Selbsteintritt zu der abgerechneten gewöhnlichen Provision berechtigt | 1 | 0 |
+| `hgb-commission-403-excess-cost` | Ein üblicher Kostenposten wird oberhalb des branchentypischen Betrags abgerechnet. | Der Kommissionär ist beim Selbsteintritt zu der abgerechneten gewöhnlichen Provision berechtigt | 1 | 0 |
+| `hgb-commission-403-cost-custom-disputed` | Die Branchenüblichkeit des berechneten Kostenpostens ist streitig. | Der Kommissionär ist beim Selbsteintritt zu der abgerechneten gewöhnlichen Provision berechtigt | 0 | 1 |
+| `hgb-commission-403-third-party-execution` | Ein außenstehender Dritter führt das Ausführungsgeschäft mit dem Kommissionär durch. | — | 2 | 0 |
+| `hgb-commission-403-unauthorised-self-entry` | Der Kommissionär übernimmt die Ware trotz ausgeschlossenen Selbsteintritts. | — | 2 | 0 |
+| `hgb-commission-403-different-goods` | Der Selbsteintritt betrifft ein anderes Gut als den Gegenstand des Auftrags. | — | 2 | 0 |
 
 ## Beleihung und Verordnungsermächtigungen nach § 9a HGB
 

@@ -177,6 +177,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 402 prüft Abweichungen zum Nachteil des Kommittenten für § 400 Abs. 2 bis 5 und § 401. [Quellenakte](../sources/hgb-packages/commission-402.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission402Counterexamples.lean)
 
+§ 403 prüft die gewöhnliche Provision und die bei Kommissionsgeschäften üblichen Kosten jeweils gesondert. [Quellenakte](../sources/hgb-packages/commission-403.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission403Counterexamples.lean)
+
 ## Aufrufe
 
 ```bash
