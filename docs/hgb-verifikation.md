@@ -147,6 +147,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 377 prüft für eine bestimmte Lieferung und einen bestimmten Mangel die zumutbare Untersuchung, die rechtzeitige Mängelanzeige und die Genehmigungsfiktion. Die Fälle unterscheiden offene und verdeckte Mängel, rechtzeitige Absendung und Zugang sowie die Ausnahme für das arglistige Verschweigen des konkreten Mangels. [Quellenakte](../sources/hgb-packages/defect-notice.json) · [BGH, VIII ZR 246/16](../sources/originals/bgh-viii-zr-246-16/KORE300012018.html) · [BGH, VIII ZR 74/12](../sources/originals/bgh-viii-zr-74-12/KORE310182013.html) · [OLG Köln, 3 U 129/19](../sources/originals/olg-koeln-3-u-129-19/3_U_129_19_Beschluss_20200218.html)
 
+§ 379 prüft die einstweilige Aufbewahrung der aus einem anderen Ort übersandten und beanstandeten Ware. Das Paket setzt das Verkaufsverfahren nach § 373 beim Notverkauf mit vertauschten Rollen um und erfasst drohenden Verderb und Gefahr im Verzug. [Quellenakte](../sources/hgb-packages/rejected-goods-care.json) · [BGH, VIII ZR 236/77, Rn. 14–15](https://www.anwalt24.de/urteile/bgh/1978-12-20/viii-zr-236_77)
+
 ## Aufrufe
 
 ```bash

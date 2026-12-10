@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-65 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 424 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 65 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 65 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+66 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 426 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 66 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 66 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 256 Beweisterme und 761 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1757 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 261 Beweisterme und 772 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1780 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 424 der 424 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 426 der 426 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 5 | 145 |
+| 4 · Handelsgeschäfte | 150 | 6 | 144 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -3346,6 +3346,52 @@ Für 424 der 424 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-judgment-entry-objection-unconfirmed` | Ob überhaupt ein Widerspruch einging, ist offen. | — | 0 | 1 |
 | `hgb-judgment-entry-prohibition-not-yet-enforceable` | Das Unzulässigkeitsurteil ist noch nicht rechtskräftig oder vollstreckbar. | — | 1 | 0 |
 | `hgb-judgment-entry-prohibition-already-reversed` | Das herangezogene Unzulässigkeitsurteil ist vor der Eintragung aufgehoben worden. | — | 1 | 0 |
+
+## § 379 HGB – Aufbewahrung und Notverkauf beanstandeter Ware
+
+[Quellenzuordnung](../sources/hgb-packages/rejected-goods-care.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/RejectedGoodsCareCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 379 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die beanstandete Sendung und die zumutbare Sicherung werden konkret beurteilt. Gewahrsam, Berechtigung zur Zurückweisung und angemessene Gelegenheit des Verkäufers sind wertungsabhängige Fallprämissen. Zur möglichen und zumutbaren einstweiligen Aufbewahrung vgl. BGH, Urteil vom 20. Dezember 1978 – VIII ZR 236/77, Rn. 14–15.
+- Die Voraussetzungen werden für einen bestimmten Prüfzeitpunkt eingegeben. Für einen Notverkauf müssen Gewahrsam, Verweigerung, Zumutbarkeit und Gelegenheit zum Zeitpunkt dieses Verkaufs beurteilt werden.
+- Der Notverkauf übernimmt das Verkaufsverfahren des § 373 mit vertauschten Rollen. Annahmeverzug des Käufers und Hinterlegung gemäß § 373 Abs. 1 gehören nicht dazu. Die gesetzliche Eilvoraussetzung lässt die Pflichten zur Benachrichtigung bis zu deren jeweils eigener Entbehrlichkeit bestehen.
+- Ablieferung, rechtzeitige Mängelrüge und Gewährleistungsfolgen nach § 377, konkrete Dauer, Aufwendungsersatz, Haftung aus fehlerhafter Aufbewahrung und Abrechnung des Erlöses bedürfen gesonderter Prüfung.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 343 (§ 343 Abs. 1 HGB), § 344 (§ 344 Abs. 1 HGB), § 345 (§ 345 HGB), § 373 (§ 373 Abs. 2 bis 5 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 383 (§ 383 Abs. 3 BGB). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-rejected-goods-care-spoiling-shipment` | Der Käufer sichert die beanstandete Sendung und lässt sie bei drohendem Verderb öffentlich versteigern. | Der Käufer muss die beanstandete Ware einstweilen sichern · Der Käufer hat seine vorläufige Sicherungspflicht erfüllt · Der Käufer darf die beanstandete Ware nach dem Verfahren des § 373 HGB notverkaufen lassen · Der vollzogene Notverkauf erfolgt auf Rechnung des Verkäufers · Käufer und Verkäufer dürfen bei der öffentlichen Versteigerung mitbieten · Der Käufer muss den Verkäufer vorher über die öffentliche Versteigerung informieren · Der Käufer muss den Verkäufer vom vollzogenen Notverkauf unverzüglich benachrichtigen | 1 | 0 |
+| `hgb-rejected-goods-care-same-place` | Die Lieferung kommt aus demselben Ort. | — | 8 | 0 |
+| `hgb-rejected-goods-care-dispatch-location-open` | Der Herkunftsort der Lieferung bleibt offen. | — | 1 | 7 |
+| `hgb-rejected-goods-care-later-complaint` | Die Beanstandung erfolgt erst nach dem Stichtag. | — | 8 | 0 |
+| `hgb-rejected-goods-care-different-shipment` | Die Beanstandung betrifft eine andere Sendung. | — | 8 | 0 |
+| `hgb-rejected-goods-care-seller-had-time` | Der Verkäufer hatte genügend Gelegenheit zur eigenen Sicherung. | — | 8 | 0 |
+| `hgb-rejected-goods-care-justified-refusal` | Der Käufer verweigert die Entgegennahme berechtigt, bevor er Gewahrsam erlangt. | — | 8 | 0 |
+| `hgb-rejected-goods-care-unjustified-refusal` | Der Käufer verweigert unberechtigt die Entgegennahme der Sendung. | Der Käufer muss die beanstandete Ware einstweilen sichern · Der Käufer hat seine vorläufige Sicherungspflicht erfüllt · Der Käufer darf die beanstandete Ware nach dem Verfahren des § 373 HGB notverkaufen lassen · Der vollzogene Notverkauf erfolgt auf Rechnung des Verkäufers · Käufer und Verkäufer dürfen bei der öffentlichen Versteigerung mitbieten · Der Käufer muss den Verkäufer vorher über die öffentliche Versteigerung informieren · Der Käufer muss den Verkäufer vom vollzogenen Notverkauf unverzüglich benachrichtigen | 1 | 0 |
+| `hgb-rejected-goods-care-storage-infeasible` | Eine sichere Aufbewahrung ist für den Käufer nicht möglich oder unzumutbar. | — | 8 | 0 |
+| `hgb-rejected-goods-care-custody-disputed` | Der Gewahrsam des Käufers ist streitig. | — | 1 | 7 |
+| `hgb-rejected-goods-care-care-omitted` | Der Käufer kommt der bestehenden Sicherungspflicht nicht nach. | Der Käufer muss die beanstandete Ware einstweilen sichern · Der Käufer darf die beanstandete Ware nach dem Verfahren des § 373 HGB notverkaufen lassen · Der vollzogene Notverkauf erfolgt auf Rechnung des Verkäufers · Käufer und Verkäufer dürfen bei der öffentlichen Versteigerung mitbieten · Der Käufer muss den Verkäufer vorher über die öffentliche Versteigerung informieren · Der Käufer muss den Verkäufer vom vollzogenen Notverkauf unverzüglich benachrichtigen | 2 | 0 |
+| `hgb-rejected-goods-care-one-commercial-party` | Nur für den Verkäufer ist die Transaktion ein Handelsgeschäft. | — | 8 | 0 |
+| `hgb-rejected-goods-care-no-spoilage` | Die Ware ist keinem Verderb ausgesetzt. | Der Käufer muss die beanstandete Ware einstweilen sichern · Der Käufer hat seine vorläufige Sicherungspflicht erfüllt | 6 | 0 |
+| `hgb-rejected-goods-care-safe-delay` | Der Verkauf kann ohne Gefahr aufgeschoben werden. | Der Käufer muss die beanstandete Ware einstweilen sichern · Der Käufer hat seine vorläufige Sicherungspflicht erfüllt | 6 | 0 |
+| `hgb-rejected-goods-care-urgency-open` | Die Gefahr durch einen Aufschub bleibt ungeklärt. | Der Käufer muss die beanstandete Ware einstweilen sichern · Der Käufer hat seine vorläufige Sicherungspflicht erfüllt | 1 | 5 |
+| `hgb-rejected-goods-care-wrong-actor` | Die Verkaufsakte nennt den Verkäufer als Notverkäufer. | Der Käufer muss die beanstandete Ware einstweilen sichern · Der Käufer hat seine vorläufige Sicherungspflicht erfüllt | 6 | 0 |
+| `hgb-rejected-goods-care-wrong-goods` | Die Versteigerung betrifft andere Ware. | Der Käufer muss die beanstandete Ware einstweilen sichern · Der Käufer hat seine vorläufige Sicherungspflicht erfüllt | 6 | 0 |
+| `hgb-rejected-goods-care-private-market-sale` | Ein ermächtigter Handelsmakler veräußert die Ware zum laufenden Marktpreis. | Der Käufer muss die beanstandete Ware einstweilen sichern · Der Käufer hat seine vorläufige Sicherungspflicht erfüllt · Der Käufer darf die beanstandete Ware nach dem Verfahren des § 373 HGB notverkaufen lassen · Der vollzogene Notverkauf erfolgt auf Rechnung des Verkäufers · Der Käufer muss den Verkäufer vom vollzogenen Notverkauf unverzüglich benachrichtigen | 3 | 0 |
+| `hgb-rejected-goods-care-unauthorised-broker` | Der Handelsmakler ist nicht zu diesem Verkauf ermächtigt. | Der Käufer muss die beanstandete Ware einstweilen sichern · Der Käufer hat seine vorläufige Sicherungspflicht erfüllt · Der Käufer muss den Verkäufer vom vollzogenen Notverkauf unverzüglich benachrichtigen | 5 | 0 |
+| `hgb-rejected-goods-care-sale-planned` | Der erlaubte Verkauf ist noch nicht vollzogen. | Der Käufer muss die beanstandete Ware einstweilen sichern · Der Käufer hat seine vorläufige Sicherungspflicht erfüllt · Der Käufer darf die beanstandete Ware nach dem Verfahren des § 373 HGB notverkaufen lassen · Käufer und Verkäufer dürfen bei der öffentlichen Versteigerung mitbieten · Der Käufer muss den Verkäufer vorher über die öffentliche Versteigerung informieren | 3 | 0 |
+| `hgb-rejected-goods-care-late-notice-causes-loss` | Die versäumte Nachricht vom Verkauf verursacht dem Verkäufer einen Schaden. | Der Käufer muss die beanstandete Ware einstweilen sichern · Der Käufer hat seine vorläufige Sicherungspflicht erfüllt · Der Käufer darf die beanstandete Ware nach dem Verfahren des § 373 HGB notverkaufen lassen · Der vollzogene Notverkauf erfolgt auf Rechnung des Verkäufers · Käufer und Verkäufer dürfen bei der öffentlichen Versteigerung mitbieten · Der Käufer muss den Verkäufer vorher über die öffentliche Versteigerung informieren · Der Käufer muss den Verkäufer vom vollzogenen Notverkauf unverzüglich benachrichtigen · Der Käufer haftet für den durch die unentschuldigte Unterlassung einer Benachrichtigung entstandenen Schaden | 0 | 0 |
+| `hgb-rejected-goods-care-notice-impracticable` | Die nachträgliche Benachrichtigung ist untunlich. | Der Käufer muss die beanstandete Ware einstweilen sichern · Der Käufer hat seine vorläufige Sicherungspflicht erfüllt · Der Käufer darf die beanstandete Ware nach dem Verfahren des § 373 HGB notverkaufen lassen · Der vollzogene Notverkauf erfolgt auf Rechnung des Verkäufers · Käufer und Verkäufer dürfen bei der öffentlichen Versteigerung mitbieten · Der Käufer muss den Verkäufer vorher über die öffentliche Versteigerung informieren | 2 | 0 |
+| `hgb-rejected-goods-care-prior-notice-omitted` | Die fehlende vorherige Nachricht von der Versteigerung verursacht einen Schaden. | Der Käufer muss die beanstandete Ware einstweilen sichern · Der Käufer hat seine vorläufige Sicherungspflicht erfüllt · Der Käufer darf die beanstandete Ware nach dem Verfahren des § 373 HGB notverkaufen lassen · Der vollzogene Notverkauf erfolgt auf Rechnung des Verkäufers · Käufer und Verkäufer dürfen bei der öffentlichen Versteigerung mitbieten · Der Käufer muss den Verkäufer vorher über die öffentliche Versteigerung informieren · Der Käufer muss den Verkäufer vom vollzogenen Notverkauf unverzüglich benachrichtigen · Der Käufer haftet für den durch die unentschuldigte Unterlassung einer Benachrichtigung entstandenen Schaden | 0 | 0 |
 
 ## Übliche Verkäufe und Empfangnahmen im Laden oder offenen Warenlager nach § 56 HGB
 

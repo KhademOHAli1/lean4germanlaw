@@ -360,3 +360,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.DefectNotice.section_377_one_commercial_party_does_not_trigger_inspection' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_seventy_nine_unjustified_refusal_does_not_remove_temporary_care' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_seventy_nine_impracticable_warning_does_not_authorise_nonurgent_sale' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_seventy_nine_urgency_excuses_warning_but_not_invariably_completion_notice' depends on axioms: [propext,
+ Quot.sound]

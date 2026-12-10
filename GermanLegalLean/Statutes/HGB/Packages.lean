@@ -63,6 +63,7 @@ import GermanLegalLean.Statutes.HGB.BuyerDefaultCivilRemediesCases
 import GermanLegalLean.Statutes.HGB.SpecificationPurchaseCases
 import GermanLegalLean.Statutes.HGB.FixedCommercialSaleCases
 import GermanLegalLean.Statutes.HGB.DefectNoticeCases
+import GermanLegalLean.Statutes.HGB.RejectedGoodsCareCases
 
 namespace GermanLegalLean.HGB
 
@@ -87,6 +88,7 @@ def packages : List BGB.Package :=
    BuyerDefaultCivilRemedies.package,
    SpecificationPurchase.package,
    FixedCommercialSale.package,
-   DefectNotice.package]
+   DefectNotice.package,
+   RejectedGoodsCare.package]
 
 end GermanLegalLean.HGB
