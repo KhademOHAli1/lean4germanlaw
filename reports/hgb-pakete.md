@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-81 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 439 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 81 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 81 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+82 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 442 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 82 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 82 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 292 Beweisterme und 776 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1885 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 295 Beweisterme und 780 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1897 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 439 der 439 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 442 der 442 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 21 | 129 |
+| 4 · Handelsgeschäfte | 150 | 22 | 128 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -3285,6 +3285,38 @@ Für 439 der 439 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-local-firm-distinction-land-designation-wrong-pair` | Die Landesbestimmung erfasst nur ein anderes Paar von Orten. | Die neue Firma unterscheidet sich deutlich von allen örtlich maßgeblichen Voreintragungen | 5 | 0 |
 | `hgb-local-firm-distinction-land-designation-not-neighbours` | Der Vorlage fehlt die Voraussetzung benachbarter Orte. | Die neue Firma unterscheidet sich deutlich von allen örtlich maßgeblichen Voreintragungen | 5 | 0 |
 | `hgb-local-firm-distinction-land-designation-unresolved` | Eine mögliche Landesbestimmung für die beiden Orte ist noch ungeklärt. | — | 3 | 3 |
+
+## Wirkungen des Indossaments nach § 364 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/order-instrument-effects.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/OrderInstrumentEffectsCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 364 | 3 | 3 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Das Modell klassifiziert Einwendungen gegenüber dem legitimierten Besitzer. Die Begründetheit einer konkreten Einwendung ist gesondert zu prüfen.
+- Fälligkeit, Berechtigung und Wirksamkeit des Indossaments sind Eingaben. Die Wirkungen einer Leistung im Aufgebotsverfahren werden nach § 365 Abs. 2 geprüft.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 363 (§ 363 Abs. 2 HGB, Orderurkunden), § 365 (§ 365 Abs. 1 HGB, Legitimation). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-order-instrument-effects-ordinary` | Wirksames Indossament, Einwendung aus der Urkunde und Aushändigung gegen Leistung. | Alle Rechte aus dem Papier gehen auf den Indossatar über · Die Einwendungsschranke gegenüber dem legitimierten Besitzer findet Anwendung · Die benannte Einwendung ist gegenüber dem legitimierten Besitzer zulässig · Der Schuldner ist gegen Aushändigung zur Leistung verpflichtet | 0 | 0 |
+| `hgb-order-instrument-effects-no-endorsement` | Die Urkunde wurde nicht wirksam indossiert. | Die Einwendungsschranke gegenüber dem legitimierten Besitzer findet Anwendung · Die benannte Einwendung ist gegenüber dem legitimierten Besitzer zulässig · Der Schuldner ist gegen Aushändigung zur Leistung verpflichtet | 1 | 0 |
+| `hgb-order-instrument-effects-endorsement-open` | Die Wirksamkeit des Indossaments ist ungeklärt. | Die Einwendungsschranke gegenüber dem legitimierten Besitzer findet Anwendung · Die benannte Einwendung ist gegenüber dem legitimierten Besitzer zulässig · Der Schuldner ist gegen Aushändigung zur Leistung verpflichtet | 0 | 1 |
+| `hgb-order-instrument-effects-invalid-declaration` | Die Einwendung betrifft die Gültigkeit der Erklärung des Schuldners. | Alle Rechte aus dem Papier gehen auf den Indossatar über · Die Einwendungsschranke gegenüber dem legitimierten Besitzer findet Anwendung · Die benannte Einwendung ist gegenüber dem legitimierten Besitzer zulässig · Der Schuldner ist gegen Aushändigung zur Leistung verpflichtet | 0 | 0 |
+| `hgb-order-instrument-effects-direct-objection` | Die Einwendung steht dem Schuldner gegen den Besitzer unmittelbar zu. | Alle Rechte aus dem Papier gehen auf den Indossatar über · Die Einwendungsschranke gegenüber dem legitimierten Besitzer findet Anwendung · Die benannte Einwendung ist gegenüber dem legitimierten Besitzer zulässig · Der Schuldner ist gegen Aushändigung zur Leistung verpflichtet | 0 | 0 |
+| `hgb-order-instrument-effects-prior-holder` | Die persönliche Einwendung richtet sich allein gegen den Vorbesitzer. | Alle Rechte aus dem Papier gehen auf den Indossatar über · Die Einwendungsschranke gegenüber dem legitimierten Besitzer findet Anwendung · Der Schuldner ist gegen Aushändigung zur Leistung verpflichtet | 1 | 0 |
+| `hgb-order-instrument-effects-holder-open` | Der Besitzer hat seine formelle Legitimation noch nicht nachgewiesen. | Alle Rechte aus dem Papier gehen auf den Indossatar über · Der Schuldner ist gegen Aushändigung zur Leistung verpflichtet | 0 | 2 |
+| `hgb-order-instrument-effects-holder-not-legitimated` | Der Besitzer ist nicht legitimiert. Die Schranke des § 364 Abs. 2 greift nicht. | Alle Rechte aus dem Papier gehen auf den Indossatar über · Der Schuldner ist gegen Aushändigung zur Leistung verpflichtet | 2 | 0 |
+| `hgb-order-instrument-effects-delivery-missing` | Der Berechtigte behält die Urkunde zurück. | Alle Rechte aus dem Papier gehen auf den Indossatar über · Die Einwendungsschranke gegenüber dem legitimierten Besitzer findet Anwendung · Die benannte Einwendung ist gegenüber dem legitimierten Besitzer zulässig | 1 | 0 |
+| `hgb-order-instrument-effects-receipt-missing` | Der Berechtigte händigt die Urkunde ohne Quittierung aus. | Alle Rechte aus dem Papier gehen auf den Indossatar über · Die Einwendungsschranke gegenüber dem legitimierten Besitzer findet Anwendung · Die benannte Einwendung ist gegenüber dem legitimierten Besitzer zulässig | 1 | 0 |
+| `hgb-order-instrument-effects-receipt-open` | Die Quittierung ist ungeklärt. | Alle Rechte aus dem Papier gehen auf den Indossatar über · Die Einwendungsschranke gegenüber dem legitimierten Besitzer findet Anwendung · Die benannte Einwendung ist gegenüber dem legitimierten Besitzer zulässig | 0 | 1 |
+| `hgb-order-instrument-effects-no-performance-yet` | Die Leistung ist nach dem Papier noch nicht fällig. | Alle Rechte aus dem Papier gehen auf den Indossatar über · Die Einwendungsschranke gegenüber dem legitimierten Besitzer findet Anwendung · Die benannte Einwendung ist gegenüber dem legitimierten Besitzer zulässig | 1 | 0 |
 
 ## Haftung bei Eintritt in das Geschäft eines Einzelkaufmanns nach § 28 HGB
 

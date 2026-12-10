@@ -416,3 +416,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_three_hundred_sixty_three_absent_order_excludes_both_document_routes' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_hundred_sixty_four_personal_objections_follow_the_holder' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_hundred_sixty_four_endorsement_does_not_substitute_for_surrender' depends on axioms: [propext,
+ Quot.sound]

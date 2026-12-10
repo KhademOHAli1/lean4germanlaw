@@ -179,6 +179,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 363 HGB ordnet Anweisungen, Verpflichtungsscheine und die ausdrücklich genannten Orderurkunden nach ihrer Übertragbarkeit durch Indossament ein. [Quellenakte](../sources/hgb-packages/commercial-order-instrument.json)
 
+§ 364 HGB behandelt den Übergang der Rechte aus dem Papier, Einwendungen gegenüber dem legitimierten Besitzer und die Leistung gegen Aushändigung der quittierten Urkunde. [Quellenakte](../sources/hgb-packages/order-instrument-effects.json)
+
 ## Aufrufe
 
 ```bash
