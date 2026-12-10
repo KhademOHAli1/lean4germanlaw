@@ -147,6 +147,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 347 HGB setzt eine bestehende Sorgfaltspflicht im eigenen Handelsgeschäft voraus. Die gesetzlichen Haftungsmilderungen des BGB und der Maßstab des § 277 BGB bleiben berücksichtigt. [Quellenakte](../sources/hgb-packages/commercial-care-standard.json)
 
+§ 348 HGB sperrt die Herabsetzung nach § 343 BGB bei einem betrieblichen Strafversprechen des Kaufmanns. Ein außerordentliches Missverhältnis kann gesondert nach § 242 BGB geprüft werden. [Quellenakte](../sources/hgb-packages/commercial-penalty-reduction.json)
+
 ## Aufrufe
 
 ```bash

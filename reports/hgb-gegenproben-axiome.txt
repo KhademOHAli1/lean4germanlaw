@@ -348,3 +348,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_347_own_care_privilege_keeps_gross_negligence_even_if_own_care_is_unclear' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_348_commercial_character_cannot_turn_another_claim_into_a_penalty' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_348_extraordinary_control_needs_no_application_for_ordinary_reduction' depends on axioms: [propext,
+ Quot.sound]

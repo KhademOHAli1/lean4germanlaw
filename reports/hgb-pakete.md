@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-65 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 398 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 65 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 65 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+66 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 399 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 66 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 66 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 242 Beweisterme und 709 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1676 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 245 Beweisterme und 713 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1686 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 398 der 398 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 399 der 399 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 5 | 145 |
+| 4 · Handelsgeschäfte | 150 | 6 | 144 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -409,6 +409,41 @@ Für 398 der 398 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commercial-firm-brand-as-defendant` | Ein bloßes Produktkennzeichen wird als Beklagtenbezeichnung verwendet. | — | 1 | 0 |
 | `hgb-commercial-firm-former-owner-as-defendant` | Bezeichnet ist die aktuelle Firma, der behauptete Beklagte war jedoch ihr früherer Inhaber. | — | 1 | 0 |
 | `hgb-commercial-firm-defendant-identified-otherwise` | Die Klageschrift samt Anlagen bezeichnet inhaltlich eine andere Person. | — | 1 | 0 |
+
+## Vertragsstrafen im Handelsgewerbe nach § 348 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-penalty-reduction.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialPenaltyReductionCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 348 | 1 | 1 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Das wirksame Vertragsstrafenversprechen, die Verwirkung sowie das Ergebnis der Angemessenheitsprüfung sind fachlich festzustellende Eingaben.
+- Das Paket berechnet keinen angemessenen Betrag und prüft keine AGB- oder Sittenwidrigkeitskontrolle, keine selbständigen Strafversprechen nach § 343 Abs. 2 BGB und keine Rückforderung nach Zahlung.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 343 (§ 343 Abs. 1 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 343 (§ 343 Abs. 1 Sätze 1 und 3 BGB), § 242 (§ 242 BGB). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- Oberlandesgericht Düsseldorf, Urteil zur Vertragsstrafe in der Unterlassungsvereinbarung, OLG Düsseldorf, Urteil vom 29. August 2019, I-2 U 44/18, ECLI:DE:OLGD:2019:0829.I2U44.18.00, Rn. 71–72. [Archiv](../sources/originals/olg-duesseldorf-i-2-u-44-18/entscheidung.pdf) · [Gericht](https://nrwe.justiz.nrw.de/pdfdownload/downloadEntscheidung.php?entscheidung=%2Fnrwe%2Folgs%2Fduesseldorf%2Fj2019%2FI_2_U_44_18_Urteil_20190829.html)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commercial-penalty-reduction-merchant-promisor` | Der Kaufmann verspricht die Vertragsstrafe in seinem Handelsgewerbe. Sie ist unverhältnismäßig hoch. | Die Herabsetzung nach § 343 BGB ist nach § 348 HGB ausgeschlossen | 2 | 0 |
+| `hgb-commercial-penalty-reduction-private-promise` | Der Kaufmann verspricht die Strafe privat und beantragt die Herabsetzung der unverhältnismäßigen Strafe. | Die Voraussetzungen einer Herabsetzung nach § 343 BGB sind erfüllt | 2 | 0 |
+| `hgb-commercial-penalty-reduction-non-merchant-promisor` | Ein nichtkaufmännischer Schuldner verspricht die Vertragsstrafe. | Die Voraussetzungen einer Herabsetzung nach § 343 BGB sind erfüllt | 2 | 0 |
+| `hgb-commercial-penalty-reduction-other-claim` | Bei der Forderung handelt es sich nachweislich um keine Vertragsstrafe. | — | 3 | 0 |
+| `hgb-commercial-penalty-reduction-already-paid` | Der private Schuldner hat die Vertragsstrafe bereits entrichtet. | — | 3 | 0 |
+| `hgb-commercial-penalty-reduction-no-application` | Der private Schuldner hat keinen Herabsetzungsantrag gestellt. | — | 3 | 0 |
+| `hgb-commercial-penalty-reduction-extraordinary-disproportion` | Die verwirkte Vertragsstrafe steht in einem außerordentlichen Missverhältnis zur Zuwiderhandlung. | Die Herabsetzung nach § 343 BGB ist nach § 348 HGB ausgeschlossen · Die Vertragsstrafe unterliegt der weitergehenden Kontrolle nach § 242 BGB | 1 | 0 |
+| `hgb-commercial-penalty-reduction-not-payable` | Die zugesagte Vertragsstrafe ist noch nicht verwirkt. | Die Herabsetzung nach § 343 BGB ist nach § 348 HGB ausgeschlossen | 2 | 0 |
+| `hgb-commercial-penalty-reduction-commercial-status-open` | Der betriebliche Bezug des Strafversprechens ist ungeklärt. | — | 1 | 2 |
+| `hgb-commercial-penalty-reduction-extraordinary-disproportion-open` | Ob ein außerordentliches Missverhältnis besteht, bleibt zwischen den Parteien streitig. | Die Herabsetzung nach § 343 BGB ist nach § 348 HGB ausgeschlossen | 1 | 1 |
 
 ## Einsicht, Abschrift und Bescheinigung nach § 9 HGB
 
