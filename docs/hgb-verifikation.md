@@ -171,6 +171,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 399 prüft die vorzugsweise Befriedigung aus Forderungen des Ausführungsgeschäfts gegenüber dem Kommittenten und den bezeichneten Gläubigern. [Quellenakte](../sources/hgb-packages/commission-399.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission399Counterexamples.lean)
 
+§ 400 prüft Selbsteintrittsberechtigung, Ausführung durch tatsächliche Leistung, Absendung, Marktpreisnachweis, Schlusskurs, vereinbarten Kurs und amtlichen Preis. [Quellenakte](../sources/hgb-packages/commission-400.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission400Counterexamples.lean)
+
 ## Aufrufe
 
 ```bash

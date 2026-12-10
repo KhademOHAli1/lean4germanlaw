@@ -396,3 +396,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_399_running_account_evidence_does_not_replace_maturity' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_400_price_improvement_reverses_for_purchase_and_sale' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_400_matching_quote_without_dispatch_evidence_does_not_set_time' depends on axioms: [propext,
+ Quot.sound]
