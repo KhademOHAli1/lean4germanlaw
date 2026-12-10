@@ -336,3 +336,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_three_hundred_forty_four_private_debt_can_be_shown_in_document_or_known' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_hundred_forty_five_general_scope_reaches_nonmerchant' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_hundred_forty_five_bilateral_rule_keeps_its_own_requirement' depends on axioms: [propext,
+ Quot.sound]

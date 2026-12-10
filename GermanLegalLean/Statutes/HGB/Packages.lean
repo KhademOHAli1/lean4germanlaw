@@ -60,6 +60,7 @@ import GermanLegalLean.Statutes.HGB.CommercialAuthorityTransferCases
 import GermanLegalLean.Statutes.HGB.CompanyRegisterFineCases
 import GermanLegalLean.Statutes.HGB.CommercialTransactionCases
 import GermanLegalLean.Statutes.HGB.CommercialTransactionPresumptionsCases
+import GermanLegalLean.Statutes.HGB.CommercialTransactionEffectsCases
 
 namespace GermanLegalLean.HGB
 
@@ -79,6 +80,6 @@ def packages : List BGB.Package :=
    PublicServiceOnCompanies.package, RegistrationByJudgment.package, CommercialFirm.package, FirmNameCriteria.package, FirmLegalForm.package,
    FirmContinuationOnNameChange.package, FirmContinuationOnAcquisition.package, FirmTransferWithBusiness.package,
    FirmContinuationOnPartnerChange.package, AcquirerLiabilityOnFirmContinuation.package,
-   FormerHolderAfterLiability.package, HeirBusinessLiability.package, PartnershipAdmissionLiability.package, InitialFirmRegistration.package, LocalFirmDistinction.package, FirmRegisterChanges.package, InsolvencyRegister.package, LegalEntityRegistration.package, LegalEntityRegisterChanges.package, UnauthorisedFirmUse.package, BusinessLetters.package, ProcurationGrant.package, ProcurationScope.package, ProcurationLimits.package, ProcuristSigning.package, ProcurationLifecycle.package, ProcurationRegistration.package, CommercialAuthority.package, FieldCommercialAuthority.package, ShopAuthority.package, CommercialAgentSigning.package, CommercialAuthorityTransfer.package, CompanyRegisterFine.package, CommercialTransaction.package, CommercialTransactionPresumptions.package]
+   FormerHolderAfterLiability.package, HeirBusinessLiability.package, PartnershipAdmissionLiability.package, InitialFirmRegistration.package, LocalFirmDistinction.package, FirmRegisterChanges.package, InsolvencyRegister.package, LegalEntityRegistration.package, LegalEntityRegisterChanges.package, UnauthorisedFirmUse.package, BusinessLetters.package, ProcurationGrant.package, ProcurationScope.package, ProcurationLimits.package, ProcuristSigning.package, ProcurationLifecycle.package, ProcurationRegistration.package, CommercialAuthority.package, FieldCommercialAuthority.package, ShopAuthority.package, CommercialAgentSigning.package, CommercialAuthorityTransfer.package, CompanyRegisterFine.package, CommercialTransaction.package, CommercialTransactionPresumptions.package, CommercialTransactionEffects.package]
 
 end GermanLegalLean.HGB

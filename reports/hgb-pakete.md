@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-62 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 392 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 62 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 62 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+63 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 394 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 63 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 63 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 234 Beweisterme und 695 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1641 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 236 Beweisterme und 701 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1654 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 392 der 392 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 394 der 394 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 2 | 148 |
+| 4 · Handelsgeschäfte | 150 | 3 | 147 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -873,6 +873,39 @@ Für 392 der 392 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commercial-register-reference-only` | Das angebotene Verzeichnis enthält einen Hinweis auf das amtliche Handelsregister. Der Hinweis ist als Quellenverweis eingeordnet. | — | 2 | 0 |
 | `hgb-commercial-register-undistributed` | Eine nicht in den Verkehr gebrachte interne Datensammlung trägt die Bezeichnung. | — | 2 | 0 |
 | `hgb-commercial-register-other-collection-record` | Der Nachweis zum Inverkehrbringen betrifft eine andere Sammlung. | — | 1 | 1 |
+
+## Einseitige und beiderseitige Handelsgeschäfte nach § 345 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-transaction-effects.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialTransactionEffectsCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 345 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Welche Reichweitenregel für eine konkrete Sondervorschrift gilt, ist vor der Anwendung zu bestimmen.
+- Die Anwendung der Handelsgeschäftsvorschriften auf beide Seiten gibt der anderen Partei keine Kaufmannseigenschaft.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 343 (§ 343 Abs. 1 HGB, sachliche Einordnung), § 344 (§ 344 Abs. 1 HGB, gesetzliche Vermutung), § 377 (§ 377 Abs. 1 HGB, Beispiel eines beiderseitigen Handelsgeschäfts), § 350 (§ 350 HGB, Beispiel für die besonders betroffene kaufmännische Seite). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commercial-transaction-effects-one-side-first` | Das Geschäft gehört allein für den ersten Teil zum Betrieb seines Handelsgewerbes. | Das Rechtsgeschäft ist mindestens für einen Teil ein Handelsgeschäft · Die bezeichnete Handelsgeschäftsvorschrift gilt für den ersten Teil · Die bezeichnete Handelsgeschäftsvorschrift gilt für den zweiten Teil | 1 | 0 |
+| `hgb-commercial-transaction-effects-one-side-second` | Das Geschäft ist nur für den zweiten Teil ein Handelsgeschäft. | Das Rechtsgeschäft ist mindestens für einen Teil ein Handelsgeschäft · Die bezeichnete Handelsgeschäftsvorschrift gilt für den ersten Teil · Die bezeichnete Handelsgeschäftsvorschrift gilt für den zweiten Teil | 1 | 0 |
+| `hgb-commercial-transaction-effects-both-sides` | Beide Teile schließen ein Handelsgeschäft. | Das Rechtsgeschäft ist mindestens für einen Teil ein Handelsgeschäft · Die bezeichnete Handelsgeschäftsvorschrift gilt für den ersten Teil · Die bezeichnete Handelsgeschäftsvorschrift gilt für den zweiten Teil | 1 | 0 |
+| `hgb-commercial-transaction-effects-neither-side` | Die Parteien schließen kein Handelsgeschäft. | — | 4 | 0 |
+| `hgb-commercial-transaction-effects-same-actor` | Es sind zwei Rollen derselben Person bezeichnet. | — | 4 | 0 |
+| `hgb-commercial-transaction-effects-unilateral-act` | Der Vorgang ist kein von § 345 erfasstes zweiseitiges Rechtsgeschäft. | — | 4 | 0 |
+| `hgb-commercial-transaction-effects-merchant-status-open` | Die Betriebszugehörigkeit für die möglicherweise kaufmännische Partei ist ungeklärt. | — | 1 | 3 |
+| `hgb-commercial-transaction-effects-merchant-presumed` | Das Handelsgeschäft einer Partei beruht auf einer anwendbaren Vermutung nach § 344 HGB. | Das Rechtsgeschäft ist mindestens für einen Teil ein Handelsgeschäft · Die bezeichnete Handelsgeschäftsvorschrift gilt für den ersten Teil · Die bezeichnete Handelsgeschäftsvorschrift gilt für den zweiten Teil | 1 | 0 |
+| `hgb-commercial-transaction-effects-bilateral-rule-unilateral-deal` | Beim einseitigen Handelsgeschäft wird die Rügeobliegenheit nach § 377 HGB geprüft. | Das Rechtsgeschäft ist mindestens für einen Teil ein Handelsgeschäft · Die Sondervorschrift geht der Erstreckung nach § 345 HGB vor | 2 | 0 |
+| `hgb-commercial-transaction-effects-bilateral-rule-bilateral-deal` | Der Anwendungsbereich einer Vorschrift für beiderseitige Handelsgeschäfte ist eröffnet. | Das Rechtsgeschäft ist mindestens für einen Teil ein Handelsgeschäft · Die Sondervorschrift geht der Erstreckung nach § 345 HGB vor · Die bezeichnete Handelsgeschäftsvorschrift gilt für den ersten Teil · Die bezeichnete Handelsgeschäftsvorschrift gilt für den zweiten Teil | 0 | 0 |
+| `hgb-commercial-transaction-effects-side-specific` | Die Sondervorschrift verlangt das Handelsgeschäft auf der jeweils betroffenen Seite. | Das Rechtsgeschäft ist mindestens für einen Teil ein Handelsgeschäft · Die Sondervorschrift geht der Erstreckung nach § 345 HGB vor · Die bezeichnete Handelsgeschäftsvorschrift gilt für den ersten Teil | 1 | 0 |
+| `hgb-commercial-transaction-effects-no-extension` | Die konkret maßgebliche Sondervorschrift schließt die Erstreckung aus. | Das Rechtsgeschäft ist mindestens für einen Teil ein Handelsgeschäft · Die Sondervorschrift geht der Erstreckung nach § 345 HGB vor | 2 | 0 |
+| `hgb-commercial-transaction-effects-special-scope-open` | Die Reichweite der geprüften Vorschrift ist ungeklärt. | Das Rechtsgeschäft ist mindestens für einen Teil ein Handelsgeschäft | 0 | 3 |
 
 ## Vermutung des Betriebsbezugs bei Rechtsgeschäften und Schuldscheinen nach § 344 HGB
 

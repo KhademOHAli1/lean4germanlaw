@@ -141,6 +141,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 344 prüft die Betriebsvermutung bei Rechtsgeschäften von Kaufleuten und die Zeichnung von Schuldscheinen. Die Fälle prüfen den Urkundeninhalt, die Kenntnis des Gläubigers und den gesonderten Anwendungsbereich des BGB-Verbraucherrechts. [Quellenakte](../sources/hgb-packages/commercial-transaction-presumptions.json) · [BGH, VIII ZR 187/20, Rn. 48](https://kvasir.legal/dec/bund/KORE312742021#rd_48) · [BGH, IX ZR 83/96](https://dejure.org/1997,1210)
 
+§ 345 prüft die Erstreckung der Handelsgeschäftsvorschriften auf beide Teile desselben Rechtsgeschäfts. Die Fälle unterscheiden den allgemeinen Anwendungsbereich von Vorschriften für beiderseitige Handelsgeschäfte oder für die betroffene kaufmännische Partei. [Quellenakte](../sources/hgb-packages/commercial-transaction-effects.json)
+
 ## Aufrufe
 
 ```bash

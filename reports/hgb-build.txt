@@ -172,3 +172,5 @@ Prüfdatum 2026-12-10. § 104a HGB und Abschluss des Abschnitts Bußgeldvorschri
 Prüfdatum 2026-12-10. § 343 HGB. Der inkrementelle Prüflauf bestätigt 61 Normpakete, 232 Lean-Nachweise, 1627 ausgeführte Fälle und 167 gesonderte Gegenproben. Die Definition des Handelsgeschäfts hat gestützte, widerlegte und offene Fallbefunde. § 343 Abs. 2 ist weggefallen.
 
 Prüfdatum 2026-12-10. § 344 HGB. Der inkrementelle Prüflauf bestätigt 62 Normpakete, 234 Lean-Nachweise, 1641 ausgeführte Fälle und 169 gesonderte Gegenproben. Beide Vermutungen haben gestützte, widerlegte und offene Fallbefunde.
+
+Prüfdatum 2026-12-10. § 345 HGB. Der inkrementelle Prüflauf bestätigt 63 Normpakete, 236 Lean-Nachweise, 1654 ausgeführte Fälle und 171 gesonderte Gegenproben.
