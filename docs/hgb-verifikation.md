@@ -159,6 +159,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 475c prüft Ausstellung nach Übernahme, Sollangaben, eigenhändige oder reproduzierte Unterschrift sowie die funktionsgleiche authentische und integre elektronische Aufzeichnung und den Umfang der Verordnungsermächtigung. [Quellenakte](../sources/hgb-packages/warehouse-receipt-issue.json)
 
+§ 475d trennt die Vermutungen zu äußerlichen Angaben und geprüften Angaben, den Schutz bei der Begebung oder Übertragung sowie die materielle Berechtigung und formelle Legitimation durch den Lagerschein. [Quellenakte](../sources/hgb-packages/warehouse-receipt-effect.json)
+
 ## Aufrufe
 
 ```bash

@@ -380,3 +380,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_475c_integrity_alone_neither_proves_equivalence_nor_rulemaking_authority' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_475d_formal_endorsement_does_not_settle_actual_title' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_475d_protection_presupposes_presumption_even_for_good_faith' depends on axioms: [propext,
+ Quot.sound]
