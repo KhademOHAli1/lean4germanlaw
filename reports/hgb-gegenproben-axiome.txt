@@ -356,3 +356,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_349_open_commercial_character_matters_only_after_the_aktg_exception' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_350_abstract_acknowledgement_waiver_does_not_satisfy_another_form' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_350_fulfilment_of_another_form_resolves_a_dispute_about_its_applicability' depends on axioms: [propext,
+ Quot.sound]

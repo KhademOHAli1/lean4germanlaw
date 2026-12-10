@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-67 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 401 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 67 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 67 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+68 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 404 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 68 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 68 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 248 Beweisterme und 716 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1696 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 251 Beweisterme und 720 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1709 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 401 der 401 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 404 der 404 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 7 | 143 |
+| 4 · Handelsgeschäfte | 150 | 8 | 142 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -972,6 +972,40 @@ Für 401 der 401 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commercial-register-reference-only` | Das angebotene Verzeichnis enthält einen Hinweis auf das amtliche Handelsregister. Der Hinweis ist als Quellenverweis eingeordnet. | — | 2 | 0 |
 | `hgb-commercial-register-undistributed` | Eine nicht in den Verkehr gebrachte interne Datensammlung trägt die Bezeichnung. | — | 2 | 0 |
 | `hgb-commercial-register-other-collection-record` | Der Nachweis zum Inverkehrbringen betrifft eine andere Sammlung. | — | 1 | 1 |
+
+## Formausnahmen für Handelsgeschäfte nach § 350 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-security-form.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialSecurityFormCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 350 | 3 | 3 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Das Modell gibt die im Gesetz bestimmten Formausnahmen für die Bürgschaftserklärung sowie das abstrakte Schuldversprechen und Schuldanerkenntnis aus.
+- Geschäftstyp, Zustandekommen der Vereinbarung und verbleibende Formvorgaben sind Eingaben. Heilung, die separate Formausnahme des § 782 BGB und weitere Wirksamkeitsvoraussetzungen werden nicht entschieden.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 343 (§ 343 Abs. 1 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 766 (§ 766 Sätze 1 und 2 BGB), § 780 (§ 780 BGB), § 781 (§ 781 Sätze 1 bis 3 BGB), § 782 (§ 782 BGB als eigenständige Ausnahme). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commercial-security-form-commercial-guarantee` | Im Betrieb erklärt ein Kaufmann eine Bürgschaft, die im Übrigen vereinbart ist. | Die Formvorschriften aus § 766 Sätze 1 und 2 BGB gelten hier nicht · Für das vereinbarte Geschäft besteht kein Hindernis unter den geprüften Formerfordernissen | 2 | 0 |
+| `hgb-commercial-security-form-commercial-abstract-promise` | Ein Kaufmann gibt im Betrieb ein abstraktes Schuldversprechen ab. | Die Formvorschriften aus § 780 BGB gelten hier nicht · Für das vereinbarte Geschäft besteht kein Hindernis unter den geprüften Formerfordernissen | 2 | 0 |
+| `hgb-commercial-security-form-commercial-abstract-acknowledgement` | Ein Kaufmann gibt im Betrieb ein abstraktes Schuldanerkenntnis ab. | Die Formvorschriften aus § 781 Sätze 1 und 2 BGB gelten hier nicht · Für das vereinbarte Geschäft besteht kein Hindernis unter den geprüften Formerfordernissen | 2 | 0 |
+| `hgb-commercial-security-form-declaratory-acknowledgement` | Die Erklärung ist nur deklaratorisch und fällt nicht unter § 781 BGB. | — | 4 | 0 |
+| `hgb-commercial-security-form-private-guarantee` | Der Kaufmann erklärt eine private Bürgschaft. | — | 4 | 0 |
+| `hgb-commercial-security-form-private-promise` | Der Kaufmann gibt ein privates abstraktes Schuldversprechen ab. | — | 4 | 0 |
+| `hgb-commercial-security-form-private-acknowledgement` | Der Kaufmann gibt ein privates abstraktes Schuldanerkenntnis ab. | — | 4 | 0 |
+| `hgb-commercial-security-form-other-form-missing` | Eine wirksam vereinbarte eigenständige Formanforderung bleibt unerfüllt. | Die Formvorschriften aus § 766 Sätze 1 und 2 BGB gelten hier nicht | 3 | 0 |
+| `hgb-commercial-security-form-other-form-met` | Die vereinbarte eigenständige Formanforderung ist erfüllt. | Die Formvorschriften aus § 766 Sätze 1 und 2 BGB gelten hier nicht · Für das vereinbarte Geschäft besteht kein Hindernis unter den geprüften Formerfordernissen | 2 | 0 |
+| `hgb-commercial-security-form-agreement-missing` | Die kaufmännische Erklärung betrifft eine Bürgschaft, über die keine Einigung zustande gekommen ist. | Die Formvorschriften aus § 766 Sätze 1 und 2 BGB gelten hier nicht | 3 | 0 |
+| `hgb-commercial-security-form-kind-open` | Die rechtliche Art der Erklärung steht noch nicht fest. | — | 0 | 4 |
+| `hgb-commercial-security-form-commercial-connection-open` | Der betriebliche Bezug der Bürgschaft ist ungeklärt. | — | 2 | 2 |
+| `hgb-commercial-security-form-other-form-open` | Ein eigenständiges, unerfülltes Formerfordernis kommt in Betracht. | Die Formvorschriften aus § 766 Sätze 1 und 2 BGB gelten hier nicht | 2 | 1 |
 
 ## Einseitige und beiderseitige Handelsgeschäfte nach § 345 HGB
 

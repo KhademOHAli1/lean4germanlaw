@@ -151,6 +151,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 349 HGB unterscheidet Handelsbürgschaft und kaufmännischen Kreditauftrag. Die Ausnahme nach § 303 Abs. 3 AktG und die allgemeinen Voraussetzungen der Einrede werden unabhängig geprüft. [Quellenakte](../sources/hgb-packages/commercial-guarantee-defence.json)
 
+§ 350 HGB behandelt die gesetzlichen Formausnahmen für Handelsbürgschaft, abstraktes Schuldversprechen und abstraktes Schuldanerkenntnis auf der Seite des Erklärenden. Andere Formvorgaben und das Zustandekommen bleiben eigene Prüfpunkte. [Quellenakte](../sources/hgb-packages/commercial-security-form.json)
+
 ## Aufrufe
 
 ```bash
