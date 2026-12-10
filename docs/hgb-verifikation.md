@@ -167,6 +167,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 475g prüft Begebung und Übertragung als Übergabeersatz und verlangt den Besitz am identischen Lagergut im maßgeblichen Zeitpunkt. [Quellenakte](../sources/hgb-packages/warehouse-receipt-tradition.json)
 
+§ 475h prüft, ob eine mit einem Verbraucher vereinbarte Abweichung von § 475a oder § 475e Abs. 4 zu seinem Nachteil wirkt. [Quellenakte](../sources/hgb-packages/warehouse-consumer-deviations.json)
+
 ## Aufrufe
 
 ```bash

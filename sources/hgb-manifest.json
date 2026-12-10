@@ -34,7 +34,8 @@
     "GermanLegalLean/Verification/HGBStorage475dChecks.lean",
     "GermanLegalLean/Verification/HGBStorage475eChecks.lean",
     "GermanLegalLean/Verification/HGBStorage475fChecks.lean",
-    "GermanLegalLean/Verification/HGBStorage475gChecks.lean"
+    "GermanLegalLean/Verification/HGBStorage475gChecks.lean",
+    "GermanLegalLean/Verification/HGBStorage475hChecks.lean"
   ],
   "comparison": {
     "id": "hgb-gii-xml-20261209-215502",

@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-76 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 467 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 76 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 76 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+77 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 468 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 77 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 77 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 286 Beweisterme und 832 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1849 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 288 Beweisterme und 836 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1860 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 467 der 467 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 468 der 468 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 16 | 134 |
+| 4 · Handelsgeschäfte | 150 | 17 | 133 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -3654,6 +3654,41 @@ Für 467 der 467 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-unauthorised-firm-use-public-interest-only` | Die Anregung betrifft ausschließlich das allgemeine öffentliche Interesse. | Das Registergericht muss dem unbefugten Firmengebrauch entgegentreten · Das Registergericht darf Ordnungsgeld festsetzen | 2 | 0 |
 | `hgb-unauthorised-firm-use-damages-without-recurrence` | Ein Anspruch aus einer anderen Vorschrift ist begründet, ein weiterer unbefugter Gebrauch droht nicht. | Das Registergericht muss dem unbefugten Firmengebrauch entgegentreten · Das Registergericht darf Ordnungsgeld festsetzen · Ein anderweitig begründeter Schadensersatzanspruch bleibt bestehen | 1 | 0 |
 | `hgb-unauthorised-firm-use-damages-open` | Die Grundlage eines selbständigen Schadensersatzanspruchs ist noch offen. | Das Registergericht muss dem unbefugten Firmengebrauch entgegentreten · Das Registergericht darf Ordnungsgeld festsetzen · Die konkret beeinträchtigte Person kann privatrechtlich Unterlassung verlangen | 0 | 1 |
+
+## Schutz des Verbrauchers bei abweichenden Vereinbarungen nach § 475h HGB
+
+[Quellenzuordnung](../sources/hgb-packages/warehouse-consumer-deviations.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/WarehouseConsumerDeviationsCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 475h | 1 | 1 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die gesetzliche Vergleichslage wird nach der jeweiligen Bezugsnorm ermittelt. Vertragsauslegung, der Zweck eines gemischt genutzten Vertrags, der konkrete Nachteil sowie andere Unwirksamkeitsgründe bleiben gesonderte Prüfungen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 475a (§ 475a HGB, Verjährung), § 475e (§ 475e Abs. 4 HGB, Schaden infolge Auslieferung ohne Rückgabe oder Abschreibung). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 13 (§ 13 BGB, Verbraucher). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- Entwurf eines Gesetzes zur Reform des Seehandelsrechts, BT-Drs. 17/10309, S. 62. [Archiv](../sources/originals/bt-drs-17-10309/1710309.pdf) · [Bundestag](https://dserver.bundestag.de/btd/17/103/1710309.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-warehouse-consumer-deviations-consumer-shortening` | Eine natürliche Person lagert überwiegend für private Zwecke. Der Vertrag verkürzt die berechnete gesetzliche Verjährungsfrist. | Die für den Verbraucher nachteilige Abweichung ist nach § 475h HGB ausgeschlossen | 0 | 0 |
+| `hgb-warehouse-consumer-deviations-consumer-extension` | Die berechnete Verjährungsfrist wird zugunsten der Verbraucherin verlängert. | — | 1 | 0 |
+| `hgb-warehouse-consumer-deviations-unchanged-limitation` | Die vereinbarte Verjährungsfrist entspricht der berechneten gesetzlichen Frist. | — | 1 | 0 |
+| `hgb-warehouse-consumer-deviations-exclusion-of-receipt-liability` | Die Vereinbarung schließt die Haftung des Lagerhalters aus § 475e Abs. 4 HGB aus. | Die für den Verbraucher nachteilige Abweichung ist nach § 475h HGB ausgeschlossen | 0 | 0 |
+| `hgb-warehouse-consumer-deviations-enhanced-receipt-liability` | Die Vereinbarung sieht einen höheren Ersatzbetrag für Verlust durch Auslieferung ohne Rückgabe vor. | — | 1 | 0 |
+| `hgb-warehouse-consumer-deviations-business-depositor` | Der Einlagerer handelt bei Abschluss des Lagervertrags überwiegend für sein Gewerbe. | — | 1 | 0 |
+| `hgb-warehouse-consumer-deviations-corporate-depositor` | Der Einlagerer ist eine juristische Person. | — | 1 | 0 |
+| `hgb-warehouse-consumer-deviations-mixed-use-open` | Die Zwecke der Einlagerung sind sowohl privat als auch gewerblich. Der Schwerpunkt steht noch nicht fest. | — | 0 | 1 |
+| `hgb-warehouse-consumer-deviations-outside-protected-rules` | Die nachteilige Abrede betrifft eine andere Vorschrift als §§ 475a und 475e Abs. 4 HGB. | — | 1 | 0 |
+| `hgb-warehouse-consumer-deviations-unrelated-contract` | Die Vereinbarung gehört zu einem anderen Lagervertrag. | — | 1 | 0 |
+| `hgb-warehouse-consumer-deviations-disadvantage-open` | Ob sich die Abweichung im konkreten Fall nachteilig auswirkt, ist ungeklärt. | — | 0 | 1 |
 
 ## Einwendungsgruppen und bloße Verweisungen nach § 475f HGB
 
