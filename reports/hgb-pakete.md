@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-80 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 436 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 80 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 80 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+81 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 439 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 81 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 81 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 290 Beweisterme und 770 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1868 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 292 Beweisterme und 776 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1885 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 436 der 436 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 439 der 439 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 20 | 130 |
+| 4 · Handelsgeschäfte | 150 | 21 | 129 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -662,6 +662,44 @@ Für 436 der 436 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commercial-local-standards-value-mismatch` | Der örtliche Litermaßstab gilt, die geprüfte Angabe ist jedoch in Gallonen bestimmt. | Der Maßstab am Erfüllungsort gilt im Zweifel als Vertragsmaßstab | 1 | 0 |
 | `hgb-commercial-local-standards-dimension-open` | Welche Dimension die Streitfrage erfasst, ist noch ungeklärt. | — | 0 | 2 |
 | `hgb-commercial-local-standards-local-rule-disputed` | Welche Maßeinheit am Erfüllungsort gilt, ist streitig. | — | 0 | 2 |
+
+## Übertragbare Orderpapiere nach § 363 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-order-instrument.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialOrderInstrumentCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 363 | 3 | 3 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Art der Urkunde, ihr Inhalt und die jeweils maßgebliche Kaufmannseigenschaft sind Tatsacheneingaben.
+- Prüfung der konkreten Übertragung, Form und Legitimation erfolgt nach §§ 364 und 365 HGB.
+- Für elektronische Dokumente wird der Nachweis der Gleichstellung vorausgesetzt. Bei der Transportversicherungspolice richtet er sich nach § 365a HGB.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 365 (§ 365 Abs. 1 HGB, Form und Legitimation), § 365a (§ 365a Satz 1 HGB, elektronische Police). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commercial-order-instrument-direction` | Die unbedingte Geldanweisung an Order lautet auf einen Kaufmann. | Die Anweisung kann durch Indossament übertragen werden | 2 | 0 |
+| `hgb-commercial-order-instrument-promissory-note` | Ein Kaufmann stellt einen Verpflichtungsschein über Wertpapiere an Order aus. | Der Verpflichtungsschein kann durch Indossament übertragen werden | 2 | 0 |
+| `hgb-commercial-order-instrument-fungible-goods` | Die unbedingte Anweisung betrifft andere vertretbare Sachen. | Die Anweisung kann durch Indossament übertragen werden | 2 | 0 |
+| `hgb-commercial-order-instrument-conditional` | Die Anweisung macht die Leistung von einer Gegenleistung abhängig. | — | 3 | 0 |
+| `hgb-commercial-order-instrument-condition-open` | Beim Verpflichtungsschein steht der Gegenleistungsvorbehalt noch nicht fest. | — | 2 | 1 |
+| `hgb-commercial-order-instrument-nonfungible` | Die Anweisung betrifft einen einzeln bestimmten und nicht vertretbaren Gegenstand. | — | 3 | 0 |
+| `hgb-commercial-order-instrument-wrong-addressee` | Die Anweisung ist auf einen Nichtkaufmann ausgestellt. | — | 3 | 0 |
+| `hgb-commercial-order-instrument-wrong-issuer` | Der Aussteller des Verpflichtungsscheins ist kein Kaufmann. | — | 3 | 0 |
+| `hgb-commercial-order-instrument-bill-of-lading` | Ein Konnossement lautet an Order. | Die bezeichnete Urkunde kann durch Indossament übertragen werden | 2 | 0 |
+| `hgb-commercial-order-instrument-consignment-bill` | Ein Ladeschein lautet an Order. | Die bezeichnete Urkunde kann durch Indossament übertragen werden | 2 | 0 |
+| `hgb-commercial-order-instrument-warehouse-warrant` | Ein Lagerschein lautet an Order. | Die bezeichnete Urkunde kann durch Indossament übertragen werden | 2 | 0 |
+| `hgb-commercial-order-instrument-insurance` | Eine Transportversicherungspolice lautet an Order. | Die bezeichnete Urkunde kann durch Indossament übertragen werden | 2 | 0 |
+| `hgb-commercial-order-instrument-electronic-equivalence-missing` | Der Ladeschein lautet an Order. Die elektronische Aufzeichnung ist der Urkunde nicht gleichgestellt. | — | 3 | 0 |
+| `hgb-commercial-order-instrument-no-order` | Der Ladeschein enthält keine Orderklausel. | — | 3 | 0 |
+| `hgb-commercial-order-instrument-order-open` | Die Orderklausel des Konnossements ist ungeklärt. | — | 2 | 1 |
+| `hgb-commercial-order-instrument-other` | Eine nicht in § 363 genannte Urkunde lautet an Order. | — | 3 | 0 |
+| `hgb-commercial-order-instrument-instrument-open` | Die Art der Urkunde ist ungeklärt. | — | 0 | 3 |
 
 ## Vertragsstrafen im Handelsgewerbe nach § 348 HGB
 

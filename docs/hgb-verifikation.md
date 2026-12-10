@@ -177,6 +177,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 362 trennt die Antwortpflicht aus bestehender Geschäftsverbindung oder vorherigem konkretem Erbieten von der Annahmefiktion bei Schweigen. Der einstweilige Schutz mitgesendeter Waren und die Kostenlast bleiben für geeignete, gedeckte Maßnahmen ohne Nachteil auch bei Ablehnung prüfbar. [Quellenakte](../sources/hgb-packages/commercial-agency-offer.json)
 
+§ 363 HGB ordnet Anweisungen, Verpflichtungsscheine und die ausdrücklich genannten Orderurkunden nach ihrer Übertragbarkeit durch Indossament ein. [Quellenakte](../sources/hgb-packages/commercial-order-instrument.json)
+
 ## Aufrufe
 
 ```bash

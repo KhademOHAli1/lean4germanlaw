@@ -410,3 +410,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_362_uncertain_promptness_of_the_reply_leaves_silence_unresolved' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_hundred_sixty_three_electronic_record_needs_equivalence' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_hundred_sixty_three_addressee_and_issuer_are_role_specific' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_hundred_sixty_three_absent_order_excludes_both_document_routes' depends on axioms: [propext,
+ Quot.sound]
