@@ -208,3 +208,5 @@ Prüfdatum 2026-12-10. § 92 HGB. Der Prüflauf ergab 78 Normpakete, 337 Lean-Na
 Prüfdatum 2026-12-10. § 92a HGB. Der Prüflauf ergab 79 Normpakete, 341 Lean-Nachweise, 1978 ausgeführte Fälle und 207 gesonderte Gegenproben.
 
 Prüfdatum 2026-12-10. § 92b HGB. Der Prüflauf ergab 80 Normpakete, 346 Lean-Nachweise, 1992 ausgeführte Fälle und 209 gesonderte Gegenproben.
+
+Prüfdatum 2026-12-10. § 92c HGB. Der Prüflauf ergab 81 Normpakete, 349 Lean-Nachweise, 2007 ausgeführte Fälle und 211 gesonderte Gegenproben. Der saubere Neuaufbau des Abschnitts 010070 bestätigt 22 vollständige Normpakete und reproduziert alle acht Berichte bytegleich.

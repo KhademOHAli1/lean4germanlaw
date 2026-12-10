@@ -410,3 +410,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.PartTimeAgencyChecks.agreeing_equal_periods_does_not_replace_express_appointment' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.AgencyDerogationChecks.an_agreement_for_a_different_mandate_does_not_replace_the_rule' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.AgencyDerogationChecks.a_shipping_mandate_can_supply_an_independent_ground_with_an_unresolved_territory' depends on axioms: [propext,
+ Quot.sound]

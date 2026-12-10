@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-80 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 525 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 80 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 80 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+81 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 528 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 81 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 81 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 346 Beweisterme und 824 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1992 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 349 Beweisterme und 828 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 2007 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 525 der 525 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 528 der 528 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 80 | 33 |
+| 1 · Handelsstand | 113 | 81 | 32 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -85,6 +85,45 @@ Für 525 der 525 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-acquirer-liability-uncustomary-announcement` | Der Erwerber verwendet eine nicht handelsübliche Form der Kundmachung. | — | 1 | 0 |
 | `hgb-acquirer-liability-wrong-debt-announced` | Die Kundmachung erfasst ausschließlich eine andere Verbindlichkeit. | — | 1 | 0 |
 | `hgb-acquirer-liability-binding-ground-open` | Die Unterlagen zum besonderen Verpflichtungsgrund sind unvollständig. | — | 0 | 1 |
+
+## Abweichende Vereinbarungen nach § 92c HGB
+
+[Quellenzuordnung](../sources/hgb-packages/agency-derogation.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/AgencyDerogationCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 92c | 3 | 3 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Gebietszuordnung gilt für den Vertragsinhalt und den maßgeblichen Zeitpunkt. Bei Mischmandaten wird der jeweils geprüfte Tätigkeitsbereich bezeichnet. Teilbarkeit und Vertragsauslegung erfordern einen eigenen Befund.
+- Geprüft wird die Abweichungsmöglichkeit des § 92c. Eigenständig dispositives Recht, Rechtswahl, ausländische Eingriffsnormen, AGB-Kontrolle, unionsrechtliche Schranken und Analogien für Vertragshändler werden gesondert beurteilt.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 84 (§ 84 Abs. 1 Satz 1 HGB, vertragliche Betrauung), § 89b (§ 89b Abs. 4 Satz 1 HGB, grundsätzlich zwingende Ausgleichsregel). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 1/3856, Entwurf eines Gesetzes zur Änderung des Handelsgesetzbuches (Recht der Handelsvertreter), S. 18. [Archiv](../sources/originals/bt-drs-1-3856/0103856.pdf) · [Bundestag](https://dserver.bundestag.de/btd/01/038/0103856.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-agency-derogation-third-country-only` | Für dieses Mandat ist ausschließlich eine Tätigkeit außerhalb von Gemeinschaft und EWR geschuldet. Die Parteien haben den Ausgleich abweichend geregelt. | Die vertragliche Tätigkeit für diesen Unternehmer ist vollständig außerhalb von Gemeinschaft und EWR geschuldet. · Eine abweichende Vereinbarung für die geprüfte Abschnittsvorschrift ist nach § 92c belegt. | 1 | 0 |
+| `hgb-agency-derogation-community` | Das Vertragsgebiet liegt in der Europäischen Gemeinschaft. Der Vertreter vermittelt gewöhnliche Waren. | — | 3 | 0 |
+| `hgb-agency-derogation-other-eea-state` | Vertraglich ist Tätigkeit in einem anderen EWR-Vertragsstaat geschuldet. | — | 3 | 0 |
+| `hgb-agency-derogation-mixed-whole-mandate` | Das einheitlich geprüfte Gesamtmandat umfasst ein Drittland und einen EWR-Vertragsstaat. | — | 3 | 0 |
+| `hgb-agency-derogation-territory-unclear` | Ein Teil des vertraglich geschuldeten Tätigkeitsgebiets ist ungeklärt. | — | 1 | 2 |
+| `hgb-agency-derogation-without-agreement` | Das Vertragsgebiet liegt außerhalb des EWR. Die Parteien haben keine abweichende Abrede getroffen. | Die vertragliche Tätigkeit für diesen Unternehmer ist vollständig außerhalb von Gemeinschaft und EWR geschuldet. | 2 | 0 |
+| `hgb-agency-derogation-later-agreement` | Eine erst nach dem Stichtag zustande gekommene Abrede ist dokumentiert. | Die vertragliche Tätigkeit für diesen Unternehmer ist vollständig außerhalb von Gemeinschaft und EWR geschuldet. | 2 | 0 |
+| `hgb-agency-derogation-other-section` | Die Abrede betrifft den im Prokuraabschnitt stehenden § 48 HGB. | Die vertragliche Tätigkeit für diesen Unternehmer ist vollständig außerhalb von Gemeinschaft und EWR geschuldet. | 2 | 0 |
+| `hgb-agency-derogation-repealed-provision` | Als Ziel wird der weggefallene § 88 angegeben. | Die vertragliche Tätigkeit für diesen Unternehmer ist vollständig außerhalb von Gemeinschaft und EWR geschuldet. | 2 | 0 |
+| `hgb-agency-derogation-chartering` | Die Vertreterin vermittelt die Befrachtung eines Schiffs im Gemeinschaftsgebiet. | Eine abweichende Vereinbarung für die geprüfte Abschnittsvorschrift ist nach § 92c belegt. · Das Mandat eröffnet für die bezeichneten Schifffahrtsgeschäfte die Abweichungsmöglichkeit. | 1 | 0 |
+| `hgb-agency-derogation-ship-clearance` | Der Vertreter ist mit dem Abschluss von Geschäften über die Abfertigung von Schiffen betraut. | Eine abweichende Vereinbarung für die geprüfte Abschnittsvorschrift ist nach § 92c belegt. · Das Mandat eröffnet für die bezeichneten Schifffahrtsgeschäfte die Abweichungsmöglichkeit. | 1 | 0 |
+| `hgb-agency-derogation-equipping` | Das Vertretungsmandat betrifft die Ausrüstung von Schiffen. | Eine abweichende Vereinbarung für die geprüfte Abschnittsvorschrift ist nach § 92c belegt. · Das Mandat eröffnet für die bezeichneten Schifffahrtsgeschäfte die Abweichungsmöglichkeit. | 1 | 0 |
+| `hgb-agency-derogation-booking-passages` | Die Vertreterin vermittelt Buchungen von Schiffspassagen. | Eine abweichende Vereinbarung für die geprüfte Abschnittsvorschrift ist nach § 92c belegt. · Das Mandat eröffnet für die bezeichneten Schifffahrtsgeschäfte die Abweichungsmöglichkeit. | 1 | 0 |
+| `hgb-agency-derogation-support-only` | Der Mitarbeiter unterstützt den Ausrüster, hat jedoch kein Vermittlungs- oder Abschlussmandat für die Ausrüstungsgeschäfte. | — | 3 | 0 |
+| `hgb-agency-derogation-shipping-object-open` | Das konkrete Geschäft ist im Gemeinschaftsgebiet belegen, sein Gegenstand bleibt unklar. | — | 1 | 2 |
 
 ## Abrechnung, Buchauszug, Auskunft und Einsicht nach § 87c HGB
 

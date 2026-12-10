@@ -19,6 +19,7 @@ import GermanLegalLean.Statutes.HGB.CommercialAgentRatificationCases
 import GermanLegalLean.Statutes.HGB.InsuranceAgencyCases
 import GermanLegalLean.Statutes.HGB.DependentAgentMinimumCases
 import GermanLegalLean.Statutes.HGB.PartTimeAgencyCases
+import GermanLegalLean.Statutes.HGB.AgencyDerogationCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -465,3 +466,22 @@ theorem agreeing_equal_periods_does_not_replace_express_appointment :
 #print axioms agreeing_equal_periods_does_not_replace_express_appointment
 
 end GermanLegalLean.HGB.Verification.PartTimeAgencyChecks
+
+namespace GermanLegalLean.HGB.Verification.AgencyDerogationChecks
+
+open GermanLegalLean.HGB.AgencyDerogation GermanLegalLean.HGB.AgencyDerogation.Examples
+
+set_option maxRecDepth 8192
+set_option maxHeartbeats 600000
+
+theorem an_agreement_for_a_different_mandate_does_not_replace_the_rule :
+    ({ outside with clause := { clause with mandate := "Absatzgebiet B" } }).agreedDeparture.established false := by decide
+
+theorem a_shipping_mandate_can_supply_an_independent_ground_with_an_unresolved_territory :
+    let r : Review := { unresolved with mandate := { unresolved.mandate with business := .bookingShipPassages } }
+    r.agreedDeparture.established ∧ !(r.contractualTerritoryOutside.established || r.contractualTerritoryOutside.established false) := by decide
+
+#print axioms an_agreement_for_a_different_mandate_does_not_replace_the_rule
+#print axioms a_shipping_mandate_can_supply_an_independent_ground_with_an_unresolved_territory
+
+end GermanLegalLean.HGB.Verification.AgencyDerogationChecks

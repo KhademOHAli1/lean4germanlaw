@@ -177,12 +177,15 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 92b verknüpft die Verkehrsauffassung mit der ausdrücklichen Betrauung. Die Fälle prüfen den Zugang zum Monatsende, die Gleichheit abweichender Fristen und den vertraglichen Ausschluss des Vorschusses auch im Versicherungs- und Bausparvertrieb. [Quellenakte](../sources/hgb-packages/part-time-agency.json)
 
+§ 92c prüft vereinbarte Tätigkeitsgebiete und die vier Schifffahrtsgeschäfte. Eine konkrete Abrede wird dem Mandat und der betroffenen Abschnittsvorschrift zugeordnet. Die Fälle trennen die gesetzliche Abweichungsmöglichkeit vom tatsächlichen Vertragsschluss. [Quellenakte](../sources/hgb-packages/agency-derogation.json)
+
 ## Aufrufe
 
 ```bash
 lake exe hgb-demo --json
 python3 scripts/verify_hgb.py --clean --section 010010
 python3 scripts/verify_hgb.py --clean --section 010020
+python3 scripts/verify_hgb.py --clean --section 010070
 python3 scripts/verify_hgb.py --inventory
 python3 scripts/verify_hgb.py --compare PFAD-ZUR-HGB-XML
 ```
