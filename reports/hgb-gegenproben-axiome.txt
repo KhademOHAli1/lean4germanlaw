@@ -343,3 +343,6 @@
 'GermanLegalLean.HGB.Verification.section_97_authority_depends_on_contract_and_time' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_97_claim_holder_can_be_a_beneficiary' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.Verification.section_98_the_second_party_can_be_injured' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.Verification.section_98_damage_must_result_from_broker_fault' depends on axioms: [propext,
+ Quot.sound]

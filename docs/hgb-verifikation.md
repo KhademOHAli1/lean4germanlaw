@@ -143,6 +143,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 97 unterscheidet die Stellung als Handelsmakler von einer gesonderten Ermächtigung zur Entgegennahme der geschuldeten Leistung. [Quellenakte](../sources/hgb-packages/broker-receipt.json)
 
+§ 98 prüft für jede Partei den Zusammenhang zwischen der schuldhaften Pflichtverletzung des Handelsmaklers und ihrem Schaden. [Quellenakte](../sources/hgb-packages/broker-liability.json)
+
 ## Aufrufe
 
 ```bash

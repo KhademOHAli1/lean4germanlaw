@@ -176,3 +176,5 @@ Prüfdatum 2026-12-10. § 95 HGB. Der Prüflauf bestätigt 62 Normpakete, 235 Le
 Prüfdatum 2026-12-10. § 96 HGB. Der Prüflauf bestätigt 63 Normpakete, 238 Lean-Nachweise, 1657 ausgeführte Fälle und 170 gesonderte Gegenproben. Das Paket umfasst 2 Aussagen und 20 Fälle. Für jede inventarisierte Aussage liegen gestützte und widerlegte Fallbefunde vor.
 
 Prüfdatum 2026-12-10. § 97 HGB. Der Prüflauf bestätigt 64 Normpakete, 241 Lean-Nachweise, 1669 ausgeführte Fälle und 173 gesonderte Gegenproben. Das Paket umfasst 1 Aussagen und 12 Fälle. Für jede inventarisierte Aussage liegen gestützte und widerlegte Fallbefunde vor.
+
+Prüfdatum 2026-12-10. § 98 HGB. Der Prüflauf bestätigt 65 Normpakete, 243 Lean-Nachweise, 1681 ausgeführte Fälle und 175 gesonderte Gegenproben. Das Paket umfasst 1 Aussagen und 12 Fälle. Für jede inventarisierte Aussage liegen gestützte und widerlegte Fallbefunde vor.

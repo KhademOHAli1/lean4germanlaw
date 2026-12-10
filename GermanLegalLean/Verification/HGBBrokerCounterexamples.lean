@@ -3,6 +3,7 @@ import GermanLegalLean.Statutes.HGB.BrokerClosingNoteCases
 import GermanLegalLean.Statutes.HGB.BrokerReservedPartyCases
 import GermanLegalLean.Statutes.HGB.BrokerSamplesCases
 import GermanLegalLean.Statutes.HGB.BrokerReceiptCases
+import GermanLegalLean.Statutes.HGB.BrokerLiabilityCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -97,5 +98,22 @@ theorem section_97_claim_holder_can_be_a_beneficiary :
 #print axioms section_97_claim_holder_can_be_a_beneficiary
 
 end BrokerReceipt
+
+section BrokerLiability
+
+open BrokerLiability
+open BrokerLiability.Examples
+
+theorem section_98_the_second_party_can_be_injured :
+    second.liable.established ∧ wrongVictim.liable.established false := by decide
+
+#print axioms section_98_the_second_party_can_be_injured
+
+theorem section_98_damage_must_result_from_broker_fault :
+    deliberate.liable.established ∧ earlier.liable.established false ∧ unrelated.liable.established false := by decide
+
+#print axioms section_98_damage_must_result_from_broker_fault
+
+end BrokerLiability
 
 end GermanLegalLean.HGB.Verification
