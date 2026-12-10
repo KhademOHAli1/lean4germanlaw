@@ -13,7 +13,7 @@ Geprüfter Normenstand `hgb-gii-xml-20261204-215503` mit 814 XML-Datensätzen un
 | `010060` | Handlungsgehilfen und Handlungslehrlinge | 19 | 0 | 0 | 19 |
 | `010070` | Handelsvertreter | 22 | 0 | 0 | 22 |
 | `010080` | Handelsmakler | 12 | 0 | 0 | 12 |
-| `010090` | Bußgeldvorschriften | 1 | 0 | 0 | 1 |
+| `010090` | Bußgeldvorschriften | 1 | 1 | 0 | 0 |
 | `020010` | Offene Handelsgesellschaft | 48 | 0 | 0 | 48 |
 | `020020` | Kommanditgesellschaft | 19 | 0 | 0 | 19 |
 | `020030` | Stille Gesellschaft | 7 | 0 | 0 | 7 |

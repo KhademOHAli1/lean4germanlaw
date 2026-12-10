@@ -131,6 +131,10 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 58 prüft die Übertragung einer bestehenden Handlungsvollmacht und die Zustimmung des konkreten Inhabers. Die Fallproben unterscheiden Einwilligung, Genehmigung, Neuerteilung und Untervollmacht. [Quellenakte](../sources/hgb-packages/commercial-authority-transfer.json)
 
+## Bußgeldvorschriften
+
+§ 104a verwendet die Übermittlungspflicht nach § 8b Abs. 3 Satz 1 Nr. 2 HGB. Das Paket prüft Zuwiderhandlung und persönliche Vorwerfbarkeit, den Regelrahmen der Geldbuße einschließlich § 17 OWiG und die sachliche Zuständigkeit der BaFin. [Quellenakte](../sources/hgb-packages/company-register-fine.json) · [BT-Drs. 16/2498, S. 54](../sources/originals/bt-drs-16-2498/1602498.pdf#page=54)
+
 ## Aufrufe
 
 ```bash
