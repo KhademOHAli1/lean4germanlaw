@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-69 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 407 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 69 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 69 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+70 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 409 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 70 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 70 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 254 Beweisterme und 724 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1721 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 257 Beweisterme und 727 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1730 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 407 der 407 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 409 der 409 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 9 | 141 |
+| 4 · Handelsgeschäfte | 150 | 10 | 140 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -2713,6 +2713,36 @@ Für 407 der 407 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-insolvency-register-false-opening-entry` | Die Registerangabe betrifft eine angebliche Eröffnung, die Entscheidung ist tatsächlich unwirksam. | § 15 HGB ist für diese Insolvenzregistertatsache ausgeschlossen | 6 | 0 |
 | `hgb-insolvency-register-not-a-merchant` | Der Schuldner ist kein Kaufmann. | — | 7 | 0 |
 | `hgb-insolvency-register-effect-unresolved` | Die rechtliche Wirksamkeit des Eröffnungsbeschlusses steht noch nicht fest. | § 15 HGB ist für diese Insolvenzregistertatsache ausgeschlossen | 5 | 1 |
+
+## Fälligkeitszinsen unter Kaufleuten nach § 353 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/interest-from-maturity.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/InterestFromMaturityCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 353 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Entstehung und Fälligkeit der konkreten Forderung sowie ein wirksamer vertraglicher Ausschluss werden als Tatsachen prämissiert.
+- Ansprüche auf Verzugs-, Prozess- und Kontokorrentzinsen beruhen auf gesonderten Bestimmungen. Der jährliche Zinssatz für § 353 folgt aus § 352 HGB.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 343 (§ 343 Abs. 1 HGB, beiderseitiger Geschäftsbezug), § 352 (§ 352 Abs. 2 HGB, fünf Prozent jährlich). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 271 (§ 271 Abs. 1 BGB, Leistungszeit), § 289 (§ 289 Satz 1 BGB, keine Verzugszinsen auf Zinsen). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-interest-from-maturity-maturity-day` | Eine Forderung aus dem beiderseitigen Handelsgeschäft ist am Prüfdatum fällig geworden. | Für die Forderung können ab dem Fälligkeitstag Zinsen verlangt werden | 1 | 0 |
+| `hgb-interest-from-maturity-premature` | Der Fälligkeitstag steht am Prüftag noch bevor. | — | 2 | 0 |
+| `hgb-interest-from-maturity-principal` | Die fällige Hauptforderung entstammt dem Handelsgeschäft beider Kaufleute. | Für die Forderung können ab dem Fälligkeitstag Zinsen verlangt werden | 1 | 0 |
+| `hgb-interest-from-maturity-unilateral` | Nur der Gläubiger handelt im Betrieb seines Handelsgewerbes. | — | 2 | 0 |
+| `hgb-interest-from-maturity-interest-claim` | Der Gläubiger fordert Fälligkeitszinsen auf eine Zinsforderung. | Zinseszinsen sind auf Grundlage von § 353 ausgeschlossen | 1 | 0 |
+| `hgb-interest-from-maturity-exclusion` | Die Parteien haben Fälligkeitszinsen wirksam abbedungen. | — | 2 | 0 |
+| `hgb-interest-from-maturity-unrelated` | Die Forderung entstammt einem anderen Rechtsverhältnis. | — | 2 | 0 |
+| `hgb-interest-from-maturity-maturity-open` | Der Fälligkeitstag ist nicht belegt. | — | 1 | 1 |
+| `hgb-interest-from-maturity-claim-disputed` | Die Parteien streiten darüber, ob die Forderung Zinsen umfasst. | — | 0 | 2 |
 
 ## Änderungsanmeldungen und Eintragungen juristischer Personen nach § 34 HGB
 

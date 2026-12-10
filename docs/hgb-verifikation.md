@@ -155,6 +155,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 352 HGB bestimmt den gesetzlichen Handelszins von fünf Prozent für die erfassten Zinsansprüche. Der Prüflauf unterscheidet gesetzliche Zinsen, Zinsversprechen ohne Zinsfuß und die Zinsvorschriften des HGB. [Quellenakte](../sources/hgb-packages/commercial-interest-rate.json)
 
+§ 353 HGB erfasst den Zinsanspruch ab Fälligkeit zwischen Kaufleuten aus einem beiderseitigen Handelsgeschäft. Zinsen auf Zinsen bleiben für diese Anspruchsgrundlage ausgeschlossen. [Quellenakte](../sources/hgb-packages/interest-from-maturity.json)
+
 ## Aufrufe
 
 ```bash

@@ -364,3 +364,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_352_the_hgb_residual_rate_needs_no_recognized_deal_for_either_party' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_353_even_a_merchant_can_transact_privately' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_353_maturity_cannot_predate_the_transaction' depends on axioms: [propext,
+ Quot.sound]
