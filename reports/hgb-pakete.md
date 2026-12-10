@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-79 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 431 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 79 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 79 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+80 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 436 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 80 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 80 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 285 Beweisterme und 762 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1842 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 290 Beweisterme und 770 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1868 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 431 der 431 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 436 der 436 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 19 | 131 |
+| 4 · Handelsgeschäfte | 150 | 20 | 130 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -160,6 +160,53 @@ Für 431 der 431 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-business-letters-no-threat` | Der Festsetzung ging keine wirksame Androhung voraus. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 5 | 0 |
 | `hgb-business-letters-wrong-coercive-court` | Das Zwangsgeld soll von einem anderen Gericht als dem Registergericht festgesetzt werden. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 5 | 0 |
 | `hgb-business-letters-coercion-premature` | Die Festsetzung ergeht vor Ablauf der in der Androhung bestimmten Frist. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 5 | 0 |
+
+## Antwort, Annahmefiktion und Warenschutz bei Geschäftsbesorgungsanträgen nach § 362 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-agency-offer.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialAgencyOfferCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 362 | 5 | 5 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Wirkung und Zugang des Antrags, Fortbestand der Geschäftsverbindung, geschäftliche Einschlägigkeit und ein konkretes Erbieten sind Fallprämissen. Der Antragsteller braucht für das Modell keine Kaufmannseigenschaft.
+- Die Antwortdaten beschreiben alle für den geprüften Antrag entscheidungserheblichen Reaktionen. Das Modell prüft ihre Zuordnung und Abgabe und erhält ihre rechtliche Eignung und Unverzüglichkeit als Tatsachenprämissen.
+- Die Warenschutzpflicht wird für eine einzelne abgrenzbare Maßnahme geprüft. Bei nur teilweiser Deckung können gedeckte Teilmaßnahmen gesondert eingegeben werden. Ein Schadensersatzanspruch und die Kostenabrechnung liegen außerhalb dieses Pakets.
+
+### Gelesene Quellen für externe Prämissen
+
+- BGB § 121 (§ 121 Abs. 1 Satz 1 BGB · Bedeutung von unverzüglich), § 130 (§ 130 Abs. 1 Satz 1 BGB · Zugang von Willenserklärungen), § 663 (§ 663 BGB · Abgrenzung zur allgemeinen Pflicht zur Anzeige einer Ablehnung), § 675 (§ 675 Abs. 1 BGB · Geschäftsbesorgungsvertrag). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commercial-agency-offer-existing-contact` | Ein nichtkaufmännischer Antragsteller bittet seinen langjährigen Kommissionär um eine weitere Geschäftsbesorgung. | Die Pflicht zur unverzüglichen Antwort folgt aus der Geschäftsverbindung · Das Schweigen gilt als Annahme des Antrags · Der Kaufmann muss die mitgesendeten Waren durch die bezeichnete Maßnahme einstweilen schützen · Der Antragsteller trägt die Kosten der gebotenen vorläufigen Schutzmaßnahme | 1 | 0 |
+| `hgb-commercial-agency-offer-wrong-line-of-business` | Die Geschäfte dieser Art gehören nachweislich nicht zum Gewerbebetrieb des Kaufmanns. | — | 5 | 0 |
+| `hgb-commercial-agency-offer-no-business-connection` | Der Kaufmann hat erstmals mit dem Antragsteller zu tun und hat sich ihm gegenüber nicht erboten. | — | 5 | 0 |
+| `hgb-commercial-agency-offer-specific-invitation` | Der Kaufmann hat sich diesem Antragsteller für dieses Geschäft erboten. Eine frühere Geschäftsverbindung besteht nicht. | Das Schweigen gilt als Annahme des Antrags · Das vorherige Erbieten löst dieselbe Antwortregel aus · Der Kaufmann muss die mitgesendeten Waren durch die bezeichnete Maßnahme einstweilen schützen · Der Antragsteller trägt die Kosten der gebotenen vorläufigen Schutzmaßnahme | 1 | 0 |
+| `hgb-commercial-agency-offer-different-addressee` | Die Einladung zur Antragstellung richtete sich an einen Dritten. | — | 5 | 0 |
+| `hgb-commercial-agency-offer-different-service` | Das Erbieten des Kaufmanns erfasste eine andere Geschäftsbesorgung. | — | 5 | 0 |
+| `hgb-commercial-agency-offer-later-invitation` | Die Einladung zur Antragstellung erfolgte erst nach Zugang des Antrags. | — | 5 | 0 |
+| `hgb-commercial-agency-offer-invitation-open` | Ob ein konkretes Erbieten vorlag, bleibt ungeklärt. | — | 1 | 4 |
+| `hgb-commercial-agency-offer-not-a-merchant` | Der Empfänger des Antrags ist zur maßgeblichen Zeit kein Kaufmann. | — | 5 | 0 |
+| `hgb-commercial-agency-offer-no-valid-offer` | Die Anfrage ist nachweislich kein wirksamer Antrag zur Geschäftsbesorgung. | — | 5 | 0 |
+| `hgb-commercial-agency-offer-contact-disputed` | Die Parteien streiten über das Bestehen einer Geschäftsverbindung. | — | 1 | 4 |
+| `hgb-commercial-agency-offer-access-open` | Der Zugang des Geschäftsbesorgungsantrags ist nicht festgestellt. | — | 1 | 4 |
+| `hgb-commercial-agency-offer-timely-refusal` | Der Kaufmann lehnt unverzüglich ab. Die gesicherte vorläufige Schutzmaßnahme bleibt möglich. | Die Pflicht zur unverzüglichen Antwort folgt aus der Geschäftsverbindung · Der Kaufmann muss die mitgesendeten Waren durch die bezeichnete Maßnahme einstweilen schützen · Der Antragsteller trägt die Kosten der gebotenen vorläufigen Schutzmaßnahme | 2 | 0 |
+| `hgb-commercial-agency-offer-late-refusal` | Der Kaufmann verweigert die Besorgung erst nach schuldhaftem Zögern. | Die Pflicht zur unverzüglichen Antwort folgt aus der Geschäftsverbindung · Das Schweigen gilt als Annahme des Antrags · Der Kaufmann muss die mitgesendeten Waren durch die bezeichnete Maßnahme einstweilen schützen · Der Antragsteller trägt die Kosten der gebotenen vorläufigen Schutzmaßnahme | 1 | 0 |
+| `hgb-commercial-agency-offer-answer-to-separate-offer` | Die unverzügliche Antwort betrifft einen anderen Antrag. Zum geprüften Antrag gab es keine weitere Antwort. | Die Pflicht zur unverzüglichen Antwort folgt aus der Geschäftsverbindung · Das Schweigen gilt als Annahme des Antrags · Der Kaufmann muss die mitgesendeten Waren durch die bezeichnete Maßnahme einstweilen schützen · Der Antragsteller trägt die Kosten der gebotenen vorläufigen Schutzmaßnahme | 1 | 0 |
+| `hgb-commercial-agency-offer-timely-interim-reply` | Eine unverzügliche, als Antwort einzuordnende Mitteilung hält die Verhandlungen offen. | Die Pflicht zur unverzüglichen Antwort folgt aus der Geschäftsverbindung · Der Kaufmann muss die mitgesendeten Waren durch die bezeichnete Maßnahme einstweilen schützen · Der Antragsteller trägt die Kosten der gebotenen vorläufigen Schutzmaßnahme | 2 | 0 |
+| `hgb-commercial-agency-offer-time-not-elapsed` | Die Zeit, in der unverzüglich geantwortet werden kann, ist noch nicht verstrichen. | Die Pflicht zur unverzüglichen Antwort folgt aus der Geschäftsverbindung · Der Kaufmann muss die mitgesendeten Waren durch die bezeichnete Maßnahme einstweilen schützen · Der Antragsteller trägt die Kosten der gebotenen vorläufigen Schutzmaßnahme | 2 | 0 |
+| `hgb-commercial-agency-offer-reply-disputed` | Die Parteien streiten, ob rechtzeitig geantwortet wurde. | Die Pflicht zur unverzüglichen Antwort folgt aus der Geschäftsverbindung · Der Kaufmann muss die mitgesendeten Waren durch die bezeichnete Maßnahme einstweilen schützen · Der Antragsteller trägt die Kosten der gebotenen vorläufigen Schutzmaßnahme | 1 | 1 |
+| `hgb-commercial-agency-offer-partly-unfunded` | Die Deckung reicht für die im Fall geprüfte einzelne Maßnahme um einen Cent nicht aus. | Die Pflicht zur unverzüglichen Antwort folgt aus der Geschäftsverbindung | 4 | 0 |
+| `hgb-commercial-agency-offer-no-coverage` | Für die entgeltliche vorläufige Schutzmaßnahme ist keine Deckung vorhanden. | Die Pflicht zur unverzüglichen Antwort folgt aus der Geschäftsverbindung | 4 | 0 |
+| `hgb-commercial-agency-offer-cost-free-care` | Ohne Nachteil kann der Kaufmann die Ware vorläufig kostenlos schützen. | Die Pflicht zur unverzüglichen Antwort folgt aus der Geschäftsverbindung · Der Kaufmann muss die mitgesendeten Waren durch die bezeichnete Maßnahme einstweilen schützen | 3 | 0 |
+| `hgb-commercial-agency-offer-disadvantage` | Die vorläufige Maßnahme wäre trotz Kostendeckung mit einem Nachteil verbunden. | Die Pflicht zur unverzüglichen Antwort folgt aus der Geschäftsverbindung | 4 | 0 |
+| `hgb-commercial-agency-offer-no-co-shipment` | Der Antragsteller hat die Ware nicht mit dem Antrag gesendet. | Die Pflicht zur unverzüglichen Antwort folgt aus der Geschäftsverbindung | 4 | 0 |
+| `hgb-commercial-agency-offer-shipment-for-other-offer` | Die bezeichneten Waren wurden mit einem anderen Antrag gesendet. | Die Pflicht zur unverzüglichen Antwort folgt aus der Geschäftsverbindung | 4 | 0 |
+| `hgb-commercial-agency-offer-coverage-open` | Die Parteien können die Deckung der Schutzkosten noch nicht klären. | Die Pflicht zur unverzüglichen Antwort folgt aus der Geschäftsverbindung | 2 | 2 |
+| `hgb-commercial-agency-offer-protection-disputed` | Ob die Schutzmaßnahme den drohenden Schaden abwenden kann, ist streitig. | Die Pflicht zur unverzüglichen Antwort folgt aus der Geschäftsverbindung | 2 | 2 |
 
 ## Zeichnung und Vollmachtszusätze nach § 57 HGB
 

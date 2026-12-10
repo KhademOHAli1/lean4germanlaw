@@ -175,6 +175,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 361 legt bei verbleibendem Auslegungszweifel Maß, Gewicht, Währung, Zeitrechnung und Entfernungen nach dem Maßstab am Erfüllungsort aus. Die Regel verlangt einen Bezug zur geprüften Dimension und zu genau diesem Ort. [Quellenakte](../sources/hgb-packages/commercial-local-standards.json)
 
+§ 362 trennt die Antwortpflicht aus bestehender Geschäftsverbindung oder vorherigem konkretem Erbieten von der Annahmefiktion bei Schweigen. Der einstweilige Schutz mitgesendeter Waren und die Kostenlast bleiben für geeignete, gedeckte Maßnahmen ohne Nachteil auch bei Ablehnung prüfbar. [Quellenakte](../sources/hgb-packages/commercial-agency-offer.json)
+
 ## Aufrufe
 
 ```bash
