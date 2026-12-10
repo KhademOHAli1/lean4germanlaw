@@ -8,6 +8,7 @@ import GermanLegalLean.Statutes.HGB.BrokerFeesCases
 import GermanLegalLean.Statutes.HGB.BrokerDiaryCases
 import GermanLegalLean.Statutes.HGB.BrokerDiaryExtractCases
 import GermanLegalLean.Statutes.HGB.BrokerDiaryProductionCases
+import GermanLegalLean.Statutes.HGB.BrokerDiaryPenaltyCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -197,5 +198,27 @@ theorem section_102_order_date_controls_judicial_power :
 #print axioms section_102_order_date_controls_judicial_power
 
 end BrokerDiaryProduction
+
+section BrokerDiaryPenalty
+
+open BrokerDiaryPenalty
+open BrokerDiaryPenalty.Examples
+
+theorem section_103_negligence_and_economic_gain_affect_the_fine :
+    (negligent.withinOrdinaryFineRange 2501).established false ∧ (negligent.gainAllowsExceedingMaximum (some 2500)).established := by decide
+
+#print axioms section_103_negligence_and_economic_gain_affect_the_fine
+
+theorem section_103_destruction_requires_intent_and_unexpired_retention :
+    destroyed.earlyDestruction.established ∧ negligentDestruction.earlyDestruction.established false ∧ expired.earlyDestruction.established false := by decide
+
+#print axioms section_103_destruction_requires_intent_and_unexpired_retention
+
+theorem section_103_preservation_starts_before_the_formal_period :
+    destroyedInEntryYear.earlyDestruction.established ∧ destroyedAfterYearEnd.earlyDestruction.established := by decide
+
+#print axioms section_103_preservation_starts_before_the_formal_period
+
+end BrokerDiaryPenalty
 
 end GermanLegalLean.HGB.Verification

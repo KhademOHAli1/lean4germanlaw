@@ -365,3 +365,9 @@
 'GermanLegalLean.HGB.Verification.section_102_court_can_act_on_its_own_motion' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.Verification.section_102_order_date_controls_judicial_power' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_103_negligence_and_economic_gain_affect_the_fine' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_103_destruction_requires_intent_and_unexpired_retention' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_103_preservation_starts_before_the_formal_period' depends on axioms: [propext,
+ Quot.sound]

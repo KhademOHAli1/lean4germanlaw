@@ -153,6 +153,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 102 bildet die gerichtliche Befugnis zur Vorlegung des Tagebuchs im laufenden Rechtsstreit ab. Die Fälle unterscheiden den Erlasszeitpunkt vom späteren Beurteilungszeitpunkt. [Quellenakte](../sources/hgb-packages/broker-diary-production.json)
 
+§ 103 unterscheidet die unterlassene oder fehlerhafte Tagebuchführung von der vorzeitigen Vernichtung. Die Quellenakte belegt Schuldform, Bußgeldrahmen und die mögliche Überschreitung der Regelhöchstgrenze bei wirtschaftlichem Vorteil anhand des OWiG. [Quellenakte](../sources/hgb-packages/broker-diary-penalty.json)
+
 ## Aufrufe
 
 ```bash

@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-69 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 413 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 69 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 69 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+70 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 417 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 70 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 70 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 259 Beweisterme und 744 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1757 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 264 Beweisterme und 754 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1784 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 413 der 413 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 417 der 417 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 69 | 44 |
+| 1 · Handelsstand | 113 | 70 | 43 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -189,6 +189,55 @@ Für 413 der 413 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-broker-diary-extract-partial-source` | Die vorgelegten Tagebuchunterlagen sind lückenhaft. Ob eine zusätzliche Preiszeile darin belegt war, bleibt offen. | Die verlangende Partei hat Anspruch auf einen Auszug zum Geschäft · Der erteilte Auszug trägt die Unterschrift des Maklers | 0 | 2 |
 | `hgb-broker-diary-extract-diary-open` | Die Vollständigkeit des zugrunde gelegten Tagebuchbestands ist ungeklärt. | Die verlangende Partei hat Anspruch auf einen Auszug zum Geschäft · Der erteilte Auszug trägt die Unterschrift des Maklers | 0 | 2 |
 | `hgb-broker-diary-extract-insurance` | Der Auftrag bezog sich auf die Vermittlung eines Versicherungsvertrags. | — | 4 | 0 |
+
+## Ordnungswidrigkeiten wegen der Führung und Aufbewahrung des Maklertagebuchs nach § 103 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/broker-diary-penalty.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/BrokerDiaryPenaltyCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 103 | 4 | 4 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Ein einzelner Tatvorwurf wird am Prüfzeitpunkt mit festgestellter Maklerstellung und rechtswidrigem und vorwerfbarem Verhalten beurteilt. Beteiligung, Unterlassen durch Vertreter, Konkurrenz, Verjährung und das Bußgeldverfahren erfordern eigene Feststellungen.
+- Für die Vernichtung wird die frühere Tagebuchpflicht anhand des historischen Bestands geprüft. Vollständigkeit des Bestands und Zulässigkeit einer tatsächlich erhaltenen Ersatzwiedergabe sind gesonderte Tatsachenprämissen.
+- Die Berechnung verwendet volle Euro. Die Ahndung steht im Ermessen der zuständigen Stelle. Die konkrete Zumessung nach § 17 Abs. 3 OWiG und die Schätzung des tatbedingten Vorteils sind gesondert vorzunehmen. § 17 Abs. 4 OWiG erlaubt bei unzureichendem Höchstmaß dessen Überschreitung.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 100 (§ 100 Abs. 1 und 2 HGB, Tagebuchführung und entsprechende Aufbewahrung), § 104 (§ 104 HGB, Ausnahmen von der Tagebuchpflicht), § 257 (§ 257 Abs. 3 bis 5 HGB, Form, Dauer und Beginn der Aufbewahrung). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- OWiG § 1 (§ 1 Abs. 1 OWiG, rechtswidrige und vorwerfbare Handlung), § 4 (§ 4 Abs. 1 bis 3 OWiG, Tatzeitrecht und mildestes Gesetz), § 10 (§ 10 OWiG, Vorsatz und ausdrückliche Fahrlässigkeitsandrohung), § 17 (§ 17 Abs. 1 bis 4 OWiG, Mindestmaß, Fahrlässigkeit, Zumessung und wirtschaftlicher Vorteil). [Archiv](../sources/originals/owig-gii-xml-20261111215502/owig.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/owig_1968/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-broker-diary-penalty-intentional-omission` | Der Makler unterlässt die gebotene Tagebuchführung vorsätzlich. Geprüft werden 5.000 Euro. | Die schuldhafte Unterlassung der Tagebuchführung erfüllt den Tatbestand · Der geprüfte Eurobetrag liegt im gesetzlichen Regelbußgeldrahmen | 3 | 0 |
+| `hgb-broker-diary-penalty-above-regular-maximum` | Die vorsätzliche Unterlassung wird auf einen Regelbetrag von 5.001 Euro geprüft. | Die schuldhafte Unterlassung der Tagebuchführung erfüllt den Tatbestand | 4 | 0 |
+| `hgb-broker-diary-penalty-negligent-omission` | Der Makler versäumt die Führung fahrlässig. Geprüft werden 2.500 Euro. | Die schuldhafte Unterlassung der Tagebuchführung erfüllt den Tatbestand · Der geprüfte Eurobetrag liegt im gesetzlichen Regelbußgeldrahmen | 3 | 0 |
+| `hgb-broker-diary-penalty-above-negligence-limit` | Bei fahrlässiger Begehung werden 2.501 Euro als Regelbetrag geprüft. | Die schuldhafte Unterlassung der Tagebuchführung erfüllt den Tatbestand | 4 | 0 |
+| `hgb-broker-diary-penalty-below-minimum` | Der in Aussicht genommene Betrag beträgt vier Euro. | Die schuldhafte Unterlassung der Tagebuchführung erfüllt den Tatbestand | 4 | 0 |
+| `hgb-broker-diary-penalty-minimum` | Für den schuldhaften Verstoß wird der Mindestbetrag von fünf Euro geprüft. | Die schuldhafte Unterlassung der Tagebuchführung erfüllt den Tatbestand · Der geprüfte Eurobetrag liegt im gesetzlichen Regelbußgeldrahmen | 3 | 0 |
+| `hgb-broker-diary-penalty-gain-equals-ceiling` | Der aus der fahrlässigen Tat gezogene Vorteil erreicht das Regelhöchstmaß. | Die schuldhafte Unterlassung der Tagebuchführung erfüllt den Tatbestand · Der geprüfte Eurobetrag liegt im gesetzlichen Regelbußgeldrahmen · Ein wirtschaftlicher Vorteil kann eine Überschreitung des Regelhöchstmaßes tragen | 2 | 0 |
+| `hgb-broker-diary-penalty-gain-below-ceiling` | Das reguläre Höchstmaß übersteigt den festgestellten Vorteil um einen Euro. | Die schuldhafte Unterlassung der Tagebuchführung erfüllt den Tatbestand · Der geprüfte Eurobetrag liegt im gesetzlichen Regelbußgeldrahmen | 3 | 0 |
+| `hgb-broker-diary-penalty-no-fault` | Die fehlende Führung beruht weder auf Vorsatz noch auf Fahrlässigkeit. | — | 5 | 0 |
+| `hgb-broker-diary-penalty-no-blame` | Der Pflichtverstoß ist dem Handelnden nicht vorwerfbar. | — | 5 | 0 |
+| `hgb-broker-diary-penalty-diary-exists` | Der Makler führt das gebotene Tagebuch. | — | 5 | 0 |
+| `hgb-broker-diary-penalty-late-entry` | Der Makler hat die Geschäfte fahrlässig verspätet eingetragen. | Die schuldhaft dem § 100 Abs. 1 widersprechende Führung erfüllt den Tatbestand · Der geprüfte Eurobetrag liegt im gesetzlichen Regelbußgeldrahmen | 3 | 0 |
+| `hgb-broker-diary-penalty-missing-signature` | Die vorgeschriebene Tagesunterzeichnung unterbleibt vorsätzlich. | Die schuldhaft dem § 100 Abs. 1 widersprechende Führung erfüllt den Tatbestand · Der geprüfte Eurobetrag liegt im gesetzlichen Regelbußgeldrahmen | 3 | 0 |
+| `hgb-broker-diary-penalty-known-defect-with-incomplete-evidence` | Beim vorhandenen Eintrag fehlt vorsätzlich der Preis. Weitere Tagebuchunterlagen fehlen. | Die schuldhaft dem § 100 Abs. 1 widersprechende Führung erfüllt den Tatbestand · Der geprüfte Eurobetrag liegt im gesetzlichen Regelbußgeldrahmen | 3 | 0 |
+| `hgb-broker-diary-penalty-incomplete-signature-evidence` | Der Bestand ist lückenhaft. Ob der Makler überhaupt unterschrieben hat, ist offen. | — | 3 | 2 |
+| `hgb-broker-diary-penalty-orderly` | Das vorhandene Tagebuch genügt § 100 Abs. 1 HGB. | — | 5 | 0 |
+| `hgb-broker-diary-penalty-destruction-in-entry-year` | Das Tagebuch wird im Juni nach der letzten Eintragung vorsätzlich vernichtet. Der Vorfall wird zwei Tage später beurteilt. | Die vorsätzliche vorzeitige Vernichtung erfüllt den Tatbestand · Der geprüfte Eurobetrag liegt im gesetzlichen Regelbußgeldrahmen | 3 | 0 |
+| `hgb-broker-diary-penalty-destruction-after-year-end` | Der Makler vernichtet dasselbe Tagebuch am ersten Tag des formellen Fristlaufs. | Die vorsätzliche vorzeitige Vernichtung erfüllt den Tatbestand · Der geprüfte Eurobetrag liegt im gesetzlichen Regelbußgeldrahmen | 3 | 0 |
+| `hgb-broker-diary-penalty-intentional-destruction` | Am letzten noch aufbewahrungspflichtigen Tag wird das Tagebuch vorsätzlich vernichtet. | Die vorsätzliche vorzeitige Vernichtung erfüllt den Tatbestand · Der geprüfte Eurobetrag liegt im gesetzlichen Regelbußgeldrahmen | 3 | 0 |
+| `hgb-broker-diary-penalty-negligent-destruction` | Die vorzeitige Vernichtung geschieht fahrlässig. | — | 5 | 0 |
+| `hgb-broker-diary-penalty-after-expiry` | Der Makler vernichtet es nach Ablauf der gesetzlichen Aufbewahrungsfrist. | — | 5 | 0 |
+| `hgb-broker-diary-penalty-lawful-replacement` | Nach zulässiger vollständiger Ersatzaufbewahrung wird der ursprüngliche Träger beseitigt. | — | 5 | 0 |
+| `hgb-broker-diary-penalty-external-destruction` | Das Tagebuch wurde ohne Vernichtungshandlung des Maklers zerstört. | — | 5 | 0 |
+| `hgb-broker-diary-penalty-uncertain-time` | Der Zeitpunkt der Vernichtung ist ungeklärt. | — | 3 | 2 |
+| `hgb-broker-diary-penalty-uncertain-penalty-version` | Bei einer späteren Vernichtung ist die nach Tatzeit und zwischenzeitlichen Änderungen anwendbare Bußgeldvorschrift ungeklärt. | — | 3 | 2 |
+| `hgb-broker-diary-penalty-uncertain-retention` | Die letzte Eintragung ist angesichts lückenhafter Tagebuchunterlagen ungeklärt. | — | 3 | 2 |
+| `hgb-broker-diary-penalty-uncertain-fault` | Der subjektive Tatbestand der fehlenden Tagebuchführung ist ungeklärt. | — | 2 | 3 |
 
 ## Gerichtliche Vorlegung des Maklertagebuchs nach § 102 HGB
 
