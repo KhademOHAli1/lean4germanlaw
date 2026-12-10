@@ -151,6 +151,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 87c prüft den Abrechnungsturnus und beide Zeitgrenzen, den Buchauszug je Geschäft, die Mitteilung wesentlicher Umstände und die Einsicht in erforderliche Unterlagen. Eigene Regeln bilden die Wahl des Einsichtswegs und den Schutz vor vertraglichen Einschränkungen ab. [Quellenakte](../sources/hgb-packages/agent-commission-accounts.json)
 
+§ 87d verbindet die konkret entstandene Aufwendung im regelmäßigen Betrieb mit der einschlägigen Handelsübung. [Quellenakte](../sources/hgb-packages/agent-ordinary-expenses.json)
+
 ## Aufrufe
 
 ```bash

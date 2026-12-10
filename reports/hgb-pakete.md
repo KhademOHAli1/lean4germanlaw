@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-68 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 448 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 68 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 68 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+69 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 449 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 69 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 69 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 286 Beweisterme und 741 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1776 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 287 Beweisterme und 742 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1783 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 448 der 448 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 449 der 449 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 68 | 45 |
+| 1 · Handelsstand | 113 | 69 | 44 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -379,6 +379,28 @@ Für 448 der 448 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-agent-duties-waive-efforts` | Eine Vertragsklausel soll die Pflicht zur Vermittlungsbemühung ausschließen. | Die vertragsgemäßen Bemühungen sind belegt · Die Tätigkeit wahrt das Interesse des Unternehmers · Eine geschuldete erforderliche Nachricht ist dem Unternehmer zugegangen · Die einzelne Geschäftsvermittlung oder der Abschluss wurde unverzüglich mitgeteilt · Der Handelsvertreter hat die Sorgfalt eines ordentlichen Kaufmanns gewahrt · Die abweichende Vereinbarung ist nach Absatz 4 unwirksam | 0 | 0 |
 | `hgb-agent-duties-care-clause` | Die Abrede betrifft ausschließlich Absatz 3. | Die vertragsgemäßen Bemühungen sind belegt · Die Tätigkeit wahrt das Interesse des Unternehmers · Eine geschuldete erforderliche Nachricht ist dem Unternehmer zugegangen · Die einzelne Geschäftsvermittlung oder der Abschluss wurde unverzüglich mitgeteilt · Der Handelsvertreter hat die Sorgfalt eines ordentlichen Kaufmanns gewahrt | 1 | 0 |
 | `hgb-agent-duties-no-relationship` | Es liegt nur ein Einzelauftrag vor. | — | 6 | 0 |
+
+## Ersatz regelmäßiger Aufwendungen nach § 87d HGB
+
+[Quellenzuordnung](../sources/hgb-packages/agent-ordinary-expenses.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/AgentOrdinaryExpensesCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 87d | 1 | 1 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Das Modell prüft den gesetzlichen Erstattungsgrund für konkret entstandene laufende Aufwendungen. Ein vertragliches Ersatzversprechen, ein Anspruch für außergewöhnlichen Aufwand und die Höhe eines Anspruchs bedürfen einer eigenen Grundlage.
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-agent-ordinary-expenses-covered` | Eine laufende betriebliche Aufwendung aus dem Vertretervertrag ist angefallen. Der einschlägige Handelsverkehr sieht ihren Ersatz vor. | Handelsüblicher Ersatz dieser regulär entstandenen Aufwendung kann verlangt werden | 0 | 0 |
+| `hgb-agent-ordinary-expenses-not-customary` | Die Vertreter dieser Branche tragen diese Kosten üblicherweise selbst. | — | 1 | 0 |
+| `hgb-agent-ordinary-expenses-outside-business` | Der Unternehmer beauftragt eine einmalige Sondermaßnahme außerhalb des laufenden Vertreterbetriebs. | — | 1 | 0 |
+| `hgb-agent-ordinary-expenses-not-incurred` | Die geplante Aufwendung wurde nicht getätigt. | — | 1 | 0 |
+| `hgb-agent-ordinary-expenses-unrelated` | Der Vertreter hat den Aufwand für einen anderen Unternehmer getragen. | — | 1 | 0 |
+| `hgb-agent-ordinary-expenses-unknown-custom` | Zur Branchenübung liegen noch keine ausreichenden Belege vor. | — | 0 | 1 |
+| `hgb-agent-ordinary-expenses-future-expense` | Die Aufwendung fällt erst nach dem Stichtag an. | — | 1 | 0 |
 
 ## Land- und Forstwirtschaft und Nebengewerbe nach § 3 HGB
 

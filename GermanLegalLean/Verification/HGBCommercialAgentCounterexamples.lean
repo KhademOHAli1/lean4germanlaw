@@ -7,6 +7,7 @@ import GermanLegalLean.Statutes.HGB.AgentCommissionEntitlementCases
 import GermanLegalLean.Statutes.HGB.AgentCommissionAccrualCases
 import GermanLegalLean.Statutes.HGB.AgentCommissionAmountCases
 import GermanLegalLean.Statutes.HGB.AgentCommissionAccountsCases
+import GermanLegalLean.Statutes.HGB.AgentOrdinaryExpensesCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -192,3 +193,23 @@ theorem extract_request_and_inspector_choice_are_distinct :
 #print axioms extract_request_and_inspector_choice_are_distinct
 
 end GermanLegalLean.HGB.AgentCommissionAccountsCountercheck
+
+namespace GermanLegalLean.HGB.Verification
+
+section AgentOrdinaryExpenses
+
+open AgentOrdinaryExpenses.Examples
+
+theorem section_87d_trade_usage_does_not_replace_scope :
+    outsideBusiness.ordinaryReimbursement.established false ∧ unrelated.ordinaryReimbursement.established false := by decide
+
+#print axioms section_87d_trade_usage_does_not_replace_scope
+
+theorem section_87d_trade_usage_does_not_establish_a_future_expense :
+    futureExpense.ordinaryReimbursement.established false ∧ covered.ordinaryReimbursement.established := by decide
+
+#print axioms section_87d_trade_usage_does_not_establish_a_future_expense
+
+end AgentOrdinaryExpenses
+
+end GermanLegalLean.HGB.Verification

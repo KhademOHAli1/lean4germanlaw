@@ -353,3 +353,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.AgentCommissionAccountsCountercheck.extract_request_and_inspector_choice_are_distinct' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_87d_trade_usage_does_not_replace_scope' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_87d_trade_usage_does_not_establish_a_future_expense' depends on axioms: [propext,
+ Quot.sound]
