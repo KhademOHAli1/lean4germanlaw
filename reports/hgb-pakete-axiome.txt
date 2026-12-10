@@ -2351,6 +2351,20 @@ gllRule GermanLegalLean.HGB.StorageDepositorDuties.Review.properConsumerNotice :
 gllRule GermanLegalLean.HGB.StorageDepositorDuties.Review.properDetailedNotice : Unit
 gllRule GermanLegalLean.HGB.StorageDepositorDuties.Review.requiredConsumerNotice : Unit
 gllRule GermanLegalLean.HGB.StorageDepositorDuties.Review.requiredDetailedNotice : Unit
+gllRule GermanLegalLean.HGB.StorageGoodsPreservation.Deterioration.correctRecipient : Unit
+gllRule GermanLegalLean.HGB.StorageGoodsPreservation.Deterioration.triggersAction : Unit
+gllRule GermanLegalLean.HGB.StorageGoodsPreservation.Directions.appropriateMeasuresTaken : Unit
+gllRule GermanLegalLean.HGB.StorageGoodsPreservation.Directions.complies : Unit
+gllRule GermanLegalLean.HGB.StorageGoodsPreservation.Directions.mustTakeMeasures : Unit
+gllRule GermanLegalLean.HGB.StorageGoodsPreservation.Maintenance.warehouseMayAct : Unit
+gllRule GermanLegalLean.HGB.StorageGoodsPreservation.Maintenance.warehouseMustAct : Unit
+gllRule GermanLegalLean.HGB.StorageGoodsPreservation.Sale.auctionNotified : Unit
+gllRule GermanLegalLean.HGB.StorageGoodsPreservation.Sale.completionNotified : Unit
+gllRule GermanLegalLean.HGB.StorageGoodsPreservation.Sale.complies : Unit
+gllRule GermanLegalLean.HGB.StorageGoodsPreservation.Sale.entitled : Unit
+gllRule GermanLegalLean.HGB.StorageGoodsPreservation.Sale.methodSatisfies373 : Unit
+gllRule GermanLegalLean.HGB.StorageGoodsPreservation.Sale.warnsCorrectly : Unit
+gllRule GermanLegalLean.HGB.StorageGoodsPreservation.Visit.mustBeAllowed : Unit
 gllRule GermanLegalLean.HGB.StorageGoodsReceipt.Notice.complies : Unit
 gllRule GermanLegalLean.HGB.StorageGoodsReceipt.Receipt.dutiesTriggered : Unit
 gllRule GermanLegalLean.HGB.StorageGoodsReceipt.Safeguards.complies : Unit
@@ -2363,11 +2377,6 @@ gllRule GermanLegalLean.HGB.StoragePooling.Pool.mayMix : Unit
 gllRule GermanLegalLean.HGB.StoragePooling.Pool.ownerShare : Unit
 gllRule GermanLegalLean.HGB.StoragePooling.Pool.recordedDeposits : Unit
 gllRule GermanLegalLean.HGB.StoragePooling.Pool.recordedParty : Unit
-gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PenaltyReview.mayImpose : Unit
-gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.cessation : Unit
-gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.damagesPreserved : Unit
-gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.ProhibitionOrder.mayProceed : Unit
-gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.Use.unlawful : Unit
 gllProof
   GermanLegalLean.HGB.RegisteredMerchant.Examples.deletion_requires_the_matching_application_and_continued_small_trade : Unit
 gllProof
@@ -2398,20 +2407,23 @@ gllProof
 gllProof
   GermanLegalLean.HGB.StorageDepositorDuties.Examples.role_determines_preparation_and_consumer_warning_duties : Unit
 gllProof
+  GermanLegalLean.HGB.StorageGoodsPreservation.Examples.business_hours_and_purpose_bound_the_depositors_access : Unit
+gllProof
+  GermanLegalLean.HGB.StorageGoodsPreservation.Examples.lack_of_timely_directions_requires_objectively_appropriate_measures : Unit
+gllProof
+  GermanLegalLean.HGB.StorageGoodsPreservation.Examples.necessary_maintenance_is_permitted_and_required_for_pooled_goods : Unit
+gllProof
+  GermanLegalLean.HGB.StorageGoodsPreservation.Examples.post_receipt_changes_require_notice_to_the_proper_recipient_and_request_for_instructions : Unit
+gllProof
+  GermanLegalLean.HGB.StorageGoodsPreservation.Examples.sale_requires_justified_intervention_prescribed_method_and_notices : Unit
+gllProof GermanLegalLean.HGB.StorageGoodsPreservation.Examples.urgency_and_private_sale_are_bounded_exceptions : Unit
+gllProof
   GermanLegalLean.HGB.StorageGoodsReceipt.Examples.rights_preservation_and_notice_are_distinct_and_cumulative : Unit
 gllProof GermanLegalLean.HGB.StorageGoodsReceipt.Examples.section_470_requires_sent_goods_apparent_at_receipt : Unit
 gllProof GermanLegalLean.HGB.StoragePooling.Examples.delivery_permission_is_limited_to_due_share_of_depositor : Unit
 gllProof GermanLegalLean.HGB.StoragePooling.Examples.homogeneous_and_fungible_lots_require_every_express_consent : Unit
 gllProof
   GermanLegalLean.HGB.StoragePooling.Examples.ownership_starts_at_deposit_and_uses_ownership_not_depositor_identity : Unit
-gllProof
-  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.civil_claim_needs_direct_impact_and_is_independent_of_register_enforcement : Unit
-gllProof
-  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.independent_damages_can_remain_without_a_cessation_claim : Unit
-gllProof
-  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.penalty_requires_effective_notice_resolution_of_objection_and_later_misuse : Unit
-gllProof
-  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.register_court_may_proceed_against_firm_use_without_entitlement : Unit
 'GermanLegalLean.HGB.RegisteredMerchant.Assessment.commercialBusiness' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.RegisteredMerchant.Assessment.deletionAvailable' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.RegisteredMerchant.Assessment.merchant' depends on axioms: [propext, Quot.sound]
@@ -2506,6 +2518,33 @@ gllProof
 'GermanLegalLean.HGB.StorageDepositorDuties.Review.properDetailedNotice' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.StorageDepositorDuties.Review.requiredConsumerNotice' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.StorageDepositorDuties.Review.requiredDetailedNotice' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageGoodsPreservation.Deterioration.correctRecipient' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageGoodsPreservation.Deterioration.triggersAction' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageGoodsPreservation.Directions.appropriateMeasuresTaken' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StorageGoodsPreservation.Directions.complies' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageGoodsPreservation.Directions.mustTakeMeasures' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageGoodsPreservation.Examples.business_hours_and_purpose_bound_the_depositors_access' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StorageGoodsPreservation.Examples.lack_of_timely_directions_requires_objectively_appropriate_measures' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StorageGoodsPreservation.Examples.necessary_maintenance_is_permitted_and_required_for_pooled_goods' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StorageGoodsPreservation.Examples.post_receipt_changes_require_notice_to_the_proper_recipient_and_request_for_instructions' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StorageGoodsPreservation.Examples.sale_requires_justified_intervention_prescribed_method_and_notices' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StorageGoodsPreservation.Examples.urgency_and_private_sale_are_bounded_exceptions' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StorageGoodsPreservation.Maintenance.warehouseMayAct' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageGoodsPreservation.Maintenance.warehouseMustAct' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageGoodsPreservation.Sale.auctionNotified' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageGoodsPreservation.Sale.completionNotified' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageGoodsPreservation.Sale.complies' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageGoodsPreservation.Sale.entitled' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageGoodsPreservation.Sale.methodSatisfies373' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageGoodsPreservation.Sale.warnsCorrectly' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageGoodsPreservation.Visit.mustBeAllowed' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.StorageGoodsReceipt.Examples.rights_preservation_and_notice_are_distinct_and_cumulative' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.StorageGoodsReceipt.Examples.section_470_requires_sent_goods_apparent_at_receipt' depends on axioms: [propext,
@@ -2529,6 +2568,19 @@ gllProof
 'GermanLegalLean.HGB.StoragePooling.Pool.ownerShare' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.StoragePooling.Pool.recordedDeposits' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.StoragePooling.Pool.recordedParty' depends on axioms: [propext, Quot.sound]
+gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PenaltyReview.mayImpose : Unit
+gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.cessation : Unit
+gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.damagesPreserved : Unit
+gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.ProhibitionOrder.mayProceed : Unit
+gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.Use.unlawful : Unit
+gllProof
+  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.civil_claim_needs_direct_impact_and_is_independent_of_register_enforcement : Unit
+gllProof
+  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.independent_damages_can_remain_without_a_cessation_claim : Unit
+gllProof
+  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.penalty_requires_effective_notice_resolution_of_objection_and_later_misuse : Unit
+gllProof
+  GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.register_court_may_proceed_against_firm_use_without_entitlement : Unit
 'GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.civil_claim_needs_direct_impact_and_is_independent_of_register_enforcement' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.independent_damages_can_remain_without_a_cessation_claim' depends on axioms: [propext,

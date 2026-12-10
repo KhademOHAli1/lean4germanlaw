@@ -143,6 +143,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 470 prüft die Sicherung von Ansprüchen und Beweisen sowie die unverzügliche Nachricht an den Einlagerer bei erkennbaren Empfangsschäden oder -mängeln. [Quellenakte](../sources/hgb-packages/storage-goods-receipt.json)
 
+§ 471 ordnet den Zugang des Einlagerers, erforderliche Erhaltungsarbeiten, Anzeige und Weisungsanfrage sowie die Maßnahmen bei ausbleibender Weisung. Der Selbsthilfeverkauf berücksichtigt Verhältnismäßigkeit, zulässige Verkaufswege und die richtigen Empfänger. [Quellenakte](../sources/hgb-packages/storage-goods-preservation.json)
+
 ## Aufrufe
 
 ```bash

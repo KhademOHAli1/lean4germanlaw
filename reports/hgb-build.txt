@@ -176,3 +176,5 @@ Prüfdatum 2026-12-10. § 468 HGB. Der inkrementelle Prüflauf bestätigt 62 Nor
 Prüfdatum 2026-12-10. § 469 HGB. Der inkrementelle Prüflauf bestätigt 63 Normpakete, 239 Lean-Nachweise, 1660 ausgeführte Fälle und 172 gesonderte Gegenproben. Alle inventarisierten Aussagen haben gestützte und widerlegte Fallbefunde. Das Paket enthält offene Fallbefunde.
 
 Prüfdatum 2026-12-10. § 470 HGB. Der inkrementelle Prüflauf bestätigt 64 Normpakete, 241 Lean-Nachweise, 1672 ausgeführte Fälle und 174 gesonderte Gegenproben. Alle inventarisierten Aussagen haben gestützte und widerlegte Fallbefunde. Das Paket enthält offene Fallbefunde.
+
+Prüfdatum 2026-12-10. § 471 HGB. Der inkrementelle Prüflauf bestätigt 65 Normpakete, 247 Lean-Nachweise, 1699 ausgeführte Fälle und 177 gesonderte Gegenproben. Alle inventarisierten Aussagen haben gestützte und widerlegte Fallbefunde. Das Paket enthält offene Fallbefunde.
