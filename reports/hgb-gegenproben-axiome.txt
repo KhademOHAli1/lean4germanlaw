@@ -264,3 +264,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_thirty_seven_a_individual_penalty_cannot_exceed_five_thousand_euros' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_forty_eight_registration_alone_does_not_grant_procuration' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_forty_eight_a_procurist_cannot_grant_procuration_merely_as_procurist' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_forty_eight_collective_grant_does_not_establish_individual_procuration' depends on axioms: [propext,
+ Quot.sound]

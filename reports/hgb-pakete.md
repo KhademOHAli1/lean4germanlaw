@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-48 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 356 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 48 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 48 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+49 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 359 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 49 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 49 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 187 Beweisterme und 601 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1363 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 190 Beweisterme und 610 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1384 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 356 der 356 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 359 der 359 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 48 | 66 |
+| 1 · Handelsstand | 114 | 49 | 65 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -2427,6 +2427,49 @@ Für 356 der 356 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-partner-admission-limited-partner-separate-liability` | Trotz Enthaftung als früherer Inhaber besteht eine unabhängig begründete Kommanditistenhaftung. | Die gesondert begründete Kommanditistenhaftung besteht fort | 0 | 0 |
 | `hgb-partner-admission-no-separate-limited-partner-liability` | Nach den einschlägigen Kommanditistenregeln besteht keine gesonderte Haftung. | — | 1 | 0 |
 | `hgb-partner-admission-separate-liability-facts-unproved` | Die Voraussetzungen einer eigenständigen Kommanditistenhaftung sind noch ungeklärt. | — | 0 | 1 |
+
+## Erteilung von Einzelprokura und Gesamtprokura nach § 48 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/procuration-grant.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/ProcurationGrantCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 48 | 3 | 3 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die wirksame gesetzliche Vertretungsbefugnis und Bestellbarkeit der bezeichneten Personen sind Sachverhaltsprämissen.
+- Die Prüfung erfasst die ausdrückliche Einzel- und Gesamtprokura. Die Wirksamkeit eines konkreten Vertretungsgeschäfts, besondere gemischte Vertretungsformen und die Beteiligung verschiedener Organe folgen den jeweiligen Rechtsgrundlagen.
+- Umfang, Erlöschen und Registeranmeldung der Prokura werden in den folgenden Normpaketen geprüft.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 1 (§ 1 Abs. 1 HGB, Kaufmann kraft Betriebs eines Handelsgewerbes), § 52 (§ 52 Abs. 2 HGB, fehlende Übertragbarkeit der Prokura), § 53 (§ 53 Abs. 1 HGB, eigenständige Pflicht zur Registeranmeldung). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 130 (§ 130 Abs. 1 BGB, Wirksamwerden gegenüber Abwesenden), § 167 (§ 167 Abs. 1 BGB, Adressaten der Vollmachterteilung). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-procuration-grant-owner` | Der Kaufmann erteilt ausdrücklich Einzelprokura. | Die erklärende Person ist zur Prokuraerteilung befugt · Die Prokura wurde ausdrücklich und wirksam erteilt · Die bezeichnete Prokuristin ist einzeln bestellt | 1 | 0 |
+| `hgb-procuration-grant-statutory-representative` | Die hierzu befugte gesetzliche Vertreterin des Inhabers erteilt Prokura. | Die erklärende Person ist zur Prokuraerteilung befugt · Die Prokura wurde ausdrücklich und wirksam erteilt · Die bezeichnete Prokuristin ist einzeln bestellt | 1 | 0 |
+| `hgb-procuration-grant-different-owner` | Ein anderer Kaufmann erklärt die Prokuraerteilung für das bezeichnete Handelsgeschäft. | — | 4 | 0 |
+| `hgb-procuration-grant-other-principal` | Die gesetzliche Vertretung betrifft den Inhaber eines anderen Geschäfts. | — | 4 | 0 |
+| `hgb-procuration-grant-authority-insufficient` | Die gesetzliche Vertreterin darf diese Prokura nicht erteilen. | — | 4 | 0 |
+| `hgb-procuration-grant-authority-open` | Der Umfang der gesetzlichen Vertretungsbefugnis ist ungeklärt. | — | 1 | 3 |
+| `hgb-procuration-grant-contractual-representative` | Ein bereits bestellter Prokurist will selbst Prokura erteilen. | — | 4 | 0 |
+| `hgb-procuration-grant-not-a-merchant` | Der Unternehmensträger ist kein Kaufmann. | — | 4 | 0 |
+| `hgb-procuration-grant-declared-to-third-party` | Der Inhaber erklärt die Prokura gegenüber dem Dritten, dem gegenüber die Vertretung stattfinden soll. | Die erklärende Person ist zur Prokuraerteilung befugt · Die Prokura wurde ausdrücklich und wirksam erteilt · Die bezeichnete Prokuristin ist einzeln bestellt | 1 | 0 |
+| `hgb-procuration-grant-unrelated-recipient` | Die Erklärung geht nur einer unbeteiligten Person zu. | Die erklärende Person ist zur Prokuraerteilung befugt | 3 | 0 |
+| `hgb-procuration-grant-tacit` | Der Inhaber duldet Vertretungshandlungen, eine ausdrückliche Erteilung liegt nicht vor. | Die erklärende Person ist zur Prokuraerteilung befugt | 3 | 0 |
+| `hgb-procuration-grant-registration-only` | Es ist nur ein Registereintrag ohne ausdrückliche Erteilung belegt. | Die erklärende Person ist zur Prokuraerteilung befugt | 3 | 0 |
+| `hgb-procuration-grant-general-authority` | Der Inhaber erklärt lediglich die Erteilung einer allgemeinen Handlungsvollmacht. | Die erklärende Person ist zur Prokuraerteilung befugt | 3 | 0 |
+| `hgb-procuration-grant-not-communicated` | Eine vorgesehene Erklärung ist nicht zugegangen. | Die erklärende Person ist zur Prokuraerteilung befugt | 3 | 0 |
+| `hgb-procuration-grant-future-communication` | Die ausdrückliche Erklärung geht erst nach dem Stichtag zu. | Die erklärende Person ist zur Prokuraerteilung befugt | 3 | 0 |
+| `hgb-procuration-grant-collective-grant` | Der Kaufmann bestellt zwei verschiedene Personen ausdrücklich gemeinschaftlich. | Die erklärende Person ist zur Prokuraerteilung befugt · Die Prokura wurde ausdrücklich und wirksam erteilt · Die bezeichneten Personen haben Gesamtprokura erhalten | 1 | 0 |
+| `hgb-procuration-grant-only-one-grantee` | Die als gemeinschaftlich bezeichnete Erteilung erfasst nur eine Person. | Die erklärende Person ist zur Prokuraerteilung befugt | 3 | 0 |
+| `hgb-procuration-grant-same-name-repeated` | Die Erklärung nennt zweimal dieselbe Person als gemeinschaftlich bestellt. | Die erklärende Person ist zur Prokuraerteilung befugt | 3 | 0 |
+| `hgb-procuration-grant-owner-in-list` | Die gemeinsam zu bestellende Gruppe bezeichnet den Inhaber selbst als Prokuristen. | Die erklärende Person ist zur Prokuraerteilung befugt | 3 | 0 |
+| `hgb-procuration-grant-grantee-ineligible` | Die bestellten Personen erfüllen eine gesetzliche Voraussetzung für die Bestellung nicht. | Die erklärende Person ist zur Prokuraerteilung befugt | 3 | 0 |
+| `hgb-procuration-grant-mode-unresolved` | Ob die Erklärung Einzel- oder Gesamtprokura erteilt, bleibt offen. | Die erklärende Person ist zur Prokuraerteilung befugt | 0 | 3 |
 
 ## Öffentliche Zustellung an juristische Personen nach § 15a HGB
 

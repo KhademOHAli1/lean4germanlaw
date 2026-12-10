@@ -107,6 +107,10 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 37a prüft die Pflichtangaben in adressierten Geschäftsbriefen auf Papier und in elektronischen Textformen. Die Fallprüfung unterscheidet den Vordruck im laufenden Geschäft, den Bestellschein und die entsprechende Anwendung auf juristische Personen nach § 33. Bei Pflichtverletzungen prüft sie die Voraussetzungen der Zwangsgeldfestsetzung und die Höchstgrenze von 5.000 Euro. [Quellenakte](../sources/hgb-packages/business-letters.json) · [BGBl. I 1998 S. 1474](../sources/originals/bgbl-1998-i-38-s1474/bgbl1_1998_38.pdf) · [BGBl. I 2006 S. 2553](../sources/originals/bgbl-2006-i-52-s2553/bgbl106s2553nd.pdf)
 
+## Prokura und Handlungsvollmacht
+
+§ 48 prüft den Kaufmann und den für ihn befugten gesetzlichen Vertreter, die ausdrückliche und zugegangene Erklärung sowie die Bestellung mehrerer verschiedener Personen zur Gesamtprokura. Die Fallprüfung unterscheidet den materiellen Erteilungsakt, die Registereintragung und die Handlungsvollmacht. [Quellenakte](../sources/hgb-packages/procuration-grant.json) · [§ 48 HGB](https://www.gesetze-im-internet.de/hgb/__48.html)
+
 ## Aufrufe
 
 ```bash

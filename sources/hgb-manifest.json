@@ -16,7 +16,8 @@
   "countercheckFiles": [
     "GermanLegalLean/Verification/HGBMerchantCounterexamples.lean",
     "GermanLegalLean/Verification/HGBRegisterCounterexamples.lean",
-    "GermanLegalLean/Verification/HGBFirmCounterexamples.lean"
+    "GermanLegalLean/Verification/HGBFirmCounterexamples.lean",
+    "GermanLegalLean/Verification/HGBProcurationCounterexamples.lean"
   ],
   "comparison": {
     "id": "hgb-gii-xml-20261209-215502",
