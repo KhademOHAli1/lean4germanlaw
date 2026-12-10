@@ -2575,6 +2575,17 @@ gllRule GermanLegalLean.HGB.StorageInsurance.Review.mayPlaceWithThirdParty : Uni
 gllRule GermanLegalLean.HGB.StorageLiability.Review.liable : Unit
 gllRule GermanLegalLean.HGB.StorageLiability.Review.liableDuringAuthorizedThirdPartyStorage : Unit
 gllRule GermanLegalLean.HGB.StorageLiability.Review.withinCustody : Unit
+gllRule GermanLegalLean.HGB.StorageLimitation.Assertion.episode : Unit
+gllRule GermanLegalLean.HGB.StorageLimitation.Assertion.relevant : Unit
+gllRule GermanLegalLean.HGB.StorageLimitation.OrdinaryStart.day : Unit
+gllRule GermanLegalLean.HGB.StorageLimitation.Review.boundary : Unit
+gllRule GermanLegalLean.HGB.StorageLimitation.Review.episodes : Unit
+gllRule GermanLegalLean.HGB.StorageLimitation.Review.expired : Unit
+gllRule GermanLegalLean.HGB.StorageLimitation.Review.inScope : Unit
+gllRule GermanLegalLean.HGB.StorageLimitation.Review.lossNoticeStarts : Unit
+gllRule GermanLegalLean.HGB.StorageLimitation.Review.periodMonths : Unit
+gllRule GermanLegalLean.HGB.StorageLimitation.Review.trigger : Unit
+gllRule GermanLegalLean.HGB.StorageLimitation.Variation.effective : Unit
 gllRule GermanLegalLean.HGB.StoragePooling.Delivery.mayDeliverWithoutAdditionalConsent : Unit
 gllRule GermanLegalLean.HGB.StoragePooling.Lot.matches : Unit
 gllRule GermanLegalLean.HGB.StoragePooling.Pool.coowner : Unit
@@ -2597,6 +2608,10 @@ gllProof GermanLegalLean.HGB.StorageInsurance.Examples.third_party_requires_prio
 gllProof
   GermanLegalLean.HGB.StorageLiability.Examples.authorization_neither_discharges_keeper_nor_removes_standard_of_care : Unit
 gllProof GermanLegalLean.HGB.StorageLiability.Examples.loss_or_damage_must_arise_in_custody_and_be_avoidable : Unit
+gllProof GermanLegalLean.HGB.StorageLimitation.Examples.anchor_and_fault_select_calendar_duration : Unit
+gllProof GermanLegalLean.HGB.StorageLimitation.Examples.loss_requires_notice_to_correct_recipient : Unit
+gllProof GermanLegalLean.HGB.StorageLimitation.Examples.only_individually_bargained_change_for_loss : Unit
+gllProof GermanLegalLean.HGB.StorageLimitation.Examples.written_assertion_is_separately_required_for_suspension : Unit
 gllProof GermanLegalLean.HGB.StoragePooling.Examples.delivery_permission_is_limited_to_due_share_of_depositor : Unit
 gllProof GermanLegalLean.HGB.StoragePooling.Examples.homogeneous_and_fungible_lots_require_every_express_consent : Unit
 gllProof
@@ -2636,6 +2651,25 @@ gllProof
 'GermanLegalLean.HGB.StorageLiability.Review.liableDuringAuthorizedThirdPartyStorage' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.StorageLiability.Review.withinCustody' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageLimitation.Assertion.episode' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageLimitation.Assertion.relevant' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageLimitation.Examples.anchor_and_fault_select_calendar_duration' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StorageLimitation.Examples.loss_requires_notice_to_correct_recipient' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StorageLimitation.Examples.only_individually_bargained_change_for_loss' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StorageLimitation.Examples.written_assertion_is_separately_required_for_suspension' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StorageLimitation.OrdinaryStart.day' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageLimitation.Review.boundary' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageLimitation.Review.episodes' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageLimitation.Review.expired' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageLimitation.Review.inScope' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageLimitation.Review.lossNoticeStarts' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageLimitation.Review.periodMonths' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageLimitation.Review.trigger' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageLimitation.Variation.effective' does not depend on any axioms
 'GermanLegalLean.HGB.StoragePooling.Delivery.mayDeliverWithoutAdditionalConsent' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.StoragePooling.Examples.delivery_permission_is_limited_to_due_share_of_depositor' depends on axioms: [propext,

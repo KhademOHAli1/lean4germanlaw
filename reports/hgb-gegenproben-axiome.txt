@@ -368,3 +368,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.Storage475.keeper_still_liable_after_authorized_placement_with_third_party' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.Storage475a.no_total_loss_clock_on_notice_to_previous_depositor' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.Storage475a.qualified_fault_survives_the_expiry_of_the_ordinary_year' depends on axioms: [propext,
+ Quot.sound]

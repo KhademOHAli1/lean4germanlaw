@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-69 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 425 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 69 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 69 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+70 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 427 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 70 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 70 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 257 Beweisterme und 759 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1738 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 261 Beweisterme und 770 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1754 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 425 der 425 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 427 der 427 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 9 | 141 |
+| 4 · Handelsgeschäfte | 150 | 10 | 140 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -3483,6 +3483,47 @@ Für 425 der 425 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-storage-liability-other-customer` | Die gestattete Drittlagerung betrifft einen anderen Einlagerer. | Der Lagerhalter haftet für diesen Obhutsschaden | 1 | 0 |
 | `hgb-storage-liability-unauthorized-outsourcing` | Der Lagerhalter hat ohne ausdrückliche Gestattung ausgelagert. | Der Lagerhalter haftet für diesen Obhutsschaden | 1 | 0 |
 | `hgb-storage-liability-unavoidable-third-party-loss` | Der Dritte konnte den eingetretenen Schaden auch bei kaufmännischer Sorgfalt nicht abwenden. | — | 2 | 0 |
+
+## Verjährung von Ansprüchen aus der Lagerung nach § 475a HGB
+
+[Quellenzuordnung](../sources/hgb-packages/storage-limitation.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/StorageLimitationCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 475a | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Mitteilung, Kenntnis des Rückgriffsgläubigers und fristrelevante Zeitgrenzen sind als rechtlich eingeordnete Tatsachen Eingabe. Bei laufender Hemmung oder unvollständiger Fristgeschichte kann der Ablauf offen bleiben.
+- Hemmung durch Textform bezieht sich auf den ersten einschlägigen Ersatzanspruch desselben Anspruchstellers. Weitere Gründe, die Orte für die Feiertagsprüfung und abweichende wirksame Vereinbarungen werden als Eingaben erfasst.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 439 (§ 439 Abs. 1 HGB, Dauer von einem oder drei Jahren), § 435 (§ 435 HGB, gleichstehendes Verschulden). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 187 (§ 187 Abs. 1 BGB, Ereignis während eines Tages), § 188 (§ 188 Abs. 2 BGB, Kalenderfrist), § 193 (§ 193 BGB, nächster Werktag am Ort), § 209 (§ 209 BGB, Nichtmitrechnung der Hemmungszeit). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- Entwurf eines Gesetzes zur Neuregelung des Fracht-, Speditions- und Lagerrechts, S. 122. [Archiv](../sources/originals/bt-drs-13-8445/1308445.pdf) · [Bundestag](https://dserver.bundestag.de/btd/13/084/1308445.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-storage-limitation-last-day` | Ein Jahr nach Auslieferung läuft die Frist am Prüfungstag noch. | — | 2 | 0 |
+| `hgb-storage-limitation-expired` | Seit Ablauf des Auslieferungstags ist mehr als ein Jahr vergangen. | Die nach § 439 HGB entsprechend berechnete Verjährungsfrist ist abgelaufen | 1 | 0 |
+| `hgb-storage-limitation-qualified-fault` | Bei qualifiziertem Verschulden läuft die Dreijahresfrist. | — | 2 | 0 |
+| `hgb-storage-limitation-fault-open` | Ob qualifiziertes Verschulden vorliegt, ist ungeklärt. | — | 1 | 1 |
+| `hgb-storage-limitation-unrelated-claim` | Die Forderung stammt aus einem anderen Rechtsverhältnis. | — | 2 | 0 |
+| `hgb-storage-limitation-total-loss` | Der Lagerhalter zeigt den gänzlichen Verlust dem Einlagerer an. | Die nach § 439 HGB entsprechend berechnete Verjährungsfrist ist abgelaufen · Die Verlustanzeige löst den besonderen Fristbeginn bei Totalverlust aus | 0 | 0 |
+| `hgb-storage-limitation-no-notice` | Der Lagerhalter hat den Totalverlust noch niemandem angezeigt. | — | 2 | 0 |
+| `hgb-storage-limitation-latest-receipt-holder` | Der letzte bekannte legitimierte Lagerscheinbesitzer erhält die Verlustanzeige. | Die nach § 439 HGB entsprechend berechnete Verjährungsfrist ist abgelaufen · Die Verlustanzeige löst den besonderen Fristbeginn bei Totalverlust aus | 0 | 0 |
+| `hgb-storage-limitation-wrong-recipient` | Die Verlustanzeige geht trotz Lagerscheins dem Einlagerer zu. | — | 2 | 0 |
+| `hgb-storage-limitation-holder-open` | Ob der Empfänger legitimierter Lagerscheinbesitzer ist, bleibt ungeklärt. | — | 0 | 2 |
+| `hgb-storage-limitation-recourse-timely` | Bei rechtzeitiger Unterrichtung des Rückgriffsschuldners beginnt die Frist am Tag der Rechtskraft. | Die nach § 439 HGB entsprechend berechnete Verjährungsfrist ist abgelaufen | 1 | 0 |
+| `hgb-storage-limitation-recourse-late` | Nach verspäteter Unterrichtung gilt der reguläre Fristauslöser. | Die nach § 439 HGB entsprechend berechnete Verjährungsfrist ist abgelaufen | 1 | 0 |
+| `hgb-storage-limitation-text-form-assertion` | Die Forderung wird in Textform erhoben und zehn Tage später in Textform abgelehnt. | — | 2 | 0 |
+| `hgb-storage-limitation-oral-assertion` | Der Anspruch wird nur mündlich erhoben. | Die nach § 439 HGB entsprechend berechnete Verjährungsfrist ist abgelaufen | 1 | 0 |
+| `hgb-storage-limitation-individually-agreed` | Die Parteien handeln die abgekürzte Frist im Einzelnen wirksam aus. | Die nach § 439 HGB entsprechend berechnete Verjährungsfrist ist abgelaufen | 1 | 0 |
+| `hgb-storage-limitation-not-individually-agreed` | Die verkürzte Frist für einen Verlust ist nicht im Einzelnen ausgehandelt. | — | 2 | 0 |
 
 ## Vermischung, Bruchteilseigentum und Auslieferung nach § 469 HGB
 

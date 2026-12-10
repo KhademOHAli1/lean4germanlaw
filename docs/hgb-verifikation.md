@@ -153,6 +153,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 475 prüft die Obhut zwischen Übernahme und Auslieferung, Kausalität und Unabwendbarkeit bei kaufmännischer Sorgfalt. Die gestattete Drittlagerung lässt die Verantwortung des ursprünglichen Lagerhalters fortbestehen. [Quellenakte](../sources/hgb-packages/storage-liability.json)
 
+§ 475a wendet § 439 entsprechend auf Lageransprüche an, einschließlich Regel- und Dreijahresfrist, Rückgriff, Textform und Hemmung. Beim Totalverlust hängt der Fristbeginn von der Verlustanzeige an den richtigen Empfänger ab. [Quellenakte](../sources/hgb-packages/storage-limitation.json)
+
 ## Aufrufe
 
 ```bash
