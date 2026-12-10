@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-73 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 456 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 73 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 73 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+74 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 463 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 74 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 74 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 277 Beweisterme und 808 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1814 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 282 Beweisterme und 821 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1831 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 456 der 456 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 463 der 463 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 13 | 137 |
+| 4 · Handelsgeschäfte | 150 | 14 | 136 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -3654,6 +3654,47 @@ Für 456 der 456 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-unauthorised-firm-use-public-interest-only` | Die Anregung betrifft ausschließlich das allgemeine öffentliche Interesse. | Das Registergericht muss dem unbefugten Firmengebrauch entgegentreten · Das Registergericht darf Ordnungsgeld festsetzen | 2 | 0 |
 | `hgb-unauthorised-firm-use-damages-without-recurrence` | Ein Anspruch aus einer anderen Vorschrift ist begründet, ein weiterer unbefugter Gebrauch droht nicht. | Das Registergericht muss dem unbefugten Firmengebrauch entgegentreten · Das Registergericht darf Ordnungsgeld festsetzen · Ein anderweitig begründeter Schadensersatzanspruch bleibt bestehen | 1 | 0 |
 | `hgb-unauthorised-firm-use-damages-open` | Die Grundlage eines selbständigen Schadensersatzanspruchs ist noch offen. | Das Registergericht muss dem unbefugten Firmengebrauch entgegentreten · Das Registergericht darf Ordnungsgeld festsetzen · Die konkret beeinträchtigte Person kann privatrechtlich Unterlassung verlangen | 0 | 1 |
+
+## Auslieferungsverlangen, Rückgabe, Teilabschreibung und Haftung nach § 475e HGB
+
+[Quellenzuordnung](../sources/hgb-packages/warehouse-receipt-delivery.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/WarehouseReceiptDeliveryCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 475e | 7 | 7 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Das Modell bildet die lagerscheinbezogenen Erfordernisse ab. Es setzt Auslieferungsreife und die noch geschuldete Menge als festgestellte Tatsachen voraus.
+- Die Haftungsprüfung erfasst das Unterlassen der Rückgabe oder des Abschreibungsvermerks. Andere Verstöße wie eine fehlende Unterschrift bei tatsächlich eingetragenem Vermerk erfordern eine gesonderte Prüfung, ebenso Schadenshöhe und konkurrierende Haftungsgründe.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 475d (§ 475d Abs. 3 HGB, verbriefte Ansprüche und Legitimation). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- Entwurf eines Gesetzes zur Reform des Seehandelsrechts, BT-Drs. 17/10309, S. 62. [Archiv](../sources/originals/bt-drs-17-10309/1710309.pdf) · [Bundestag](https://dserver.bundestag.de/btd/17/103/1710309.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-warehouse-receipt-delivery-full-surrender` | Eine formell legitimierte Person erhält gegen Rückgabe des mit der Auslieferungsbescheinigung versehenen Lagerscheins das gesamte Restgut. | Die formell legitimierte Person kann die begehrte Menge verlangen · Die vollständige Auslieferung kann gegen Rückgabe des bescheinigten Lagerscheins erfolgen · Der Lagerhalter muss die Echtheit der Indossamente nicht prüfen | 4 | 0 |
+| `hgb-warehouse-receipt-delivery-no-surrender` | Die formell legitimierte Person verlangt die gesamte Restmenge ohne Rückgabe des Lagerscheins. | Die formell legitimierte Person kann die begehrte Menge verlangen · Der Lagerhalter muss die Echtheit der Indossamente nicht prüfen | 5 | 0 |
+| `hgb-warehouse-receipt-delivery-not-certified` | Das richtige Dokument wird zurückgegeben, enthält jedoch keine Auslieferungsbescheinigung. | Die formell legitimierte Person kann die begehrte Menge verlangen · Der Lagerhalter muss die Echtheit der Indossamente nicht prüfen | 5 | 0 |
+| `hgb-warehouse-receipt-delivery-different-surrendered-receipt` | Für die vollständige Auslieferung legt der Besitzer einen anderen Lagerschein vor. | Die formell legitimierte Person kann die begehrte Menge verlangen · Der Lagerhalter muss die Echtheit der Indossamente nicht prüfen | 5 | 0 |
+| `hgb-warehouse-receipt-delivery-excessive-request` | Der Besitzer verlangt mehr als die unter diesem Lagerschein geschuldete Restmenge. | Der Lagerhalter muss die Echtheit der Indossamente nicht prüfen | 6 | 0 |
+| `hgb-warehouse-receipt-delivery-holder-lost-document` | Die Legitimationsurkunde befindet sich nicht mehr im Besitz der antragstellenden Person. | — | 7 | 0 |
+| `hgb-warehouse-receipt-delivery-known-nonentitlement` | Die Empfangsperson ist formell legitimiert. Dem Lagerhalter ist ihre fehlende materielle Berechtigung bekannt. | Die formell legitimierte Person kann die begehrte Menge verlangen · Der Lagerhalter muss die Echtheit der Indossamente nicht prüfen · Die Auslieferung an den formell legitimierten Besitzer ist untersagt | 4 | 0 |
+| `hgb-warehouse-receipt-delivery-grossly-negligent-unawareness` | Der Lagerhalter verkennt die fehlende materielle Berechtigung aus grober Fahrlässigkeit. | Die formell legitimierte Person kann die begehrte Menge verlangen · Der Lagerhalter muss die Echtheit der Indossamente nicht prüfen · Die Auslieferung an den formell legitimierten Besitzer ist untersagt | 4 | 0 |
+| `hgb-warehouse-receipt-delivery-knowledge-unresolved` | Ob der Lagerhalter von der nachgewiesenen Nichtberechtigung wusste, ist offen. | Die formell legitimierte Person kann die begehrte Menge verlangen · Der Lagerhalter muss die Echtheit der Indossamente nicht prüfen | 3 | 2 |
+| `hgb-warehouse-receipt-delivery-nonentitlement-undetectable` | Der Lagerhalter konnte die fehlende materielle Berechtigung ohne grobe Fahrlässigkeit nicht erkennen. | Die formell legitimierte Person kann die begehrte Menge verlangen · Die vollständige Auslieferung kann gegen Rückgabe des bescheinigten Lagerscheins erfolgen · Der Lagerhalter muss die Echtheit der Indossamente nicht prüfen | 4 | 0 |
+| `hgb-warehouse-receipt-delivery-partial-entry` | Bei Auslieferung von sieben der zwanzig Einheiten wird die Teilmenge auf der Urkunde vermerkt und unterschrieben. | Die formell legitimierte Person kann die begehrte Menge verlangen · Der Lagerhalter muss die Echtheit der Indossamente nicht prüfen · Die richtige Teilmenge ist auf dem Lagerschein abzuschreiben und abgeschrieben · Der Lagerhalter hat den Abschreibungsvermerk unterschrieben | 3 | 0 |
+| `hgb-warehouse-receipt-delivery-incorrect-partial-entry` | Der Abschreibungsvermerk erfasst sechs statt der gelieferten sieben Einheiten. | Die formell legitimierte Person kann die begehrte Menge verlangen · Der Lagerhalter muss die Echtheit der Indossamente nicht prüfen | 5 | 0 |
+| `hgb-warehouse-receipt-delivery-unsigned-partial-entry` | Der Lagerhalter vermerkt sieben ausgelieferte Einheiten, unterschreibt den Vermerk aber nicht. | Die formell legitimierte Person kann die begehrte Menge verlangen · Der Lagerhalter muss die Echtheit der Indossamente nicht prüfen · Die richtige Teilmenge ist auf dem Lagerschein abzuschreiben und abgeschrieben | 4 | 0 |
+| `hgb-warehouse-receipt-delivery-liability-without-surrender` | Die Auslieferung des gesamten Restguts ohne Rückgabe der Urkunde schädigt deren Berechtigte. | Die formell legitimierte Person kann die begehrte Menge verlangen · Die vollständige Auslieferung kann gegen Rückgabe des bescheinigten Lagerscheins erfolgen · Der Lagerhalter muss die Echtheit der Indossamente nicht prüfen · Der Lagerhalter haftet für den kausalen Schaden des materiell Berechtigten | 3 | 0 |
+| `hgb-warehouse-receipt-delivery-liability-without-deduction` | Die Auslieferung einer Teilmenge ohne Abschreibung auf der Urkunde schädigt deren Berechtigte. | Die formell legitimierte Person kann die begehrte Menge verlangen · Der Lagerhalter muss die Echtheit der Indossamente nicht prüfen · Der Lagerhalter haftet für den kausalen Schaden des materiell Berechtigten | 4 | 0 |
+| `hgb-warehouse-receipt-delivery-damage-unrelated` | Die behauptete Ersatzposition beruht nicht auf der unterbliebenen Rückgabe der Urkunde. | Die formell legitimierte Person kann die begehrte Menge verlangen · Die vollständige Auslieferung kann gegen Rückgabe des bescheinigten Lagerscheins erfolgen · Der Lagerhalter muss die Echtheit der Indossamente nicht prüfen | 4 | 0 |
+| `hgb-warehouse-receipt-delivery-damage-open` | Die Rückgabe wurde versäumt. Ob hierdurch ein Schaden entstand, ist ungeklärt. | Die formell legitimierte Person kann die begehrte Menge verlangen · Die vollständige Auslieferung kann gegen Rückgabe des bescheinigten Lagerscheins erfolgen · Der Lagerhalter muss die Echtheit der Indossamente nicht prüfen | 3 | 1 |
 
 ## Vermutungswirkung, Erwerberschutz und Legitimation nach § 475d HGB
 

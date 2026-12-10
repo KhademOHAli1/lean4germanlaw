@@ -161,6 +161,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 475d trennt die Vermutungen zu äußerlichen Angaben und geprüften Angaben, den Schutz bei der Begebung oder Übertragung sowie die materielle Berechtigung und formelle Legitimation durch den Lagerschein. [Quellenakte](../sources/hgb-packages/warehouse-receipt-effect.json)
 
+§ 475e prüft das Auslieferungsverlangen, die bescheinigte Rückgabe des Lagerscheins, die unterschriebene Teilabschreibung und den kausalen Schaden des materiell Berechtigten. [Quellenakte](../sources/hgb-packages/warehouse-receipt-delivery.json)
+
 ## Aufrufe
 
 ```bash

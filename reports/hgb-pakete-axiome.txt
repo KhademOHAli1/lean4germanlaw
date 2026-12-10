@@ -2605,22 +2605,19 @@ gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.cessation : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.damagesPreserved : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.ProhibitionOrder.mayProceed : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.Use.unlawful : Unit
-gllRule GermanLegalLean.HGB.WarehouseReceiptEffect.Acquisition.firstFor : Unit
-gllRule GermanLegalLean.HGB.WarehouseReceiptEffect.Acquisition.transferTo : Unit
-gllRule GermanLegalLean.HGB.WarehouseReceiptEffect.Description.externalPresumption : Unit
-gllRule GermanLegalLean.HGB.WarehouseReceiptEffect.Description.verifiedPresumption : Unit
-gllRule GermanLegalLean.HGB.WarehouseReceiptEffect.DocumentaryClaim.mayAssert : Unit
-gllRule GermanLegalLean.HGB.WarehouseReceiptEffect.Endorsee.matches : Unit
-gllRule GermanLegalLean.HGB.WarehouseReceiptEffect.EvidentialProtection.basic : Unit
-gllRule GermanLegalLean.HGB.WarehouseReceiptEffect.EvidentialProtection.protectsFirstTaker : Unit
-gllRule GermanLegalLean.HGB.WarehouseReceiptEffect.EvidentialProtection.protectsSuccessor : Unit
-gllRule GermanLegalLean.HGB.WarehouseReceiptEffect.Holder.byBearer : Unit
-gllRule GermanLegalLean.HGB.WarehouseReceiptEffect.Holder.byName : Unit
-gllRule GermanLegalLean.HGB.WarehouseReceiptEffect.Holder.byOrder : Unit
-gllRule GermanLegalLean.HGB.WarehouseReceiptEffect.Holder.legitimated : Unit
-gllRule GermanLegalLean.HGB.WarehouseReceiptEffect.Holder.possesses : Unit
-gllRule GermanLegalLean.HGB.WarehouseReceiptEffect.Holder.presumedEntitled : Unit
-gllRule GermanLegalLean.HGB.WarehouseReceiptEffect.chainTo : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptDelivery.Deduction.keeperSigned : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptDelivery.Deduction.permitsPartialDelivery : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptDelivery.Deduction.recorded : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptDelivery.Loss.confirmedDamage : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptDelivery.Loss.keeperLiable : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptDelivery.Request.deliveryBarred : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptDelivery.Request.full : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptDelivery.Request.inRange : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptDelivery.Request.mayDemand : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptDelivery.Request.noAuthenticityCheckObligation : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptDelivery.Request.partial : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptDelivery.Surrender.permitsFullDelivery : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptDelivery.Surrender.returnsCorrectReceipt : Unit
 gllProof
   GermanLegalLean.HGB.StorageGoodsReceipt.Examples.rights_preservation_and_notice_are_distinct_and_cumulative : Unit
 gllProof GermanLegalLean.HGB.StorageGoodsReceipt.Examples.section_470_requires_sent_goods_apparent_at_receipt : Unit
@@ -2654,14 +2651,14 @@ gllProof
 gllProof
   GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.register_court_may_proceed_against_firm_use_without_entitlement : Unit
 gllProof
-  GermanLegalLean.HGB.WarehouseReceiptEffect.Examples.actual_entitlement_and_formal_presumption_are_distinct : Unit
-gllProof GermanLegalLean.HGB.WarehouseReceiptEffect.Examples.external_presumption_depends_on_actual_description : Unit
+  GermanLegalLean.HGB.WarehouseReceiptDelivery.Examples.demand_requires_formal_legitimation_and_existing_quantity : Unit
 gllProof
-  GermanLegalLean.HGB.WarehouseReceiptEffect.Examples.formal_legitimation_requires_possession_and_matching_form : Unit
+  GermanLegalLean.HGB.WarehouseReceiptDelivery.Examples.full_delivery_requires_return_and_certification_of_the_same_receipt : Unit
 gllProof
-  GermanLegalLean.HGB.WarehouseReceiptEffect.Examples.protected_takers_depend_on_channel_and_knowledge_at_acquisition : Unit
+  GermanLegalLean.HGB.WarehouseReceiptDelivery.Examples.no_authentication_duty_but_known_or_grossly_negligent_nonentitlement_bars : Unit
 gllProof
-  GermanLegalLean.HGB.WarehouseReceiptEffect.Examples.weight_content_and_quantity_need_a_recorded_verification : Unit
+  GermanLegalLean.HGB.WarehouseReceiptDelivery.Examples.omitted_surrender_or_entry_must_have_caused_damage_to_entitled_party : Unit
+gllProof GermanLegalLean.HGB.WarehouseReceiptDelivery.Examples.part_delivery_needs_a_correct_and_signed_entry : Unit
 'GermanLegalLean.HGB.StorageGoodsReceipt.Examples.rights_preservation_and_notice_are_distinct_and_cumulative' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.StorageGoodsReceipt.Examples.section_470_requires_sent_goods_apparent_at_receipt' depends on axioms: [propext,
@@ -2752,6 +2749,80 @@ gllProof
 'GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.damagesPreserved' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.UnauthorisedFirmUse.ProhibitionOrder.mayProceed' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.UnauthorisedFirmUse.Use.unlawful' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.WarehouseReceiptDelivery.Deduction.keeperSigned' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.WarehouseReceiptDelivery.Deduction.permitsPartialDelivery' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.WarehouseReceiptDelivery.Deduction.recorded' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.WarehouseReceiptDelivery.Examples.demand_requires_formal_legitimation_and_existing_quantity' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.WarehouseReceiptDelivery.Examples.full_delivery_requires_return_and_certification_of_the_same_receipt' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.WarehouseReceiptDelivery.Examples.no_authentication_duty_but_known_or_grossly_negligent_nonentitlement_bars' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.WarehouseReceiptDelivery.Examples.omitted_surrender_or_entry_must_have_caused_damage_to_entitled_party' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.WarehouseReceiptDelivery.Examples.part_delivery_needs_a_correct_and_signed_entry' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.WarehouseReceiptDelivery.Loss.confirmedDamage' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.WarehouseReceiptDelivery.Loss.keeperLiable' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.WarehouseReceiptDelivery.Request.deliveryBarred' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.WarehouseReceiptDelivery.Request.full' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.WarehouseReceiptDelivery.Request.inRange' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.WarehouseReceiptDelivery.Request.mayDemand' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.WarehouseReceiptDelivery.Request.noAuthenticityCheckObligation' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.WarehouseReceiptDelivery.Request.partial' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.WarehouseReceiptDelivery.Surrender.permitsFullDelivery' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.WarehouseReceiptDelivery.Surrender.returnsCorrectReceipt' depends on axioms: [propext, Quot.sound]
+gllRule GermanLegalLean.HGB.WarehouseReceiptEffect.Acquisition.firstFor : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptEffect.Acquisition.transferTo : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptEffect.Description.externalPresumption : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptEffect.Description.verifiedPresumption : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptEffect.DocumentaryClaim.mayAssert : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptEffect.Endorsee.matches : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptEffect.EvidentialProtection.basic : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptEffect.EvidentialProtection.protectsFirstTaker : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptEffect.EvidentialProtection.protectsSuccessor : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptEffect.Holder.byBearer : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptEffect.Holder.byName : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptEffect.Holder.byOrder : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptEffect.Holder.legitimated : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptEffect.Holder.possesses : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptEffect.Holder.presumedEntitled : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptEffect.chainTo : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.Contents.comminglingIdentification : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.Contents.depositorIdentification : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.Contents.issueIdentification : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.Contents.keeperIdentification : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.Contents.packageIdentification : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.Contents.quantityIdentification : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.Contents.storageIdentification : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.ElectronicRecord.equivalent : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.GoodsDescription.meets : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.Issue.additionalEntryAllowed : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.Issue.qualifies : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.Issue.qualifyingReceipt : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.Ordinance.authorizedWithoutBundesratApproval : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.OrdinanceTopic.covered : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.PaperSignature.reproductionSuffices : Unit
+gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.PaperSignature.satisfies : Unit
+gllProof
+  GermanLegalLean.HGB.WarehouseReceiptEffect.Examples.actual_entitlement_and_formal_presumption_are_distinct : Unit
+gllProof GermanLegalLean.HGB.WarehouseReceiptEffect.Examples.external_presumption_depends_on_actual_description : Unit
+gllProof
+  GermanLegalLean.HGB.WarehouseReceiptEffect.Examples.formal_legitimation_requires_possession_and_matching_form : Unit
+gllProof
+  GermanLegalLean.HGB.WarehouseReceiptEffect.Examples.protected_takers_depend_on_channel_and_knowledge_at_acquisition : Unit
+gllProof
+  GermanLegalLean.HGB.WarehouseReceiptEffect.Examples.weight_content_and_quantity_need_a_recorded_verification : Unit
+gllProof
+  GermanLegalLean.HGB.WarehouseReceiptIssue.Examples.goods_details_depend_on_hazard_quantity_and_commingling : Unit
+gllProof GermanLegalLean.HGB.WarehouseReceiptIssue.Examples.identifies_parties_places_and_dates : Unit
+gllProof GermanLegalLean.HGB.WarehouseReceiptIssue.Examples.issues_after_receipt_and_delivery_commitment : Unit
+gllProof
+  GermanLegalLean.HGB.WarehouseReceiptIssue.Examples.paper_and_electronic_records_have_distinct_form_requirements : Unit
+gllProof
+  GermanLegalLean.HGB.WarehouseReceiptIssue.Examples.rulemaking_requires_joint_agreement_and_a_covered_topic : Unit
+gllProof GermanLegalLean.HGB.WarehouseReceiptIssue.Examples.the_keeper_can_add_a_useful_entry : Unit
 'GermanLegalLean.HGB.WarehouseReceiptEffect.Acquisition.firstFor' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.WarehouseReceiptEffect.Acquisition.transferTo' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.WarehouseReceiptEffect.Description.externalPresumption' depends on axioms: [propext, Quot.sound]
@@ -2780,31 +2851,6 @@ gllProof
 'GermanLegalLean.HGB.WarehouseReceiptEffect.Holder.possesses' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.WarehouseReceiptEffect.Holder.presumedEntitled' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.WarehouseReceiptEffect.chainTo' does not depend on any axioms
-gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.Contents.comminglingIdentification : Unit
-gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.Contents.depositorIdentification : Unit
-gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.Contents.issueIdentification : Unit
-gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.Contents.keeperIdentification : Unit
-gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.Contents.packageIdentification : Unit
-gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.Contents.quantityIdentification : Unit
-gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.Contents.storageIdentification : Unit
-gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.ElectronicRecord.equivalent : Unit
-gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.GoodsDescription.meets : Unit
-gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.Issue.additionalEntryAllowed : Unit
-gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.Issue.qualifies : Unit
-gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.Issue.qualifyingReceipt : Unit
-gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.Ordinance.authorizedWithoutBundesratApproval : Unit
-gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.OrdinanceTopic.covered : Unit
-gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.PaperSignature.reproductionSuffices : Unit
-gllRule GermanLegalLean.HGB.WarehouseReceiptIssue.PaperSignature.satisfies : Unit
-gllProof
-  GermanLegalLean.HGB.WarehouseReceiptIssue.Examples.goods_details_depend_on_hazard_quantity_and_commingling : Unit
-gllProof GermanLegalLean.HGB.WarehouseReceiptIssue.Examples.identifies_parties_places_and_dates : Unit
-gllProof GermanLegalLean.HGB.WarehouseReceiptIssue.Examples.issues_after_receipt_and_delivery_commitment : Unit
-gllProof
-  GermanLegalLean.HGB.WarehouseReceiptIssue.Examples.paper_and_electronic_records_have_distinct_form_requirements : Unit
-gllProof
-  GermanLegalLean.HGB.WarehouseReceiptIssue.Examples.rulemaking_requires_joint_agreement_and_a_covered_topic : Unit
-gllProof GermanLegalLean.HGB.WarehouseReceiptIssue.Examples.the_keeper_can_add_a_useful_entry : Unit
 'GermanLegalLean.HGB.WarehouseReceiptIssue.Contents.comminglingIdentification' does not depend on any axioms
 'GermanLegalLean.HGB.WarehouseReceiptIssue.Contents.depositorIdentification' does not depend on any axioms
 'GermanLegalLean.HGB.WarehouseReceiptIssue.Contents.issueIdentification' does not depend on any axioms

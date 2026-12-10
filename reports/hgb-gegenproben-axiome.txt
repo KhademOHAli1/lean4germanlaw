@@ -384,3 +384,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_475d_protection_presupposes_presumption_even_for_good_faith' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_475e_no_genuineness_duty_does_not_authorise_knowing_delivery' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_475e_signature_and_damage_require_separate_review' depends on axioms: [propext,
+ Quot.sound]
