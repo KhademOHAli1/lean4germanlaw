@@ -353,3 +353,6 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.hgb74b_first_excluded_month_changes_neither_basis_nor_entitlement' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.hgb74c_credit_cannot_exceed_income_or_compensation' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.hgb74c_relocation_fraction_is_exact' depends on axioms: [propext, Quot.sound]

@@ -149,6 +149,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 74b ermittelt den Monatsendtermin und berechnet die Bemessungsgrundlage aus festen Bezügen, Provisionen und anderen wechselnden Vergütungen. Der exakte Bruch berücksichtigt die Laufzeit der bei Beendigung maßgeblichen Vergütungsregel und schließt besonderen dienstbedingten Auslagenersatz aus. [Quellenakte](../sources/hgb-packages/employee-compensation-basis.json)
 
+§ 74c ermittelt den Abzug für tatsächlichen und böswillig unterlassenen anderweitigen Arbeitserwerb. Die Fälle prüfen beide Schwellen, den erzwungenen Wohnsitzwechsel, die Dauer der Strafverbüßung und das Auskunftsverlangen des Prinzipals. [BAG, 10 AZR 340/18](../sources/originals/bag-10-azr-340-18/10-AZR-340-18.pdf) [Quellenakte](../sources/hgb-packages/employee-compensation-offset.json)
+
 ## Aufrufe
 
 ```bash

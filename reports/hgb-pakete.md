@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-67 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 421 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 67 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 67 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+68 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 427 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 68 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 68 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 251 Beweisterme und 719 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1676 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 256 Beweisterme und 725 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1688 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 421 der 421 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 427 der 427 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 67 | 46 |
+| 1 · Handelsstand | 113 | 68 | 45 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -1307,6 +1307,38 @@ Für 421 der 421 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-employee-compensation-basis-wrong-divisor` | Eine erst seit anderthalb Monaten geltende Klausel wurde mit 36 Monaten angesetzt. | Der gesetzliche Monatsendtermin der geschuldeten Rate ist erreicht · Die Vergleichsbasis lässt besonderen Auslagenersatz außer Ansatz | 2 | 0 |
 | `hgb-employee-compensation-basis-expenses-added` | Die Berechnung schlägt den durchschnittlichen besonderen Auslagenersatz der Vergütung zu. | Der gesetzliche Monatsendtermin der geschuldeten Rate ist erreicht · Der variable Ansatz ist als Dreijahresdurchschnitt richtig | 2 | 0 |
 | `hgb-employee-compensation-basis-history-open` | Die Vollständigkeit des Bezugsverlaufs ist ungeklärt. | Der gesetzliche Monatsendtermin der geschuldeten Rate ist erreicht | 1 | 2 |
+
+## Anrechnung anderweitigen Erwerbs nach § 74c HGB
+
+[Quellenzuordnung](../sources/hgb-packages/employee-compensation-offset.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/EmployeeCompensationOffsetCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 74c | 6 | 6 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Selbständiger Arbeitserwerb wird mit dem bereits bewerteten, aus dem Arbeitseinsatz stammenden Gewinn erfasst. Die Zuordnung schwankender Gewinne und der angemessene Auskunftszeitpunkt erfordern Einzelfallwürdigung.
+- Je Rechnung gilt ein Zeitraum mit einheitlichem Vollzugsstatus. Beträge sind zeitanteilig vergleichbar. Die exakte Anrechnung wird in Zwanzigsteln der Eingabeeinheit ausgedrückt.
+
+### Veröffentlichte Rechtsprechung
+
+- BAG, Urteil vom 27. Februar 2019 – 10 AZR 340/18, 10 AZR 340/18, Besonderheiten der Auskunft bei schwankenden Einkünften aus selbständiger Tätigkeit. [Archiv](../sources/originals/bag-10-azr-340-18/10-AZR-340-18.pdf) · [Gericht](https://www.bundesarbeitsgericht.de/wp-content/uploads/2021/01/10-AZR-340-18.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-employee-compensation-offset-exact-threshold` | Die Summe aus Entschädigung und Verdienst erreicht genau 110 Prozent. | Ein tatsächlicher anderweitiger Arbeitserwerb zählt zur Rechengröße · Der Gehilfe schuldet dem Prinzipal Auskunft über die Höhe seines Erwerbs | 4 | 0 |
+| `hgb-employee-compensation-offset-excess-one` | Eine Einheit übersteigt den regulären Freibetrag. | Ein tatsächlicher anderweitiger Arbeitserwerb zählt zur Rechengröße · Ein abzuziehender Betrag verbleibt nach der einschlägigen Anrechnungsgrenze · Der Gehilfe schuldet dem Prinzipal Auskunft über die Höhe seines Erwerbs | 3 | 0 |
+| `hgb-employee-compensation-offset-malicious` | Eine konkret bewertete Arbeitsmöglichkeit wurde böswillig ausgeschlagen. | Ein böswillig unterlassener Erwerb zählt zur Rechengröße · Ein abzuziehender Betrag verbleibt nach der einschlägigen Anrechnungsgrenze · Der Gehilfe schuldet dem Prinzipal Auskunft über die Höhe seines Erwerbs | 3 | 0 |
+| `hgb-employee-compensation-offset-without-malice` | Ohne Böswilligkeit ungenutzte Erwerbsmöglichkeiten erhöhen den Anrechnungsbetrag nicht. | Der Gehilfe schuldet dem Prinzipal Auskunft über die Höhe seines Erwerbs | 5 | 0 |
+| `hgb-employee-compensation-offset-other-period-and-capital` | Erwerb eines Vormonats und reiner Kapitalertrag bleiben außer Ansatz. | Der Gehilfe schuldet dem Prinzipal Auskunft über die Höhe seines Erwerbs | 5 | 0 |
+| `hgb-employee-compensation-offset-compelled-move` | Das Verbot zwang zur Wohnsitzverlegung. | Ein tatsächlicher anderweitiger Arbeitserwerb zählt zur Rechengröße · Die Anrechnung erfolgt mit der erhöhten Grenze für erzwungenen Wohnsitzwechsel · Der Gehilfe schuldet dem Prinzipal Auskunft über die Höhe seines Erwerbs | 3 | 0 |
+| `hgb-employee-compensation-offset-private-move` | Die Gehilfin zog aus privaten Gründen um. | Ein tatsächlicher anderweitiger Arbeitserwerb zählt zur Rechengröße · Ein abzuziehender Betrag verbleibt nach der einschlägigen Anrechnungsgrenze · Der Gehilfe schuldet dem Prinzipal Auskunft über die Höhe seines Erwerbs | 3 | 0 |
+| `hgb-employee-compensation-offset-prison-sentence` | Die Gehilfin verbüßt während des abgegrenzten Zeitraums eine Freiheitsstrafe. | Ein tatsächlicher anderweitiger Arbeitserwerb zählt zur Rechengröße · Für die Dauer der Strafverbüßung ist der Entschädigungsanspruch gesperrt · Der Gehilfe schuldet dem Prinzipal Auskunft über die Höhe seines Erwerbs | 3 | 0 |
+| `hgb-employee-compensation-offset-remand` | Die Gehilfin befindet sich in Untersuchungshaft. | Ein tatsächlicher anderweitiger Arbeitserwerb zählt zur Rechengröße · Ein abzuziehender Betrag verbleibt nach der einschlägigen Anrechnungsgrenze · Der Gehilfe schuldet dem Prinzipal Auskunft über die Höhe seines Erwerbs | 3 | 0 |
+| `hgb-employee-compensation-offset-third-party-request` | Ein Dritter verlangt Auskunft. | Ein tatsächlicher anderweitiger Arbeitserwerb zählt zur Rechengröße | 5 | 0 |
+| `hgb-employee-compensation-offset-no-request` | Der Prinzipal hat keine Auskunft verlangt. | Ein tatsächlicher anderweitiger Arbeitserwerb zählt zur Rechengröße | 5 | 0 |
+| `hgb-employee-compensation-offset-malice-unresolved` | Ob die Gehilfin eine Erwerbsmöglichkeit böswillig ungenutzt ließ, ist streitig. | Der Gehilfe schuldet dem Prinzipal Auskunft über die Höhe seines Erwerbs | 3 | 2 |
 
 ## Rechtsfolgen unerlaubter Konkurrenz nach § 61 HGB
 
