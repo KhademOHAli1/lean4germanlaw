@@ -334,3 +334,6 @@
 'GermanLegalLean.HGB.Verification.section_86a_authorised_conclusion_has_distinct_notice_triggers' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_86a_news_without_prompt_decision' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.Verification.section_86b_fee_created_only_at_closing' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.Verification.section_86b_exception_does_not_remove_subsection_two' depends on axioms: [propext,
+ Quot.sound]

@@ -141,6 +141,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 86a prüft erforderliche Unterlagen und Nachrichten, die verschiedenen Anlässe zur unverzüglichen Mitteilung sowie die Reichweite des Abweichungsverbots. [Quellenakte](../sources/hgb-packages/principal-agent-support.json)
 
+§ 86b ordnet die besondere Vergütung dem bestimmten Geschäft zu und trennt ihre Entstehung beim Geschäftsschluss von den Ausnahmen des Absatzes 3. [Quellenakte](../sources/hgb-packages/agent-del-credere.json)
+
 ## Aufrufe
 
 ```bash

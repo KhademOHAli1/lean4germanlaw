@@ -2,6 +2,7 @@ import GermanLegalLean.Statutes.HGB.CommercialAgentStatusCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentContractRecordCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentDutiesCases
 import GermanLegalLean.Statutes.HGB.PrincipalAgentSupportCases
+import GermanLegalLean.Statutes.HGB.AgentDelCredereCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -80,5 +81,25 @@ theorem section_86a_news_without_prompt_decision :
 #print axioms section_86a_news_without_prompt_decision
 
 end PrincipalAgentSupport
+
+end GermanLegalLean.HGB.Verification
+
+namespace GermanLegalLean.HGB.Verification
+
+section AgentDelCredere
+
+open AgentDelCredere.Examples
+
+theorem section_86b_fee_created_only_at_closing :
+    beforeClosing.protectedUndertaking.established ∧ beforeClosing.claimArisen.established false := by decide
+
+#print axioms section_86b_fee_created_only_at_closing
+
+theorem section_86b_exception_does_not_remove_subsection_two :
+    foreignWithContract.protectedUndertaking.established false ∧ foreignWithContract.claimArisen.established := by decide
+
+#print axioms section_86b_exception_does_not_remove_subsection_two
+
+end AgentDelCredere
 
 end GermanLegalLean.HGB.Verification

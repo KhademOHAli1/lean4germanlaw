@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-63 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 406 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 63 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 63 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+64 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 413 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 64 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 64 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 244 Beweisterme und 699 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1640 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 251 Beweisterme und 706 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1664 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 406 der 406 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 413 der 413 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 63 | 50 |
+| 1 · Handelsstand | 113 | 64 | 49 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -110,6 +110,45 @@ Für 406 der 406 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-agent-contract-record-outsider` | Ein Dritter verlangt eine Vertragsurkunde für sich. | — | 3 | 0 |
 | `hgb-agent-contract-record-not-concluded` | Die Parteien verhandeln noch, ein Vertrag kam nicht zustande. | — | 3 | 0 |
 | `hgb-agent-contract-record-disputed-agreement` | Der behauptete Vertragsschluss ist streitig. | — | 1 | 2 |
+
+## Delkredereübernahme und Delkredereprovision nach § 86b HGB
+
+[Quellenzuordnung](../sources/hgb-packages/agent-del-credere.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/AgentDelCredereCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 86b | 7 | 7 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die tatsächliche Abrede, Formwahrung, Niederlassung und Vollmachtsreichweite bedürfen gesonderter Tatsachenfeststellung. Die Höhe der besonderen Vergütung und das Verhältnis einer ausländischen Vereinbarung zu ausländischem Sachrecht werden nicht berechnet.
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-agent-del-credere-base` | Der Vertreter haftet schriftlich für das bestimmte Inlandsgeschäft K5. Das Geschäft ist abgeschlossen. | Die Delkredereübernahme unterfällt der gesetzlichen Vergütungsregel · Die Übernahme bezeichnet ein zulässiges Geschäft oder geschäftsbezogen einen bestimmten Dritten · Die gesetzlich geforderte Schriftform der Übernahme ist gewahrt · Der konkret begründete Delkredereanspruch ist zum Prüfzeitpunkt mit dem Geschäftsschluss entstanden | 3 | 0 |
+| `hgb-agent-del-credere-selected-customer` | Ein bestimmter Kunde ist benannt und sein Geschäft wurde vermittelt. | Die Delkredereübernahme unterfällt der gesetzlichen Vergütungsregel · Die Übernahme bezeichnet ein zulässiges Geschäft oder geschäftsbezogen einen bestimmten Dritten · Die gesetzlich geforderte Schriftform der Übernahme ist gewahrt · Der konkret begründete Delkredereanspruch ist zum Prüfzeitpunkt mit dem Geschäftsschluss entstanden | 3 | 0 |
+| `hgb-agent-del-credere-selected-closed` | Der Vertreter schließt das Geschäft mit einem benannten Dritten ab. | Die Delkredereübernahme unterfällt der gesetzlichen Vergütungsregel · Die Übernahme bezeichnet ein zulässiges Geschäft oder geschäftsbezogen einen bestimmten Dritten · Die gesetzlich geforderte Schriftform der Übernahme ist gewahrt · Der konkret begründete Delkredereanspruch ist zum Prüfzeitpunkt mit dem Geschäftsschluss entstanden | 3 | 0 |
+| `hgb-agent-del-credere-no-undertaking` | Der Vertreter hat nur das Geschäft vermittelt und keine Delkrederehaftung übernommen. | Die Übernahme bezeichnet ein zulässiges Geschäft oder geschäftsbezogen einen bestimmten Dritten · Die gesetzlich geforderte Schriftform der Übernahme ist gewahrt | 5 | 0 |
+| `hgb-agent-del-credere-oral` | Die Übernahme erfüllt die Schriftform nicht. | Die Übernahme bezeichnet ein zulässiges Geschäft oder geschäftsbezogen einen bestimmten Dritten | 6 | 0 |
+| `hgb-agent-del-credere-form-open` | Ob die Erklärung die vorgeschriebene Form wahrt, ist streitig. | Die Übernahme bezeichnet ein zulässiges Geschäft oder geschäftsbezogen einen bestimmten Dritten | 3 | 3 |
+| `hgb-agent-del-credere-advance` | Eine frühere Vorausabrede soll die besondere Vergütung entfallen lassen. | Die Delkredereübernahme unterfällt der gesetzlichen Vergütungsregel · Der Anspruch kann durch den vorherigen Ausschluss nicht beseitigt werden · Die Übernahme bezeichnet ein zulässiges Geschäft oder geschäftsbezogen einen bestimmten Dritten · Die gesetzlich geforderte Schriftform der Übernahme ist gewahrt · Der konkret begründete Delkredereanspruch ist zum Prüfzeitpunkt mit dem Geschäftsschluss entstanden | 2 | 0 |
+| `hgb-agent-del-credere-after` | Der Verzicht betrifft eine bereits entstandene Forderung. | Die Delkredereübernahme unterfällt der gesetzlichen Vergütungsregel · Die Übernahme bezeichnet ein zulässiges Geschäft oder geschäftsbezogen einen bestimmten Dritten · Die gesetzlich geforderte Schriftform der Übernahme ist gewahrt · Der konkret begründete Delkredereanspruch ist zum Prüfzeitpunkt mit dem Geschäftsschluss entstanden | 3 | 0 |
+| `hgb-agent-del-credere-all-customers` | Eine pauschale Übernahme erfasst alle künftigen Geschäfte. | Die gesetzlich geforderte Schriftform der Übernahme ist gewahrt | 6 | 0 |
+| `hgb-agent-del-credere-other-deal` | Die Erklärung bezeichnet ein anderes einzelnes Geschäft. | Die gesetzlich geforderte Schriftform der Übernahme ist gewahrt | 6 | 0 |
+| `hgb-agent-del-credere-only-introduced` | Ein bestimmter Kunde ist genannt, das Geschäft aber weder vermittelt noch abgeschlossen. | Die gesetzlich geforderte Schriftform der Übernahme ist gewahrt | 6 | 0 |
+| `hgb-agent-del-credere-before-closing` | Der Geschäftsschluss liegt nach dem Prüfzeitpunkt. | Die Delkredereübernahme unterfällt der gesetzlichen Vergütungsregel · Die Übernahme bezeichnet ein zulässiges Geschäft oder geschäftsbezogen einen bestimmten Dritten · Die gesetzlich geforderte Schriftform der Übernahme ist gewahrt | 4 | 0 |
+| `hgb-agent-del-credere-closing-unknown` | Der Abschluss ist nicht geklärt. | Die Delkredereübernahme unterfällt der gesetzlichen Vergütungsregel · Die Übernahme bezeichnet ein zulässiges Geschäft oder geschäftsbezogen einen bestimmten Dritten · Die gesetzlich geforderte Schriftform der Übernahme ist gewahrt | 3 | 1 |
+| `hgb-agent-del-credere-foreign-principal` | Der Unternehmer hat seine Niederlassung im Ausland. Eine gesonderte Vergütungsgrundlage fehlt. | Absatz 1 ist wegen des Auslandsbezugs von Unternehmer oder Drittem ausgenommen | 6 | 0 |
+| `hgb-agent-del-credere-foreign-with-contract` | Trotz Auslandsniederlassung besteht eine eigenständig vereinbarte Delkredereprovision. | Der konkret begründete Delkredereanspruch ist zum Prüfzeitpunkt mit dem Geschäftsschluss entstanden · Absatz 1 ist wegen des Auslandsbezugs von Unternehmer oder Drittem ausgenommen | 5 | 0 |
+| `hgb-agent-del-credere-excepted-waiver` | Die Vorausabrede betrifft eine vom Absatz 1 ausgenommene Konstellation. | Absatz 1 ist wegen des Auslandsbezugs von Unternehmer oder Drittem ausgenommen | 6 | 0 |
+| `hgb-agent-del-credere-foreign-third` | Der Dritte hat eine ausländische Niederlassung. | Absatz 1 ist wegen des Auslandsbezugs von Unternehmer oder Drittem ausgenommen | 6 | 0 |
+| `hgb-agent-del-credere-residence-only` | Der Dritte hat keine Niederlassung und wohnt im Ausland. | Absatz 1 ist wegen des Auslandsbezugs von Unternehmer oder Drittem ausgenommen | 6 | 0 |
+| `hgb-agent-del-credere-domestic-branch` | Die inländische Niederlassung des Dritten ist vorrangig, sein Wohnsitz bleibt außer Betracht. | Die Delkredereübernahme unterfällt der gesetzlichen Vergütungsregel · Die Übernahme bezeichnet ein zulässiges Geschäft oder geschäftsbezogen einen bestimmten Dritten · Die gesetzlich geforderte Schriftform der Übernahme ist gewahrt · Der konkret begründete Delkredereanspruch ist zum Prüfzeitpunkt mit dem Geschäftsschluss entstanden | 3 | 0 |
+| `hgb-agent-del-credere-location-open` | Für den Dritten ist die maßgebliche Niederlassung oder der Wohnsitz ungeklärt. | — | 2 | 5 |
+| `hgb-agent-del-credere-full-power` | Der Vertreter ist für Abschluss und Ausführung unbeschränkt bevollmächtigt. | Absatz 1 ist wegen unbeschränkter Abschluss- und Ausführungsvollmacht ausgenommen | 6 | 0 |
+| `hgb-agent-del-credere-close-only` | Die unbeschränkte Vollmacht erstreckt sich allein auf den Abschluss. | Die Delkredereübernahme unterfällt der gesetzlichen Vergütungsregel · Die Übernahme bezeichnet ein zulässiges Geschäft oder geschäftsbezogen einen bestimmten Dritten · Die gesetzlich geforderte Schriftform der Übernahme ist gewahrt · Der konkret begründete Delkredereanspruch ist zum Prüfzeitpunkt mit dem Geschäftsschluss entstanden | 3 | 0 |
+| `hgb-agent-del-credere-execute-only` | Nur die Ausführung ist unbeschränkt gestattet. | Die Delkredereübernahme unterfällt der gesetzlichen Vergütungsregel · Die Übernahme bezeichnet ein zulässiges Geschäft oder geschäftsbezogen einen bestimmten Dritten · Die gesetzlich geforderte Schriftform der Übernahme ist gewahrt · Der konkret begründete Delkredereanspruch ist zum Prüfzeitpunkt mit dem Geschäftsschluss entstanden | 3 | 0 |
+| `hgb-agent-del-credere-scope-open` | Ob die Vollmacht auch die Ausführung unbeschränkt umfasst, ist offen. | — | 2 | 5 |
 
 ## Bemühungs-, Interessen- und Mitteilungspflichten nach § 86 HGB
 
