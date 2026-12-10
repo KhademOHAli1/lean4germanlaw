@@ -328,3 +328,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_one_hundred_four_a_authority_does_not_depend_on_final_merits' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_seventy_three_deposit_and_sale_require_default_at_the_event' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_seventy_three_warning_exception_does_not_remove_other_notice_duties' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_three_seventy_three_notice_damage_does_not_negate_sale_authority' depends on axioms: [propext,
+ Quot.sound]

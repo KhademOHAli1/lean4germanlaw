@@ -527,7 +527,7 @@ def check_witnesses(values, known, context):
     return cited
 
 
-def verify_runtime(packages, source, legacy, path):
+def verify_runtime(packages, source, legacy, path, *, external_locations=None):
     runtime = read_json(path)
     if type(runtime["schemaVersion"]) is not int or runtime["schemaVersion"] != 1 or runtime["normSet"] != source["id"]:
         raise ValueError("Normenstand oder Schema im Paketlauf weicht von der Quelle ab.")
@@ -538,10 +538,12 @@ def verify_runtime(packages, source, legacy, path):
     runs = {run["id"]: run for run in run_list}
     if len(runs) != len(run_list) or runs.keys() != {package["id"] for package in packages}:
         raise ValueError("Paketkennungen im Laufbericht weichen von den Quellenpaketen ab.")
-    known = set(legacy) | {claim["id"] for package in packages for claim in claims_of(package)}
+    local_sources = set(legacy) | {claim["id"] for package in packages for claim in claims_of(package)}
+    external_locations = external_locations or {}
     for package in packages:
         package_id = package["id"]
         run = runs[package_id]
+        known = local_sources.union(external_locations.get(package_id, {}))
         if not nonempty_string(run["title"]):
             raise ValueError(f"Titel im Laufbericht für {package_id} fehlt.")
         case_links, annotated = {}, []
@@ -608,7 +610,7 @@ def claim_case_evidence(claim, cases):
     return evidence
 
 
-def make_report(source, rows, bound, packages, audit, runs):
+def make_report(source, rows, bound, packages, audit, runs, *, external_locations=None):
     legacy_rules = {number for number, (_, item) in bound.items()
                     if any(claim["formalizationLinks"]["rules"] for claim in item["statements"])}
     package_sections = [section for package in packages for section in package["sections"]]
@@ -643,6 +645,7 @@ def make_report(source, rows, bound, packages, audit, runs):
         })
     status_counts = Counter(claim["status"] for package in packages for claim in claims_of(package))
     locations = locations_for(source, [*(entry for _, entry in bound.values()), *package_sections])
+    external_locations = external_locations or {}
     case_evidence_counts = Counter()
     reported_packages = []
     for package in packages:
@@ -662,7 +665,8 @@ def make_report(source, rows, bound, packages, audit, runs):
                 for case_id in claim["caseIds"]:
                     case_theorems[case_id].update(claim["leanTheorems"])
             sections.append(dict(section, statements=claims))
-        cases = [dict(case, sourceLocations=[locations[identity] for identity in case["sourceIds"]],
+        package_locations = locations | external_locations.get(package["id"], {})
+        cases = [dict(case, sourceLocations=[package_locations[identity] for identity in case["sourceIds"]],
                       relatedAuditedTheorems=sorted(case_theorems[case["id"]])) for case in run["cases"]]
         reported_packages.append(dict(package, title=run["title"], profile=run["profile"], sections=sections, cases=cases))
     return {

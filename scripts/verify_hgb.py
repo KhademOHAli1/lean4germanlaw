@@ -15,9 +15,10 @@ from xml.etree import ElementTree as ET
 from zipfile import BadZipFile, ZipFile
 
 from bgb_inventory import Row
-from fetch_sources import ROOT, normalized_text, section_digest, sections, sha256, stand
+from fetch_sources import MANIFEST, ROOT, normalized_text, section_digest, sections, sha256, snapshot, stand
 from verify_packages import (
-    ALLOWED_AXIOMS, archived_package_source, compare_candidate, import_modules, json_report, make_report, markdown,
+    ALLOWED_AXIOMS, PACKAGE_DIR, archived_package_source, compare_candidate, import_modules, json_report,
+    locations_for, make_report, markdown,
     md_cell, prepare_audit_shards, read_json, report_index, require_list, require_strings, verify_audit,
     verify_external_sources, verify_interpretive_sources, verify_promulgation_sources, verify_runtime,
     verify_statement, write_case_archive,
@@ -360,6 +361,47 @@ def audit_counterchecks(source, scratch):
     return log
 
 
+def bgb_runtime_locations(packages):
+    """Resolve reused BGB rule witnesses only for a package's verified external sections."""
+    manifest = read_json(MANIFEST)
+    source = next(item for item in manifest["sources"] if item["id"] == manifest["normSet"])
+    # The HGB dependency pins the original ZIP. The BGB model pins its extracted XML.
+    scoped = {
+        package["id"]: {entry["paragraph"]
+                        for record in package.get("externalSources", [])
+                        if record["statute"] == "BGB" and record["id"] == source["id"]
+                        and record.get("xmlSha256") == source["sha256"]
+                        for entry in record["sections"] if "paragraph" in entry}
+        for package in packages
+    }
+    relevant = set().union(*scoped.values())
+    if not relevant:
+        return {}
+
+    nodes = sections(snapshot(source))
+    seen = set()
+    by_section = {}
+    for path in sorted(PACKAGE_DIR.glob("*.json")):
+        bgb_package = read_json(path)
+        if bgb_package["normSet"] != source["id"]:
+            continue
+        for section in bgb_package["sections"]:
+            number = section["paragraph"]
+            if number not in relevant:
+                continue
+            node = nodes[number]
+            if section["xmlDocumentId"] != node.get("doknr") or section["sha256"] != section_digest(node):
+                raise ValueError(f"Abweichender BGB-Quellenanker für § {number}.")
+            for statement in section["statements"]:
+                if not statement["id"].startswith(f"bgb.{number}."):
+                    raise ValueError(f"Ungültige BGB-Aussagekennung für § {number}.")
+                verify_statement(statement, number, node, {}, seen)
+            by_section.setdefault(number, {}).update(locations_for(source, [section]))
+    return {package_id: {identity: location for number in numbers
+                         for identity, location in by_section.get(number, {}).items()}
+            for package_id, numbers in scoped.items()}
+
+
 def verify(source, root, packages, coverage, clean):
     if clean:
         subprocess.run(["lake", "clean"], cwd=ROOT, check=True)
@@ -371,10 +413,12 @@ def verify(source, root, packages, coverage, clean):
         runtime = scratch / "runtime.json"
         with runtime.open("wb") as out:
             subprocess.run(["lake", "exe", "hgb-demo", "--json"], cwd=ROOT, stdout=out, check=True)
-        runs = verify_runtime(packages, source, {}, runtime)
+        external_locations = bgb_runtime_locations(packages)
+        runs = verify_runtime(packages, source, {}, runtime, external_locations=external_locations)
         audit_log, audit = audit_packages(packages, scratch)
         countercheck_log = audit_counterchecks(source, scratch)
-        report = make_report(source, list(report_rows(coverage)), {}, packages, audit, runs)
+        report = make_report(source, list(report_rows(coverage)), {}, packages, audit, runs,
+                             external_locations=external_locations)
         if report["summary"]["paragraphsWithSourceText"] != coverage["provisionsWithText"]:
             raise ValueError("Die Zahl der Paragraphen im Paketbericht stimmt nicht mit dem HGB-Inventar überein.")
         candidate, _ = load_archive(source["comparison"])
