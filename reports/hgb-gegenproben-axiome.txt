@@ -344,3 +344,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_346_established_practice_cannot_settle_disputed_precedence' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_347_the_commercial_standard_does_not_create_its_own_duty' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_347_own_care_privilege_keeps_gross_negligence_even_if_own_care_is_unclear' depends on axioms: [propext,
+ Quot.sound]

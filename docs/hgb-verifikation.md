@@ -145,6 +145,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 346 HGB berücksichtigt nachgewiesenen Handelsbrauch für Handlungen und Unterlassungen unter Kaufleuten. Maßgebliche Verkehrskreise, gefestigte Übung und vorrangige Regeln bleiben gesonderte Eingaben. [Quellenakte](../sources/hgb-packages/trade-usage.json)
 
+§ 347 HGB setzt eine bestehende Sorgfaltspflicht im eigenen Handelsgeschäft voraus. Die gesetzlichen Haftungsmilderungen des BGB und der Maßstab des § 277 BGB bleiben berücksichtigt. [Quellenakte](../sources/hgb-packages/commercial-care-standard.json)
+
 ## Aufrufe
 
 ```bash

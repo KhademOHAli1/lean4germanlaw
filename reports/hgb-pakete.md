@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-64 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 395 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 64 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 64 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+65 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 398 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 65 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 65 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 239 Beweisterme und 704 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1665 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 242 Beweisterme und 709 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1676 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 395 der 395 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 398 der 398 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 4 | 146 |
+| 4 · Handelsgeschäfte | 150 | 5 | 145 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -301,6 +301,38 @@ Für 395 der 395 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-merchant-organisation-open` | Art und Umfang des Gewerbebetriebs wurden für die Einordnung noch nicht hinreichend beurteilt. | — | 0 | 2 |
 | `hgb-merchant-no-operation` | Die bezeichnete Person hat den Gewerbebetrieb am Prüfungsstichtag nachweislich noch nicht aufgenommen. | — | 2 | 0 |
 | `hgb-merchant-agricultural-operation` | Für den geprüften Betrieb ist die Anwendung der allgemeinen Gewerberegeln nachweislich ausgeschlossen. | — | 2 | 0 |
+
+## Kaufmännische Sorgfalt nach § 347 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-care-standard.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialCareStandardCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 347 | 3 | 3 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Das Paket prüft die Auswahl des Sorgfaltsmaßstabs und seine Unterschreitung im bezeichneten Handelsgeschäft. Pflichtentstehung, Anwendbarkeit einer Haftungsmilderung und objektive bzw. eigenübliche Sorgfalt sind Eingaben.
+- Es prüft weder vorsätzliches Verhalten noch Schaden, Kausalität, Anspruchshöhe, vertragliche Haftungsabreden oder die vollständigen Tatbestände der als Beispiele angeführten BGB-Normen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 343 (§ 343 Abs. 1 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 277 (§ 277 BGB), § 521 (§ 521 BGB, Beispiel für einen gesetzlichen Haftungsmaßstab), § 690 (§ 690 BGB, Beispiel für einen eigenüblichen Sorgfaltsmaßstab). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commercial-care-standard-ordinary-breach` | Ein Kaufmann unterschreitet gegenüber einem nichtkaufmännischen Vertragspartner die geschuldete Sorgfalt. | Für die Pflicht gilt die Sorgfalt eines ordentlichen Kaufmanns · Der Schuldner unterschreitet den einschlägigen Maßstab | 2 | 0 |
+| `hgb-commercial-care-standard-ordinary-care-met` | Der Kaufmann erfüllt den maßgeblichen Sorgfaltsstandard. | Für die Pflicht gilt die Sorgfalt eines ordentlichen Kaufmanns | 3 | 0 |
+| `hgb-commercial-care-standard-no-duty` | Aus dem Handelsgeschäft besteht für diesen Vorgang keine Sorgfaltspflicht. | — | 4 | 0 |
+| `hgb-commercial-care-standard-private-deal` | Der Kaufmann schuldet Sorgfalt aus einem privaten Vertrag. | — | 4 | 0 |
+| `hgb-commercial-care-standard-gross-privilege` | Das einschlägige BGB-Privileg schließt die Haftung für leichte Fahrlässigkeit aus. | Der BGB-Maßstab mit Haftung für grobe Fahrlässigkeit bleibt bestehen | 3 | 0 |
+| `hgb-commercial-care-standard-gross-breach` | Der Schuldner handelt grob fahrlässig, obwohl ihm das BGB-Privileg zugutekommt. | Der BGB-Maßstab mit Haftung für grobe Fahrlässigkeit bleibt bestehen · Der Schuldner unterschreitet den einschlägigen Maßstab | 2 | 0 |
+| `hgb-commercial-care-standard-own-care-met` | Der Schuldner wahrt seine eigenübliche Sorgfalt und handelt ohne grobe Fahrlässigkeit. | Der BGB-Maßstab der eigenüblichen Sorgfalt bleibt bestehen | 3 | 0 |
+| `hgb-commercial-care-standard-below-own-care` | Der Schuldner unterschreitet seine eigenübliche Sorgfalt. | Der BGB-Maßstab der eigenüblichen Sorgfalt bleibt bestehen · Der Schuldner unterschreitet den einschlägigen Maßstab | 2 | 0 |
+| `hgb-commercial-care-standard-own-care-gross` | Das Verhalten entspricht der eigenen Übung, ist aber grob fahrlässig. | Der BGB-Maßstab der eigenüblichen Sorgfalt bleibt bestehen · Der Schuldner unterschreitet den einschlägigen Maßstab | 2 | 0 |
+| `hgb-commercial-care-standard-privilege-open` | Welches BGB-Privileg auf die Sorgfaltspflicht anwendbar ist, bleibt offen. | — | 0 | 4 |
+| `hgb-commercial-care-standard-gross-negligence-open` | Der Schuldner wahrt seine eigenübliche Sorgfalt. Grobe Fahrlässigkeit ist ungeklärt. | Der BGB-Maßstab der eigenüblichen Sorgfalt bleibt bestehen | 2 | 1 |
 
 ## Handelsgesellschaften und Formkaufleute nach § 6 HGB
 
