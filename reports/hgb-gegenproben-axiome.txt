@@ -214,3 +214,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_twenty_seven_the_disclaimer_deadline_only_delays_the_ordinary_cutoff' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_twenty_eight_the_former_owner_must_remain_a_partner_even_with_firm_continuity' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_twenty_eight_a_notice_to_the_creditor_does_not_change_the_debtor_fiction' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_twenty_eight_management_does_not_prevent_release_or_absorb_limited_partner_liability' depends on axioms: [propext,
+ Quot.sound]

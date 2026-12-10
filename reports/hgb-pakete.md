@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-39 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 305 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 39 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 39 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+40 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 311 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 40 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 40 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 149 Beweisterme und 524 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1134 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 155 Beweisterme und 537 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1173 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 305 der 305 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 311 der 311 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 39 | 75 |
+| 1 · Handelsstand | 114 | 40 | 74 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -2016,6 +2016,74 @@ Für 305 der 305 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-heir-business-longer-disclaimer-period` | Das Ausschlagungsrecht ist bei Ablauf der Dreimonatsfrist noch nicht verloren. | Das fortbestehende Ausschlagungsrecht verlängert die Einstellungsfrist | 0 | 0 |
 | `hgb-heir-business-already-no-disclaimer-right` | Das Ausschlagungsrecht besteht bei Ablauf der Dreimonatsfrist nicht mehr. | — | 1 | 0 |
 | `hgb-heir-business-statutory-end-unproved` | Die zeitliche Grenze der fortbestehenden Ausschlagungsmöglichkeit ist ungeklärt. | — | 0 | 1 |
+
+## Haftung bei Eintritt in das Geschäft eines Einzelkaufmanns nach § 28 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/partnership-admission-liability.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/PartnershipAdmissionLiabilityCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 28 | 6 | 6 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Prüfung betrifft den unmittelbaren Eintritt in das bisherige Handelsgeschäft eines Einzelkaufmanns. Ein anders gearteter Verkauf, andere Gesellschaftsformen und selbständige Haftungsgründe werden gesondert beurteilt.
+- Die gesetzliche Erwerberhaftung der Gesellschaft bestimmt sich für denselben Anspruch. Für die Nachhaftung des früheren Inhabers wird das Regelmodell des § 26 mit der nach § 28 Abs. 3 maßgeblichen Eintragung angewendet.
+- Die Höhe einer unabhängig fortbestehenden Haftung als Kommanditist ist nach §§ 171 ff. HGB gesondert zu bestimmen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 10 (§ 10 Abs. 1 HGB, elektronische Bekanntmachung), § 26 (§ 26 Abs. 1 und 2 HGB, Begrenzung der Nachhaftung), § 161 (§ 161 Abs. 1 HGB, Kommanditgesellschaft), § 171 (§ 171 Abs. 1 HGB, unmittelbare Haftung des Kommanditisten), § 172 (§ 172 Abs. 1 HGB, der Haftsumme zugrunde liegende Eintragung). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 12/6569, Beschlussempfehlung und Bericht zum Nachhaftungsbegrenzungsgesetz, S. 4, 9. [Archiv](../sources/originals/bt-drs-12-6569/1206569.pdf) · [Bundestag](https://dserver.bundestag.de/btd/12/065/1206569.pdf)
+
+### Veröffentlichte Rechtsprechung
+
+- BGH, Urteil vom 22. Januar 2004 – IX ZR 65/01, Entscheidungsabdruck DNotI, IX ZR 65/01, Gründe, unmittelbare Anwendung auf den Eintritt in das Geschäft eines Einzelkaufmanns. [Archiv](../sources/originals/bgh-ix-zr-65-01/IX_ZR_65-01.pdf) · [Gericht](https://www.dnoti.de/download/?cHash=e4b2c02a0918ed2af30ed38f36a849d7&tx_dnotionlineplusapi_download%5Bnodeid%5D=fe00b262-5500-4f57-a440-3f84138705cf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-partner-admission-general-partner-enters-kg` | Ein persönlich haftender Gesellschafter tritt ein und die KG führt das Einzelgeschäft fort. | Die Gesellschaft haftet für die konkret bezeichnete Altverbindlichkeit | 0 | 0 |
+| `hgb-partner-admission-partner-enters-ohg` | Der Eintritt führt zu einer offenen Handelsgesellschaft. | Die Gesellschaft haftet für die konkret bezeichnete Altverbindlichkeit | 0 | 0 |
+| `hgb-partner-admission-limited-partner-enters` | Die aufgenommene Person wird Kommanditist und der Einzelkaufmann bleibt persönlich haftend beteiligt. | Die Gesellschaft haftet für die konkret bezeichnete Altverbindlichkeit | 0 | 0 |
+| `hgb-partner-admission-prior-name-retained` | Neben dem Geschäft bleibt der prägende Teil der bisherigen Firma erhalten. | Die Gesellschaft haftet für die konkret bezeichnete Altverbindlichkeit | 0 | 0 |
+| `hgb-partner-admission-no-merchant-before-admission` | Der bisherige Einzelunternehmer war kein Kaufmann. | — | 1 | 0 |
+| `hgb-partner-admission-former-owner-entirely-leaves` | Der alte Inhaber übergibt den Betrieb und bleibt an der Gesellschaft unbeteiligt. | — | 1 | 0 |
+| `hgb-partner-admission-nonpartner-joins` | Eine Person wirkt mit, wird aber nicht Gesellschafter. | — | 1 | 0 |
+| `hgb-partner-admission-irrelevant-business-assets` | Die Gesellschaft übernimmt den Kern des Einzelhandelsgeschäfts nicht. | — | 1 | 0 |
+| `hgb-partner-admission-other-entity` | Die übernehmende Gesellschaft ist keine der erfassten Personenhandelsgesellschaften. | — | 1 | 0 |
+| `hgb-partner-admission-different-debt` | Die Verbindlichkeit entstand im Betrieb eines anderen Geschäfts. | — | 1 | 0 |
+| `hgb-partner-admission-legal-form-open` | Die erfasste handelsgesellschaftliche Rechtsform ist ungeklärt. | — | 0 | 1 |
+| `hgb-partner-admission-receivable-no-old-firm` | Die Forderung stammt aus dem Betrieb des Einzelkaufmanns und die Firma ändert sich. | Die Forderung gilt dem Schuldner gegenüber als auf die Gesellschaft übergegangen | 0 | 0 |
+| `hgb-partner-admission-receivable-old-firm` | Die betriebliche Forderung bleibt auch bei Beibehaltung der bisherigen Firma erfasst. | Die Forderung gilt dem Schuldner gegenüber als auf die Gesellschaft übergegangen | 0 | 0 |
+| `hgb-partner-admission-not-a-business-receivable` | Die geprüfte Position ist eine Verbindlichkeit des Vorinhabers. | — | 1 | 0 |
+| `hgb-partner-admission-notice-only-to-another-creditor` | Die abweichende Vereinbarung wurde einer anderen Person mitgeteilt. | Die Forderung gilt dem Schuldner gegenüber als auf die Gesellschaft übergegangen | 0 | 0 |
+| `hgb-partner-admission-agreement-notified-to-debtor` | Der betroffene Schuldner wurde durch einen Gesellschafter über die abweichende Vereinbarung informiert. | — | 1 | 0 |
+| `hgb-partner-admission-registered-and-disclosed` | Die abweichende Vereinbarung ist wirksam, eingetragen und zutreffend bekannt gemacht. | Die abweichende Vereinbarung wirkt gegenüber diesem Dritten | 0 | 0 |
+| `hgb-partner-admission-notified-by-partner` | Ein Gesellschafter hat den betroffenen Dritten rechtzeitig unmittelbar informiert. | Die abweichende Vereinbarung wirkt gegenüber diesem Dritten | 0 | 0 |
+| `hgb-partner-admission-internal-only` | Die Vereinbarung wurde intern getroffen und weder bekannt gemacht noch mitgeteilt. | — | 1 | 0 |
+| `hgb-partner-admission-unpublished-entry` | Zur Registereintragung fehlt die Bekanntmachung. | — | 1 | 0 |
+| `hgb-partner-admission-notified-by-nonpartner` | Der Mitteilende gehört der Gesellschaft nicht an. | — | 1 | 0 |
+| `hgb-partner-admission-sender-status-uncertain` | Die Gesellschafterstellung der mitteilenden Person ist ungeklärt. | — | 0 | 1 |
+| `hgb-partner-admission-notice-to-different-creditor` | Ein Gesellschafter informiert nur einen anderen Gläubiger. | — | 1 | 0 |
+| `hgb-partner-admission-publication-without-valid-agreement` | Der Registerbekanntmachung liegt keine wirksame Vereinbarung zugrunde. | — | 1 | 0 |
+| `hgb-partner-admission-registered-partnership` | Die KG wird eingetragen und der frühere Inhaber ist Kommanditist. | Die Eintragung der Gesellschaft setzt die Nachhaftungsfrist in Lauf | 0 | 0 |
+| `hgb-partner-admission-former-owner-remains-general-partner` | Der frühere Inhaber bleibt persönlich haftender Gesellschafter. | — | 1 | 0 |
+| `hgb-partner-admission-company-not-liable` | Ein wirksamer Haftungsausschluss schließt die Haftung der Gesellschaft gegenüber diesem Gläubiger aus. | — | 1 | 0 |
+| `hgb-partner-admission-company-not-registered` | Die maßgebliche Gesellschaft ist noch nicht eingetragen. | — | 1 | 0 |
+| `hgb-partner-admission-wrong-partnership-registered` | Die Eintragung betrifft eine andere Gesellschaft. | — | 1 | 0 |
+| `hgb-partner-admission-former-name-update-only` | Der Eintrag dokumentiert lediglich eine Änderung einer alten Einzelkaufmannsfirma. | — | 1 | 0 |
+| `hgb-partner-admission-limitation-elapsed` | Die Frist ist abgelaufen und es fehlt eine wirksame Erhaltungshandlung. | Die frühere Inhaberhaftung endet mit der entsprechend angewendeten Frist | 0 | 0 |
+| `hgb-partner-admission-claim-preserved-last-day` | Ein Titel gegen den früheren Inhaber liegt am letzten Tag der Frist vor. | — | 1 | 0 |
+| `hgb-partner-admission-claim-title-after-expiry` | Der Titel gegen den früheren Inhaber wird erst nach Fristablauf erlangt. | Die frühere Inhaberhaftung endet mit der entsprechend angewendeten Frist | 0 | 0 |
+| `hgb-partner-admission-manages-kg` | Der frühere Inhaber wird Kommanditist und führt die Geschäfte der KG. | Die Nachhaftungsbegrenzung gilt trotz der beschriebenen Geschäftsführungsrolle | 0 | 0 |
+| `hgb-partner-admission-manages-member-company` | Der frühere Inhaber führt die Geschäfte einer an der KG beteiligten GmbH. | Die Nachhaftungsbegrenzung gilt trotz der beschriebenen Geschäftsführungsrolle | 0 | 0 |
+| `hgb-partner-admission-manager-is-general-partner` | Der frühere Inhaber führt zwar Geschäfte, bleibt aber persönlich haftender Gesellschafter. | — | 1 | 0 |
+| `hgb-partner-admission-limited-partner-separate-liability` | Trotz Enthaftung als früherer Inhaber besteht eine unabhängig begründete Kommanditistenhaftung. | Die gesondert begründete Kommanditistenhaftung besteht fort | 0 | 0 |
+| `hgb-partner-admission-no-separate-limited-partner-liability` | Nach den einschlägigen Kommanditistenregeln besteht keine gesonderte Haftung. | — | 1 | 0 |
+| `hgb-partner-admission-separate-liability-facts-unproved` | Die Voraussetzungen einer eigenständigen Kommanditistenhaftung sind noch ungeklärt. | — | 0 | 1 |
 
 ## Öffentliche Zustellung an juristische Personen nach § 15a HGB
 

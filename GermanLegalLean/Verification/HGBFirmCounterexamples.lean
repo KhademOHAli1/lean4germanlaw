@@ -8,6 +8,7 @@ import GermanLegalLean.Statutes.HGB.FirmContinuationOnPartnerChange
 import GermanLegalLean.Statutes.HGB.AcquirerLiabilityOnFirmContinuationCases
 import GermanLegalLean.Statutes.HGB.FormerHolderAfterLiabilityCases
 import GermanLegalLean.Statutes.HGB.HeirBusinessLiabilityCases
+import GermanLegalLean.Statutes.HGB.PartnershipAdmissionLiabilityCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -214,5 +215,30 @@ theorem section_twenty_seven_the_disclaimer_deadline_only_delays_the_ordinary_cu
 #print axioms section_twenty_seven_the_disclaimer_deadline_only_delays_the_ordinary_cutoff
 
 end HeirBusinessLiability
+
+section PartnershipAdmissionLiability
+
+open PartnershipAdmissionLiability
+open PartnershipAdmissionLiability.Examples
+
+theorem section_twenty_eight_the_former_owner_must_remain_a_partner_even_with_firm_continuity :
+    let entirelyDeparted := { oldName with formerHolderRole := .nonpartner }
+    (liableFor oldName debt .noContraryAgreement).established ∧
+    (liableFor entirelyDeparted debt .noContraryAgreement).established false := by decide
+
+theorem section_twenty_eight_a_notice_to_the_creditor_does_not_change_the_debtor_fiction :
+    (noticed.opposable limited debt).established ∧
+    (noticed.opposable limited receivable).established false ∧
+    (deemedTransferredToPartnership limited receivable (.agreed noticed)).established := by decide
+
+theorem section_twenty_eight_management_does_not_prevent_release_or_absorb_limited_partner_liability :
+    managing.released.established ∧ (managing.limitedPartnerLiabilityPreserved .yes).established ∧
+    managingPartnerCompany.released.established := by decide
+
+#print axioms section_twenty_eight_the_former_owner_must_remain_a_partner_even_with_firm_continuity
+#print axioms section_twenty_eight_a_notice_to_the_creditor_does_not_change_the_debtor_fiction
+#print axioms section_twenty_eight_management_does_not_prevent_release_or_absorb_limited_partner_liability
+
+end PartnershipAdmissionLiability
 
 end GermanLegalLean.HGB.Verification

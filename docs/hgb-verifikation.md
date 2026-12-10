@@ -89,6 +89,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 27 prüft die tatsächliche Fortführung eines Nachlassgeschäfts durch den Erben oder eine für ihn wirksam bevollmächtigte Person. Ausgehend von der Kenntnis des Erbanfalls berechnet die Prüfung die Dreimonatsfrist, die mögliche Ablaufhemmung nach § 210 BGB und eine längere Ausschlagungsfrist. Die Fälle unterscheiden endgültige Einstellung, vorübergehende Unterbrechung und weitere Betriebsführung in anderer Eigenschaft. Beim einseitigen Haftungsausschluss ist die gewählte Rechtsauffassung ausgewiesen. [Quellenakte](../sources/hgb-packages/heir-business-liability.json) · [BGBl. I 2001 S. 3138](../sources/originals/bgbl-2001-i-61-s3138/bgbl101s3138.pdf) · [BGH, II ZR 46/59](https://learn.jura.uni-passau.de/files/BGHZ%2030%2C%20391.pdf)
 
+§ 28 prüft den Eintritt als Gesellschafter in das Geschäft eines Einzelkaufmanns, die Haftung der Gesellschaft auch bei Firmenwechsel und die Forderungsfiktion gegenüber dem jeweiligen Schuldner. Fälle zum Haftungsausschluss prüfen dessen Eintragung und Bekanntmachung oder die Mitteilung an den Dritten. Wird der bisherige Inhaber Kommanditist, verwendet die Prüfung die Fristregeln des § 26 und weist eine eigenständige Kommanditistenhaftung gesondert aus. [Quellenakte](../sources/hgb-packages/partnership-admission-liability.json) · [BGBl. I 1994 S. 560](../sources/originals/bgbl-1994-i-18-s560/bgbl1_1994_18.pdf) · [BGH, IX ZR 65/01](../sources/originals/bgh-ix-zr-65-01/IX_ZR_65-01.pdf)
+
 ## Aufrufe
 
 ```bash

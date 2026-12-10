@@ -1193,6 +1193,33 @@
           ]
         }
       ]
+    },
+    {
+      "id": "bgbl-1994-i-18-s560",
+      "url": "https://media.offenegesetze.de/bgbl1/1994/bgbl1_1994_18.pdf",
+      "citation": "BGBl. I 1994 S. 560, Nachhaftungsbegrenzungsgesetz",
+      "path": "sources/originals/bgbl-1994-i-18-s560/bgbl1_1994_18.pdf",
+      "retrievedAt": "2026-12-10T13:07:04+00:00",
+      "sha256": "c6e68f24562e0b550d991230dba8349451d0de22a00baddb46e6b75eb0437744",
+      "extraction": "pdftotext -raw",
+      "textPath": "sources/extracts/bgbl-1994-i-18-s560.txt",
+      "textSha256": "c1afbb7434aa409d9fecbf867a92617b892f86058f11b449196a01d9665cca3c",
+      "locations": [
+        {
+          "pdfPage": 4,
+          "pinpoint": "Art. 1 Nr. 2 NachhBG, § 28 Abs. 3 HGB, BGBl. I 1994 S. 560",
+          "usedBy": [
+            "hgb.28.3.1.limited-partner-former-owner-registration-starts-section-26",
+            "hgb.28.3.2.management-does-not-exclude-limitation",
+            "hgb.28.3.3.limited-partner-liability-preserved"
+          ],
+          "excerpts": [
+            "die in § 26 Abs. 1 bestimmte Frist mit dem Ende des Tages beginnt",
+            "Dies gilt auch, wenn er in der Gesellschaft",
+            "Seine Haftung als Kommanditist bleibt unberührt."
+          ]
+        }
+      ]
     }
   ]
 }
