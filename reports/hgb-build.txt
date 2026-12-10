@@ -188,3 +188,5 @@ Prüfdatum 2026-12-10. § 74c HGB. Der inkrementelle Prüflauf bestätigt 68 Nor
 Prüfdatum 2026-12-10. § 75a HGB. Der inkrementelle Prüflauf bestätigt 69 Normpakete, 258 Lean-Nachweise, 1696 ausgeführte Fälle und 182 gesonderte Gegenproben.
 
 Prüfdatum 2026-12-10. § 75c HGB. Der inkrementelle Prüflauf bestätigt 70 Normpakete, 261 Lean-Nachweise, 1703 ausgeführte Fälle und 184 gesonderte Gegenproben.
+
+Prüfdatum 2026-12-10. § 75d HGB. Der inkrementelle Prüflauf bestätigt 71 Normpakete, 263 Lean-Nachweise, 1714 ausgeführte Fälle und 186 gesonderte Gegenproben.

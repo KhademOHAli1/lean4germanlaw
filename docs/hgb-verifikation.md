@@ -155,6 +155,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 75c bindet die Vertragsstrafe für eine verletzte Wettbewerbsunterlassung an die BGB-Regeln zu Verwirkung, Wahl, Mindestschaden, Mehrschaden und gerichtlicher Herabsetzung. Absatz 2 schließt Erfüllung und Mehrschaden bereits kraft einer gesondert belegten entschädigungsunabhängigen Bindung aus. Ein fehlendes Entschädigungsversprechen allein trägt diese Ausnahme nicht. [Quellenakte](../sources/hgb-packages/employee-covenant-penalty.json)
 
+§ 75d vergleicht den Anspruch oder die Bindungsdauer aus der Abrede mit dem gesetzlichen Maß und prüft, wer sich auf die Abrede beruft. Für Verrechnungen und sonstige Umgehungen zählt der Zweck der konkreten Gestaltung. Die Fälle unterscheiden eine günstige Abweichung, nominell ausreichende Entschädigung mit Rückzahlungsklausel und eine Verrechnung mit offenem Zweck. [Quellenakte](../sources/hgb-packages/employee-covenant-mandatory-terms.json)
+
 ## Aufrufe
 
 ```bash

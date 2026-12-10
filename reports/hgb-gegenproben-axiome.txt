@@ -364,3 +364,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.employee_75c_special_exclusion_without_election' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.employee_75d_equal_nominal_terms_do_not_eliminate_evasion' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.employee_75d_favourable_terms_and_foreign_law' depends on axioms: [propext,
+ Quot.sound]
