@@ -61,6 +61,7 @@ import GermanLegalLean.Statutes.HGB.BrokerStatusCases
 import GermanLegalLean.Statutes.HGB.BrokerClosingNoteCases
 import GermanLegalLean.Statutes.HGB.BrokerReservedPartyCases
 import GermanLegalLean.Statutes.HGB.BrokerSamplesCases
+import GermanLegalLean.Statutes.HGB.BrokerReceiptCases
 
 namespace GermanLegalLean.HGB
 
@@ -84,6 +85,7 @@ def packages : List BGB.Package :=
    BrokerStatus.package,
    BrokerClosingNote.package,
    BrokerReservedParty.package,
-   BrokerSamples.package]
+   BrokerSamples.package,
+   BrokerReceipt.package]
 
 end GermanLegalLean.HGB

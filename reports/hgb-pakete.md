@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-63 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 399 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 63 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 63 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+64 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 400 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 64 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 64 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 238 Beweisterme und 710 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1657 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 241 Beweisterme und 712 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1669 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 399 der 399 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 400 der 400 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 63 | 50 |
+| 1 · Handelsstand | 113 | 64 | 49 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -151,6 +151,39 @@ Für 399 der 399 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-broker-closing-note-wrong-recipient` | Die Nachricht über die Verweigerung geht an die verweigernde Partei zurück. | Der Handelsmakler schuldet die Zustellung der Schlußnote · Beide Parteien haben rechtzeitig eine unterzeichnete Schlußnote erhalten · Die für die Parteien bestimmten Ausfertigungen geben die vorgeschriebenen Angaben wieder · Die vorgesehenen Ausfertigungen wurden beiden Parteien zur Unterschrift zugestellt · Jeder Partei wurde die von der anderen unterzeichnete Schlußnote übersandt · Der Makler muss der anderen Partei die Verweigerung anzeigen | 1 | 0 |
 | `hgb-broker-closing-note-delayed-notice` | Der Makler verzögert die Nachricht über die Verweigerung schuldhaft. | Der Handelsmakler schuldet die Zustellung der Schlußnote · Beide Parteien haben rechtzeitig eine unterzeichnete Schlußnote erhalten · Die für die Parteien bestimmten Ausfertigungen geben die vorgeschriebenen Angaben wieder · Die vorgesehenen Ausfertigungen wurden beiden Parteien zur Unterschrift zugestellt · Jeder Partei wurde die von der anderen unterzeichnete Schlußnote übersandt · Der Makler muss der anderen Partei die Verweigerung anzeigen | 1 | 0 |
 | `hgb-broker-closing-note-unrelated-refusal` | Die erklärte Ablehnung bezieht sich auf ein anderes Schriftstück. | Der Handelsmakler schuldet die Zustellung der Schlußnote · Beide Parteien haben rechtzeitig eine unterzeichnete Schlußnote erhalten · Die für die Parteien bestimmten Ausfertigungen geben die vorgeschriebenen Angaben wieder · Die vorgesehenen Ausfertigungen wurden beiden Parteien zur Unterschrift zugestellt · Jeder Partei wurde die von der anderen unterzeichnete Schlußnote übersandt | 2 | 0 |
+
+## Empfang von Leistungen durch Handelsmakler nach § 97 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/broker-receipt.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/BrokerReceiptCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 97 | 1 | 1 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Das Paket entscheidet über die Wirkung der bloßen Maklerstellung und über eine vorherige Empfangsermächtigung. Die endgültige Erfüllungswirkung einschließlich nachträglicher Genehmigung oder Weiterleitung an den Gläubiger bleibt gesondert zu prüfen.
+- Die Entgegennahme von Willenserklärungen und die vereinbarte eigene Vergütung des Maklers bilden eigene Sachverhalte.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 93 (§ 93 Abs. 1 HGB, Vermittlung für andere). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 362 (§ 362 Abs. 2 BGB, Leistung an Dritte), § 185 (§ 185 Abs. 1 BGB, vorherige Einwilligung), § 328 (§ 328 Abs. 1 BGB, eigener Leistungsanspruch der begünstigten Person). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-broker-receipt-price` | Der Käufer gibt dem Makler den vereinbarten Kaufpreis ohne Empfangsermächtigung. | Die Maklerstellung allein begründet für diese Leistung keine Empfangsermächtigung | 1 | 0 |
+| `hgb-broker-receipt-goods` | Der Verkäufer gibt dem Makler die geschuldete Ware zur Weiterleitung. | Die Maklerstellung allein begründet für diese Leistung keine Empfangsermächtigung | 1 | 0 |
+| `hgb-broker-receipt-declaration` | Der Makler empfängt nur eine Erklärung. | — | 2 | 0 |
+| `hgb-broker-receipt-gift` | Die Zuwendung gehört nicht zu den im Vertrag bedungenen Leistungen. | — | 2 | 0 |
+| `hgb-broker-receipt-creditor` | Die Leistung geht an den Gläubiger selbst. | — | 2 | 0 |
+| `hgb-broker-receipt-authority` | Der Gläubiger hatte den Makler zum Empfang genau dieses Kaufpreises ermächtigt. | Die Maklerstellung allein begründet für diese Leistung keine Empfangsermächtigung · Eine gesonderte Empfangsermächtigung des Gläubigers lag bei Leistung vor | 0 | 0 |
+| `hgb-broker-receipt-wrong-contract` | Die Einziehungsermächtigung nennt nur einen anderen Vertrag. | Die Maklerstellung allein begründet für diese Leistung keine Empfangsermächtigung | 1 | 0 |
+| `hgb-broker-receipt-late` | Die besondere Ermächtigung wurde erst nach dem Empfang erteilt. | Die Maklerstellung allein begründet für diese Leistung keine Empfangsermächtigung | 1 | 0 |
+| `hgb-broker-receipt-open` | Der Fortbestand der Ermächtigung bei Zahlung ist ungeklärt. | Die Maklerstellung allein begründet für diese Leistung keine Empfangsermächtigung | 0 | 1 |
+| `hgb-broker-receipt-beneficiary` | Die anspruchsberechtigte Drittbegünstigte ermächtigt den Makler zum Empfang. | Die Maklerstellung allein begründet für diese Leistung keine Empfangsermächtigung · Eine gesonderte Empfangsermächtigung des Gläubigers lag bei Leistung vor | 0 | 0 |
+| `hgb-broker-receipt-beneficiary-without-right` | Die Drittbegünstigte hat keinen eigenen Anspruch auf diese Leistung. | — | 2 | 0 |
+| `hgb-broker-receipt-beneficiary-open` | Ein eigener Leistungsanspruch der Drittbegünstigten bleibt offen. | — | 0 | 2 |
 
 ## Vorbehaltene Bezeichnung der Gegenpartei und Erfüllung durch den Makler nach § 95 HGB
 

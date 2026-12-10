@@ -338,3 +338,8 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_96_quality_and_marking_have_distinct_effects' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_97_appointment_and_separate_authority_are_independent' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_97_authority_depends_on_contract_and_time' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_97_claim_holder_can_be_a_beneficiary' depends on axioms: [propext, Quot.sound]

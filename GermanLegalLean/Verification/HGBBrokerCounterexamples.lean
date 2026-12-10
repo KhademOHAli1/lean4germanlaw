@@ -2,6 +2,7 @@ import GermanLegalLean.Statutes.HGB.BrokerStatusCases
 import GermanLegalLean.Statutes.HGB.BrokerClosingNoteCases
 import GermanLegalLean.Statutes.HGB.BrokerReservedPartyCases
 import GermanLegalLean.Statutes.HGB.BrokerSamplesCases
+import GermanLegalLean.Statutes.HGB.BrokerReceiptCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -74,5 +75,27 @@ theorem section_96_quality_and_marking_have_distinct_effects :
 #print axioms section_96_quality_and_marking_have_distinct_effects
 
 end BrokerSamples
+
+section BrokerReceipt
+
+open BrokerReceipt
+open BrokerReceipt.Examples
+
+theorem section_97_appointment_and_separate_authority_are_independent :
+    authorised.noAuthorityFromRole.established ∧ authorised.separateAuthorityAtReceipt.established := by decide
+
+#print axioms section_97_appointment_and_separate_authority_are_independent
+
+theorem section_97_authority_depends_on_contract_and_time :
+    wrongContract.separateAuthorityAtReceipt.established false ∧ late.separateAuthorityAtReceipt.established false ∧ delivery.noAuthorityFromRole.established := by decide
+
+#print axioms section_97_authority_depends_on_contract_and_time
+
+theorem section_97_claim_holder_can_be_a_beneficiary :
+    beneficiary.noAuthorityFromRole.established ∧ beneficiary.separateAuthorityAtReceipt.established ∧ personWithoutRight.separateAuthorityAtReceipt.established false := by decide
+
+#print axioms section_97_claim_holder_can_be_a_beneficiary
+
+end BrokerReceipt
 
 end GermanLegalLean.HGB.Verification
