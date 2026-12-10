@@ -9,6 +9,7 @@ import GermanLegalLean.Statutes.HGB.BrokerDiaryCases
 import GermanLegalLean.Statutes.HGB.BrokerDiaryExtractCases
 import GermanLegalLean.Statutes.HGB.BrokerDiaryProductionCases
 import GermanLegalLean.Statutes.HGB.BrokerDiaryPenaltyCases
+import GermanLegalLean.Statutes.HGB.BrokerRetailExemptionCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -220,5 +221,22 @@ theorem section_103_preservation_starts_before_the_formal_period :
 #print axioms section_103_preservation_starts_before_the_formal_period
 
 end BrokerDiaryPenalty
+
+section BrokerRetailExemption
+
+open BrokerRetailExemption
+open BrokerRetailExemption.Examples
+
+theorem section_104_small_business_and_retail_trade_are_distinct :
+    (retailExclusion retail .closingNote).established ∧ (retailExclusion smallBusiness .closingNote).established false := by decide
+
+#print axioms section_104_small_business_and_retail_trade_are_distinct
+
+theorem section_104_diary_exemption_is_limited_to_named_provisions :
+    (insuranceSavingsExclusion savings .diary).established ∧ (provisionApplies savings .closingNote).established := by decide
+
+#print axioms section_104_diary_exemption_is_limited_to_named_provisions
+
+end BrokerRetailExemption
 
 end GermanLegalLean.HGB.Verification

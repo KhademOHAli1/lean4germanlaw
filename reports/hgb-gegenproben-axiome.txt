@@ -371,3 +371,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_103_preservation_starts_before_the_formal_period' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_104_small_business_and_retail_trade_are_distinct' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_104_diary_exemption_is_limited_to_named_provisions' depends on axioms: [propext,
+ Quot.sound]

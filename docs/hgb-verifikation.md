@@ -155,12 +155,15 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 103 unterscheidet die unterlassene oder fehlerhafte Tagebuchführung von der vorzeitigen Vernichtung. Die Quellenakte belegt Schuldform, Bußgeldrahmen und die mögliche Überschreitung der Regelhöchstgrenze bei wirtschaftlichem Vorteil anhand des OWiG. [Quellenakte](../sources/hgb-packages/broker-diary-penalty.json)
 
+§ 104 bestimmt für jede betroffene Pflicht, wie sich die Vermittlung von Waren im Kleinverkehr und die Vermittlung von Versicherungs- oder Bausparverträgen auswirken. [Quellenakte](../sources/hgb-packages/broker-retail-exemption.json)
+
 ## Aufrufe
 
 ```bash
 lake exe hgb-demo --json
 python3 scripts/verify_hgb.py --clean --section 010010
 python3 scripts/verify_hgb.py --clean --section 010020
+python3 scripts/verify_hgb.py --clean --section 010080
 python3 scripts/verify_hgb.py --inventory
 python3 scripts/verify_hgb.py --compare PFAD-ZUR-HGB-XML
 ```

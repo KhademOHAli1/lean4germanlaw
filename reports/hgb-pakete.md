@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-70 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 417 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 70 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 70 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+71 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 419 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 71 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 71 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 264 Beweisterme und 754 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1784 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 267 Beweisterme und 757 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1795 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 417 der 417 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 419 der 419 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 70 | 43 |
+| 1 · Handelsstand | 113 | 71 | 42 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -469,6 +469,37 @@ Für 417 der 417 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-broker-reserved-party-late-answer` | Eine eindeutige Antwort geht schuldhaft verspätet zu. | Ein gesetzlicher Grund für die Inanspruchnahme des Handelsmaklers liegt vor · Der Erfüllungsanspruch ist wegen fehlender unverzüglicher Erklärung ausgeschlossen | 3 | 0 |
 | `hgb-broker-reserved-party-premature-request` | Der Makler fordert die Entscheidung, bevor ein gesetzlicher Erfüllungsgrund vorliegt. | Ein gesetzlicher Grund für die Inanspruchnahme des Handelsmaklers liegt vor · Die Partei kann den Makler auf Erfüllung in Anspruch nehmen | 3 | 0 |
 | `hgb-broker-reserved-party-request-for-another-deal` | Die unbeantwortete Aufforderung betrifft ein anderes Geschäft. | Ein gesetzlicher Grund für die Inanspruchnahme des Handelsmaklers liegt vor · Die Partei kann den Makler auf Erfüllung in Anspruch nehmen | 3 | 0 |
+
+## Ausnahmen für Kleinverkehr, Versicherungs- und Bausparverträge nach § 104 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/broker-retail-exemption.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/BrokerRetailExemptionCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 104 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Einordnung als Warengeschäft im Kleinverkehr hängt von den konkreten Umständen ab. Eine kleine Betriebsgröße allein entscheidet die Befreiung nicht.
+- Bei gemischter Vermittlungstätigkeit wird jeder Geschäftstyp geprüft. Besondere Dokumentationspflichten aus dem Versicherungs-, Gewerbe- und Bausparkassenrecht sind gesondert zu beurteilen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 93 (§ 93 Abs. 1 und 3 HGB, Maklerstellung und kleingewerblicher Betrieb), § 94 (§ 94 Abs. 1 HGB, Schlußnote), § 100 (§ 100 Abs. 1 HGB, Tagebuch). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-broker-retail-exemption-retail-note` | Die Vermittlung eines Warengeschäfts im Kleinverkehr betrifft die Schlußnote. | Die Bestimmung entfällt für diese Vermittlung von Warengeschäften im Kleinverkehr | 2 | 0 |
+| `hgb-broker-retail-exemption-retail-diary` | Der Makler vermittelt dieses Warengeschäft im Kleinverkehr. | Die Bestimmung entfällt für diese Vermittlung von Warengeschäften im Kleinverkehr | 2 | 0 |
+| `hgb-broker-retail-exemption-retail-fee` | Der Anspruch auf Maklerlohn betrifft eine andere Vorschrift des Abschnitts. | Die geprüfte Vorschrift bleibt für dieses Geschäft anwendbar | 2 | 0 |
+| `hgb-broker-retail-exemption-wholesale` | Derselbe Makler vermittelt diesmal ein Warengeschäft außerhalb des Kleinverkehrs. | Die geprüfte Vorschrift bleibt für dieses Geschäft anwendbar | 2 | 0 |
+| `hgb-broker-retail-exemption-small-business` | Der Maklerbetrieb ist klein. Das vermittelte Warengeschäft liegt außerhalb des Kleinverkehrs. | Die geprüfte Vorschrift bleibt für dieses Geschäft anwendbar | 2 | 0 |
+| `hgb-broker-retail-exemption-classification-open` | Die Einordnung als Warengeschäft im Kleinverkehr bleibt ungeklärt. | — | 1 | 2 |
+| `hgb-broker-retail-exemption-insurance-diary` | Die Vermittlung eines Versicherungsvertrags betrifft die Tagebuchführung. | Die Tagebuchbestimmung entfällt für diesen Versicherungs- oder Bausparvertrag | 2 | 0 |
+| `hgb-broker-retail-exemption-insurance-note` | Die Vermittlung eines Versicherungsvertrags betrifft die Schlußnote. | Die geprüfte Vorschrift bleibt für dieses Geschäft anwendbar | 2 | 0 |
+| `hgb-broker-retail-exemption-savings-diary` | Der Makler vermittelt einen Bausparvertrag. | Die Tagebuchbestimmung entfällt für diesen Versicherungs- oder Bausparvertrag | 2 | 0 |
+| `hgb-broker-retail-exemption-savings-other` | Eine andere Bestimmung des Abschnitts betrifft die Bausparvermittlung. | Die geprüfte Vorschrift bleibt für dieses Geschäft anwendbar | 2 | 0 |
+| `hgb-broker-retail-exemption-excluded-real-estate` | Bei einer Grundstücksvermittlung greift bereits § 93 Abs. 2 HGB. | — | 3 | 0 |
 
 ## Aufbewahrung und Kennzeichnung von Verkaufsproben nach § 96 HGB
 

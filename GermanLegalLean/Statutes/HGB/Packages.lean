@@ -68,6 +68,7 @@ import GermanLegalLean.Statutes.HGB.BrokerDiaryCases
 import GermanLegalLean.Statutes.HGB.BrokerDiaryExtractCases
 import GermanLegalLean.Statutes.HGB.BrokerDiaryProductionCases
 import GermanLegalLean.Statutes.HGB.BrokerDiaryPenaltyCases
+import GermanLegalLean.Statutes.HGB.BrokerRetailExemptionCases
 
 namespace GermanLegalLean.HGB
 
@@ -98,6 +99,7 @@ def packages : List BGB.Package :=
    BrokerDiary.package,
    BrokerDiaryExtract.package,
    BrokerDiaryProduction.package,
-   BrokerDiaryPenalty.package]
+   BrokerDiaryPenalty.package,
+   BrokerRetailExemption.package]
 
 end GermanLegalLean.HGB
