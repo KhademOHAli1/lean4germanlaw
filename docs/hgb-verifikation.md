@@ -167,6 +167,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 357 HGB prüft, welche nach der Pfändung entstandenen Schuldposten gegenüber dem Pfändungsgläubiger berücksichtigt werden. [Quellenakte](../sources/hgb-packages/current-account-attachment.json)
 
+§ 358 prüft Bewirken und Fordern der Leistung getrennt für die gewöhnliche Geschäftszeit am Leistungsort. Beim einseitigen Handelsgeschäft erstreckt § 345 die Regel auf beide Seiten. Eine einschlägige abweichende Regelung hat Vorrang. [Quellenakte](../sources/hgb-packages/commercial-business-hours.json)
+
 ## Aufrufe
 
 ```bash

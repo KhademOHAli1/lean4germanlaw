@@ -388,3 +388,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_357_the_transaction_served_as_basis_for_the_specific_debit' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_358_also_applies_to_the_nonmerchant_in_a_one_sided_transaction' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_358_a_disputed_override_does_not_establish_the_ordinary_hours_rule' depends on axioms: [propext,
+ Quot.sound]

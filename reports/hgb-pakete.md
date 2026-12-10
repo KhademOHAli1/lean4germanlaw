@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-75 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 425 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 75 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 75 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+76 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 427 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 76 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 76 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 274 Beweisterme und 750 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1794 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 277 Beweisterme und 753 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1804 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 425 der 425 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 427 der 427 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 15 | 135 |
+| 4 · Handelsgeschäfte | 150 | 16 | 134 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -280,6 +280,37 @@ Für 425 der 425 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commercial-authority-chargeable-ignorance` | Der Geschäftsgegner hätte die interne Preisgrenze kennen müssen. | Das Geschäft fällt in den gewöhnlichen Umfang der übertragenen Aufgaben · Die Beschränkung ist dem Dritten wegen Kenntnis oder Kennenmüssens entgegenzuhalten | 3 | 0 |
 | `hgb-commercial-authority-unrelated-limit` | Die bekannte Preisgrenze betrifft ein anderes Geschäft. | Das Geschäft fällt in den gewöhnlichen Umfang der übertragenen Aufgaben · Die Handlungsvollmacht erfasst das Geschäft gegenüber dem konkreten Dritten | 3 | 0 |
 | `hgb-commercial-authority-knowledge-open` | Ob der Geschäftsgegner die einschlägige Preisgrenze tatsächlich kannte, bleibt offen. | Das Geschäft fällt in den gewöhnlichen Umfang der übertragenen Aufgaben | 2 | 2 |
+
+## Leistung und Leistungsforderung während der gewöhnlichen Geschäftszeit nach § 358 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-business-hours.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialBusinessHoursCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 358 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Fallprämissen liefern Leistungsort, den maßgeblichen Zeitpunkt, die gewöhnliche Geschäftszeit und den etwaigen Vorrang einer abweichenden Regelung.
+- Fälligkeit, tatsächliche Erfüllungswirkung, Annahmeverzug und Individualansprüche werden außerhalb dieses Pakets geprüft.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 343 (§ 343 Abs. 1 HGB · Begriff des Handelsgeschäfts), § 345 (§ 345 HGB · Reichweite einseitiger Handelsgeschäfte und Vorrang spezieller Regeln). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 269 (§ 269 Abs. 1 BGB · Anknüpfung für die Bestimmung des Leistungsorts). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commercial-business-hours-ordinary-window` | Die Leistung oder Leistungsforderung erfolgt während der gewöhnlichen Geschäftszeit am Leistungsort. | Die Leistung liegt im nach § 358 HGB maßgeblichen Zeitfenster · Die Leistungsforderung liegt im nach § 358 HGB maßgeblichen Zeitfenster | 0 | 0 |
+| `hgb-commercial-business-hours-after-hours` | Die gewöhnliche Geschäftszeit am Leistungsort ist bereits beendet. | — | 2 | 0 |
+| `hgb-commercial-business-hours-presumed-commercial` | Die Zuordnung zum Handelsgewerbe folgt aus der Vermutung nach § 344 HGB. | Die Leistung liegt im nach § 358 HGB maßgeblichen Zeitfenster · Die Leistungsforderung liegt im nach § 358 HGB maßgeblichen Zeitfenster | 0 | 0 |
+| `hgb-commercial-business-hours-one-sided` | Nur für den Gläubiger ist der Vertrag ein Handelsgeschäft. | Die Leistung liegt im nach § 358 HGB maßgeblichen Zeitfenster · Die Leistungsforderung liegt im nach § 358 HGB maßgeblichen Zeitfenster | 0 | 0 |
+| `hgb-commercial-business-hours-agreed-exception` | Eine vorrangige vertragliche Zeitregelung erfasst den Vorgang nach Geschäftsschluss. | — | 2 | 0 |
+| `hgb-commercial-business-hours-private-deal` | Der Vertrag gehört für keine Partei zum Betrieb eines Handelsgewerbes. | — | 2 | 0 |
+| `hgb-commercial-business-hours-before-deal` | Die Leistungsforderung liegt zeitlich vor dem bezeichneten Geschäft. | — | 2 | 0 |
+| `hgb-commercial-business-hours-unknown-window` | Die gewöhnliche Geschäftszeit ist am Leistungsort noch nicht festgestellt. | — | 0 | 2 |
+| `hgb-commercial-business-hours-disputed-window` | Die Parteien streiten über die gewöhnliche Geschäftszeit am Leistungsort. | — | 0 | 2 |
+| `hgb-commercial-business-hours-open-deal` | Ob und wann das Geschäft zustande gekommen ist, bleibt ungeklärt. | — | 0 | 2 |
 
 ## Istkaufmann und Handelsgewerbe nach § 1 HGB
 
