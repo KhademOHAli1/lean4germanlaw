@@ -384,3 +384,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.employee83_employment_status_and_work_character_are_separate' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.employee65_unlisted_rules_stay_outside_even_when_commission_was_agreed' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.employee65_earlier_qualified_offer_resolves_unsettled_post_contract_timing' depends on axioms: [propext,
+ Quot.sound]

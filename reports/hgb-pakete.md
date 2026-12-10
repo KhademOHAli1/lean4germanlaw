@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-75 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 444 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 75 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 75 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+76 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 446 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 76 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 76 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 272 Beweisterme und 753 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1762 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 275 Beweisterme und 758 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1775 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 444 der 444 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 446 der 446 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 75 | 38 |
+| 1 · Handelsstand | 113 | 76 | 37 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -1311,6 +1311,43 @@ Für 444 der 444 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-seat-relocation-local-name-conflict` | Am neuen Ort innerhalb des Bezirks besteht eine identische eingetragene Firma. | — | 1 | 0 |
 | `hgb-seat-relocation-local-entry` | Dasselbe Gericht trägt die Verlegung auf dem bisherigen Blatt ein. | Die Verlegung ist im bisherigen Register eingetragen | 0 | 0 |
 | `hgb-seat-relocation-local-entry-wrong-sheet` | Die Verlegung innerhalb des Gerichtsbezirks wurde auf einem anderen Registerblatt vermerkt. | — | 1 | 0 |
+
+## Provisionsabrede beim Handlungsgehilfen nach § 65 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/employee-commission.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/EmployeeCommissionCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 65 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Vorschrift bestimmt den Anwendungsbereich und die referenzierten Normen. Entstehung, Erlöschen, Höhe, Fälligkeit, Teilung nach Billigkeit und Inhalt der Rechnung ergeben sich aus den einschlägigen Provisionsvorschriften.
+- Die Fallproben bilden Anspruchsvoraussetzungen für den bezeichneten Anteil während des Dienstverhältnisses und beim Abschluss nach dem Ausscheiden nach § 87 Abs. 1 und 3 Satz 1 ab. Die Angemessenheit der Frist und die Qualifikation des Drittangebots sind vorgegebene Sachverhaltsprämissen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 87 (§ 87 Abs. 1 HGB, Geschäftsbezug während der Vertragszeit), § 87a (§ 87a HGB, Ausführung, Vorschuss und Fälligkeit), § 87b (§ 87b HGB, Höhe und Berechnung), § 87c (§ 87c HGB, Provisionsabrechnung und Kontrolle). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- BAG, Urteil vom 28. September 2017 – 8 AZR 67/15, ECLI:DE:BAG:2017:280917.U.8AZR67.15.0, Rn. 77 bis 78, Vergütung anhand des Unternehmensumsatzes. [Archiv](../sources/originals/bag-8-azr-67-15/8-AZR-67-15.pdf) · [Gericht](https://www.bundesarbeitsgericht.de/wp-content/uploads/2021/01/8-AZR-67-15.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-employee-commission-brokered` | Für selbst vermittelte Geschäfte ist Provision vereinbart. | Geschäftsbezogene Provisionsabrede für den Handlungsgehilfen · § 65 verweist auf die geprüfte Provisionsregel · Die Voraussetzungen des § 87 Abs. 1 für den geprüften Anteil liegen vor | 1 | 0 |
+| `hgb-employee-commission-concluded` | Für selbst abgeschlossene Geschäfte ist Provision vereinbart. | Geschäftsbezogene Provisionsabrede für den Handlungsgehilfen · § 65 verweist auf die geprüfte Provisionsregel · Die Voraussetzungen des § 87 Abs. 1 für den geprüften Anteil liegen vor | 1 | 0 |
+| `hgb-employee-commission-collective-bonus` | Der Bonus richtet sich allein nach dem gesamten Unternehmensumsatz. | — | 4 | 0 |
+| `hgb-employee-commission-no-promise` | Eine geschäftsbezogene Vergütung wurde besprochen, aber nicht vereinbart. | — | 4 | 0 |
+| `hgb-employee-commission-agreement-open` | Es ist ungeklärt, ob die Abrede ein vom Gehilfen abgeschlossenes oder vermitteltes Geschäft voraussetzt. | — | 1 | 3 |
+| `hgb-employee-commission-territory-only` | Der Gehilfe beansprucht einen Anspruch allein für einen zugewiesenen Bezirk. | Geschäftsbezogene Provisionsabrede für den Handlungsgehilfen | 3 | 0 |
+| `hgb-employee-commission-collection-only` | Der Gehilfe beansprucht aufgrund der Geldeinziehung eine Inkassoprovision. | Geschäftsbezogene Provisionsabrede für den Handlungsgehilfen · Die Voraussetzungen des § 87 Abs. 1 für den geprüften Anteil liegen vor | 2 | 0 |
+| `hgb-employee-commission-repeat-order` | Ein bereits geworbener Kunde bestellt dieselbe Art von Waren erneut. | Geschäftsbezogene Provisionsabrede für den Handlungsgehilfen · § 65 verweist auf die geprüfte Provisionsregel · Die Voraussetzungen des § 87 Abs. 1 für den geprüften Anteil liegen vor | 1 | 0 |
+| `hgb-employee-commission-preceding-entitlement` | Die Provision steht für den geprüften Anteil einer ausgeschiedenen Person zu. | Geschäftsbezogene Provisionsabrede für den Handlungsgehilfen · § 65 verweist auf die geprüfte Provisionsregel | 2 | 0 |
+| `hgb-employee-commission-later-contract` | Das überwiegend vorbereitete Geschäft wird in angemessener Frist nach dem Ausscheiden abgeschlossen. | Geschäftsbezogene Provisionsabrede für den Handlungsgehilfen · § 65 verweist auf die geprüfte Provisionsregel · Die Voraussetzungen des § 87 Abs. 3 Satz 1 liegen vor | 1 | 0 |
+| `hgb-employee-commission-earlier-offer` | Das qualifizierende Angebot des Dritten ging dem Prinzipal vor Dienstende zu. | Geschäftsbezogene Provisionsabrede für den Handlungsgehilfen · § 65 verweist auf die geprüfte Provisionsregel · Die Voraussetzungen des § 87 Abs. 3 Satz 1 liegen vor | 1 | 0 |
+| `hgb-employee-commission-later-out-of-time` | Der Abschluss erfolgt verspätet. Ein rechtzeitig zugegangenes Drittangebot fehlt. | Geschäftsbezogene Provisionsabrede für den Handlungsgehilfen · § 65 verweist auf die geprüfte Provisionsregel | 2 | 0 |
+| `hgb-employee-commission-timing-open` | Ob der Abschluss noch innerhalb angemessener Frist nach Dienstende liegt, ist ungeklärt. | Geschäftsbezogene Provisionsabrede für den Handlungsgehilfen · § 65 verweist auf die geprüfte Provisionsregel | 1 | 1 |
 
 ## Fälligkeit und Bemessung der Karenzentschädigung nach § 74b HGB
 

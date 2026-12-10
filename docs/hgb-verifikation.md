@@ -165,6 +165,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 83 prüft den Charakter der Dienste im Handelsgewerbe und den Bestand eines Arbeitsverhältnisses. An einer angestellten Lageristin zeigen die Fälle, wie § 110 GewO die Wettbewerbsregeln des HGB in Bezug nimmt. [BAG, 4 ABR 16/22, Rn. 31 und 33](../sources/originals/bag-4-abr-16-22/4-ABR-16-22.pdf) [Quellenakte](../sources/hgb-packages/noncommercial-employee.json)
 
+§ 65 prüft die geschäftsbezogene Provisionsabrede und die genaue Reichweite des Verweises auf § 87 Abs. 1 und 3 sowie §§ 87a bis 87c. Die Fälle unterscheiden den Abschluss während und nach dem Dienstverhältnis sowie gesonderte Umsatzprämien. [BAG, 8 AZR 67/15, Rn. 77–78](../sources/originals/bag-8-azr-67-15/8-AZR-67-15.pdf) [Quellenakte](../sources/hgb-packages/employee-commission.json)
+
 ## Aufrufe
 
 ```bash
