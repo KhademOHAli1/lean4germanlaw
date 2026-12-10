@@ -93,7 +93,13 @@
           "pinpoint": "Art. 13 Abs. 2 EHUG, allgemeines Inkrafttreten",
           "usedBy": [
             "hgb.8.1.1.courts-keep-the-commercial-register-electronically",
-            "hgb.8.2.1.protected-commercial-register-designation"
+            "hgb.8.2.1.protected-commercial-register-designation",
+            "hgb.11.1.1.supplementary-official-language-filing",
+            "hgb.11.1.2.suitable-translation-notice",
+            "hgb.11.1.3.corresponding-register-access",
+            "hgb.11.2.1.translation-not-opposable-to-third-party",
+            "hgb.11.2.1.third-party-may-rely-on-translation",
+            "hgb.11.2.1.exception-for-proved-knowledge"
           ],
           "excerpts": [
             "tritt dieses Gesetz am 1. Januar 2007 in Kraft"
@@ -205,6 +211,24 @@
           ],
           "excerpts": [
             "im Einvernehmen mit dem Bundesministerium der Finanzen zu erlassen"
+          ]
+        },
+        {
+          "pdfPage": 3,
+          "pinpoint": "Art. 1 Nr. 2 EHUG, Neufassung des § 11 HGB",
+          "usedBy": [
+            "hgb.11.1.1.supplementary-official-language-filing",
+            "hgb.11.1.2.suitable-translation-notice",
+            "hgb.11.1.3.corresponding-register-access",
+            "hgb.11.2.1.translation-not-opposable-to-third-party",
+            "hgb.11.2.1.third-party-may-rely-on-translation",
+            "hgb.11.2.1.exception-for-proved-knowledge"
+          ],
+          "excerpts": [
+            "jeder Amtssprache eines Mitgliedstaats der Europäischen Union",
+            "Auf die Übersetzungen ist in geeigneter Weise hinzuweisen",
+            "§ 9 ist entsprechend anwendbar",
+            "einem Dritten nicht entgegengehalten werden"
           ]
         }
       ]

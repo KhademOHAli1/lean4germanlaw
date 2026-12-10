@@ -8,6 +8,7 @@ import GermanLegalLean.Statutes.HGB.DirectorDisqualificationExchangeCases
 import GermanLegalLean.Statutes.HGB.EuropeanAccessPointCases
 import GermanLegalLean.Statutes.HGB.CommercialRegisterPublicationCases
 import GermanLegalLean.Statutes.HGB.CommercialRegisterPrivacyCases
+import GermanLegalLean.Statutes.HGB.CommercialRegisterTranslationCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -313,5 +314,35 @@ theorem section_ten_a_objection_exclusion_leaves_an_independent_erasure_claim_un
 #print axioms section_ten_a_objection_exclusion_leaves_an_independent_erasure_claim_unanswered
 
 end CommercialRegisterPrivacy
+
+section CommercialRegisterTranslation
+
+open CommercialRegisterTranslation
+open CommercialRegisterTranslation.Examples
+
+theorem section_eleven_croatian_joins_the_language_list_on_the_accession_date :
+    let dayBefore := BGB.AvoidanceGrounds.Moment.mk date("2013-06-30") 86399
+    let firstDay := BGB.AvoidanceGrounds.Moment.mk date("2013-07-01") 0
+    !officialEULanguage "hr" dayBefore ∧ officialEULanguage "hr" firstDay ∧
+    officialEULanguage "en" filedAt := by decide
+
+theorem section_eleven_a_suitable_portal_link_must_still_identify_the_register_subject :
+    let wrongSheet := { correctNotice with registerLinked := .no, originalSuperseded := .yes, outdatedIndicated := .yes }
+    let material := { translationMaterial with registerSheet := "HRA 10" }
+    let wrongRequest := AccessRequest.inspect material ⟨.yes,.recorded ["HRA 10"]⟩
+    wrongSheet.required.established ∧ wrongSheet.complies.established false ∧
+    (english.correspondingAccess wrongRequest).established false := by decide
+
+theorem section_eleven_proved_knowledge_is_not_the_same_as_a_right_to_oppose_the_translation :
+    let otherParty := { withKnowledge with knowledge := .proof { known with personId := "Person C" } }
+    let differentRegistrant := { withKnowledge with registrantMatchesOriginal := .no }
+    withKnowledge.relianceExcluded.established ∧ withKnowledge.translationNotOpposable.established ∧
+    otherParty.mayRely.established ∧ differentRegistrant.relianceExcluded.established false := by decide
+
+#print axioms section_eleven_croatian_joins_the_language_list_on_the_accession_date
+#print axioms section_eleven_a_suitable_portal_link_must_still_identify_the_register_subject
+#print axioms section_eleven_proved_knowledge_is_not_the_same_as_a_right_to_oppose_the_translation
+
+end CommercialRegisterTranslation
 
 end GermanLegalLean.HGB.Verification

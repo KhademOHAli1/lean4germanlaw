@@ -76,3 +76,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_ten_a_objection_exclusion_leaves_an_independent_erasure_claim_unanswered' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_eleven_croatian_joins_the_language_list_on_the_accession_date' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_eleven_a_suitable_portal_link_must_still_identify_the_register_subject' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_eleven_proved_knowledge_is_not_the_same_as_a_right_to_oppose_the_translation' depends on axioms: [propext,
+ Quot.sound]

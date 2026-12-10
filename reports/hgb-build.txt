@@ -48,3 +48,7 @@ Für alle sieben inventarisierten Aussagen des § 10 sind gestützte und widerle
 Auskunft, Kopie, Berichtigung und Widerspruch im Handelsregister
 Prüfdatum 2026-12-10. § 10a HGB. Der saubere Neuaufbau mit python3 scripts/verify_hgb.py --clean bestätigt 16 Normpakete, 61 Lean-Nachweise, 418 ausgeführte Fälle und 39 gesonderte Gegenproben. Acht erzeugte Berichte stimmen mit dem vorangegangenen Lauf bytegleich überein.
 Für alle fünf inventarisierten Aussagen des § 10a sind gestützte und widerlegte Folgenbefunde dokumentiert. Die Prüfung umfasst 29 neue Fälle und vier neue Gegenproben. Die Auszüge aus Bundesgesetzblatt, DS-GVO und BGH-Beschluss lassen sich bytegleich aus den archivierten PDFs erzeugen. Der Fassungsvergleich weist weiterhin keine Änderung der Einzelparagraphen aus.
+
+Übersetzungen und Drittschutz
+Prüfdatum 2026-12-10. § 11 HGB. Der saubere Neuaufbau mit python3 scripts/verify_hgb.py --clean bestätigt 17 Normpakete, 65 Lean-Nachweise, 446 ausgeführte Fälle und 42 gesonderte Gegenproben. Acht erzeugte Berichte stimmen mit dem vorangegangenen Lauf bytegleich überein.
+Für alle sechs inventarisierten Aussagen des § 11 sind gestützte und widerlegte Folgenbefunde dokumentiert. Die Prüfung umfasst 28 neue Fälle und drei neue Gegenproben. Der Auszug aus der Verordnung (EU) Nr. 517/2013 lässt sich bytegleich aus dem archivierten PDF erzeugen. Der Fassungsvergleich weist weiterhin keine Änderung der Einzelparagraphen aus.

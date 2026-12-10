@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-16 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 144 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 16 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 16 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+17 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 150 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 17 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 17 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 61 Beweisterme und 190 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 418 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 65 Beweisterme und 201 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 446 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 144 der 144 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 150 der 150 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 16 | 98 |
+| 1 · Handelsstand | 114 | 17 | 97 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -294,6 +294,66 @@ Für 144 der 144 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-publication-restricted-document` | Das Dokument unterliegt nicht der unbeschränkten Einsicht. | — | 2 | 0 |
 | `hgb-publication-inspection-open` | Umfang der unbeschränkten Einsicht nach § 9 ist ungeklärt. | — | 0 | 2 |
 | `hgb-publication-culpable-delay` | Die erforderliche Abrufbereitstellung verzögert sich schuldhaft. | Das Register muss Eintragung oder Unterlage unverzüglich zum Abruf bereitstellen | 1 | 0 |
+
+## Übersetzungen und Drittschutz nach § 11 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-register-translation.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialRegisterTranslationCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 11 | 6 | 6 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die anwendbare Fassung und der Bezug der Übersetzung zur maßgeblichen Originalfassung werden für den konkreten Zeitpunkt festgestellt. Der Amtssprachenkatalog bildet die seit dem EHUG gültigen Amtssprachen der Union und seine Erweiterung durch Kroatiens Beitritt ab.
+- Der freiwillige Übersetzungsweg erfasst Dokumente und Eintragungstexte. Die Veröffentlichung nach § 10 HGB und die Publizitätswirkungen nach § 15 HGB bleiben eigene Prüfungsschritte.
+- Die Regel prüft den Zugang zu identifizierbaren Übersetzungen. Die Bestimmung von Abrufsystemen, Weiterleitung nach § 9 Abs. 6 HGB und sonstige Registeraufgaben werden über das Paket zu § 9 geprüft.
+- Abweichung, Drittenstellung, rechtlich maßgeblicher Zeitpunkt und Beweislage sind fallbezogene Feststellungen. Der Nachweis einer bloßen Kenntnis von der Existenz des Originals reicht für die Ausnahme nicht aus.
+
+### Gelesene Quellen für externe Prämissen
+
+- HRV § 9 (§ 9 Abs. 1 Satz 5 und 6 HRV), § 10 (§ 10 Abs. 3 HRV), § 13 (§ 13 Abs. 4 HRV), § 15 (§ 15 HRV). [Archiv](../sources/originals/hdlregvfg-gii-xml-20260506180030/hdlregvfg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hdlregvfg/xml.zip)
+- HGB § 9 (§ 9 Abs. 1 bis 4 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Quellen des Europäischen Unionsrechts
+
+- Richtlinie (EU) 2017/1132, ABl. L 169 vom 30.6.2017, S. 46, Art. 21 Abs. 1 bis 4 der Richtlinie (EU) 2017/1132. Die amtliche Richtlinie belegt die freiwillige ergänzende Offenlegung und den Drittschutz in Art. 21. [Archiv](../sources/originals/eu-32017l1132/32017L1132.pdf) · [Amt für Veröffentlichungen](https://publications.europa.eu/resource/cellar/eba5bed3-5d59-11e7-954d-01aa75ed71a1.0004.01/DOC_1)
+- Verordnung (EU) Nr. 517/2013, ABl. L 158 vom 10.6.2013, S. 1, Art. 2 der Verordnung (EU) Nr. 517/2013, Anhang Nr. 18.1, Art. 1 der Verordnung Nr. 1. Die Änderung der Sprachverordnung knüpft an den Beitritt Kroatiens zum 1. Juli 2013 an. [Archiv](../sources/originals/eu-32013r0517/32013R0517.pdf) · [Amt für Veröffentlichungen](https://publications.europa.eu/resource/cellar/9b4fa6e4-84ab-40f4-817b-f74ac4149977.0001.02/DOC_1)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 16/960, Entwurf eines Gesetzes über elektronische Handelsregister und Genossenschaftsregister sowie das Unternehmensregister, S. 44–45. [Archiv](../sources/originals/bt-drs-16-960/1600960.pdf) · [Bundestag](https://dserver.bundestag.de/btd/16/009/1600960.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-translation-english` | Eine ergänzende englische Übersetzung des Inhalts der Registereintragung wird eingereicht. | Die ergänzende Übersetzung für denselben Registergegenstand darf eingereicht werden | 0 | 0 |
+| `hgb-translation-irish` | Eine irische Übersetzung derselben Eintragung wird ergänzend eingereicht. | Die ergänzende Übersetzung für denselben Registergegenstand darf eingereicht werden | 0 | 0 |
+| `hgb-translation-document` | Eine französische Fassung ergänzt ein zum Register einzureichendes Dokument. | Die ergänzende Übersetzung für denselben Registergegenstand darf eingereicht werden | 0 | 0 |
+| `hgb-translation-unlisted-language` | Eine japanische Fassung wird als zusätzliche Registerübersetzung angeboten. | — | 1 | 0 |
+| `hgb-translation-substitute-original` | Der Einreichende will die Originalfassung durch eine Übersetzung ersetzen. | — | 1 | 0 |
+| `hgb-translation-different-original` | Der übersetzte Text gehört zu einem anderen Dokument. | — | 1 | 0 |
+| `hgb-translation-linked-notice` | Der Hinweis verknüpft die Übersetzung mit der aktuellen Originalfassung. | Die eingereichte Übersetzung ist in geeigneter Weise kenntlich zu machen · Der Hinweis ist dieser Übersetzung zugeordnet und weist gegebenenfalls ihren früheren Stand aus | 0 | 0 |
+| `hgb-translation-no-notice` | Die eingereichte Übersetzung bleibt ohne geeigneten Hinweis. | Die eingereichte Übersetzung ist in geeigneter Weise kenntlich zu machen | 1 | 0 |
+| `hgb-translation-stale-without-mark` | Die Übersetzung ist veraltet und trägt keinen Hinweis auf ihren Stand. | Die eingereichte Übersetzung ist in geeigneter Weise kenntlich zu machen | 1 | 0 |
+| `hgb-translation-stale-marked` | Der Registerhinweis kennzeichnet den älteren Stand der Übersetzung. | Die eingereichte Übersetzung ist in geeigneter Weise kenntlich zu machen · Der Hinweis ist dieser Übersetzung zugeordnet und weist gegebenenfalls ihren früheren Stand aus | 0 | 0 |
+| `hgb-translation-outdated-warning-retained` | Eine aktualisierte Übersetzung ist eingereicht. Der Hinweis auf die veraltete Fassung bleibt stehen. | Die eingereichte Übersetzung ist in geeigneter Weise kenntlich zu machen | 1 | 0 |
+| `hgb-translation-currency-open` | Der aktuelle Stand der Übersetzung ist ungeklärt. | Die eingereichte Übersetzung ist in geeigneter Weise kenntlich zu machen | 0 | 1 |
+| `hgb-translation-not-filed` | Die Übersetzung ist erstellt, aber nicht eingereicht. | — | 2 | 0 |
+| `hgb-translation-direct-inspection` | Ein einzelner Abruf betrifft die eingereichte Übersetzung. | Die beantragte Registerleistung für diese Übersetzung ist in entsprechender Anwendung des § 9 eröffnet | 0 | 0 |
+| `hgb-translation-official-print` | Beantragt ist ein Ausdruck desselben elektronischen Dokuments. | Die beantragte Registerleistung für diese Übersetzung ist in entsprechender Anwendung des § 9 eröffnet | 0 | 0 |
+| `hgb-translation-wrong-record` | Der Antrag ist auf die Originalfassung statt auf die bezeichnete Übersetzung gerichtet. | — | 1 | 0 |
+| `hgb-translation-multiple-sheets` | Ein Abruf bündelt Übersetzungen aus unterschiedlichen Registerblättern. | — | 1 | 0 |
+| `hgb-translation-court-authentication` | Der beantragte gerichtliche Abgleich und die Authentifizierung über einen Vertrauensdienst sind belegt. | Die beantragte Registerleistung für diese Übersetzung ist in entsprechender Anwendung des § 9 eröffnet | 0 | 0 |
+| `hgb-translation-authentication-open` | Der Vertrauensdienst ist ungeklärt. | — | 0 | 1 |
+| `hgb-translation-no-proof` | Abweichung ist belegt. Der Eingetragene hat keine Kenntnis des Dritten nachgewiesen. | Die abweichende Übersetzung kann dem Dritten nicht entgegengehalten werden · Der Dritte kann sich auf die abweichende Übersetzung berufen | 1 | 0 |
+| `hgb-translation-proven-knowledge` | Der Eingetragene belegt die rechtzeitige Kenntnis des Inhalts der maßgeblichen Originalfassung. | Die abweichende Übersetzung kann dem Dritten nicht entgegengehalten werden · Nachgewiesene Kenntnis der Originalfassung schließt die Berufung auf die Übersetzung aus | 1 | 0 |
+| `hgb-translation-awareness-only` | Der Dritte wusste, dass eine Originalfassung existiert. Ihren Inhalt kannte er nicht. | Die abweichende Übersetzung kann dem Dritten nicht entgegengehalten werden · Der Dritte kann sich auf die abweichende Übersetzung berufen | 1 | 0 |
+| `hgb-translation-previous-version` | Der Nachweis bezieht sich auf eine ältere Originalfassung. | Die abweichende Übersetzung kann dem Dritten nicht entgegengehalten werden · Der Dritte kann sich auf die abweichende Übersetzung berufen | 1 | 0 |
+| `hgb-translation-knowledge-too-late` | Der Dritte erlangt Kenntnis des Originalinhalts erst nach dem maßgeblichen Zeitpunkt. | Die abweichende Übersetzung kann dem Dritten nicht entgegengehalten werden · Der Dritte kann sich auf die abweichende Übersetzung berufen | 1 | 0 |
+| `hgb-translation-matching-texts` | Original und Übersetzung stimmen im geprüften Punkt überein. | — | 3 | 0 |
+| `hgb-translation-knowledge-open` | Die Prüfung der nachgewiesenen Kenntnisse des Dritten steht aus. | Die abweichende Übersetzung kann dem Dritten nicht entgegengehalten werden | 0 | 2 |
+| `hgb-translation-difference-disputed` | Der maßgebliche zweisprachige Inhalt ist streitig. | — | 1 | 2 |
+| `hgb-translation-private-translation` | Ein privat übersetzter Text wurde dem Handelsregister nicht eingereicht. | — | 3 | 0 |
 
 ## Gerichtliche Registerführung und Bezeichnungsschutz nach § 8 HGB
 
