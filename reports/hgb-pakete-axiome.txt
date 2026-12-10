@@ -2351,6 +2351,14 @@ gllRule GermanLegalLean.HGB.StorageDepositorDuties.Review.properConsumerNotice :
 gllRule GermanLegalLean.HGB.StorageDepositorDuties.Review.properDetailedNotice : Unit
 gllRule GermanLegalLean.HGB.StorageDepositorDuties.Review.requiredConsumerNotice : Unit
 gllRule GermanLegalLean.HGB.StorageDepositorDuties.Review.requiredDetailedNotice : Unit
+gllRule GermanLegalLean.HGB.StorageDuration.Notice.afterOneMonth : Unit
+gllRule GermanLegalLean.HGB.StorageDuration.Receipt.addressee : Unit
+gllRule GermanLegalLean.HGB.StorageDuration.Review.depositorMayDemand : Unit
+gllRule GermanLegalLean.HGB.StorageDuration.Review.depositorTermination : Unit
+gllRule GermanLegalLean.HGB.StorageDuration.Review.immediateRecall : Unit
+gllRule GermanLegalLean.HGB.StorageDuration.Review.keeperNotice : Unit
+gllRule GermanLegalLean.HGB.StorageDuration.Review.ordinaryRecall : Unit
+gllRule GermanLegalLean.HGB.StorageDuration.Review.receiptNoticesDirected : Unit
 gllRule GermanLegalLean.HGB.StorageGoodsPreservation.Deterioration.correctRecipient : Unit
 gllRule GermanLegalLean.HGB.StorageGoodsPreservation.Deterioration.triggersAction : Unit
 gllRule GermanLegalLean.HGB.StorageGoodsPreservation.Directions.appropriateMeasuresTaken : Unit
@@ -2369,11 +2377,6 @@ gllRule GermanLegalLean.HGB.StorageGoodsReceipt.Notice.complies : Unit
 gllRule GermanLegalLean.HGB.StorageGoodsReceipt.Receipt.dutiesTriggered : Unit
 gllRule GermanLegalLean.HGB.StorageGoodsReceipt.Safeguards.complies : Unit
 gllRule GermanLegalLean.HGB.StorageGoodsReceipt.occurredAfterReceipt : Unit
-gllRule GermanLegalLean.HGB.StorageInsurance.Review.informationDuty : Unit
-gllRule GermanLegalLean.HGB.StorageInsurance.Review.informationFulfilled : Unit
-gllRule GermanLegalLean.HGB.StorageInsurance.Review.insuranceDuty : Unit
-gllRule GermanLegalLean.HGB.StorageInsurance.Review.insuranceFulfilled : Unit
-gllRule GermanLegalLean.HGB.StorageInsurance.Review.mayPlaceWithThirdParty : Unit
 gllProof
   GermanLegalLean.HGB.RegisteredMerchant.Examples.deletion_requires_the_matching_application_and_continued_small_trade : Unit
 gllProof
@@ -2404,6 +2407,12 @@ gllProof
 gllProof
   GermanLegalLean.HGB.StorageDepositorDuties.Examples.role_determines_preparation_and_consumer_warning_duties : Unit
 gllProof
+  GermanLegalLean.HGB.StorageDuration.Examples.keeper_requires_elapsed_term_or_notice_unless_important_reason : Unit
+gllProof GermanLegalLean.HGB.StorageDuration.Examples.notice_month_or_important_reason_for_depositor : Unit
+gllProof
+  GermanLegalLean.HGB.StorageDuration.Examples.retrieval_is_independent_of_fixed_term_and_ordinary_termination : Unit
+gllProof GermanLegalLean.HGB.StorageDuration.Examples.title_directs_keeper_to_latest_known_legitimate_holder : Unit
+gllProof
   GermanLegalLean.HGB.StorageGoodsPreservation.Examples.business_hours_and_purpose_bound_the_depositors_access : Unit
 gllProof
   GermanLegalLean.HGB.StorageGoodsPreservation.Examples.lack_of_timely_directions_requires_objectively_appropriate_measures : Unit
@@ -2417,9 +2426,6 @@ gllProof GermanLegalLean.HGB.StorageGoodsPreservation.Examples.urgency_and_priva
 gllProof
   GermanLegalLean.HGB.StorageGoodsReceipt.Examples.rights_preservation_and_notice_are_distinct_and_cumulative : Unit
 gllProof GermanLegalLean.HGB.StorageGoodsReceipt.Examples.section_470_requires_sent_goods_apparent_at_receipt : Unit
-gllProof GermanLegalLean.HGB.StorageInsurance.Examples.consumer_information_is_independent_of_request : Unit
-gllProof GermanLegalLean.HGB.StorageInsurance.Examples.demand_triggers_insurance_for_right_goods : Unit
-gllProof GermanLegalLean.HGB.StorageInsurance.Examples.third_party_requires_prior_express_consent : Unit
 'GermanLegalLean.HGB.RegisteredMerchant.Assessment.commercialBusiness' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.RegisteredMerchant.Assessment.deletionAvailable' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.RegisteredMerchant.Assessment.merchant' depends on axioms: [propext, Quot.sound]
@@ -2514,6 +2520,22 @@ gllProof GermanLegalLean.HGB.StorageInsurance.Examples.third_party_requires_prio
 'GermanLegalLean.HGB.StorageDepositorDuties.Review.properDetailedNotice' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.StorageDepositorDuties.Review.requiredConsumerNotice' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.StorageDepositorDuties.Review.requiredDetailedNotice' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageDuration.Examples.keeper_requires_elapsed_term_or_notice_unless_important_reason' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StorageDuration.Examples.notice_month_or_important_reason_for_depositor' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StorageDuration.Examples.retrieval_is_independent_of_fixed_term_and_ordinary_termination' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StorageDuration.Examples.title_directs_keeper_to_latest_known_legitimate_holder' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StorageDuration.Notice.afterOneMonth' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageDuration.Receipt.addressee' does not depend on any axioms
+'GermanLegalLean.HGB.StorageDuration.Review.depositorMayDemand' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageDuration.Review.depositorTermination' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageDuration.Review.immediateRecall' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageDuration.Review.keeperNotice' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageDuration.Review.ordinaryRecall' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageDuration.Review.receiptNoticesDirected' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.StorageGoodsPreservation.Deterioration.correctRecipient' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.StorageGoodsPreservation.Deterioration.triggersAction' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.StorageGoodsPreservation.Directions.appropriateMeasuresTaken' depends on axioms: [propext,
@@ -2549,17 +2571,11 @@ gllProof GermanLegalLean.HGB.StorageInsurance.Examples.third_party_requires_prio
 'GermanLegalLean.HGB.StorageGoodsReceipt.Receipt.dutiesTriggered' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.StorageGoodsReceipt.Safeguards.complies' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.StorageGoodsReceipt.occurredAfterReceipt' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.StorageInsurance.Examples.consumer_information_is_independent_of_request' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.StorageInsurance.Examples.demand_triggers_insurance_for_right_goods' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.StorageInsurance.Examples.third_party_requires_prior_express_consent' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.StorageInsurance.Review.informationDuty' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.StorageInsurance.Review.informationFulfilled' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.StorageInsurance.Review.insuranceDuty' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.StorageInsurance.Review.insuranceFulfilled' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.StorageInsurance.Review.mayPlaceWithThirdParty' depends on axioms: [propext, Quot.sound]
+gllRule GermanLegalLean.HGB.StorageInsurance.Review.informationDuty : Unit
+gllRule GermanLegalLean.HGB.StorageInsurance.Review.informationFulfilled : Unit
+gllRule GermanLegalLean.HGB.StorageInsurance.Review.insuranceDuty : Unit
+gllRule GermanLegalLean.HGB.StorageInsurance.Review.insuranceFulfilled : Unit
+gllRule GermanLegalLean.HGB.StorageInsurance.Review.mayPlaceWithThirdParty : Unit
 gllRule GermanLegalLean.HGB.StoragePooling.Delivery.mayDeliverWithoutAdditionalConsent : Unit
 gllRule GermanLegalLean.HGB.StoragePooling.Lot.matches : Unit
 gllRule GermanLegalLean.HGB.StoragePooling.Pool.coowner : Unit
@@ -2573,6 +2589,9 @@ gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.cessation : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.damagesPreserved : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.ProhibitionOrder.mayProceed : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.Use.unlawful : Unit
+gllProof GermanLegalLean.HGB.StorageInsurance.Examples.consumer_information_is_independent_of_request : Unit
+gllProof GermanLegalLean.HGB.StorageInsurance.Examples.demand_triggers_insurance_for_right_goods : Unit
+gllProof GermanLegalLean.HGB.StorageInsurance.Examples.third_party_requires_prior_express_consent : Unit
 gllProof GermanLegalLean.HGB.StoragePooling.Examples.delivery_permission_is_limited_to_due_share_of_depositor : Unit
 gllProof GermanLegalLean.HGB.StoragePooling.Examples.homogeneous_and_fungible_lots_require_every_express_consent : Unit
 gllProof
@@ -2585,6 +2604,17 @@ gllProof
   GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.penalty_requires_effective_notice_resolution_of_objection_and_later_misuse : Unit
 gllProof
   GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.register_court_may_proceed_against_firm_use_without_entitlement : Unit
+'GermanLegalLean.HGB.StorageInsurance.Examples.consumer_information_is_independent_of_request' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StorageInsurance.Examples.demand_triggers_insurance_for_right_goods' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StorageInsurance.Examples.third_party_requires_prior_express_consent' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StorageInsurance.Review.informationDuty' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageInsurance.Review.informationFulfilled' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageInsurance.Review.insuranceDuty' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageInsurance.Review.insuranceFulfilled' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageInsurance.Review.mayPlaceWithThirdParty' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.StoragePooling.Delivery.mayDeliverWithoutAdditionalConsent' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.StoragePooling.Examples.delivery_permission_is_limited_to_due_share_of_depositor' depends on axioms: [propext,

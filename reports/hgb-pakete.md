@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-66 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 417 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 66 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 66 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+67 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 422 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 67 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 67 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 250 Beweisterme und 746 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1708 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 254 Beweisterme und 754 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1721 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 417 der 417 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 422 der 422 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 6 | 144 |
+| 4 · Handelsgeschäfte | 150 | 7 | 143 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -3253,6 +3253,44 @@ Für 417 der 417 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-storage-depositor-duties-consumer-fault` | Der Verbraucher unterlässt schuldhaft eine gebotene allgemeine Warnung. | Der Lagerhalter erfüllt die Verpackungs- und Kennzeichnungspflicht gegenüber dem Verbraucher · Der Lagerhalter hat den Verbraucher über seine Pflicht und die einschlägigen Verwaltungsvorschriften unterrichtet · Der Lagerhalter kann Ersatz wegen unterlassener gebotener Gefahrmitteilung verlangen · Der Verbraucher haftet wegen eines von ihm zu vertretenden Fehlers | 6 | 0 |
 | `hgb-storage-depositor-duties-consumer-no-fault` | Der Verbraucher hat die unterlassene Warnung nicht zu vertreten. | Der Lagerhalter erfüllt die Verpackungs- und Kennzeichnungspflicht gegenüber dem Verbraucher · Der Lagerhalter hat den Verbraucher über seine Pflicht und die einschlägigen Verwaltungsvorschriften unterrichtet | 8 | 0 |
 | `hgb-storage-depositor-duties-consumer-fault-open` | Die Vorwerfbarkeit der unterbliebenen Warnung ist streitig. | Der Lagerhalter erfüllt die Verpackungs- und Kennzeichnungspflicht gegenüber dem Verbraucher · Der Lagerhalter hat den Verbraucher über seine Pflicht und die einschlägigen Verwaltungsvorschriften unterrichtet | 6 | 2 |
+
+## Lagerdauer, Kündigung und Rücknahme nach § 473 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/storage-duration.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/StorageDurationCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 473 | 5 | 5 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Das jederzeitige Verlangen wird getrennt von Vergütung, vorzeitiger Beendigung, Vorlagepflicht und Durchsetzbarkeit geprüft.
+- Der wichtige Grund und die Legitimations- und Kenntnislage werden als Tatsachen zugrunde gelegt. Das Ende einer festen Lagerung wird hier als Endtag übergeben.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 475d (§ 475d Abs. 3 HGB, formelle Legitimation durch den Lagerschein), § 475e (§ 475e Abs. 2 HGB, Auslieferung gegen Rückgabe des Lagerscheins). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 130 (§ 130 Abs. 1 BGB, Zugang der Willenserklärung), § 187 (§ 187 Abs. 1 BGB, Beginn der ereignisbezogenen Frist), § 188 (§ 188 Abs. 3 BGB, Ende am letzten Tag des kürzeren Monats), § 695 (§ 695 BGB, Hinterleger kann jederzeit zurückfordern). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- Entwurf eines Gesetzes zur Neuregelung des Fracht-, Speditions- und Lagerrechts, S. 121. [Archiv](../sources/originals/bt-drs-13-8445/1308445.pdf) · [Bundestag](https://dserver.bundestag.de/btd/13/084/1308445.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-storage-duration-open-ended` | Der Lagerhalter beendet die unbefristete Lagerung nach Ablauf der Monatsfrist. | Der Einlagerer kann die Herausgabe verlangen · Der Lagerhalter darf regulär Rücknahme verlangen | 3 | 0 |
+| `hgb-storage-duration-depositor-gives-notice` | Der Einlagerer kündigt den unbefristeten Vertrag rechtzeitig. | Der Einlagerer kann die Herausgabe verlangen · Der Einlagerer wahrt Monatsfrist oder wichtigen Grund | 3 | 0 |
+| `hgb-storage-duration-depositor-too-early` | Die kündigende Einlagererin unterschreitet die Monatsfrist ohne wichtigen Grund. | Der Einlagerer kann die Herausgabe verlangen | 4 | 0 |
+| `hgb-storage-duration-important-depositor-reason` | Der Einlagerer kann wegen eines wichtigen Grunds fristlos kündigen. | Der Einlagerer kann die Herausgabe verlangen · Der Einlagerer wahrt Monatsfrist oder wichtigen Grund | 3 | 0 |
+| `hgb-storage-duration-outsider-demands` | Das Herausgabeverlangen stammt nicht vom Einlagerer. | Der Lagerhalter darf regulär Rücknahme verlangen | 4 | 0 |
+| `hgb-storage-duration-fixed-expired` | Die vereinbarte Lagerzeit ist abgelaufen. | Der Einlagerer kann die Herausgabe verlangen · Der Lagerhalter darf regulär Rücknahme verlangen | 3 | 0 |
+| `hgb-storage-duration-fixed-continues` | Die vereinbarte Lagerzeit läuft am beabsichtigten Rücknahmetag noch. | Der Einlagerer kann die Herausgabe verlangen | 4 | 0 |
+| `hgb-storage-duration-important-keeper-reason` | Ein wichtiger Grund erlaubt Rücknahme während der vereinbarten Lagerzeit. | Der Einlagerer kann die Herausgabe verlangen · Der Lagerhalter darf die sofortige Rücknahme verlangen | 3 | 0 |
+| `hgb-storage-duration-keeper-too-early` | Bei unbefristeter Lagerung ist die benötigte Kündigungsfrist zu kurz. | Der Einlagerer kann die Herausgabe verlangen | 4 | 0 |
+| `hgb-storage-duration-known-legitimate-holder` | Die Erklärungen gehen an den letzten bekannten legitimierten Scheininhaber. | Der Einlagerer kann die Herausgabe verlangen · Der Lagerhalter darf regulär Rücknahme verlangen · Die Erklärungen des Lagerhalters erreichen den maßgeblichen Lagerscheinbesitzer | 2 | 0 |
+| `hgb-storage-duration-addressed-to-depositor` | Der Lagerhalter verkennt den Wechsel zum letzten legitimierten Lagerscheinbesitzer. | Der Einlagerer kann die Herausgabe verlangen | 4 | 0 |
+| `hgb-storage-duration-holder-open` | Die Legitimation des bezeichneten Lagerscheinbesitzers bleibt offen. | Der Einlagerer kann die Herausgabe verlangen | 2 | 2 |
+| `hgb-storage-duration-short-month` | Für eine am 31. Januar zugegangene Kündigung zählt im Februar der letzte Monatstag. | Der Einlagerer kann die Herausgabe verlangen · Der Einlagerer wahrt Monatsfrist oder wichtigen Grund | 3 | 0 |
 
 ## Erhaltung, Weisungen und Selbsthilfeverkauf nach § 471 HGB
 

@@ -147,6 +147,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 472 erfasst die Versicherung auf Verlangen, den davon unabhängigen Verbraucherhinweis und die ausdrückliche Gestattung vor Drittlagerung. [Quellenakte](../sources/hgb-packages/storage-insurance.json)
 
+§ 473 trennt das jederzeitige Herausgabeverlangen von Kündigung und Rücknahme. Bei unbefristeter Lagerung berechnet das Modell die Monatsfrist. Ein wichtiger Grund und der maßgebliche Lagerscheinbesitzer werden gesondert geprüft. [Quellenakte](../sources/hgb-packages/storage-duration.json)
+
 ## Aufrufe
 
 ```bash

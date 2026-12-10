@@ -356,3 +356,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.Storage472.later_express_permission_does_not_authorize_earlier_placement' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.Storage473.early_retrieval_does_not_terminate_unlimited_storage' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.Storage473.keeper_cannot_recall_to_a_previous_receipt_holder' depends on axioms: [propext,
+ Quot.sound]
