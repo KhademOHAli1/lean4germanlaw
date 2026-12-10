@@ -157,6 +157,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 392 unterscheidet die Abtretung für die Geltendmachung gegen den Schuldner von der relativen Forderungszuordnung gegenüber Kommissionär und Gläubigern. [Quellenakte](../sources/hgb-packages/commission-392.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission392Counterexamples.lean)
 
+§ 393 unterscheidet Erlaubnis, Ortsgebrauch und eigenes Kreditrisiko. Bei unbefugtem Kreditverkauf berechnet das Paket den maßgeblichen Preis und gegebenenfalls die Differenz nach § 386. [Quellenakte](../sources/hgb-packages/commission-393.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission393Counterexamples.lean)
+
 ## Aufrufe
 
 ```bash

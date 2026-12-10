@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-70 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 426 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 70 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 70 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+71 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 431 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 71 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 71 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 258 Beweisterme und 739 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1738 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 261 Beweisterme und 746 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1752 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 426 der 426 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 431 der 431 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 10 | 140 |
+| 4 · Handelsgeschäfte | 150 | 11 | 139 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -1222,6 +1222,40 @@ Für 426 der 426 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commission-392-other-assignee` | Die Erklärung benennt eine Bank statt des Kommittenten als Zessionarin. | Im geprüften Verhältnis gilt die Forderung bereits als Forderung des Kommittenten | 1 | 0 |
 | `hgb-commission-392-independent-claim` | Der Anspruch entstammt einem eigenständigen Geschäft des Kommissionärs. | — | 2 | 0 |
 | `hgb-commission-392-discharged-claim` | Die Forderung ist bereits erloschen. | — | 2 | 0 |
+
+## Kommissionsvorschuss, Kreditverkauf und Preisausgleich nach § 393 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commission-393.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/Commission393Cases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 393 | 5 | 5 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Wirksame Zustimmung, entgegenstehende Anweisungen, Handelsgebrauch am Geschäftsort und tatsächlich erzielbarer Barpreis werden für das konkrete Geschäft als Falltatsachen beurteilt.
+- Barpreis und Preisunterschied werden als Eurocent angegeben. Weitere Schäden und die Abwicklung einer möglichen Zurückweisung des Geschäfts nach § 386 HGB bleiben gesonderte Prüfungen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 346 (Handelsgewohnheiten und Gebräuche), § 386 (Gesetzter Preis und Preisdifferenz). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commission-393-unauthorised-credit-sale` | Beim unbefugten Kreditverkauf beträgt der Barverkaufspreis 100 Euro und der gesetzte Mindestpreis 110 Euro. | Der Kommissionär trägt die Gefahr des unbefugten Vorschusses oder Kredits · Der Kommissionär schuldet dem Kommittenten sofort den maßgeblichen Kaufpreis (10000 ct) · Der niedrigere Barverkaufspreis ist als Kaufpreis anzusetzen (10000 ct) · Ein zusätzlicher Unterschied zum gesetzten Mindestpreis ist nach § 386 auszugleichen (1000 ct) | 1 | 0 |
+| `hgb-commission-393-customary-accommodation` | Der ortsübliche Handelsgebrauch gestattet Stundung und es fehlt eine abweichende Bestimmung. | Ortsüblicher Handelsgebrauch befugt zur Kaufpreisstundung | 4 | 0 |
+| `hgb-commission-393-prohibited-despite-custom` | Eine klare Weisung des Kommittenten verbietet Stundung trotz des Handelsgebrauchs. | Der Kommissionär trägt die Gefahr des unbefugten Vorschusses oder Kredits · Der Kommissionär schuldet dem Kommittenten sofort den maßgeblichen Kaufpreis (10000 ct) · Der niedrigere Barverkaufspreis ist als Kaufpreis anzusetzen (10000 ct) · Ein zusätzlicher Unterschied zum gesetzten Mindestpreis ist nach § 386 auszugleichen (1000 ct) | 1 | 0 |
+| `hgb-commission-393-approved-credit` | Der Kommittent stimmt der konkreten Stundung zu. | — | 5 | 0 |
+| `hgb-commission-393-consent-disputed` | Ob der Kommittent die Stundung gestattet hat, bleibt streitig. | — | 1 | 4 |
+| `hgb-commission-393-local-custom-unresolved` | Ein behaupteter Handelsgebrauch am Geschäftsabschlussort ist ungeklärt. | — | 0 | 5 |
+| `hgb-commission-393-separate-advance` | Der Kommissionär leistet dem Dritten einen Vorschuss. Ortsübliche Stundung betrifft nur den Kaufpreis. | Der Kommissionär trägt die Gefahr des unbefugten Vorschusses oder Kredits | 4 | 0 |
+| `hgb-commission-393-purchase-instead-of-sale` | Der Kredit betrifft einen Einkauf statt eines Verkaufs durch den Kommissionär. | Der Kommissionär trägt die Gefahr des unbefugten Vorschusses oder Kredits | 4 | 0 |
+| `hgb-commission-393-not-granted` | Der Dritte hat bisher keinen Vorschuss und keinen Kredit erhalten. | — | 5 | 0 |
+| `hgb-commission-393-same-cash-price` | Ein Barverkauf hätte den gleichen Preis erzielt. | Der Kommissionär trägt die Gefahr des unbefugten Vorschusses oder Kredits · Der Kommissionär schuldet dem Kommittenten sofort den maßgeblichen Kaufpreis (12000 ct) | 3 | 0 |
+| `hgb-commission-393-cash-price-unclear` | Der beim Barverkauf erzielbare Preis lässt sich noch nicht ermitteln. | Der Kommissionär trägt die Gefahr des unbefugten Vorschusses oder Kredits · Der Kommissionär schuldet dem Kommittenten sofort den maßgeblichen Kaufpreis | 1 | 2 |
+| `hgb-commission-393-above-minimum` | Der niedrigere Barverkaufspreis liegt noch über dem vereinbarten Mindestpreis. | Der Kommissionär trägt die Gefahr des unbefugten Vorschusses oder Kredits · Der Kommissionär schuldet dem Kommittenten sofort den maßgeblichen Kaufpreis (10000 ct) · Der niedrigere Barverkaufspreis ist als Kaufpreis anzusetzen (10000 ct) | 2 | 0 |
+| `hgb-commission-393-no-minimum` | Ein niedrigerer Barverkaufspreis ist belegt, ein Mindestpreis wurde nicht gesetzt. | Der Kommissionär trägt die Gefahr des unbefugten Vorschusses oder Kredits · Der Kommissionär schuldet dem Kommittenten sofort den maßgeblichen Kaufpreis (10000 ct) · Der niedrigere Barverkaufspreis ist als Kaufpreis anzusetzen (10000 ct) | 2 | 0 |
+| `hgb-commission-393-minimum-disputed` | Die Geltung eines behaupteten Mindestpreises bleibt offen. | Der Kommissionär trägt die Gefahr des unbefugten Vorschusses oder Kredits · Der Kommissionär schuldet dem Kommittenten sofort den maßgeblichen Kaufpreis (10000 ct) · Der niedrigere Barverkaufspreis ist als Kaufpreis anzusetzen (10000 ct) | 1 | 1 |
 
 ## Beleihung und Verordnungsermächtigungen nach § 9a HGB
 

@@ -368,3 +368,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.commission_392_unproved_origin_leaves_creditor_allocation_unresolved' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.commission_393_unclear_prohibition_does_not_make_custom_a_proven_permission' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.commission_393_cash_price_does_not_move_with_a_higher_instruction' depends on axioms: [propext,
+ Quot.sound]
