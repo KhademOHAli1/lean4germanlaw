@@ -151,6 +151,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 474 erfasst tatsächlich gemachte Aufwendungen für das Lagergut und deren Erforderlichkeit nach den Umständen im Zeitpunkt der Ausgabe. [Quellenakte](../sources/hgb-packages/storage-expenses.json)
 
+§ 475 prüft die Obhut zwischen Übernahme und Auslieferung, Kausalität und Unabwendbarkeit bei kaufmännischer Sorgfalt. Die gestattete Drittlagerung lässt die Verantwortung des ursprünglichen Lagerhalters fortbestehen. [Quellenakte](../sources/hgb-packages/storage-liability.json)
+
 ## Aufrufe
 
 ```bash

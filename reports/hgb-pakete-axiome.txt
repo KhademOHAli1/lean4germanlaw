@@ -2572,6 +2572,9 @@ gllRule GermanLegalLean.HGB.StorageInsurance.Review.informationFulfilled : Unit
 gllRule GermanLegalLean.HGB.StorageInsurance.Review.insuranceDuty : Unit
 gllRule GermanLegalLean.HGB.StorageInsurance.Review.insuranceFulfilled : Unit
 gllRule GermanLegalLean.HGB.StorageInsurance.Review.mayPlaceWithThirdParty : Unit
+gllRule GermanLegalLean.HGB.StorageLiability.Review.liable : Unit
+gllRule GermanLegalLean.HGB.StorageLiability.Review.liableDuringAuthorizedThirdPartyStorage : Unit
+gllRule GermanLegalLean.HGB.StorageLiability.Review.withinCustody : Unit
 gllRule GermanLegalLean.HGB.StoragePooling.Delivery.mayDeliverWithoutAdditionalConsent : Unit
 gllRule GermanLegalLean.HGB.StoragePooling.Lot.matches : Unit
 gllRule GermanLegalLean.HGB.StoragePooling.Pool.coowner : Unit
@@ -2591,6 +2594,9 @@ gllProof GermanLegalLean.HGB.StorageGoodsReceipt.Examples.section_470_requires_s
 gllProof GermanLegalLean.HGB.StorageInsurance.Examples.consumer_information_is_independent_of_request : Unit
 gllProof GermanLegalLean.HGB.StorageInsurance.Examples.demand_triggers_insurance_for_right_goods : Unit
 gllProof GermanLegalLean.HGB.StorageInsurance.Examples.third_party_requires_prior_express_consent : Unit
+gllProof
+  GermanLegalLean.HGB.StorageLiability.Examples.authorization_neither_discharges_keeper_nor_removes_standard_of_care : Unit
+gllProof GermanLegalLean.HGB.StorageLiability.Examples.loss_or_damage_must_arise_in_custody_and_be_avoidable : Unit
 gllProof GermanLegalLean.HGB.StoragePooling.Examples.delivery_permission_is_limited_to_due_share_of_depositor : Unit
 gllProof GermanLegalLean.HGB.StoragePooling.Examples.homogeneous_and_fungible_lots_require_every_express_consent : Unit
 gllProof
@@ -2622,6 +2628,14 @@ gllProof
 'GermanLegalLean.HGB.StorageInsurance.Review.insuranceDuty' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.StorageInsurance.Review.insuranceFulfilled' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.StorageInsurance.Review.mayPlaceWithThirdParty' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageLiability.Examples.authorization_neither_discharges_keeper_nor_removes_standard_of_care' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StorageLiability.Examples.loss_or_damage_must_arise_in_custody_and_be_avoidable' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StorageLiability.Review.liable' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageLiability.Review.liableDuringAuthorizedThirdPartyStorage' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StorageLiability.Review.withinCustody' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.StoragePooling.Delivery.mayDeliverWithoutAdditionalConsent' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.StoragePooling.Examples.delivery_permission_is_limited_to_due_share_of_depositor' depends on axioms: [propext,

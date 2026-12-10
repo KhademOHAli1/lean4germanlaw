@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-68 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 423 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 68 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 68 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+69 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 425 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 69 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 69 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 255 Beweisterme und 756 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1727 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 257 Beweisterme und 759 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1738 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 423 der 423 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 425 der 425 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 8 | 142 |
+| 4 · Handelsgeschäfte | 150 | 9 | 141 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -3443,6 +3443,46 @@ Für 423 der 423 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-storage-insurance-only-implied` | Die Erlaubnis zur Unterbringung bei einem Dritten ist allenfalls konkludent. | Der Lagerhalter muss das konkret bezeichnete Gut versichern · Die Versicherungspflicht ist erfüllt · Der Lagerhalter schuldet einen Hinweis an den Verbraucher · Der Verbraucher wurde auf eine Versicherung hingewiesen | 1 | 0 |
 | `hgb-storage-insurance-permission-open` | Die ausdrückliche Gestattung steht noch nicht fest. | Der Lagerhalter muss das konkret bezeichnete Gut versichern · Die Versicherungspflicht ist erfüllt · Der Lagerhalter schuldet einen Hinweis an den Verbraucher · Der Verbraucher wurde auf eine Versicherung hingewiesen | 0 | 1 |
 | `hgb-storage-insurance-later-permission` | Die Erklärung zur Unterbringung geht erst nach der bereits begonnenen Drittlagerung zu. | Der Lagerhalter muss das konkret bezeichnete Gut versichern · Die Versicherungspflicht ist erfüllt · Der Lagerhalter schuldet einen Hinweis an den Verbraucher · Der Verbraucher wurde auf eine Versicherung hingewiesen | 1 | 0 |
+
+## Haftung für Verlust und Beschädigung nach § 475 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/storage-liability.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/StorageLiabilityCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 475 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die fehlende Entlastung des Lagerhalters kann nach Beweislast festgestellt werden. Eine ungeklärte Verbindung zwischen Ereignis und geltend gemachtem Schaden wird davon getrennt.
+- Die Schadenhöhe und wirksame Haftungsvereinbarungen werden gesondert geprüft.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 472 (§ 472 Abs. 2 HGB, ausdrückliche Gestattung der Drittlagerung). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 278 (§ 278 BGB, Verschulden von Personen zur Erfüllung der Verbindlichkeit). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- Entwurf eines Gesetzes zur Neuregelung des Fracht-, Speditions- und Lagerrechts, S. 121–122. [Archiv](../sources/originals/bt-drs-13-8445/1308445.pdf) · [Bundestag](https://dserver.bundestag.de/btd/13/084/1308445.pdf)
+
+### Veröffentlichte Rechtsprechung
+
+- OLG Köln, Urteil vom 16. Mai 2024 – 3 U 143/19, OLG Köln, 3 U 143/19, Rn. 52, vermutetes Verschulden und Entlastungsnachweis, Rn. 57, Kausalität und Schadenshöhe. [Archiv](../sources/originals/olg-koeln-3-u-143-19/3_u_143_19.pdf) · [Gericht](https://nrwe.justiz.nrw.de/pdfdownload/downloadEntscheidung.php?entscheidung=%2Fnrwe%2Folgs%2Fkoeln%2Fj2024%2F3_U_143_19_Urteil_20240516.html)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-storage-liability-damage-in-custody` | Ein vermeidbarer Schaden entsteht während der Lagerobhut. | Der Lagerhalter haftet für diesen Obhutsschaden | 1 | 0 |
+| `hgb-storage-liability-not-yet-delivered` | Die Beschädigung tritt während der fortdauernden Lagerung auf. | Der Lagerhalter haftet für diesen Obhutsschaden | 1 | 0 |
+| `hgb-storage-liability-after-delivery` | Der Schaden entsteht erst nach Auslieferung. | — | 2 | 0 |
+| `hgb-storage-liability-before-acceptance` | Der Schaden tritt bereits vor Übernahme zur Lagerung ein. | — | 2 | 0 |
+| `hgb-storage-liability-unavoidable` | Auch die Sorgfalt eines ordentlichen Kaufmanns konnte den Schaden nicht abwenden. | — | 2 | 0 |
+| `hgb-storage-liability-causation-open` | Der Zusammenhang zwischen der Beschädigung und dem beanspruchten Schaden steht nicht fest. | — | 1 | 1 |
+| `hgb-storage-liability-delay-only` | Das Gut ist weder verloren noch beschädigt. Die Leistung ist verspätet. | — | 2 | 0 |
+| `hgb-storage-liability-authorized-outsourcing` | Das Gut wurde mit ausdrücklicher Gestattung bei einem Dritten gelagert und dort vermeidbar beschädigt. | Der Lagerhalter haftet für diesen Obhutsschaden · Der ursprüngliche Lagerhalter haftet bei der gestatteten Drittlagerung | 0 | 0 |
+| `hgb-storage-liability-other-customer` | Die gestattete Drittlagerung betrifft einen anderen Einlagerer. | Der Lagerhalter haftet für diesen Obhutsschaden | 1 | 0 |
+| `hgb-storage-liability-unauthorized-outsourcing` | Der Lagerhalter hat ohne ausdrückliche Gestattung ausgelagert. | Der Lagerhalter haftet für diesen Obhutsschaden | 1 | 0 |
+| `hgb-storage-liability-unavoidable-third-party-loss` | Der Dritte konnte den eingetretenen Schaden auch bei kaufmännischer Sorgfalt nicht abwenden. | — | 2 | 0 |
 
 ## Vermischung, Bruchteilseigentum und Auslieferung nach § 469 HGB
 
