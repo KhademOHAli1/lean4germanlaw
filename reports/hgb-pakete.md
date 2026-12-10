@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-33 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 284 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 33 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 33 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+34 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 288 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 34 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 34 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 127 Beweisterme und 446 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 973 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 131 Beweisterme und 457 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 996 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 284 der 284 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 288 der 288 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 33 | 81 |
+| 1 · Handelsstand | 114 | 34 | 80 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -1266,6 +1266,58 @@ Für 284 der 284 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-european-register-received-amendment` | Die Änderung der Rechnungslegung einer EU-Gesellschaft mit Inlandsniederlassung geht über BRIS ein. | Unternehmensregister bestätigt den Eingang über BRIS | 2 | 0 |
 | `hgb-european-register-not-received-through-bris` | Die ausländische Rechnungslegungsänderung ist nicht über BRIS eingegangen. | — | 3 | 0 |
 | `hgb-european-register-company-law-unresolved` | Das Recht der ausländischen Gesellschaft ist streitig oder unbekannt. | — | 2 | 1 |
+
+## Firmenfortführung bei Betriebsübernahme nach § 22 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/firm-continuation-on-acquisition.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/FirmContinuationOnAcquisition.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 22 | 4 | 4 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Der Bestand und der Übergang des konkreten Handelsgeschäfts sowie Erwerbs-, Erb- und Vertretungsbefugnisse werden eigenständig festgestellt.
+- Der Befund betrifft die Berechtigung zur Firmenfortführung aufgrund des konkreten Erwerbs oder der vorübergehenden Betriebsübernahme. § 19 HGB, Anmeldung, Namensschutz und Haftung für Altverbindlichkeiten werden eigenständig geprüft.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 19 (§ 19 Abs. 1 Eingangssatz und Abs. 2 HGB, fortgeltende Firmenzusätze), § 23 (§ 23 HGB, Bindung der Firma an das Handelsgeschäft). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 1922 (§ 1922 Abs. 1 BGB, Gesamtrechtsnachfolge), § 581 (§ 581 Abs. 1 Satz 1 BGB, Pacht), § 1030 (§ 1030 Abs. 1 BGB, Nießbrauch). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 13/8444, Entwurf des Handelsrechtsreformgesetzes, S. 55. [Archiv](../sources/originals/bt-drs-13-8444/1308444.pdf) · [Bundestag](https://dserver.bundestag.de/btd/13/084/1308444.pdf)
+
+### Veröffentlichte Rechtsprechung
+
+- BGH, Beschluss vom 26. November 2019 – II ZB 21/17, Entscheidungsabdruck DNotI, II ZB 21/17, Gründe B.II.1, Veräußerung des Handelsgeschäfts mit Einwilligung zur Firmenfortführung. [Archiv](../sources/originals/bgh-ii-zb-21-17/II_ZB_21-17.pdf) · [Gericht](https://www.dnoti.de/download/?cHash=2ff76ebd49641c5919504402947668fe&tx_dnotionlineplusapi_download%5Bnodeid%5D=0cdb6ca3-3257-4924-b679-1c79eeca1a89)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-firm-acquisition-whole-business-purchase` | Der Erwerb unter Lebenden erfasst das bestehende Handelsgeschäft. | Ein bestehendes Handelsgeschäft wurde erworben | 0 | 0 |
+| `hgb-firm-acquisition-inheritance` | Der bestehende Betrieb geht von Todes wegen auf einen Erben über. | Ein bestehendes Handelsgeschäft wurde erworben | 0 | 0 |
+| `hgb-firm-acquisition-separate-assets` | Die Übernahme einzelner Gegenstände erfasst den Betriebskern nicht. | — | 1 | 0 |
+| `hgb-firm-acquisition-no-preexisting-commercial-operation` | Vor Übergabe bestand kein Handelsgeschäft. | — | 1 | 0 |
+| `hgb-firm-acquisition-future-transfer` | Die Übernahme des Betriebs ist erst nach dem Stichtag wirksam. | — | 1 | 0 |
+| `hgb-firm-acquisition-former-holder-consents` | Der bisherige Inhaber willigt ausdrücklich für den Erwerber ein. | Die berechtigte Person hat der Fortführung ausdrücklich zugestimmt | 0 | 0 |
+| `hgb-firm-acquisition-authorised-heirs-consent` | Die verfügungsbefugten Erben erklären die Einwilligung ausdrücklich. | Die berechtigte Person hat der Fortführung ausdrücklich zugestimmt | 0 | 0 |
+| `hgb-firm-acquisition-merely-implied` | Die stillschweigende Duldung ersetzt eine ausdrückliche Einwilligung nicht. | — | 1 | 0 |
+| `hgb-firm-acquisition-permission-open` | Ob eine ausdrückliche Einwilligung erklärt wurde, bleibt offen. | — | 0 | 1 |
+| `hgb-firm-acquisition-unrelated-person` | Ein nicht verfügungsbefugter Dritter stimmt zu. | — | 1 | 0 |
+| `hgb-firm-acquisition-unaccepted-offer` | Ein ausdrückliches Angebot zur Überlassung der Firma ist gegenüber dem Erwerber noch nicht wirksam geworden. | — | 1 | 0 |
+| `hgb-firm-acquisition-another-firms-permission` | Die Erklärung bezieht sich auf eine andere Firma. | — | 1 | 0 |
+| `hgb-firm-acquisition-heirs-cannot-bind` | Die erklärende Person ist nicht für die Erben verfügungsbefugt. | — | 1 | 0 |
+| `hgb-firm-acquisition-continues-unchanged` | Der Erwerber belässt die bisherige Firma unverändert. | Der Erwerber darf die bisherige Firma in dieser Form fortführen | 0 | 0 |
+| `hgb-firm-acquisition-uses-successor-indicator` | Der Erwerber ergänzt einen auf die Nachfolge hinweisenden Zusatz. | Der Erwerber darf die bisherige Firma in dieser Form fortführen | 0 | 0 |
+| `hgb-firm-acquisition-uses-unrelated-addition` | Der Zusatz steht in keinem Zusammenhang mit der Nachfolge. | — | 1 | 0 |
+| `hgb-firm-acquisition-different-firm-core` | Die neue Bezeichnung übernimmt den bisherigen Firmenkern nicht. | — | 1 | 0 |
+| `hgb-firm-acquisition-leased-business` | Ein vollständiger Betrieb wird aufgrund eines Pachtvertrags mit Einwilligung übernommen. | Die Firma darf bei der vorübergehenden Betriebsübernahme fortgeführt werden | 0 | 0 |
+| `hgb-firm-acquisition-usufruct` | Ein Handelsgeschäft wird aufgrund eines wirksamen Nießbrauchs mit Einwilligung übernommen. | Die Firma darf bei der vorübergehenden Betriebsübernahme fortgeführt werden | 0 | 0 |
+| `hgb-firm-acquisition-comparable-arrangement` | Die wirksame Übernahme beruht auf einer mit Pacht oder Nießbrauch vergleichbaren Grundlage. | Die Firma darf bei der vorübergehenden Betriebsübernahme fortgeführt werden | 0 | 0 |
+| `hgb-firm-acquisition-noncomparable-arrangement` | Die vorgelegte Überlassung ist mit Nießbrauch oder Pacht nicht vergleichbar. | — | 1 | 0 |
+| `hgb-firm-acquisition-expired-lease` | Die Pacht als Grundlage der hier geprüften Firmenführung ist vor dem Prüfungsstichtag beendet. | — | 1 | 0 |
+| `hgb-firm-acquisition-lease-without-express-consent` | Eine Pacht ist wirksam, doch der bisherige Inhaber hat der Fortführung nur stillschweigend zugesehen. | — | 1 | 0 |
 
 ## Firmenfortführung bei Namensänderung nach § 21 HGB
 

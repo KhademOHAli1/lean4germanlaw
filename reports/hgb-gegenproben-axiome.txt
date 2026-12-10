@@ -180,3 +180,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_twenty_one_a_match_in_names_does_not_replace_continuity_of_the_person' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_twenty_two_consent_cannot_make_an_assets_only_transfer_a_business_sale' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_twenty_two_another_acquirer_cannot_rely_on_the_named_acquirers_consent' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_twenty_two_a_successor_suffix_does_not_replace_permission_for_the_lease' depends on axioms: [propext,
+ Quot.sound]

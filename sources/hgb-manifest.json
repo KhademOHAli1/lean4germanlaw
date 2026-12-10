@@ -1111,6 +1111,16 @@
           "excerpts": [
             "der in der Firma enthaltene Name des Geschäftsinhabers oder eines Gesellschafters"
           ]
+        },
+        {
+          "pdfPage": 3,
+          "pinpoint": "Art. 3 Nr. 14 HRefG, BGBl. I 1998 S. 1475",
+          "usedBy": [
+            "hgb.22.1.1.continuation-with-or-without-successor-suffix"
+          ],
+          "excerpts": [
+            "auch wenn sie den Namen des bisherigen Geschäftsinhabers enthält"
+          ]
         }
       ]
     }

@@ -2,6 +2,7 @@ import GermanLegalLean.Statutes.HGB.CommercialFirmCases
 import GermanLegalLean.Statutes.HGB.FirmNameCriteriaCases
 import GermanLegalLean.Statutes.HGB.FirmLegalForm
 import GermanLegalLean.Statutes.HGB.FirmContinuationOnNameChange
+import GermanLegalLean.Statutes.HGB.FirmContinuationOnAcquisition
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -84,5 +85,24 @@ theorem section_twenty_one_a_match_in_names_does_not_replace_continuity_of_the_p
 
 #print axioms section_twenty_one_a_simultaneous_first_use_is_not_a_previous_firm
 #print axioms section_twenty_one_a_match_in_names_does_not_replace_continuity_of_the_person
+
+open FirmContinuationOnAcquisition
+open FirmContinuationOnAcquisition.Examples
+
+theorem section_twenty_two_consent_cannot_make_an_assets_only_transfer_a_business_sale :
+    (isolatedAssets.permission.covers isolatedAssets.takeover).established ∧
+    isolatedAssets.allowedAfterAcquisition.established false := by decide
+
+theorem section_twenty_two_another_acquirer_cannot_rely_on_the_named_acquirers_consent :
+    let differentBuyer := { purchased with takeover := { take with newHolder := "Anderer Erwerber" } }
+    differentBuyer.takeover.acquired.established ∧ differentBuyer.allowedAfterAcquisition.established false := by decide
+
+theorem section_twenty_two_a_successor_suffix_does_not_replace_permission_for_the_lease :
+    let unconsentedSuffix := { leasedWithoutConsent with suffix := withSuccessor.suffix }
+    unconsentedSuffix.sameFirm.established ∧ unconsentedSuffix.allowedAfterTemporaryTakeover.established false := by decide
+
+#print axioms section_twenty_two_consent_cannot_make_an_assets_only_transfer_a_business_sale
+#print axioms section_twenty_two_another_acquirer_cannot_rely_on_the_named_acquirers_consent
+#print axioms section_twenty_two_a_successor_suffix_does_not_replace_permission_for_the_lease
 
 end GermanLegalLean.HGB.Verification
