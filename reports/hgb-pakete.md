@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-60 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 391 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 60 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 60 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+61 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 394 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 61 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 61 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 229 Beweisterme und 684 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1592 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 232 Beweisterme und 687 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1602 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 391 der 391 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 394 der 394 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 60 | 53 |
+| 1 · Handelsstand | 113 | 61 | 52 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -85,6 +85,31 @@ Für 391 der 391 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-acquirer-liability-uncustomary-announcement` | Der Erwerber verwendet eine nicht handelsübliche Form der Kundmachung. | — | 1 | 0 |
 | `hgb-acquirer-liability-wrong-debt-announced` | Die Kundmachung erfasst ausschließlich eine andere Verbindlichkeit. | — | 1 | 0 |
 | `hgb-acquirer-liability-binding-ground-open` | Die Unterlagen zum besonderen Verpflichtungsgrund sind unvollständig. | — | 0 | 1 |
+
+## Beurkundung des Handelsvertretervertrags nach § 85 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/agent-contract-record.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialAgentContractRecordCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 85 | 3 | 3 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Der Vertragsschluss ist unabhängig von seiner Dokumentation festzustellen. Die einzelfallbezogene Formprüfung einschließlich wirksamer Signaturen wird als Beweistatsache geführt.
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-agent-contract-record-agent-request` | Die vom Unternehmer unterschriebene Urkunde erfasst Vertrag und Nachtrag. | Der Vertragspartei steht das Dokumentationsrecht zu · Die vom anderen Teil unterzeichnete Urkunde erfasst die geschuldeten Inhalte | 1 | 0 |
+| `hgb-agent-contract-record-principal-request` | Der Unternehmer erhält die vom Vertreter unterschriebene vollständige Urkunde. | Der Vertragspartei steht das Dokumentationsrecht zu · Die vom anderen Teil unterzeichnete Urkunde erfasst die geschuldeten Inhalte | 1 | 0 |
+| `hgb-agent-contract-record-later-omitted` | Die Gebietsänderung fehlt im unterzeichneten Dokument. | Der Vertragspartei steht das Dokumentationsrecht zu | 2 | 0 |
+| `hgb-agent-contract-record-unsigned` | Die Vertragsabschrift trägt keine zurechenbare Unterschrift. | Der Vertragspartei steht das Dokumentationsrecht zu | 2 | 0 |
+| `hgb-agent-contract-record-own-signature` | Nur die verlangende Partei hat unterschrieben. | Der Vertragspartei steht das Dokumentationsrecht zu | 2 | 0 |
+| `hgb-agent-contract-record-altered-terms` | Die Bezeichnungen sind vollständig, doch ein vereinbarter Inhalt wurde verändert. | Der Vertragspartei steht das Dokumentationsrecht zu | 2 | 0 |
+| `hgb-agent-contract-record-waiver` | Ein Vertragszusatz soll jedes spätere Urkundenverlangen ausschließen. | Der Vertragspartei steht das Dokumentationsrecht zu · Die vom anderen Teil unterzeichnete Urkunde erfasst die geschuldeten Inhalte · Der vereinbarte Ausschluss des Dokumentationsrechts ist unwirksam | 0 | 0 |
+| `hgb-agent-contract-record-outsider` | Ein Dritter verlangt eine Vertragsurkunde für sich. | — | 3 | 0 |
+| `hgb-agent-contract-record-not-concluded` | Die Parteien verhandeln noch, ein Vertrag kam nicht zustande. | — | 3 | 0 |
+| `hgb-agent-contract-record-disputed-agreement` | Der behauptete Vertragsschluss ist streitig. | — | 1 | 2 |
 
 ## Land- und Forstwirtschaft und Nebengewerbe nach § 3 HGB
 

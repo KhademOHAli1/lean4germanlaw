@@ -326,3 +326,6 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_84_one_off_or_own_name_deal_does_not_establish_status' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_85_missing_record_preserves_demand' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.Verification.section_85_waiver_does_not_cure_wrong_signature' depends on axioms: [propext,
+ Quot.sound]

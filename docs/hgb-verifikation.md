@@ -135,6 +135,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 84 prüft Dauerauftrag, Vermittlung oder Abschluss in fremdem Namen und beide Merkmale der Selbständigkeit. Die Fallproben erfassen Untervertretung und Kleingewerbe. [Quellenakte](../sources/hgb-packages/commercial-agent-status.json)
 
+§ 85 erfasst die unterschriebene Dokumentation des ursprünglichen Vertrags und seiner Nachträge sowie den zwingenden Anspruch beider Seiten. [Quellenakte](../sources/hgb-packages/agent-contract-record.json)
+
 ## Aufrufe
 
 ```bash

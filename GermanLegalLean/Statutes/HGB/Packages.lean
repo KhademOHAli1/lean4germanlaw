@@ -58,6 +58,7 @@ import GermanLegalLean.Statutes.HGB.ShopAuthorityCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentSigningCases
 import GermanLegalLean.Statutes.HGB.CommercialAuthorityTransferCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentStatusCases
+import GermanLegalLean.Statutes.HGB.CommercialAgentContractRecordCases
 
 namespace GermanLegalLean.HGB
 
@@ -78,6 +79,7 @@ def packages : List BGB.Package :=
    FirmContinuationOnNameChange.package, FirmContinuationOnAcquisition.package, FirmTransferWithBusiness.package,
    FirmContinuationOnPartnerChange.package, AcquirerLiabilityOnFirmContinuation.package,
    FormerHolderAfterLiability.package, HeirBusinessLiability.package, PartnershipAdmissionLiability.package, InitialFirmRegistration.package, LocalFirmDistinction.package, FirmRegisterChanges.package, InsolvencyRegister.package, LegalEntityRegistration.package, LegalEntityRegisterChanges.package, UnauthorisedFirmUse.package, BusinessLetters.package, ProcurationGrant.package, ProcurationScope.package, ProcurationLimits.package, ProcuristSigning.package, ProcurationLifecycle.package, ProcurationRegistration.package, CommercialAuthority.package, FieldCommercialAuthority.package, ShopAuthority.package, CommercialAgentSigning.package, CommercialAuthorityTransfer.package,
-   CommercialAgentStatus.package]
+   CommercialAgentStatus.package,
+   CommercialAgentContractRecord.package]
 
 end GermanLegalLean.HGB

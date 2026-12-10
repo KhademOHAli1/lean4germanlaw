@@ -1,4 +1,5 @@
 import GermanLegalLean.Statutes.HGB.CommercialAgentStatusCases
+import GermanLegalLean.Statutes.HGB.CommercialAgentContractRecordCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -17,5 +18,25 @@ theorem section_84_one_off_or_own_name_deal_does_not_establish_status :
 #print axioms section_84_one_off_or_own_name_deal_does_not_establish_status
 
 end CommercialAgentStatus
+
+end GermanLegalLean.HGB.Verification
+
+namespace GermanLegalLean.HGB.Verification
+
+section CommercialAgentContractRecord
+
+open CommercialAgentContractRecord.Examples
+
+theorem section_85_missing_record_preserves_demand :
+    laterOmitted.rightToRecord.established ∧ laterOmitted.recordSatisfies.established false := by decide
+
+#print axioms section_85_missing_record_preserves_demand
+
+theorem section_85_waiver_does_not_cure_wrong_signature :
+    waiver.exclusionIneffective.established ∧ ownSignature.recordSatisfies.established false := by decide
+
+#print axioms section_85_waiver_does_not_cure_wrong_signature
+
+end CommercialAgentContractRecord
 
 end GermanLegalLean.HGB.Verification
