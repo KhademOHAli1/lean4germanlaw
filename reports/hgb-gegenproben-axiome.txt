@@ -298,3 +298,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_fifty_three_filing_and_opposability_are_distinct_from_extinction' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_fifty_four_transaction_type_and_ordinary_incidents_limit_authority' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_fifty_four_ordinary_transaction_cannot_replace_special_grant' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_fifty_four_hidden_limit_does_not_bind_diligent_third_party' depends on axioms: [propext,
+ Quot.sound]

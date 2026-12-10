@@ -52,6 +52,7 @@ import GermanLegalLean.Statutes.HGB.ProcurationLimitsCases
 import GermanLegalLean.Statutes.HGB.ProcuristSigningCases
 import GermanLegalLean.Statutes.HGB.ProcurationLifecycleCases
 import GermanLegalLean.Statutes.HGB.ProcurationRegistrationCases
+import GermanLegalLean.Statutes.HGB.CommercialAuthorityCases
 
 namespace GermanLegalLean.HGB
 
@@ -71,6 +72,6 @@ def packages : List BGB.Package :=
    PublicServiceOnCompanies.package, RegistrationByJudgment.package, CommercialFirm.package, FirmNameCriteria.package, FirmLegalForm.package,
    FirmContinuationOnNameChange.package, FirmContinuationOnAcquisition.package, FirmTransferWithBusiness.package,
    FirmContinuationOnPartnerChange.package, AcquirerLiabilityOnFirmContinuation.package,
-   FormerHolderAfterLiability.package, HeirBusinessLiability.package, PartnershipAdmissionLiability.package, InitialFirmRegistration.package, LocalFirmDistinction.package, FirmRegisterChanges.package, InsolvencyRegister.package, LegalEntityRegistration.package, LegalEntityRegisterChanges.package, UnauthorisedFirmUse.package, BusinessLetters.package, ProcurationGrant.package, ProcurationScope.package, ProcurationLimits.package, ProcuristSigning.package, ProcurationLifecycle.package, ProcurationRegistration.package]
+   FormerHolderAfterLiability.package, HeirBusinessLiability.package, PartnershipAdmissionLiability.package, InitialFirmRegistration.package, LocalFirmDistinction.package, FirmRegisterChanges.package, InsolvencyRegister.package, LegalEntityRegistration.package, LegalEntityRegisterChanges.package, UnauthorisedFirmUse.package, BusinessLetters.package, ProcurationGrant.package, ProcurationScope.package, ProcurationLimits.package, ProcuristSigning.package, ProcurationLifecycle.package, ProcurationRegistration.package, CommercialAuthority.package]
 
 end GermanLegalLean.HGB

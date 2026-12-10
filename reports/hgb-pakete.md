@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-54 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 373 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 54 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 54 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+55 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 376 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 55 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 55 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 207 Beweisterme und 647 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1493 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 210 Beweisterme und 656 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1520 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 373 der 373 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 376 der 376 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 54 | 59 |
+| 1 · Handelsstand | 113 | 55 | 58 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -160,6 +160,58 @@ Für 373 der 373 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-business-letters-no-threat` | Der Festsetzung ging keine wirksame Androhung voraus. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 5 | 0 |
 | `hgb-business-letters-wrong-coercive-court` | Das Zwangsgeld soll von einem anderen Gericht als dem Registergericht festgesetzt werden. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 5 | 0 |
 | `hgb-business-letters-coercion-premature` | Die Festsetzung ergeht vor Ablauf der in der Androhung bestimmten Frist. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 5 | 0 |
+
+## Umfang, Ausnahmegeschäfte und sonstige Beschränkungen nach § 54 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-authority.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialAuthorityCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 54 | 3 | 3 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Art der übertragenen Aufgaben, die Verkehrsüblichkeit des Geschäfts, die besondere Ermächtigung und das Kennenmüssen werden anhand der festgestellten Tatsachen geprüft.
+- Das Paket beurteilt die rechtsgeschäftlich erteilte Handlungsvollmacht. Duldungs- und Anscheinsvollmacht, Rechtsschein nach §§ 170 ff. BGB, prozessrechtliche Vertretungsanforderungen und eine nachträgliche Genehmigung bilden gesonderte Rechtsfragen.
+- Das Modell setzt ein Handelsgewerbe voraus. Eine entsprechende Anwendung auf Kleingewerbe und Sonderregeln für handelsrechtliche Empfangs- oder Ladenvollmachten werden gesondert behandelt.
+
+### Gelesene Quellen für externe Prämissen
+
+- BGB § 164 (§ 164 Abs. 1 Satz 1 BGB, Handeln für den Vertretenen), § 167 (§ 167 Abs. 1 BGB, Erteilung gegenüber Bevollmächtigtem oder einschlägigem Dritten), § 168 (§ 168 Satz 1 BGB, Beendigung nach dem Grundverhältnis), § 276 (§ 276 Abs. 2 BGB, Fahrlässigkeitsmaßstab). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- LAG Hamm, Urteil vom 12. Dezember 2006 – 9 Sa 555/06, 9 Sa 555/06, Rn. 57–58, gewöhnlicher Umfang der übertragenen Geschäftsart, Rn. 60 und 63, Kenntnis oder Kennenmüssen der Beschränkung. [Archiv](../sources/originals/lag-hamm-9-sa-555-06/9-Sa-555-06.pdf) · [Gericht](https://nrwe.justiz.nrw.de/pdfdownload/downloadEntscheidung.php?entscheidung=%2Fnrwe%2Farbgs%2Fhamm%2Flag_hamm%2Fj2006%2F9_Sa_555_06urteil20061212.html)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commercial-authority-ordinary` | Die allgemeine Handlungsvollmacht erfasst den gewöhnlichen Warenverkauf. | Das Geschäft fällt in den gewöhnlichen Umfang der übertragenen Aufgaben · Die Handlungsvollmacht erfasst das Geschäft gegenüber dem konkreten Dritten | 3 | 0 |
+| `hgb-commercial-authority-extraordinary` | Das Geschäft ist für dieses Handelsgewerbe atypisch. | — | 5 | 0 |
+| `hgb-commercial-authority-custom-open` | Ob der Vorgang bei diesem Betrieb gewöhnlich ist, bleibt offen. | — | 3 | 2 |
+| `hgb-commercial-authority-transaction-type` | Die Artvollmacht erfasst den übertragenen Warenverkauf. | Das Geschäft fällt in den gewöhnlichen Umfang der übertragenen Aufgaben · Die Handlungsvollmacht erfasst das Geschäft gegenüber dem konkreten Dritten | 3 | 0 |
+| `hgb-commercial-authority-outside-type` | Eine Einkaufsvollmacht wird für einen Verkauf herangezogen. | — | 5 | 0 |
+| `hgb-commercial-authority-particular-transaction` | Die Vollmacht bezeichnet genau dieses Einzelgeschäft. | Das Geschäft fällt in den gewöhnlichen Umfang der übertragenen Aufgaben · Die Handlungsvollmacht erfasst das Geschäft gegenüber dem konkreten Dritten | 3 | 0 |
+| `hgb-commercial-authority-incidental-to-type` | Die Lieferung dient gewöhnlich der Vornahme von Geschäften der übertragenen Art. | Das Geschäft fällt in den gewöhnlichen Umfang der übertragenen Aufgaben · Die Handlungsvollmacht erfasst das Geschäft gegenüber dem konkreten Dritten | 3 | 0 |
+| `hgb-commercial-authority-incidental-to-single` | Die Lieferung ist ein üblicher Teil der Durchführung des ausdrücklich erfassten Einzelgeschäfts. | Das Geschäft fällt in den gewöhnlichen Umfang der übertragenen Aufgaben · Die Handlungsvollmacht erfasst das Geschäft gegenüber dem konkreten Dritten | 3 | 0 |
+| `hgb-commercial-authority-outside-single` | Die Vollmacht bezeichnet ein anderes Einzelgeschäft. | — | 5 | 0 |
+| `hgb-commercial-authority-no-grant` | Eine wirksame ausdrückliche oder schlüssige Erteilung fehlt. | — | 5 | 0 |
+| `hgb-commercial-authority-expired` | Die ursprünglich erteilte Handlungsvollmacht ist erloschen. | — | 5 | 0 |
+| `hgb-commercial-authority-different-agent` | Das Geschäft nimmt eine andere als die bestellte Person vor. | — | 5 | 0 |
+| `hgb-commercial-authority-loan` | Der Bevollmächtigte nimmt ein Darlehen ohne besondere Ermächtigung auf. | Das Geschäft fällt in den gewöhnlichen Umfang der übertragenen Aufgaben · Das Geschäft zählt zu den gesetzlichen Ausnahmegeschäften | 3 | 0 |
+| `hgb-commercial-authority-land-sale` | Der Bevollmächtigte veräußert ein Grundstück ohne besondere Ermächtigung. | Das Geschäft fällt in den gewöhnlichen Umfang der übertragenen Aufgaben · Das Geschäft zählt zu den gesetzlichen Ausnahmegeschäften | 3 | 0 |
+| `hgb-commercial-authority-encumbrance` | Der Bevollmächtigte belastet ein Grundstück ohne besondere Ermächtigung. | Das Geschäft fällt in den gewöhnlichen Umfang der übertragenen Aufgaben · Das Geschäft zählt zu den gesetzlichen Ausnahmegeschäften | 3 | 0 |
+| `hgb-commercial-authority-land-purchase` | Der branchentypische Grundstückskauf ist keine Grundstücksveräußerung durch den Vertretenen. | Das Geschäft fällt in den gewöhnlichen Umfang der übertragenen Aufgaben · Die Handlungsvollmacht erfasst das Geschäft gegenüber dem konkreten Dritten | 3 | 0 |
+| `hgb-commercial-authority-bill` | Der Bevollmächtigte geht ohne besondere Ermächtigung eine Wechselverbindlichkeit ein. | Das Geschäft fällt in den gewöhnlichen Umfang der übertragenen Aufgaben · Das Geschäft zählt zu den gesetzlichen Ausnahmegeschäften | 3 | 0 |
+| `hgb-commercial-authority-suit` | Der Bevollmächtigte führt ohne besondere Ermächtigung einen Prozess. | Das Geschäft fällt in den gewöhnlichen Umfang der übertragenen Aufgaben · Das Geschäft zählt zu den gesetzlichen Ausnahmegeschäften | 3 | 0 |
+| `hgb-commercial-authority-special-loan` | Für genau die fragliche Darlehensaufnahme liegt eine wirksame besondere Ermächtigung vor. | Das Geschäft fällt in den gewöhnlichen Umfang der übertragenen Aufgaben · Das Geschäft zählt zu den gesetzlichen Ausnahmegeschäften · Die besondere Ermächtigung gilt für das konkrete Ausnahmegeschäft · Die Handlungsvollmacht erfasst das Geschäft gegenüber dem konkreten Dritten | 1 | 0 |
+| `hgb-commercial-authority-unlisted-loan` | Die besondere Ermächtigung benennt ein anderes Darlehen. | Das Geschäft fällt in den gewöhnlichen Umfang der übertragenen Aufgaben · Das Geschäft zählt zu den gesetzlichen Ausnahmegeschäften | 3 | 0 |
+| `hgb-commercial-authority-expired-special-grant` | Die besondere Ermächtigung für die Darlehensaufnahme war bereits erloschen. | Das Geschäft fällt in den gewöhnlichen Umfang der übertragenen Aufgaben · Das Geschäft zählt zu den gesetzlichen Ausnahmegeschäften | 3 | 0 |
+| `hgb-commercial-authority-wrong-special-kind` | Die besondere Ermächtigung zur Darlehensaufnahme betrifft keine Grundstücksveräußerung. | Das Geschäft fällt in den gewöhnlichen Umfang der übertragenen Aufgaben · Das Geschäft zählt zu den gesetzlichen Ausnahmegeschäften | 3 | 0 |
+| `hgb-commercial-authority-unknown-limit` | Der Geschäftsgegner kennt eine interne Preisgrenze ohne Fahrlässigkeit nicht. | Das Geschäft fällt in den gewöhnlichen Umfang der übertragenen Aufgaben · Die Handlungsvollmacht erfasst das Geschäft gegenüber dem konkreten Dritten | 3 | 0 |
+| `hgb-commercial-authority-known-limit` | Der Geschäftsgegner kennt die interne Preisgrenze. | Das Geschäft fällt in den gewöhnlichen Umfang der übertragenen Aufgaben · Die Beschränkung ist dem Dritten wegen Kenntnis oder Kennenmüssens entgegenzuhalten | 3 | 0 |
+| `hgb-commercial-authority-chargeable-ignorance` | Der Geschäftsgegner hätte die interne Preisgrenze kennen müssen. | Das Geschäft fällt in den gewöhnlichen Umfang der übertragenen Aufgaben · Die Beschränkung ist dem Dritten wegen Kenntnis oder Kennenmüssens entgegenzuhalten | 3 | 0 |
+| `hgb-commercial-authority-unrelated-limit` | Die bekannte Preisgrenze betrifft ein anderes Geschäft. | Das Geschäft fällt in den gewöhnlichen Umfang der übertragenen Aufgaben · Die Handlungsvollmacht erfasst das Geschäft gegenüber dem konkreten Dritten | 3 | 0 |
+| `hgb-commercial-authority-knowledge-open` | Ob der Geschäftsgegner die einschlägige Preisgrenze tatsächlich kannte, bleibt offen. | Das Geschäft fällt in den gewöhnlichen Umfang der übertragenen Aufgaben | 2 | 2 |
 
 ## Istkaufmann und Handelsgewerbe nach § 1 HGB
 

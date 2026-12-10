@@ -121,6 +121,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 53 prüft die Anmeldung von Erteilung, Gesamtprokura und Erlöschen unter Wiederverwendung des § 12 HGB. Die Fälle unterscheiden elektronische Anmeldung, materiellen Bestand und den Schutz des Geschäftsgegners nach § 15 HGB. [Quellenakte](../sources/hgb-packages/procuration-registration.json) · [BAG, 2 AZR 567/13](../sources/originals/bag-2-azr-567-13/2-AZR-567-13.pdf)
 
+§ 54 unterscheidet Betriebs-, Art- und Einzelermächtigung, die gesetzlichen Ausnahmegeschäfte und sonstige Beschränkungen, die dem Geschäftsgegner bekannt waren oder bekannt sein mussten. [Quellenakte](../sources/hgb-packages/commercial-authority.json) · [LAG Hamm, 9 Sa 555/06](../sources/originals/lag-hamm-9-sa-555-06/9-Sa-555-06.pdf)
+
 ## Aufrufe
 
 ```bash

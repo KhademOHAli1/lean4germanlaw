@@ -4,6 +4,7 @@ import GermanLegalLean.Statutes.HGB.ProcurationLimitsCases
 import GermanLegalLean.Statutes.HGB.ProcuristSigningCases
 import GermanLegalLean.Statutes.HGB.ProcurationLifecycleCases
 import GermanLegalLean.Statutes.HGB.ProcurationRegistrationCases
+import GermanLegalLean.Statutes.HGB.CommercialAuthorityCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -128,5 +129,28 @@ theorem section_fifty_three_filing_and_opposability_are_distinct_from_extinction
 #print axioms section_fifty_three_filing_and_opposability_are_distinct_from_extinction
 
 end ProcurationRegistration
+
+section CommercialAuthority
+
+open CommercialAuthority.Examples
+
+theorem section_fifty_four_transaction_type_and_ordinary_incidents_limit_authority :
+    incidentalInKind.ordinaryExtent.established ∧ unrelatedMandate.ordinaryExtent.established false ∧
+    incidentalToSingle.ordinaryExtent.established ∧ anotherSingle.ordinaryExtent.established false := by decide
+
+theorem section_fifty_four_ordinary_transaction_cannot_replace_special_grant :
+    loan.ordinaryExtent.established ∧ loan.authorisedTowardsThirdParty.established false ∧
+    authorisedLoan.authorisedTowardsThirdParty.established ∧
+    unlistedBorrowing.authorisedTowardsThirdParty.established false := by decide
+
+theorem section_fifty_four_hidden_limit_does_not_bind_diligent_third_party :
+    hiddenLimit.authorisedTowardsThirdParty.established ∧ chargeableLimit.authorisedTowardsThirdParty.established false ∧
+    unrelatedLimit.authorisedTowardsThirdParty.established := by decide
+
+#print axioms section_fifty_four_transaction_type_and_ordinary_incidents_limit_authority
+#print axioms section_fifty_four_ordinary_transaction_cannot_replace_special_grant
+#print axioms section_fifty_four_hidden_limit_does_not_bind_diligent_third_party
+
+end CommercialAuthority
 
 end GermanLegalLean.HGB.Verification
