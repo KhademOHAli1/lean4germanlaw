@@ -1850,6 +1850,14 @@ gllRule GermanLegalLean.HGB.ProcurationGrant.Grant.expresslyCommunicated : Unit
 gllRule GermanLegalLean.HGB.ProcurationGrant.Grant.mayGrant : Unit
 gllRule GermanLegalLean.HGB.ProcurationGrant.GrantMode.valid : Unit
 gllRule GermanLegalLean.HGB.ProcurationGrant.Grantor.authorised : Unit
+gllRule GermanLegalLean.HGB.ProcurationLifecycle.AssignmentAttempt.transferBarred : Unit
+gllRule GermanLegalLean.HGB.ProcurationLifecycle.Review.continues : Unit
+gllRule GermanLegalLean.HGB.ProcurationLifecycle.Review.contractCannotPreventRevocation : Unit
+gllRule GermanLegalLean.HGB.ProcurationLifecycle.Review.effectivelyRevoked : Unit
+gllRule GermanLegalLean.HGB.ProcurationLifecycle.Review.extinguished : Unit
+gllRule GermanLegalLean.HGB.ProcurationLifecycle.Review.remunerationUnaffected : Unit
+gllRule GermanLegalLean.HGB.ProcurationLifecycle.Review.revocableByLaw : Unit
+gllRule GermanLegalLean.HGB.ProcurationLifecycle.Review.survivesHolderDeath : Unit
 gllRule GermanLegalLean.HGB.ProcurationLimits.BranchAssignment.valid : Unit
 gllRule GermanLegalLean.HGB.ProcurationLimits.InternalLimit.enumerated : Unit
 gllRule GermanLegalLean.HGB.ProcurationLimits.Office.branchSuffixDistinguishes : Unit
@@ -1885,9 +1893,6 @@ gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceNotice.deemedReceipt
 gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceNotice.effectiveBoundary : Unit
 gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceNotice.ordinaryBoundary : Unit
 gllRule GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceNotice.periodValid : Unit
-gllRule GermanLegalLean.HGB.PublicTradeRestrictions.Assessment.merchantRulesRemainApplicable : Unit
-gllRule GermanLegalLean.HGB.PublicTradeRestrictions.MerchantBasis.support : Unit
-gllRule GermanLegalLean.HGB.PublicTradeRestrictions.Restriction.established : Unit
 gllProof
   GermanLegalLean.HGB.LocalFirmDistinction.Examples.branch_with_identical_prior_firm_requires_a_distinguishing_addition : Unit
 gllProof
@@ -1914,6 +1919,14 @@ gllProof
   GermanLegalLean.HGB.ProcurationGrant.Examples.express_grant_is_communicated_to_the_representative_or_selected_third_party : Unit
 gllProof
   GermanLegalLean.HGB.ProcurationGrant.Examples.grant_is_reserved_to_the_merchant_and_the_proper_statutory_representative : Unit
+gllProof
+  GermanLegalLean.HGB.ProcurationLifecycle.Examples.assignment_of_procuration_is_barred_without_changing_original_grant : Unit
+gllProof
+  GermanLegalLean.HGB.ProcurationLifecycle.Examples.only_independent_cause_or_effective_revocation_ends_procuration_after_holders_death : Unit
+gllProof
+  GermanLegalLean.HGB.ProcurationLifecycle.Examples.revocation_ignores_contractual_bar_but_requires_authority_notice_and_timing : Unit
+gllProof
+  GermanLegalLean.HGB.ProcurationLifecycle.Examples.revocation_leaves_an_existing_contractual_pay_claim_intact : Unit
 gllProof GermanLegalLean.HGB.ProcurationLimits.Examples.abuse_and_internal_limits_have_independent_effects : Unit
 gllProof
   GermanLegalLean.HGB.ProcurationLimits.Examples.internal_instructions_do_not_cut_down_statutory_authority_against_third_parties : Unit
@@ -1938,10 +1951,6 @@ gllProof
   GermanLegalLean.HGB.PublicServiceOnCompanies.Examples.public_service_requires_the_legal_persons_full_domestic_address_check : Unit
 gllProof
   GermanLegalLean.HGB.PublicServiceOnCompanies.Examples.the_district_of_the_registered_business_address_controls_the_court : Unit
-gllProof
-  GermanLegalLean.HGB.PublicTradeRestrictions.Examples.prohibition_and_authorisation_conditions_leave_the_merchant_routes_applicable : Unit
-gllProof
-  GermanLegalLean.HGB.PublicTradeRestrictions.Examples.the_public_restriction_does_not_establish_the_antecedent : Unit
 'GermanLegalLean.BGB.Representation.permissibleRecipient' does not depend on any axioms
 'GermanLegalLean.HGB.LocalFirmDistinction.Comparison.branchAdditionSuffices' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.LocalFirmDistinction.Comparison.distinguishes' depends on axioms: [propext, Quot.sound]
@@ -2005,6 +2014,23 @@ gllProof
 'GermanLegalLean.HGB.ProcurationGrant.Grant.mayGrant' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.ProcurationGrant.GrantMode.valid' does not depend on any axioms
 'GermanLegalLean.HGB.ProcurationGrant.Grantor.authorised' does not depend on any axioms
+'GermanLegalLean.HGB.ProcurationLifecycle.AssignmentAttempt.transferBarred' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ProcurationLifecycle.Examples.assignment_of_procuration_is_barred_without_changing_original_grant' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ProcurationLifecycle.Examples.only_independent_cause_or_effective_revocation_ends_procuration_after_holders_death' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ProcurationLifecycle.Examples.revocation_ignores_contractual_bar_but_requires_authority_notice_and_timing' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ProcurationLifecycle.Examples.revocation_leaves_an_existing_contractual_pay_claim_intact' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ProcurationLifecycle.Review.continues' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ProcurationLifecycle.Review.contractCannotPreventRevocation' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.ProcurationLifecycle.Review.effectivelyRevoked' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ProcurationLifecycle.Review.extinguished' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ProcurationLifecycle.Review.remunerationUnaffected' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ProcurationLifecycle.Review.revocableByLaw' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.ProcurationLifecycle.Review.survivesHolderDeath' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.ProcurationLimits.BranchAssignment.valid' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.ProcurationLimits.Examples.abuse_and_internal_limits_have_independent_effects' depends on axioms: [propext,
  Quot.sound]
@@ -2069,14 +2095,9 @@ gllProof
 'GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceNotice.effectiveBoundary' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceNotice.ordinaryBoundary' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.PublicServiceOnCompanies.ServiceNotice.periodValid' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.PublicTradeRestrictions.Assessment.merchantRulesRemainApplicable' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.PublicTradeRestrictions.Examples.prohibition_and_authorisation_conditions_leave_the_merchant_routes_applicable' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.PublicTradeRestrictions.Examples.the_public_restriction_does_not_establish_the_antecedent' depends on axioms: [propext,
- Quot.sound]
-'GermanLegalLean.HGB.PublicTradeRestrictions.MerchantBasis.support' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.PublicTradeRestrictions.Restriction.established' does not depend on any axioms
+gllRule GermanLegalLean.HGB.PublicTradeRestrictions.Assessment.merchantRulesRemainApplicable : Unit
+gllRule GermanLegalLean.HGB.PublicTradeRestrictions.MerchantBasis.support : Unit
+gllRule GermanLegalLean.HGB.PublicTradeRestrictions.Restriction.established : Unit
 gllRule GermanLegalLean.HGB.RegisteredFirmReliance.Assessment.denialPrecluded : Unit
 gllRule GermanLegalLean.HGB.RegisteredFirmReliance.Reliance.matches : Unit
 gllRule GermanLegalLean.HGB.RegisteredMerchant.Assessment.commercialBusiness : Unit
@@ -2105,6 +2126,10 @@ gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.PrivateClaim.damagesPreserved : 
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.ProhibitionOrder.mayProceed : Unit
 gllRule GermanLegalLean.HGB.UnauthorisedFirmUse.Use.unlawful : Unit
 gllProof
+  GermanLegalLean.HGB.PublicTradeRestrictions.Examples.prohibition_and_authorisation_conditions_leave_the_merchant_routes_applicable : Unit
+gllProof
+  GermanLegalLean.HGB.PublicTradeRestrictions.Examples.the_public_restriction_does_not_establish_the_antecedent : Unit
+gllProof
   GermanLegalLean.HGB.RegisteredFirmReliance.Examples.reliance_is_specific_to_the_firm_entry_and_concrete_person : Unit
 gllProof
   GermanLegalLean.HGB.RegisteredFirmReliance.Examples.the_objection_is_precluded_even_though_commercial_organisation_is_unnecessary : Unit
@@ -2130,6 +2155,14 @@ gllProof
   GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.penalty_requires_effective_notice_resolution_of_objection_and_later_misuse : Unit
 gllProof
   GermanLegalLean.HGB.UnauthorisedFirmUse.Examples.register_court_may_proceed_against_firm_use_without_entitlement : Unit
+'GermanLegalLean.HGB.PublicTradeRestrictions.Assessment.merchantRulesRemainApplicable' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.PublicTradeRestrictions.Examples.prohibition_and_authorisation_conditions_leave_the_merchant_routes_applicable' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.PublicTradeRestrictions.Examples.the_public_restriction_does_not_establish_the_antecedent' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.PublicTradeRestrictions.MerchantBasis.support' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.PublicTradeRestrictions.Restriction.established' does not depend on any axioms
 'GermanLegalLean.HGB.RegisteredFirmReliance.Assessment.denialPrecluded' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.RegisteredFirmReliance.Examples.reliance_is_specific_to_the_firm_entry_and_concrete_person' depends on axioms: [propext,
  Quot.sound]

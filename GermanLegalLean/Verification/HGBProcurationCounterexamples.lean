@@ -2,6 +2,7 @@ import GermanLegalLean.Statutes.HGB.ProcurationGrantCases
 import GermanLegalLean.Statutes.HGB.ProcurationScopeCases
 import GermanLegalLean.Statutes.HGB.ProcurationLimitsCases
 import GermanLegalLean.Statutes.HGB.ProcuristSigningCases
+import GermanLegalLean.Statutes.HGB.ProcurationLifecycleCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -83,5 +84,26 @@ theorem section_fifty_one_indicator_cannot_replace_missing_joint_authority :
 #print axioms section_fifty_one_indicator_cannot_replace_missing_joint_authority
 
 end ProcuristSigning
+
+section ProcurationLifecycle
+
+open ProcurationLifecycle.Examples
+
+theorem section_fifty_two_remuneration_depends_on_contract_even_after_effective_revocation :
+    noRemuneration.effectivelyRevoked.established ∧ noRemuneration.remunerationUnaffected.established false ∧
+    despiteContract.remunerationUnaffected.established := by decide
+
+theorem section_fifty_two_distinguishes_death_from_effective_revocation :
+    holderDied.survivesHolderDeath.established ∧ noticeBeforeDeath.effectivelyRevoked.established ∧
+    revokedByHeir.extinguished.established ∧ outsiderAfterDeath.extinguished.established false := by decide
+
+theorem section_fifty_two_transfer_requires_procuration_at_attempt :
+    (transfer.transferBarred active).established ∧ (transfer.transferBarred revoked).established false := by decide
+
+#print axioms section_fifty_two_remuneration_depends_on_contract_even_after_effective_revocation
+#print axioms section_fifty_two_distinguishes_death_from_effective_revocation
+#print axioms section_fifty_two_transfer_requires_procuration_at_attempt
+
+end ProcurationLifecycle
 
 end GermanLegalLean.HGB.Verification

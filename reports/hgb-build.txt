@@ -152,3 +152,5 @@ Prüfdatum 2026-12-10. § 49 HGB. Der inkrementelle Prüflauf bestätigt 50 Norm
 Prüfdatum 2026-12-10. § 50 HGB. Der inkrementelle Prüflauf bestätigt 51 Normpakete, 197 Lean-Nachweise, 1433 ausgeführte Fälle und 142 gesonderte Gegenproben. Alle vier inventarisierten Aussagen des § 50 haben gestützte und widerlegte Fallbefunde. Das HGB-Paketinventar und der Paketbericht weisen übereinstimmend 663 Paragraphen mit Normtext aus.
 
 Prüfdatum 2026-12-10. § 51 HGB. Der inkrementelle Prüflauf bestätigt 52 Normpakete, 199 Lean-Nachweise, 1447 ausgeführte Fälle und 144 gesonderte Gegenproben. Die Prüfung umfasst den gestützten und widerlegten Befund zur Zeichnung der Prokuristen in 14 neuen Fällen und zwei neuen Gegenproben.
+
+Prüfdatum 2026-12-10. § 52 HGB. Der inkrementelle Prüflauf bestätigt 53 Normpakete, 203 Lean-Nachweise, 1472 ausgeführte Fälle und 147 gesonderte Gegenproben. Alle vier inventarisierten Aussagen des § 52 haben gestützte und widerlegte Fallbefunde. Die Prüfung umfasst 25 neue Fälle und drei neue Gegenproben.

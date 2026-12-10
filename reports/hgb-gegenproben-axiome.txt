@@ -286,3 +286,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_fifty_one_indicator_cannot_replace_missing_joint_authority' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_fifty_two_remuneration_depends_on_contract_even_after_effective_revocation' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_fifty_two_distinguishes_death_from_effective_revocation' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_fifty_two_transfer_requires_procuration_at_attempt' depends on axioms: [propext,
+ Quot.sound]

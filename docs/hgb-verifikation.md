@@ -117,6 +117,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 51 prüft Firmenwortlaut, Namen und Prokurazusatz bei schriftlicher Zeichnung. Die Fälle prüfen die tatsächliche Vertretungsmacht und die Mitwirkung bei Gesamtprokura gesondert. [Quellenakte](../sources/hgb-packages/procurist-signing.json) · [BAG, 2 AZR 567/13](../sources/originals/bag-2-azr-567-13/2-AZR-567-13.pdf)
 
+§ 52 prüft Widerruf, fortbestehende Vergütung, Unübertragbarkeit und den Fortbestand beim Tod des Geschäftsinhabers. Die Fälle unterscheiden Abgabe und Zugang der Widerrufserklärung sowie den Tod des Geschäftsinhabers und einen eigenständigen Erlöschensgrund. [Quellenakte](../sources/hgb-packages/procuration-lifecycle.json)
+
 ## Aufrufe
 
 ```bash

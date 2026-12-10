@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-52 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 366 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 52 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 52 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+53 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 370 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 53 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 53 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 199 Beweisterme und 631 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1447 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 203 Beweisterme und 639 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1472 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 366 der 366 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 370 der 370 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 52 | 61 |
+| 1 · Handelsstand | 113 | 53 | 60 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -2470,6 +2470,53 @@ Für 366 der 366 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-procuration-grant-owner-in-list` | Die gemeinsam zu bestellende Gruppe bezeichnet den Inhaber selbst als Prokuristen. | Die erklärende Person ist zur Prokuraerteilung befugt | 3 | 0 |
 | `hgb-procuration-grant-grantee-ineligible` | Die bestellten Personen erfüllen eine gesetzliche Voraussetzung für die Bestellung nicht. | Die erklärende Person ist zur Prokuraerteilung befugt | 3 | 0 |
 | `hgb-procuration-grant-mode-unresolved` | Ob die Erklärung Einzel- oder Gesamtprokura erteilt, bleibt offen. | Die erklärende Person ist zur Prokuraerteilung befugt | 0 | 3 |
+
+## Widerruf, Vergütung, Unübertragbarkeit und Fortbestand nach § 52 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/procuration-lifecycle.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/ProcurationLifecycleCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 52 | 4 | 4 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Berechtigung des konkreten Erklärenden, die Wirksamkeit einer öffentlichen Erklärung und der Eintritt eines selbständigen Erlöschensgrunds sind nach dem Einzelfall festzustellen.
+- Vergütungsgrund, Höhe, Fälligkeit, Handelsregisteranmeldung und Registerpublizität werden als gesonderte Rechtsfragen behandelt.
+- Die Bestellung eines neuen Prokuristen und eine eigenständige Handlungsvollmacht werden nach ihren eigenen Voraussetzungen beurteilt.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 48 (§ 48 Abs. 1 HGB, ausdrückliche Erteilung), § 53 (§ 53 Abs. 2 HGB, gesonderte Anmeldepflicht beim Erlöschen). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 130 (§ 130 Abs. 1 BGB, Wirksamwerden mit Zugang), § 167 (§ 167 Abs. 1 BGB, zulässige Erklärungsempfänger), § 168 (§ 168 BGB, Grundverhältnis und entsprechende Anwendung des § 167 Abs. 1 BGB), § 1922 (§ 1922 Abs. 1 BGB, Gesamtrechtsnachfolge). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-procuration-lifecycle-active` | Die Prokura besteht und unterliegt dem gesetzlichen Widerrufsrecht. | Die bezeichnete Prokura unterliegt dem gesetzlichen Widerrufsrecht · Die Prokura besteht im Prüfzeitpunkt materiell fort | 6 | 0 |
+| `hgb-procuration-lifecycle-revoked` | Der Inhaber widerruft mit wirksamer Erklärung an die Prokuristin. | Die bezeichnete Prokura unterliegt dem gesetzlichen Widerrufsrecht · Die erteilte Prokura wurde wirksam widerrufen · Die vertraglich geschuldete Vergütung bleibt trotz Widerrufs unberührt · Das materielle Erlöschen der Prokura ist belegt | 4 | 0 |
+| `hgb-procuration-lifecycle-despite-contract` | Obwohl der Vertrag den Widerruf ausschließen soll, widerruft der Inhaber wirksam. | Die bezeichnete Prokura unterliegt dem gesetzlichen Widerrufsrecht · Die erteilte Prokura wurde wirksam widerrufen · Ein vertraglicher Widerrufsausschluss hindert den Widerruf der Prokura nicht · Die vertraglich geschuldete Vergütung bleibt trotz Widerrufs unberührt · Das materielle Erlöschen der Prokura ist belegt | 3 | 0 |
+| `hgb-procuration-lifecycle-pay-not-due` | Die Prokura wurde widerrufen. Nach dem Vertrag wird keine Vergütung geschuldet. | Die bezeichnete Prokura unterliegt dem gesetzlichen Widerrufsrecht · Die erteilte Prokura wurde wirksam widerrufen · Das materielle Erlöschen der Prokura ist belegt | 5 | 0 |
+| `hgb-procuration-lifecycle-pay-open` | Ob nach dem Vertrag noch Vergütung zu zahlen ist, ist ungeklärt. | Die bezeichnete Prokura unterliegt dem gesetzlichen Widerrufsrecht · Die erteilte Prokura wurde wirksam widerrufen · Das materielle Erlöschen der Prokura ist belegt | 4 | 1 |
+| `hgb-procuration-lifecycle-third-party-notice` | Der Widerruf wird dem einschlägigen Dritten erklärt. | Die bezeichnete Prokura unterliegt dem gesetzlichen Widerrufsrecht · Die erteilte Prokura wurde wirksam widerrufen · Die vertraglich geschuldete Vergütung bleibt trotz Widerrufs unberührt · Das materielle Erlöschen der Prokura ist belegt | 4 | 0 |
+| `hgb-procuration-lifecycle-stranger-notice` | Die Erklärung geht nur einem unbeteiligten Dritten zu. | Die bezeichnete Prokura unterliegt dem gesetzlichen Widerrufsrecht · Die Prokura besteht im Prüfzeitpunkt materiell fort | 6 | 0 |
+| `hgb-procuration-lifecycle-public-notice` | Eine öffentliche Erklärung wirkt als Widerruf der bezeichneten Prokura. | Die bezeichnete Prokura unterliegt dem gesetzlichen Widerrufsrecht · Die erteilte Prokura wurde wirksam widerrufen · Die vertraglich geschuldete Vergütung bleibt trotz Widerrufs unberührt · Das materielle Erlöschen der Prokura ist belegt | 4 | 0 |
+| `hgb-procuration-lifecycle-unauthorised` | Der Erklärende ist zur Rücknahme dieser Prokura nicht befugt. | Die bezeichnete Prokura unterliegt dem gesetzlichen Widerrufsrecht · Die Prokura besteht im Prüfzeitpunkt materiell fort | 6 | 0 |
+| `hgb-procuration-lifecycle-another-grant` | Der Widerruf bezeichnet eine andere Prokura. | Die bezeichnete Prokura unterliegt dem gesetzlichen Widerrufsrecht · Die Prokura besteht im Prüfzeitpunkt materiell fort | 6 | 0 |
+| `hgb-procuration-lifecycle-not-received` | Der angekündigte Widerruf wird nicht wirksam. | Die bezeichnete Prokura unterliegt dem gesetzlichen Widerrufsrecht · Die Prokura besteht im Prüfzeitpunkt materiell fort | 6 | 0 |
+| `hgb-procuration-lifecycle-receipt-open` | Der Zugang des Widerrufs ist ungeklärt. | Die bezeichnete Prokura unterliegt dem gesetzlichen Widerrufsrecht | 3 | 4 |
+| `hgb-procuration-lifecycle-after-cutoff` | Der Widerruf wird erst nach dem Prüfzeitpunkt wirksam. | Die bezeichnete Prokura unterliegt dem gesetzlichen Widerrufsrecht · Die Prokura besteht im Prüfzeitpunkt materiell fort | 6 | 0 |
+| `hgb-procuration-lifecycle-before-grant` | Die als Widerruf bezeichnete Erklärung lag bereits vor der Erteilung vor. | Die bezeichnete Prokura unterliegt dem gesetzlichen Widerrufsrecht · Die Prokura besteht im Prüfzeitpunkt materiell fort | 6 | 0 |
+| `hgb-procuration-lifecycle-attempted-assignment` | Die Prokuristin will ihre Prokura auf einen Kollegen übertragen. | Die bezeichnete Prokura unterliegt dem gesetzlichen Widerrufsrecht · Die versuchte Übertragung der Prokura auf die andere Person ist ausgeschlossen · Die Prokura besteht im Prüfzeitpunkt materiell fort | 5 | 0 |
+| `hgb-procuration-lifecycle-assignment-after-revocation` | Die Person versucht, eine bereits widerrufene Prokura zu übertragen. | Die bezeichnete Prokura unterliegt dem gesetzlichen Widerrufsrecht · Die erteilte Prokura wurde wirksam widerrufen · Die vertraglich geschuldete Vergütung bleibt trotz Widerrufs unberührt · Das materielle Erlöschen der Prokura ist belegt | 4 | 0 |
+| `hgb-procuration-lifecycle-no-assignment` | Es wurde keine Übertragung versucht. | Die bezeichnete Prokura unterliegt dem gesetzlichen Widerrufsrecht · Die Prokura besteht im Prüfzeitpunkt materiell fort | 6 | 0 |
+| `hgb-procuration-lifecycle-wrong-assignor` | Die Prüfung betrifft eine andere Person als die ursprünglich bestellte Prokuristin. | — | 8 | 0 |
+| `hgb-procuration-lifecycle-principal-death` | Der Inhaber stirbt bei fortbestehendem Handelsgeschäft. | Die bezeichnete Prokura unterliegt dem gesetzlichen Widerrufsrecht · Die Prokura besteht nach dem Tod des Geschäftsinhabers fort · Die Prokura besteht im Prüfzeitpunkt materiell fort | 5 | 0 |
+| `hgb-procuration-lifecycle-receipt-after-death` | Der Inhaber gibt den Widerruf vor seinem Tod ab. Erst danach geht die Erklärung zu. | Die bezeichnete Prokura unterliegt dem gesetzlichen Widerrufsrecht · Die erteilte Prokura wurde wirksam widerrufen · Die vertraglich geschuldete Vergütung bleibt trotz Widerrufs unberührt · Das materielle Erlöschen der Prokura ist belegt | 4 | 0 |
+| `hgb-procuration-lifecycle-heirs-revoke` | Die zur Rücknahme befugten Rechtsnachfolger widerrufen nach dem Tod des Inhabers. | Die bezeichnete Prokura unterliegt dem gesetzlichen Widerrufsrecht · Die erteilte Prokura wurde wirksam widerrufen · Die vertraglich geschuldete Vergütung bleibt trotz Widerrufs unberührt · Das materielle Erlöschen der Prokura ist belegt | 4 | 0 |
+| `hgb-procuration-lifecycle-outsider-after-death` | Ein nicht in die Inhaberposition eingetretener Dritter behauptet den Widerruf. | Die bezeichnete Prokura unterliegt dem gesetzlichen Widerrufsrecht · Die Prokura besteht nach dem Tod des Geschäftsinhabers fort · Die Prokura besteht im Prüfzeitpunkt materiell fort | 5 | 0 |
+| `hgb-procuration-lifecycle-procurist-death` | Die bestellte Prokuristin stirbt. | Die bezeichnete Prokura unterliegt dem gesetzlichen Widerrufsrecht · Das materielle Erlöschen der Prokura ist belegt | 6 | 0 |
+| `hgb-procuration-lifecycle-business-ends` | Nach dem Tod des Inhabers endet der Geschäftsbetrieb aus eigenständigem Grund. | Die bezeichnete Prokura unterliegt dem gesetzlichen Widerrufsrecht · Das materielle Erlöschen der Prokura ist belegt | 6 | 0 |
+| `hgb-procuration-lifecycle-contract-end-only` | Das Ende eines Vertrags lässt nach dem Grundverhältnis die Prokura unberührt. | Die bezeichnete Prokura unterliegt dem gesetzlichen Widerrufsrecht · Die Prokura besteht im Prüfzeitpunkt materiell fort | 6 | 0 |
 
 ## Interne Beschränkungen und Niederlassungsprokura nach § 50 HGB
 
