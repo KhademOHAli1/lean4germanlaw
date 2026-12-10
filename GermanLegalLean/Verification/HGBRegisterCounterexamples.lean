@@ -15,6 +15,7 @@ import GermanLegalLean.Statutes.HGB.EuropeanBranchRegistrationCases
 import GermanLegalLean.Statutes.HGB.ForeignCompanyBranchRegistrationCases
 import GermanLegalLean.Statutes.HGB.ForeignCapitalCompanyBranchCases
 import GermanLegalLean.Statutes.HGB.ForeignStockCompanyBranchCases
+import GermanLegalLean.Statutes.HGB.ForeignLimitedCompanyBranchCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -533,5 +534,38 @@ theorem section_thirteen_f_the_assurance_exception_does_not_remove_other_board_f
 #print axioms section_thirteen_f_the_assurance_exception_does_not_remove_other_board_filing_conditions
 
 end ForeignStockCompanyBranch
+
+section ForeignLimitedCompanyBranch
+
+open ForeignLimitedCompanyBranch
+open ForeignLimitedCompanyBranch.Examples
+
+theorem section_thirteen_g_the_assurance_exception_does_not_replace_manager_legitimation :
+    let euIncomplete := { missingAppointment with filing := filing }
+    let eeaIncomplete := { euMissingPowers with filing := eeaFiling }
+    euIncomplete.assuranceException.established ∧ euIncomplete.appointmentProof.established false ∧
+    eeaIncomplete.assuranceException.established ∧ eeaIncomplete.addressAndPowers.established false := by decide
+
+theorem section_thirteen_g_contribution_deadline_uses_the_matching_home_register_entry :
+    let leap := BGB.AvoidanceGrounds.Moment.mk date("2024-02-29") 0
+    let atEnd := BGB.AvoidanceGrounds.Moment.mk date("2026-02-28") 86399
+    let nextDay := BGB.AvoidanceGrounds.Moment.mk date("2026-03-01") 0
+    let timely := { filing with homeRegistration := .occurred leap, filingReceived := .occurred atEnd }
+    let wrongRegister := { timely with homeRegisterFactMatchesCompany := .no }
+    let late := { timely with filingReceived := .occurred nextDay }
+    timely.inFirstTwoYears.established ∧ wrongRegister.inFirstTwoYears.established false ∧
+    late.inFirstTwoYears.established false := by decide
+
+theorem section_thirteen_g_proof_of_liquidator_appointment_is_specific_to_person_changes :
+    let changeOfPerson := { liquidatorPowersOnly with matter := .laterLiquidatorChange }
+    let initialAppointment := { liquidatorPowersOnly with matter := .firstLiquidators, organ := .managers }
+    liquidatorPowersOnly.liquidatorChange.established ∧
+    changeOfPerson.liquidatorChange.established false ∧ initialAppointment.liquidatorChange.established false := by decide
+
+#print axioms section_thirteen_g_the_assurance_exception_does_not_replace_manager_legitimation
+#print axioms section_thirteen_g_contribution_deadline_uses_the_matching_home_register_entry
+#print axioms section_thirteen_g_proof_of_liquidator_appointment_is_specific_to_person_changes
+
+end ForeignLimitedCompanyBranch
 
 end GermanLegalLean.HGB.Verification

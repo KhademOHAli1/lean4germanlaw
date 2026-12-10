@@ -120,3 +120,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_thirteen_f_the_assurance_exception_does_not_remove_other_board_filing_conditions' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirteen_g_the_assurance_exception_does_not_replace_manager_legitimation' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirteen_g_contribution_deadline_uses_the_matching_home_register_entry' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_thirteen_g_proof_of_liquidator_appointment_is_specific_to_person_changes' depends on axioms: [propext,
+ Quot.sound]

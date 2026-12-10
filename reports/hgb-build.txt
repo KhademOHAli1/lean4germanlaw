@@ -76,3 +76,7 @@ Für alle 21 inventarisierten Aussagen des § 13e sind gestützte und widerlegte
 Inländische Zweigniederlassungen ausländischer AG und KGaA
 Prüfdatum 2026-12-10. § 13f HGB. Der saubere Neuaufbau mit python3 scripts/verify_hgb.py --clean bestätigt 23 Normpakete, 89 Lean-Nachweise, 648 ausgeführte Fälle und 61 gesonderte Gegenproben. Acht erzeugte Berichte stimmen mit dem vorangegangenen Lauf bytegleich überein.
 Für alle 21 inventarisierten Aussagen des § 13f sind gestützte und widerlegte Folgenbefunde dokumentiert. Die Prüfung umfasst 49 neue Fälle und drei neue Gegenproben. § 68 Abs. 1 Satz 2 VAG ist im archivierten XML als Anschlussquelle belegt. Der Fassungsvergleich weist weiterhin keine Änderung der Einzelparagraphen aus.
+
+Inländische Zweigniederlassungen ausländischer Gesellschaften mit beschränkter Haftung
+Prüfdatum 2026-12-10. § 13g HGB. Der saubere Neuaufbau mit python3 scripts/verify_hgb.py --clean bestätigt 24 Normpakete, 94 Lean-Nachweise, 695 ausgeführte Fälle und 64 gesonderte Gegenproben. Acht erzeugte Berichte stimmen mit dem vorangegangenen Lauf bytegleich überein.
+Für alle 19 inventarisierten Aussagen des § 13g sind gestützte und widerlegte Folgenbefunde dokumentiert. Die Prüfung umfasst 47 neue Fälle und drei neue Gegenproben. Der Fassungsvergleich weist weiterhin keine Änderung der Einzelparagraphen aus.

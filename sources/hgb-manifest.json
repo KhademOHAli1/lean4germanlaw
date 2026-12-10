@@ -305,6 +305,19 @@
             "erfolgt die Anmeldung in den ersten zwei Jahren",
             "Ausgabebetrag der Aktien sowie Name und Wohnort der Gründer"
           ]
+        },
+        {
+          "pdfPage": 4,
+          "pinpoint": "Art. 1 Nr. 7 EHUG, § 13g HGB, BGBl. I 2006 S. 2556",
+          "usedBy": [
+            "hgb.13g.3.1.limited-company-register-data",
+            "hgb.13g.5.1.manager-change-or-end-of-authority",
+            "hgb.13g.5.1.register-liquidators-and-powers"
+          ],
+          "excerpts": [
+            "§ 13g wird wie folgt geändert",
+            "Die Absätze 5 bis 7 werden die Absätze 4 bis 6"
+          ]
         }
       ]
     },
@@ -408,7 +421,26 @@
             "hgb.13f.5.1.liquidators-file-end-of-liquidation",
             "hgb.13f.5.2.eu-eea-exemption-from-new-board-assurance",
             "hgb.13f.6.1.corresponding-branch-closure-procedure",
-            "hgb.13f.7.1.corresponding-application-to-stock-partnerships"
+            "hgb.13f.7.1.corresponding-application-to-stock-partnerships",
+            "hgb.13g.1.1.supplementary-limited-liability-company-rules",
+            "hgb.13g.2.1.authenticated-company-agreement",
+            "hgb.13g.2.1.certified-german-translation",
+            "hgb.13g.2.2.manager-appointment-evidence",
+            "hgb.13g.2.2.manager-assurance",
+            "hgb.13g.2.2.address-and-management-powers",
+            "hgb.13g.2.3.eu-eea-exemption-from-assurance",
+            "hgb.13g.2.4.early-disclosure-of-contributions-in-kind",
+            "hgb.13g.3.1.limited-company-register-data",
+            "hgb.13g.3.1.branch-register-data",
+            "hgb.13g.4.1.managers-file-agreement-amendment",
+            "hgb.13g.4.2.authenticated-complete-agreement",
+            "hgb.13g.4.2.reference-to-filed-documents",
+            "hgb.13g.5.1.manager-change-or-end-of-authority",
+            "hgb.13g.5.1.file-dissolution",
+            "hgb.13g.5.1.register-liquidators-and-powers",
+            "hgb.13g.5.1.liquidators-file-end-of-liquidation",
+            "hgb.13g.5.2.eu-eea-exemption-from-new-manager-assurance",
+            "hgb.13g.6.1.corresponding-branch-closure-procedure"
           ],
           "excerpts": [
             "Dieses Gesetz tritt vorbehaltlich des Absatzes 2 am 1. August 2022 in Kraft"
@@ -491,6 +523,18 @@
           "excerpts": [
             "§ 37 Absatz 2 des Aktiengesetzes ist nicht anzuwenden",
             "§ 81 Absatz 3 des Aktiengesetzes ist nicht anzuwenden"
+          ]
+        },
+        {
+          "pdfPage": 6,
+          "pinpoint": "Art. 1 Nr. 12 DiRUG, § 13g Abs. 2 Satz 3 und Abs. 5 Satz 2 HGB, BGBl. I 2021 S. 3342",
+          "usedBy": [
+            "hgb.13g.2.3.eu-eea-exemption-from-assurance",
+            "hgb.13g.5.2.eu-eea-exemption-from-new-manager-assurance"
+          ],
+          "excerpts": [
+            "§ 8 Absatz 3 des Gesetzes betreffend die Gesellschaften mit beschränkter Haftung ist nicht anzuwenden",
+            "§ 39 Absatz 3 des Gesetzes betreffend die Gesellschaften mit beschränkter Haftung ist nicht anzuwenden"
           ]
         }
       ]
@@ -663,6 +707,20 @@
             "§ 13f wird wie folgt geändert",
             "Angaben nach § 13e Abs. 2 Satz 3 bis 5"
           ]
+        },
+        {
+          "pdfPage": 17,
+          "pinpoint": "Art. 3 Nr. 5 MoMiG, § 13g Abs. 2, 3 und 5 HGB, BGBl. I 2008 S. 2033",
+          "usedBy": [
+            "hgb.13g.2.2.manager-assurance",
+            "hgb.13g.2.2.address-and-management-powers",
+            "hgb.13g.3.1.branch-register-data",
+            "hgb.13g.5.1.manager-change-or-end-of-authority"
+          ],
+          "excerpts": [
+            "§ 13g wird wie folgt geändert",
+            "Angaben nach § 13e Abs. 2 Satz 3 bis 5"
+          ]
         }
       ]
     },
@@ -761,6 +819,39 @@
             "Der Anmeldung ist die Satzung in öffentlich beglaubigter Abschrift",
             "die für den Sitz der Gesellschaft ergangene gerichtliche Bekanntmachung",
             "Die Vorschriften über Zweigniederlassungen von Aktiengesellschaften"
+          ]
+        },
+        {
+          "pdfPage": 4,
+          "pinpoint": "Art. 1 Nr. 2 des Gesetzes zur Durchführung der Elften gesellschaftsrechtlichen Richtlinie, § 13g Abs. 1 bis 3 HGB",
+          "usedBy": [
+            "hgb.13g.1.1.supplementary-limited-liability-company-rules",
+            "hgb.13g.2.1.authenticated-company-agreement",
+            "hgb.13g.2.1.certified-german-translation",
+            "hgb.13g.2.2.manager-appointment-evidence",
+            "hgb.13g.2.4.early-disclosure-of-contributions-in-kind",
+            "hgb.13g.3.1.limited-company-register-data"
+          ],
+          "excerpts": [
+            "Der Anmeldung ist der Gesellschaftsvertrag in öffentlich beglaubigter Abschrift",
+            "Wird die Errichtung der Zweigniederlassung in den ersten zwei Jahren"
+          ]
+        },
+        {
+          "pdfPage": 5,
+          "pinpoint": "Art. 1 Nr. 2 desselben Gesetzes, § 13g Abs. 3 und 5 bis 7 der Ursprungsfassung",
+          "usedBy": [
+            "hgb.13g.3.1.branch-register-data",
+            "hgb.13g.4.1.managers-file-agreement-amendment",
+            "hgb.13g.4.2.authenticated-complete-agreement",
+            "hgb.13g.4.2.reference-to-filed-documents",
+            "hgb.13g.5.1.file-dissolution",
+            "hgb.13g.5.1.liquidators-file-end-of-liquidation",
+            "hgb.13g.6.1.corresponding-branch-closure-procedure"
+          ],
+          "excerpts": [
+            "Änderungen des Gesellschaftsvertrages der ausländischen Gesellschaft sind durch die Geschäftsführer",
+            "Für die Aufhebung einer Zweigniederlassung gelten die Vorschriften über ihre Errichtung sinngemäß"
           ]
         }
       ]

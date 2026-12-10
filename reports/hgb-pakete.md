@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-23 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 223 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 23 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 23 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+24 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 242 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 24 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 24 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 89 Beweisterme und 310 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 648 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 94 Beweisterme und 339 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 695 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 223 der 223 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 242 der 242 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 23 | 91 |
+| 1 · Handelsstand | 114 | 24 | 90 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -1133,6 +1133,81 @@ Für 223 der 223 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-foreign-head-stock-corporation` | Die Zweigniederlassung ist einer ausländischen Aktiengesellschaft zugeordnet. | Die Gesellschaftsform ist von der allgemeinen entsprechenden Anwendung nach Abs. 3 ausgenommen | 2 | 0 |
 | `hgb-foreign-head-partnership-limited-by-shares` | Die Zweigniederlassung ist einer ausländischen Kommanditgesellschaft auf Aktien zugeordnet. | Die Gesellschaftsform ist von der allgemeinen entsprechenden Anwendung nach Abs. 3 ausgenommen | 2 | 0 |
 | `hgb-foreign-head-limited-liability-company` | Die Zweigniederlassung ist einer ausländischen Gesellschaft mit beschränkter Haftung zugeordnet. | Die Gesellschaftsform ist von der allgemeinen entsprechenden Anwendung nach Abs. 3 ausgenommen | 2 | 0 |
+
+## Inländische Zweigniederlassungen ausländischer GmbH nach § 13g HGB
+
+[Quellenzuordnung](../sources/hgb-packages/foreign-limited-company-branch.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/ForeignLimitedCompanyBranchCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 13g | 19 | 19 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Geprüft wird die archivierte Fassung nach dem DiRUG. Rechtsformzuordnung, Vertretungsbefugnisse, erforderliche ausländische Abweichungen und ausländische Registerakte beruhen auf den im Fall nachgewiesenen Tatsachen.
+- Die Prüfung der zweijährigen Anforderung verwendet die kalendarischen Fristregeln und den tatsächlichen gerichtlichen Zugang der Errichtungsanmeldung. Die Festsetzungen nach § 5 Abs. 4 Satz 1 GmbHG betreffen Gegenstand und Nennbetrag der Sacheinlagen.
+- Erste Liquidatoren, Änderungen der Personen und Änderungen der Vertretungsbefugnis werden getrennt geprüft. § 13g Abs. 5 verweist dabei auf § 67 Abs. 1 und 2 GmbHG.
+- Der Nachweis der Wirksamkeit der Aufhebung der inländischen Zweigniederlassung und die entsprechende Anwendung von Errichtungserfordernissen richten sich nach dem konkreten Aufhebungsvorgang.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 13d (§ 13d Abs. 1 und 2 HGB), § 13e (§ 13e Abs. 2, 4 und 5 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- GmbHG § 5 (§ 5 Abs. 4 Satz 1 GmbHG), § 6 (§ 6 Abs. 2 Satz 2 Nr. 2 und 3 und Sätze 3 und 4 GmbHG), § 8 (§ 8 Abs. 1 Nr. 2 und Abs. 3 und 4 GmbHG), § 10 (§ 10 Abs. 1 und 2 GmbHG), § 39 (§ 39 Abs. 1 bis 3 GmbHG), § 54 (§ 54 Abs. 1 und 2 GmbHG), § 65 (§ 65 Abs. 1 Satz 1 GmbHG), § 67 (§ 67 Abs. 1 und 2 GmbHG), § 74 (§ 74 Abs. 1 Satz 1 GmbHG). [Archiv](../sources/originals/gmbhg-gii-xml-20261202215516/gmbhg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/gmbhg/xml.zip)
+- BGB § 187 (§ 187 Abs. 1 BGB), § 188 (§ 188 Abs. 2 und 3 BGB). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 19/28177, Entwurf eines Gesetzes zur Umsetzung der Digitalisierungsrichtlinie, S. 98–99. [Archiv](../sources/originals/bt-drs-19-28177/1928177.pdf) · [Bundestag](https://dserver.bundestag.de/btd/19/281/1928177.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-limited-branch-foreign-gmbh` | Eine österreichische GmbH errichtet die inländische Zweigniederlassung. | Die ergänzenden GmbH-Regeln gelten | 0 | 0 |
+| `hgb-limited-branch-foreign-ag` | Die ausländische Gesellschaft ist eine AG. | — | 1 | 0 |
+| `hgb-limited-branch-certified-agreement` | Abschrift und Übersetzung des Gesellschaftsvertrags sind ordnungsgemäß beigefügt. | Eine öffentlich beglaubigte Vertragsabschrift liegt ordnungsgemäß vor · Die erforderliche deutsche Übersetzung ist beglaubigt und passt zum Vertrag | 0 | 0 |
+| `hgb-limited-branch-uncertified-copy` | Für die vorgelegte Vertragsabschrift fehlt die öffentliche Beglaubigung. | Die erforderliche deutsche Übersetzung ist beglaubigt und passt zum Vertrag | 1 | 0 |
+| `hgb-limited-branch-unrelated-translation` | Die beglaubigte Übersetzung bezieht sich auf einen früheren Vertrag. | Eine öffentlich beglaubigte Vertragsabschrift liegt ordnungsgemäß vor | 1 | 0 |
+| `hgb-limited-branch-german-agreement` | Der Gesellschaftsvertrag ist bereits deutschsprachig. | Eine öffentlich beglaubigte Vertragsabschrift liegt ordnungsgemäß vor | 1 | 0 |
+| `hgb-limited-branch-chosen-register` | Der Vertrag und die richtige Übersetzung sind beim gewählten Register belegt. | Eine öffentlich beglaubigte Vertragsabschrift liegt ordnungsgemäß vor · Die erforderliche deutsche Übersetzung ist beglaubigt und passt zum Vertrag | 0 | 0 |
+| `hgb-limited-branch-wrong-central-number` | Die Verweisanmeldung gibt die Nummer eines anderen Eintrags an. | — | 2 | 0 |
+| `hgb-limited-branch-evidenced-appointment` | Ein außerhalb des Vertrags bestellter Geschäftsführer weist die Bestellung nach. | Die Legitimation jedes Geschäftsführers ist belegt · Die erforderliche Versicherung mit Belehrung liegt vor · Anschrift und Vertretungsbefugnisse sind angegeben | 1 | 0 |
+| `hgb-limited-branch-appointment-in-contract` | Alle Geschäftsführer sind bereits im Gesellschaftsvertrag bestellt. | Die Legitimation jedes Geschäftsführers ist belegt · Die erforderliche Versicherung mit Belehrung liegt vor · Anschrift und Vertretungsbefugnisse sind angegeben | 1 | 0 |
+| `hgb-limited-branch-missing-appointment` | Für einen außerhalb des Vertrags bestellten Geschäftsführer fehlt der Nachweis. | Die erforderliche Versicherung mit Belehrung liegt vor · Anschrift und Vertretungsbefugnisse sind angegeben | 2 | 0 |
+| `hgb-limited-branch-eu-managers` | Die Gesellschaft unterliegt EU-Recht und legt die Vertretungsbefugnisse offen. | Die Legitimation jedes Geschäftsführers ist belegt · Die EU- oder EWR-Ausnahme greift · Anschrift und Vertretungsbefugnisse sind angegeben | 1 | 0 |
+| `hgb-limited-branch-eea-managers` | Die Gesellschaft unterliegt dem Recht eines EWR-Vertragsstaats. | Die Legitimation jedes Geschäftsführers ist belegt · Die EU- oder EWR-Ausnahme greift · Anschrift und Vertretungsbefugnisse sind angegeben | 1 | 0 |
+| `hgb-limited-branch-missing-advice` | Der Geschäftsführer einer Drittstaatengesellschaft wurde nicht ordnungsgemäß belehrt. | Die Legitimation jedes Geschäftsführers ist belegt · Anschrift und Vertretungsbefugnisse sind angegeben | 2 | 0 |
+| `hgb-limited-branch-eu-missing-powers` | Die EU-Gesellschaft gibt die Vertretungsbefugnisse der Geschäftsführung nicht an. | Die Legitimation jedes Geschäftsführers ist belegt · Die EU- oder EWR-Ausnahme greift | 2 | 0 |
+| `hgb-limited-branch-last-day` | Die Anmeldung geht am letzten Tag des Zweijahreszeitraums ein und nennt die erforderlichen Festsetzungen. | Die Sacheinlagefestsetzungen müssen angegeben werden · Gegenstände und zugehörige Nennbeträge sind vollständig angegeben | 0 | 0 |
+| `hgb-limited-branch-after-window` | Die Anmeldung geht nach dem Zweijahreszeitraum ein. | — | 2 | 0 |
+| `hgb-limited-branch-cash-only` | Der Gesellschaftsvertrag sieht nur Bareinlagen vor. | — | 2 | 0 |
+| `hgb-limited-branch-nominal-missing` | Die Sacheinlage ist bezeichnet, der zugehörige Nennbetrag des Geschäftsanteils fehlt. | Die Sacheinlagefestsetzungen müssen angegeben werden | 1 | 0 |
+| `hgb-limited-branch-foreign-deviation` | Die konkrete Festsetzung erfordert eine Abweichung aufgrund des ausländischen Rechts. | — | 2 | 0 |
+| `hgb-limited-branch-home-date-open` | Das Eintragungsdatum im Register am Sitz ist offen. | — | 0 | 2 |
+| `hgb-limited-branch-post-formation-change` | Die Anmeldung betrifft eine spätere Änderung, während die Zweijahresfrist noch läuft. | — | 2 | 0 |
+| `hgb-limited-branch-complete-entry` | Gesellschafts- und Zweigniederlassungsangaben sind im Register vollständig. | Die Eintragung enthält die Gesellschaftsangaben nach § 10 GmbHG · Die Eintragung enthält die Zweigniederlassungsangaben nach § 13e HGB | 0 | 0 |
+| `hgb-limited-branch-capital-missing` | Angaben zum Stammkapital fehlen. | Die Eintragung enthält die Zweigniederlassungsangaben nach § 13e HGB | 1 | 0 |
+| `hgb-limited-branch-branch-purpose-missing` | Der Gegenstand der Zweigniederlassung fehlt. | Die Eintragung enthält die Gesellschaftsangaben nach § 10 GmbHG | 1 | 0 |
+| `hgb-limited-branch-third-country-law-missing` | Das Drittstaatenrecht wurde nicht angegeben. | Die Eintragung enthält die Gesellschaftsangaben nach § 10 GmbHG | 1 | 0 |
+| `hgb-limited-branch-amendment-filed` | Die Geschäftsführer melden einen vollständig bescheinigten Vertragswortlaut an. | Die Geschäftsführer haben die Vertragsänderung angemeldet · Der vollständige Wortlaut ist in beiden Teilen bescheinigt · Für die Eintragung genügt die Bezugnahme auf die eingereichten Urkunden | 0 | 0 |
+| `hgb-limited-branch-wrong-applicant` | Die Änderung wurde dem zuständigen Geschäftsführer nicht zugeordnet. | — | 3 | 0 |
+| `hgb-limited-branch-prior-text-uncertified` | Die unveränderten Vertragsbestimmungen sind nicht bescheinigt. | Die Geschäftsführer haben die Vertragsänderung angemeldet · Für die Eintragung genügt die Bezugnahme auf die eingereichten Urkunden | 1 | 0 |
+| `hgb-limited-branch-register-field-change` | Die Änderung betrifft eines der nach § 10 GmbHG eingetragenen Datenfelder. | Die Geschäftsführer haben die Vertragsänderung angemeldet · Der vollständige Wortlaut ist in beiden Teilen bescheinigt | 1 | 0 |
+| `hgb-limited-branch-different-amendment-form` | Das ausländische Recht macht eine Abweichung von der inländischen Form nötig. | Die Geschäftsführer haben die Vertragsänderung angemeldet | 2 | 0 |
+| `hgb-limited-branch-manager-appointed` | Ein neuer Geschäftsführer der Drittstaatengesellschaft wird mit Nachweisen und Versicherung angemeldet. | Geschäftsführerwechsel oder Ende der Vertretungsbefugnis ist ordnungsgemäß angemeldet · Die erforderliche Versicherung der neuen Geschäftsführer liegt vor | 4 | 0 |
+| `hgb-limited-branch-manager-evidence-incomplete` | Die Anmeldung eines neuen Geschäftsführers enthält keinen ordnungsgemäßen urkundlichen Nachweis. | — | 6 | 0 |
+| `hgb-limited-branch-manager-authority-ends` | Die Vertretungsbefugnis eines Geschäftsführers endet. | Geschäftsführerwechsel oder Ende der Vertretungsbefugnis ist ordnungsgemäß angemeldet | 5 | 0 |
+| `hgb-limited-branch-authority-altered-only` | Der Vorgang betrifft eine Änderung ohne Beendigung der Vertretungsbefugnis. | — | 6 | 0 |
+| `hgb-limited-branch-eu-manager-appointed` | Der neue Geschäftsführer einer EU-Gesellschaft reicht die Bestellungsunterlagen ein. | Geschäftsführerwechsel oder Ende der Vertretungsbefugnis ist ordnungsgemäß angemeldet · Die EU- oder EWR-Ausnahme gilt für die neuen Geschäftsführer | 4 | 0 |
+| `hgb-limited-branch-departure-only` | Ein Geschäftsführer scheidet ohne Neubestellung aus. | Geschäftsführerwechsel oder Ende der Vertretungsbefugnis ist ordnungsgemäß angemeldet | 5 | 0 |
+| `hgb-limited-branch-dissolved` | Die zur Anmeldung verpflichtete Person meldet die durch Beschluss aufgelöste Gesellschaft an. | Die anzumeldende Auflösung ist ordnungsgemäß angemeldet | 5 | 0 |
+| `hgb-limited-branch-insolvency-ruling` | Das Gericht entscheidet über die Eröffnung des Insolvenzverfahrens. | — | 6 | 0 |
+| `hgb-limited-branch-first-liquidators` | Die Geschäftsführer melden die ersten Liquidatoren mit ihren Vertretungsbefugnissen an. | Liquidatoren oder ihre Befugnisse wurden durch das zuständige Organ angemeldet | 5 | 0 |
+| `hgb-limited-branch-later-liquidators` | Die Liquidatoren melden einen Wechsel mit Bestellungsdokument an. | Liquidatoren oder ihre Befugnisse wurden durch das zuständige Organ angemeldet | 5 | 0 |
+| `hgb-limited-branch-wrong-liquidator-actor` | Die Geschäftsführer melden den späteren Wechsel der Liquidatoren. | — | 6 | 0 |
+| `hgb-limited-branch-liquidator-powers-altered` | Die Liquidatoren melden eine Änderung ihrer Vertretungsbefugnisse bei unveränderter Bestellung. | Liquidatoren oder ihre Befugnisse wurden durch das zuständige Organ angemeldet | 5 | 0 |
+| `hgb-limited-branch-liquidated` | Die Liquidatoren melden den Abschluss nach Legung der Schlussrechnung. | Der Abschluss der Liquidation wurde nach Legung der Schlussrechnung angemeldet | 5 | 0 |
+| `hgb-limited-branch-missing-accounts` | Die Schlussrechnung ist noch nicht gelegt. | — | 6 | 0 |
+| `hgb-limited-branch-branch-closed` | Die Aufhebung dieser Zweigniederlassung wurde nach den entsprechenden Anforderungen angemeldet. | Die Aufhebung ist ordnungsgemäß angemeldet | 0 | 0 |
+| `hgb-limited-branch-different-branch-closed` | Die Unterlagen betreffen die Aufhebung einer anderen Zweigniederlassung. | — | 1 | 0 |
 
 ## Inländische Zweigniederlassungen ausländischer AG und KGaA nach § 13f HGB
 
