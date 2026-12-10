@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-66 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 431 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 66 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 66 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+67 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 439 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 67 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 67 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 269 Beweisterme und 724 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1719 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 277 Beweisterme und 732 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1739 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 431 der 431 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 439 der 439 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 66 | 47 |
+| 1 · Handelsstand | 113 | 67 | 46 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -136,6 +136,47 @@ Für 431 der 431 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-agent-commission-accrual-repayment-clause` | Die Abrede regelt ausschließlich die Rückzahlung schon empfangener Provision. | Die Ausführung dieser Geschäftstranche durch den Unternehmer löst nach der gesetzlichen Grundregel Provision aus · Die verdiente Provision ist mit Erreichen des letzten Tages des Abrechnungsmonats fällig | 8 | 0 |
 | `hgb-agent-commission-accrual-harmless` | Die abweichende Vereinbarung über die Fälligkeit benachteiligt den Vertreter nicht. | Die Ausführung dieser Geschäftstranche durch den Unternehmer löst nach der gesetzlichen Grundregel Provision aus · Die verdiente Provision ist mit Erreichen des letzten Tages des Abrechnungsmonats fällig | 8 | 0 |
 | `hgb-agent-commission-accrual-harm-open` | Ob die Abrede nachteilig ist, bleibt offen. | Die Ausführung dieser Geschäftstranche durch den Unternehmer löst nach der gesetzlichen Grundregel Provision aus · Die verdiente Provision ist mit Erreichen des letzten Tages des Abrechnungsmonats fällig | 7 | 1 |
+
+## Satz, Entgelt und Bemessungszeiträume der Provision nach § 87b HGB
+
+[Quellenzuordnung](../sources/hgb-packages/agent-commission-amount.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/AgentCommissionAmountCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 87b | 8 | 8 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Preisbestandteile werden trennscharf in Cent erfasst. Ausgangswert ist das Hauptentgelt nach tatsächlich gewährtem Barzahlungsnachlass ohne die eigens aufgeführten Nebenkosten. Der rechnerische Provisionsbetrag bleibt ein exakter Centbruch.
+- Die vertragliche oder orts- und branchenübliche Quote, der rechtliche Charakter der Preisbestandteile sowie die frühesten Kündigungstermine des Dritten werden anhand der Vertrags- und Rechnungsdaten festgestellt.
+- Jede Rate wird genau einem Kündigungsabschnitt zugeordnet. Periodenübergreifende Entgeltbestandteile müssen vor der Berechnung auf die zugehörigen Abschnitte verteilt sein. Anspruchsgrund und Fälligkeit bleiben gesonderte Rechtsfragen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 87 (§ 87 Abs. 1 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-agent-commission-amount-invoice` | Ein Skonto, enthaltene Fracht, gesondert berechnete Verpackung und Pflichtausweis der Umsatzsteuer treffen zusammen. | Mangels festgelegter Höhe entspricht der maßgebliche Satz der üblichen Provision · Die vorgeschlagene Grundlage entspricht der geschuldeten Gegenleistung · Der tatsächlich gewährte Barzahlungsnachlass ist in der Bemessungsgrundlage enthalten · Enthaltene Nebenkosten zählen mit, dem Dritten gesondert berechnete Nebenkosten bleiben außen vor · Der bloß steuerrechtliche Ausweis der Umsatzsteuer lässt diese in der Bemessungsgrundlage | 3 | 0 |
+| `hgb-agent-commission-amount-agreed-rate` | Ein bestimmter Provisionssatz ist vereinbart. | Die vorgeschlagene Grundlage entspricht der geschuldeten Gegenleistung · Der tatsächlich gewährte Barzahlungsnachlass ist in der Bemessungsgrundlage enthalten · Enthaltene Nebenkosten zählen mit, dem Dritten gesondert berechnete Nebenkosten bleiben außen vor · Der bloß steuerrechtliche Ausweis der Umsatzsteuer lässt diese in der Bemessungsgrundlage | 4 | 0 |
+| `hgb-agent-commission-amount-wrong-rate` | Der angesetzte Satz übersteigt den festgestellten üblichen Satz. | Die vorgeschlagene Grundlage entspricht der geschuldeten Gegenleistung · Der tatsächlich gewährte Barzahlungsnachlass ist in der Bemessungsgrundlage enthalten · Enthaltene Nebenkosten zählen mit, dem Dritten gesondert berechnete Nebenkosten bleiben außen vor · Der bloß steuerrechtliche Ausweis der Umsatzsteuer lässt diese in der Bemessungsgrundlage | 4 | 0 |
+| `hgb-agent-commission-amount-rate-open` | Die Höhe ist nicht bestimmt und der übliche Satz ist ungeklärt. | Die vorgeschlagene Grundlage entspricht der geschuldeten Gegenleistung · Der tatsächlich gewährte Barzahlungsnachlass ist in der Bemessungsgrundlage enthalten · Enthaltene Nebenkosten zählen mit, dem Dritten gesondert berechnete Nebenkosten bleiben außen vor · Der bloß steuerrechtliche Ausweis der Umsatzsteuer lässt diese in der Bemessungsgrundlage | 3 | 1 |
+| `hgb-agent-commission-amount-net-after-discount` | Die vorgeschlagene Basis zieht das Skonto ab. | Mangels festgelegter Höhe entspricht der maßgebliche Satz der üblichen Provision | 7 | 0 |
+| `hgb-agent-commission-amount-deduct-freight` | Der Vorschlag zieht im Preis enthaltene Fracht ab. | Mangels festgelegter Höhe entspricht der maßgebliche Satz der üblichen Provision | 7 | 0 |
+| `hgb-agent-commission-amount-add-extra-charge` | Die zusätzlich und gesondert berechnete Verpackung wird zu Unrecht hinzugerechnet. | Mangels festgelegter Höhe entspricht der maßgebliche Satz der üblichen Provision | 7 | 0 |
+| `hgb-agent-commission-amount-deduct-vat` | Bloß steuerrechtlich ausgewiesene Umsatzsteuer wird abgezogen. | Mangels festgelegter Höhe entspricht der maßgebliche Satz der üblichen Provision | 7 | 0 |
+| `hgb-agent-commission-amount-other-payer` | Das angegebene Entgelt ist weder vom Dritten noch vom Unternehmer zu leisten. | Mangels festgelegter Höhe entspricht der maßgebliche Satz der üblichen Provision | 7 | 0 |
+| `hgb-agent-commission-amount-payer-open` | Ob die angegebene Gegenleistung vom Dritten oder Unternehmer geschuldet wird, ist ungeklärt. | Mangels festgelegter Höhe entspricht der maßgebliche Satz der üblichen Provision | 3 | 4 |
+| `hgb-agent-commission-amount-costs-open` | Die Rechnungsbehandlung eines weiteren Kostenbestandteils ist ungeklärt. | Mangels festgelegter Höhe entspricht der maßgebliche Satz der üblichen Provision | 3 | 4 |
+| `hgb-agent-commission-amount-fixed-term` | Alle drei ungleichen Raten der Festlaufzeit zählen zum Entgelt. | Mangels festgelegter Höhe entspricht der maßgebliche Satz der üblichen Provision · Die vorgeschlagene Grundlage entspricht der geschuldeten Gegenleistung · Das gesamte Entgelt der festen Gebrauchsüberlassungs- oder Nutzungsdauer ist anzusetzen | 5 | 0 |
+| `hgb-agent-commission-amount-one-rate` | Für den Festvertrag wird bloß das Entgelt einer Rate angesetzt. | Mangels festgelegter Höhe entspricht der maßgebliche Satz der üblichen Provision | 7 | 0 |
+| `hgb-agent-commission-amount-rent-open` | Bei fester Vertragsdauer bleibt die Schuldnerschaft für die Entgelte offen. | Mangels festgelegter Höhe entspricht der maßgebliche Satz der üblichen Provision | 5 | 2 |
+| `hgb-agent-commission-amount-first-window` | Der unbefristete Nutzungsvertrag hat zwei Raten bis zum ersten Kündigungstermin des Dritten. | Mangels festgelegter Höhe entspricht der maßgebliche Satz der üblichen Provision · Die vorgeschlagene Grundlage entspricht der geschuldeten Gegenleistung · Der erste Berechnungsabschnitt endet beim frühestmöglichen Kündigungstermin des Dritten | 5 | 0 |
+| `hgb-agent-commission-amount-overlong-window` | Die erste Berechnung nimmt auch den folgenden Abschnitt vorweg. | Mangels festgelegter Höhe entspricht der maßgebliche Satz der üblichen Provision | 7 | 0 |
+| `hgb-agent-commission-amount-extension` | Das Nutzungsverhältnis besteht im ersten Verlängerungsabschnitt zu neuem Entgelt fort. | Mangels festgelegter Höhe entspricht der maßgebliche Satz der üblichen Provision · Die vorgeschlagene Grundlage entspricht der geschuldeten Gegenleistung · Weiteres Entgelt ist für einen tatsächlich fortgesetzten Kündigungsabschnitt provisionsfähig | 5 | 0 |
+| `hgb-agent-commission-amount-terminated` | Nach dem folgenden Termin wird der Vertrag nicht fortgeführt. | Mangels festgelegter Höhe entspricht der maßgebliche Satz der üblichen Provision | 7 | 0 |
+| `hgb-agent-commission-amount-continuation-open` | Ob der Vertrag über den Kündigungstermin hinaus fortbesteht, ist offen. | Mangels festgelegter Höhe entspricht der maßgebliche Satz der üblichen Provision | 5 | 2 |
+| `hgb-agent-commission-amount-contract-open` | Die für den ersten Zeitraum maßgebliche Vertragsart ist ungeklärt. | Mangels festgelegter Höhe entspricht der maßgebliche Satz der üblichen Provision | 4 | 3 |
 
 ## Provisionsberechtigung und Nachfolge nach § 87 HGB
 

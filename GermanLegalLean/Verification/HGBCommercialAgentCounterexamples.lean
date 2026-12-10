@@ -5,6 +5,7 @@ import GermanLegalLean.Statutes.HGB.PrincipalAgentSupportCases
 import GermanLegalLean.Statutes.HGB.AgentDelCredereCases
 import GermanLegalLean.Statutes.HGB.AgentCommissionEntitlementCases
 import GermanLegalLean.Statutes.HGB.AgentCommissionAccrualCases
+import GermanLegalLean.Statutes.HGB.AgentCommissionAmountCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -146,3 +147,23 @@ theorem refund_matches_receipt_and_maturity_uses_calendar_months :
 #print axioms refund_matches_receipt_and_maturity_uses_calendar_months
 
 end GermanLegalLean.HGB.AgentCommissionAccrualCountercheck
+
+namespace GermanLegalLean.HGB.AgentCommissionAmountCountercheck
+open GermanLegalLean.HGB.AgentCommissionAmount
+open GermanLegalLean.HGB.AgentCommissionAmount.Examples
+
+set_option maxRecDepth 8192
+set_option maxHeartbeats 800000
+
+theorem invoice_basis_preserves_cash_discount_and_tax_but_excludes_extra_packaging :
+    sale.basisCents = some 12900 ∧ sale.exactCommission = some (12900,20) ∧
+    fixedRate.exactCommission = some (12900,25) ∧ costsOpen.exactCommission = none := by decide
+
+theorem renewing_lease_uses_each_supported_block_once :
+    lease.basisCents = some 13500 ∧ extensionPeriod.basisCents = some 8000 ∧
+    afterEnding.exactCommission = none ∧ continuationOpen.exactCommission = none := by decide
+
+#print axioms invoice_basis_preserves_cash_discount_and_tax_but_excludes_extra_packaging
+#print axioms renewing_lease_uses_each_supported_block_once
+
+end GermanLegalLean.HGB.AgentCommissionAmountCountercheck

@@ -147,6 +147,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 87a behandelt Ausführung und Ausfall je Geschäftstranche, den angemessenen Vorschuss, die Rückzahlung empfangener Provision und beide Monatsendtermine. Die Fälle prüfen auch Schaltjahr, Teilgeschäft und nachteilige Abreden. [Quellenakte](../sources/hgb-packages/agent-commission-accrual.json)
 
+§ 87b berechnet den Provisionssatz, die Entgeltgrundlage und das Entgelt jedes Nutzungsabschnitts. Bei unbestimmter Laufzeit wird die Fortsetzung für jeden weiteren Kündigungsabschnitt geprüft. [Quellenakte](../sources/hgb-packages/agent-commission-amount.json)
+
 ## Aufrufe
 
 ```bash

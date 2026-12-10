@@ -180,3 +180,5 @@ Prüfdatum 2026-12-10. § 86b HGB. Der Prüflauf ergab 64 Normpakete, 251 Lean-N
 Prüfdatum 2026-12-10. § 87 HGB. Der Prüflauf ergab 65 Normpakete, 259 Lean-Nachweise, 1689 ausgeführte Fälle und 174 gesonderte Gegenproben.
 
 Prüfdatum 2026-12-10. § 87a HGB. Der Prüflauf ergab 66 Normpakete, 269 Lean-Nachweise, 1719 ausgeführte Fälle und 176 gesonderte Gegenproben.
+
+Prüfdatum 2026-12-10. § 87b HGB. Der Prüflauf ergab 67 Normpakete, 277 Lean-Nachweise, 1739 ausgeführte Fälle und 178 gesonderte Gegenproben.

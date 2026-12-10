@@ -345,3 +345,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.AgentCommissionAccrualCountercheck.refund_matches_receipt_and_maturity_uses_calendar_months' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.AgentCommissionAmountCountercheck.invoice_basis_preserves_cash_discount_and_tax_but_excludes_extra_packaging' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.AgentCommissionAmountCountercheck.renewing_lease_uses_each_supported_block_once' depends on axioms: [propext,
+ Quot.sound]
