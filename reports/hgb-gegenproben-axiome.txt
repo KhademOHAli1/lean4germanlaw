@@ -432,3 +432,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_three_hundred_sixty_five_a_regulatory_powers_are_enumerated' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_366_authority_reliance_does_not_replace_rules_on_prior_rights' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_366_cross_contract_exception_is_separate_from_good_faith' depends on axioms: [propext,
+ Quot.sound]

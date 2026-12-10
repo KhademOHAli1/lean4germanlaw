@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-84 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 451 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 84 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 84 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+85 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 455 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 85 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 85 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 300 Beweisterme und 800 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1945 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 303 Beweisterme und 806 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1959 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 451 der 451 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 455 der 455 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 24 | 126 |
+| 4 · Handelsgeschäfte | 150 | 25 | 125 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -563,6 +563,41 @@ Für 451 der 451 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commercial-generic-quality-no-current-obligation` | Die kaufmännische Partei schuldet die Ware aus diesem Geschäft nachweislich nicht. | — | 2 | 0 |
 | `hgb-commercial-generic-quality-classification-open` | Es ist ungeklärt, ob die Leistung ausschließlich der Gattung nach bestimmt ist. | — | 1 | 1 |
 | `hgb-commercial-generic-quality-quality-disputed` | Die Parteien streiten, ob das angebotene Handelsgut den Maßstab mittlerer Güte erreicht. | Die Schuld richtet sich auf Handelsgut mittlerer Art und Güte | 0 | 1 |
+
+## Handelsrechtlicher Gutglaubensschutz nach § 366 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-good-faith.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialGoodFaithCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 366 | 4 | 4 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- § 366 HGB erweitert den Bezugspunkt des guten Glaubens. Der tatsächliche gute Glaube, die übrigen BGB-Voraussetzungen einschließlich Übergabe, einschlägiger Erwerbsform und Abhandenkommen sowie die übrigen Voraussetzungen eines gesetzlichen Pfandrechts werden als Eingaben geprüft.
+- Das Paket behandelt Gutglaubensschutz für Verfügungen im eigenen Namen. Es entscheidet keine Vertretungsmacht, keine Insolvenzbefugnis und keine allgemeinen Eigentums- oder Pfandstreitigkeiten.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 343 (§ 343 Abs. 1 HGB), § 397 (§ 397 HGB), § 440 (§ 440 Abs. 1 HGB), § 464 (§ 464 HGB), § 475b (§ 475b Abs. 1 HGB), § 495 (§ 495 Abs. 1 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 932 (§ 932 Abs. 2 BGB), § 935 (§ 935 Abs. 1 und 2 BGB), § 936 (§ 936 Abs. 2 und 3 BGB), § 1207 (§ 1207 BGB), § 1208 (§ 1208 BGB). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commercial-good-faith-commercial-transfer` | Ein Kaufmann veräußert im eigenen Namen eine fremde Maschine. Der Erwerber vertraut auf seine Befugnis. | Guter Glaube an die Verfügungsbefugnis ist nach § 366 Abs. 1 HGB geschützt · Guter Glaube an die Befugnis zur Verfügung ohne Vorbehalt des konkreten Rechts ist geschützt | 0 | 0 |
+| `hgb-commercial-good-faith-commercial-pledge` | Ein Kaufmann verpfändet im eigenen Namen eine fremde Maschine. Die übrigen BGB-Voraussetzungen sind erfüllt. | Guter Glaube an die Verfügungsbefugnis ist nach § 366 Abs. 1 HGB geschützt · Guter Glaube an die Befugnis zur Verfügung ohne Vorbehalt des konkreten Rechts ist geschützt | 0 | 0 |
+| `hgb-commercial-good-faith-private-disposition` | Der Verfügende handelt außerhalb seines Handelsgewerbes. | — | 2 | 0 |
+| `hgb-commercial-good-faith-owners-name` | Ein Kaufmann gibt die Erklärung im Namen des Eigentümers ab. | — | 2 | 0 |
+| `hgb-commercial-good-faith-bgb-bar` | Eine sonstige Voraussetzung des Gutglaubenserwerbs nach BGB fehlt. | — | 2 | 0 |
+| `hgb-commercial-good-faith-good-faith-open` | Der gute Glaube des Erwerbers an die konkret einschlägige Befugnis ist ungeklärt. | — | 0 | 2 |
+| `hgb-commercial-good-faith-owners-encumbered-thing` | Der Eigentümer verfügt über eine mit einem fremden Recht belastete Sache im eigenen Handelsgewerbe. | Guter Glaube an die Befugnis zur Verfügung ohne Vorbehalt des konkreten Rechts ist geschützt | 1 | 0 |
+| `hgb-commercial-good-faith-no-third-right` | Die Sache ist mit keinem Recht des bezeichneten Dritten belastet. | Guter Glaube an die Verfügungsbefugnis ist nach § 366 Abs. 1 HGB geschützt | 1 | 0 |
+| `hgb-commercial-good-faith-no-free-reliance` | Der Erwerber ist hinsichtlich der Befugnis zur Verfügung ohne Vorbehalt des Rechts nicht gutgläubig. | Guter Glaube an die Verfügungsbefugnis ist nach § 366 Abs. 1 HGB geschützt | 1 | 0 |
+| `hgb-commercial-good-faith-freight-lien` | Das Frachtführerpfandrecht betrifft das Gut aus dem anspruchsbegründenden Frachtvertrag. | Das gesetzliche Pfandrecht genießt denselben Gutglaubensschutz wie ein Vertragspfandrecht | 1 | 0 |
+| `hgb-commercial-good-faith-warehouse-lien` | Das Lagerhalterpfandrecht betrifft das Gut aus dem anspruchsbegründenden Lagervertrag. | Das gesetzliche Pfandrecht genießt denselben Gutglaubensschutz wie ein Vertragspfandrecht | 1 | 0 |
+| `hgb-commercial-good-faith-different-contract` | Das Gut wurde aufgrund eines anderen als des anspruchsbegründenden Frachtvertrags übergeben. | Gut außerhalb des anspruchsbegründenden Vertrags ist ausgenommen | 1 | 0 |
+| `hgb-commercial-good-faith-other-lien` | Das gesetzliche Pfandrecht stammt aus einem anderen als den genannten Rechtsverhältnissen. | — | 2 | 0 |
+| `hgb-commercial-good-faith-contract-link-open` | Ob das Gut zum anspruchsbegründenden Vertrag gehört, bleibt offen. | — | 0 | 2 |
 
 ## Einrede der Vorausklage nach § 349 HGB
 

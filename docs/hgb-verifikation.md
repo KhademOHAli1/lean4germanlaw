@@ -185,6 +185,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 365a HGB prüft die funktionale Gleichstellung elektronischer Transportversicherungspolicen, die Sicherung von Authentizität und Integrität und die sachlich begrenzte Verordnungsermächtigung. [Quellenakte](../sources/hgb-packages/electronic-transport-policy.json)
 
+§ 366 HGB unterscheidet den guten Glauben an die Verfügungsbefugnis und den guten Glauben an die Befugnis zur Verfügung ohne Vorbehalt eines konkreten Drittrechts. Das Paket prüft außerdem den Gutglaubensschutz für die bezeichneten gesetzlichen Pfandrechte und dessen Grenze bei Gut aus einem anderen Vertrag. Die übrigen Erwerbsvoraussetzungen nach BGB sind gesonderte Eingaben. [Quellenakte](../sources/hgb-packages/commercial-good-faith.json)
+
 ## Aufrufe
 
 ```bash
