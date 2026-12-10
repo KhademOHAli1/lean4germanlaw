@@ -167,6 +167,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 397 verbindet das Pfandrecht mit der Forderungsart, pfandrechtlicher Zuordnung, Besitz oder dokumentärer Verfügungsbefugnis. [Quellenakte](../sources/hgb-packages/commission-397.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission397Counterexamples.lean)
 
+§ 398 prüft die Befriedigung aus dem Gut im Eigentum des Kommissionärs anhand der für § 397 maßgeblichen Sicherungsvoraussetzungen. [Quellenakte](../sources/hgb-packages/commission-398.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission398Counterexamples.lean)
+
 ## Aufrufe
 
 ```bash

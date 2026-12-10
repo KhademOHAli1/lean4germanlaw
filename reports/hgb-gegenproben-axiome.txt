@@ -388,3 +388,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_397_control_still_matters_for_every_running_account_claim' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_398_ownership_does_not_supply_an_unrelated_creditor' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_398_documentary_control_can_replace_possession_despite_own_property' depends on axioms: [propext,
+ Quot.sound]

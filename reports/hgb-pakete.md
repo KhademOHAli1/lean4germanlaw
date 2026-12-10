@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-75 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 443 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 75 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 75 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+76 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 444 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 76 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 76 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 272 Beweisterme und 763 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1801 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 274 Beweisterme und 765 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1810 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 443 der 443 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 444 der 444 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 15 | 135 |
+| 4 · Handelsgeschäfte | 150 | 16 | 134 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -1408,6 +1408,37 @@ Für 443 der 443 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commission-397-ordinary-receipt` | Ein gewöhnlicher Empfangsbeleg ersetzt Besitz oder Verfügungsmacht aus einem benannten Dokument nicht. | — | 3 | 0 |
 | `hgb-commission-397-lapsed-title` | Ein Lagerschein begründet keine dauernde Verfügungsmacht mehr. | — | 3 | 0 |
 | `hgb-commission-397-title-unresolved` | Der Kommissionär hat keinen Besitz. Art oder Wirkung des Dokuments sind ungeklärt. | — | 1 | 2 |
+
+## Befriedigungsrecht aus Kommissionsgut bei eigenem Eigentum nach § 398 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commission-398.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/Commission398Cases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 398 | 1 | 1 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Das Modell verwendet die Einordnung nach § 383 HGB. Die entsprechende Anwendung auf weitere Geschäfte oder Werkgegenstände ist Gegenstand des § 406.
+- Das Modell unterscheidet die Sicherung an fremdem Gut und das entsprechende Verwertungsrecht an eigenem Kommissionsgut. Es begründet kein Pfandrecht des Kommissionärs an seinem eigenen Gut.
+- Pfandreife, Verwertungsart, Androhung sowie gegebenenfalls besondere Verwertungswege werden nach den Pfandverwertungsvorschriften für die beabsichtigte Maßnahme gesondert ermittelt und als Befund eingegeben.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 397 (§ 397 Sätze 1 und 2 HGB, gesicherte Forderungskategorien). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 1228 (§ 1228 Abs. 2 BGB, Fälligkeit und Geldforderung bei Pfandverkauf), § 1256 (§ 1256 Abs. 1 BGB, Zusammentreffen von Sicherheit und Eigentum), § 1257 (§ 1257 BGB, entsprechende Anwendung der Pfandvorschriften). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commission-398-agent-owns-commission-goods` | Der Kommissionär ist selbst Eigentümer und die Pfandverwertungsvoraussetzungen liegen vor. | Der Kommissionär kann sich nach Maßgabe der Pfandverwertung aus dem Gut befriedigen | 0 | 0 |
+| `hgb-commission-398-principal-owns-commission-goods` | Das Kommissionsgut gehört dem Kommittenten und haftet nach § 397. | Der Kommissionär kann sich nach Maßgabe der Pfandverwertung aus dem Gut befriedigen | 0 | 0 |
+| `hgb-commission-398-consenting-third-party-owns-commission-goods` | Ein zustimmender Dritter ist Eigentümer und ein gesetzliches Pfandrecht besteht. | Der Kommissionär kann sich nach Maßgabe der Pfandverwertung aus dem Gut befriedigen | 0 | 0 |
+| `hgb-commission-398-nonconsenting-third-party` | Ein nicht zustimmender Dritter ist Eigentümer. | — | 1 | 0 |
+| `hgb-commission-398-remedy-unavailable` | Die Verwertungsvoraussetzungen fehlen bei einem Gut des Kommissionärs. | — | 1 | 0 |
+| `hgb-commission-398-remedy-disputed` | Die Verwertungsreife ist streitig. | — | 0 | 1 |
+| `hgb-commission-398-control-lost` | Der Kommissionär besitzt das eigene Gut nicht mehr und kann auch nicht mittels eines Dokuments darüber verfügen. | — | 1 | 0 |
+| `hgb-commission-398-wrong-claim-category` | Der Kommissionär verfolgt eine ungesicherte Forderung gegen den Kommittenten. | — | 1 | 0 |
+| `hgb-commission-398-running-account-own-goods` | Die zu deckende Forderung gegen den Kommittenten stammt aus laufender Rechnung in Kommissionsgeschäften. | Der Kommissionär kann sich nach Maßgabe der Pfandverwertung aus dem Gut befriedigen | 0 | 0 |
 
 ## Beleihung und Verordnungsermächtigungen nach § 9a HGB
 
