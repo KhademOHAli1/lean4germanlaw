@@ -65,11 +65,14 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 15a prüft die Anmeldungspflicht der juristischen Person und die Erreichbarkeit an der eingetragenen Geschäftsanschrift, an eingetragenen Empfangsanschriften und an ohne Ermittlungen bekannten anderen inländischen Anschriften. Das Amtsgericht richtet sich nach dem Bezirk der eingetragenen Geschäftsanschrift. Die Fälle prüfen Bewilligung, Benachrichtigung, öffentliche Zugänglichkeit und Fristablauf nach der ZPO unter Berücksichtigung von Wochenenden und örtlichen Feiertagen. Die Gegenproben betreffen eine erreichbare Empfangsperson, die Abnahme vor Ende des Monatszeitraums sowie die selbständigen Wege nach § 132 BGB. [Quellenakte](../sources/hgb-packages/public-service-on-companies.json) · [BGBl. I 2008 S. 2026](../sources/originals/bgbl-2008-i-48-s2026/bgbl1_2008_48.pdf) · [BT-Drs. 16/6140, S. 50–51](../sources/originals/bt-drs-16-6140/1606140.pdf)
 
+§ 16 prüft, wann eine rechtskräftige oder vollstreckbare Entscheidung des Prozessgerichts die Mitwirkung einer bestimmten Person ersetzt. Die übrigen Beteiligten melden den Gegenstand elektronisch in öffentlich beglaubigter Form an. Für eine bereits auf den Titel gestützte Eintragung wird die spätere Aufhebung auf Antrag eines Beteiligten in derselben Spalte vermerkt. Eine Amtslöschung beurteilt sich nach § 395 FamFG. Absatz 2 prüft den rechtzeitigen, fortbestehenden Widerspruch der Person, die die Unzulässigkeitsentscheidung erwirkt hat. Die Gegenproben betreffen den später aufgehobenen Titel, verspätete oder doppelte Anmeldungen sowie Widersprüche, die über den Entscheidungsausspruch hinausgehen. [Quellenakte](../sources/hgb-packages/registration-by-judgment.json) · [KG, 22 W 84/21](../sources/originals/kg-22-w-84-21/22_W_84-21.pdf) · [KG, 22 W 38/23, Rn. 24–28](https://recht.nulegal.eu/rechtsprechung/kg/2023-10-19/22-w-38-23#rd_24)
+
 ## Aufrufe
 
 ```bash
 lake exe hgb-demo --json
 python3 scripts/verify_hgb.py --clean --section 010010
+python3 scripts/verify_hgb.py --clean --section 010020
 python3 scripts/verify_hgb.py --inventory
 python3 scripts/verify_hgb.py --compare PFAD-ZUR-HGB-XML
 ```

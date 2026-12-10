@@ -20,6 +20,7 @@ import GermanLegalLean.Statutes.HGB.DomesticSeatRelocationCases
 import GermanLegalLean.Statutes.HGB.CommercialRegisterCoercionCases
 import GermanLegalLean.Statutes.HGB.CommercialRegisterPublicityCases
 import GermanLegalLean.Statutes.HGB.PublicServiceOnCompaniesCases
+import GermanLegalLean.Statutes.HGB.RegistrationByJudgmentCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -689,5 +690,33 @@ theorem section_fifteen_a_unverified_jurisdiction_does_not_replace_the_general_s
 #print axioms section_fifteen_a_unverified_jurisdiction_does_not_replace_the_general_service_route
 
 end PublicServiceOnCompanies
+
+section RegistrationByJudgment
+
+open RegistrationByJudgment
+open RegistrationByJudgment.Examples
+
+theorem section_sixteen_the_reversed_title_still_explains_the_prior_entry :
+    (revokedEntry.application.sufficesAt entryDate).established ∧
+    revokedEntry.application.suffices.established false ∧
+    correction.recordRequired.established ∧ originalNoteOmitted.recordRequired.established := by decide
+
+theorem section_sixteen_only_the_missing_participation_is_replaced :
+    let laterApplication := { application with applications := [filing "B" filingDate, filing "C" requestDate] }
+    let duplicate := { application with applications := [filing "B" filingDate, filing "B" filingDate] }
+    (laterApplication.substitutionAt entryDate).established ∧
+    (laterApplication.sufficesAt entryDate).established false ∧ (duplicate.sufficesAt entryDate).established false := by decide
+
+theorem section_sixteen_an_objection_cannot_expand_the_judgments_holding :
+    let unrelatedTitle := { objection with judgment := { objection.judgment with subjectId := "Andere Gesellschaft" } }
+    let noProhibition := { objection with judgment := { objection.judgment with content := .requiresParticipation } }
+    objection.barsRegistration.established ∧ unrelatedTitle.barsRegistration.established false ∧
+    noProhibition.barsRegistration.established false := by decide
+
+#print axioms section_sixteen_the_reversed_title_still_explains_the_prior_entry
+#print axioms section_sixteen_only_the_missing_participation_is_replaced
+#print axioms section_sixteen_an_objection_cannot_expand_the_judgments_holding
+
+end RegistrationByJudgment
 
 end GermanLegalLean.HGB.Verification

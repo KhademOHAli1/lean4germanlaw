@@ -152,3 +152,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_fifteen_a_unverified_jurisdiction_does_not_replace_the_general_service_route' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_sixteen_the_reversed_title_still_explains_the_prior_entry' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_sixteen_only_the_missing_participation_is_replaced' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_sixteen_an_objection_cannot_expand_the_judgments_holding' depends on axioms: [propext,
+ Quot.sound]

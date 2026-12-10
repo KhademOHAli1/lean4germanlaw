@@ -1266,6 +1266,19 @@ gllRule GermanLegalLean.HGB.RegisteredMerchant.Assessment.optionalRegistration :
 gllRule GermanLegalLean.HGB.RegisteredMerchant.DeletionApplication.qualifies : Unit
 gllRule GermanLegalLean.HGB.RegisteredMerchant.Entry.active : Unit
 gllRule GermanLegalLean.HGB.RegisteredMerchant.RegisterFile.active : Unit
+gllRule GermanLegalLean.HGB.RegistrationByJudgment.Enforceability.covers : Unit
+gllRule GermanLegalLean.HGB.RegistrationByJudgment.EntryMatter.scope : Unit
+gllRule GermanLegalLean.HGB.RegistrationByJudgment.ExistingJudgmentEntry.existedOnDecision : Unit
+gllRule GermanLegalLean.HGB.RegistrationByJudgment.ExistingJudgmentEntry.titleNoted : Unit
+gllRule GermanLegalLean.HGB.RegistrationByJudgment.JudgmentBasedApplication.substitutionAt : Unit
+gllRule GermanLegalLean.HGB.RegistrationByJudgment.JudgmentBasedApplication.suffices : Unit
+gllRule GermanLegalLean.HGB.RegistrationByJudgment.JudgmentBasedApplication.sufficesAt : Unit
+gllRule GermanLegalLean.HGB.RegistrationByJudgment.JudicialDecision.qualifiesAt : Unit
+gllRule GermanLegalLean.HGB.RegistrationByJudgment.ParticipantApplication.matches : Unit
+gllRule GermanLegalLean.HGB.RegistrationByJudgment.ProhibitionObjection.barsRegistration : Unit
+gllRule GermanLegalLean.HGB.RegistrationByJudgment.ProhibitionObjection.prohibitingTitle : Unit
+gllRule GermanLegalLean.HGB.RegistrationByJudgment.RevocationApplication.correctlyRecorded : Unit
+gllRule GermanLegalLean.HGB.RegistrationByJudgment.RevocationApplication.recordRequired : Unit
 gllProof
   GermanLegalLean.HGB.PublicServiceOnCompanies.Examples.civil_service_routes_remain_available_for_the_same_declaration : Unit
 gllProof
@@ -1288,6 +1301,14 @@ gllProof
   GermanLegalLean.HGB.RegisteredMerchant.Examples.only_the_active_entry_of_the_identified_firm_supports_section_two : Unit
 gllProof
   GermanLegalLean.HGB.RegisteredMerchant.Examples.optional_registration_does_not_depend_on_an_existing_entry : Unit
+gllProof
+  GermanLegalLean.HGB.RegistrationByJudgment.Examples.every_remaining_party_must_file_in_the_applicable_form : Unit
+gllProof
+  GermanLegalLean.HGB.RegistrationByJudgment.Examples.holder_of_the_live_prohibitory_ruling_must_object_before_entry : Unit
+gllProof
+  GermanLegalLean.HGB.RegistrationByJudgment.Examples.later_reversal_is_noted_on_request_for_the_existing_entry : Unit
+gllProof
+  GermanLegalLean.HGB.RegistrationByJudgment.Examples.only_a_qualifying_ruling_on_the_same_matter_substitutes_for_the_missing_party : Unit
 'GermanLegalLean.HGB.PublicServiceOnCompanies.Address.delivery' does not depend on any axioms
 'GermanLegalLean.HGB.PublicServiceOnCompanies.AlternativeAddress.delivery' does not depend on any axioms
 'GermanLegalLean.HGB.PublicServiceOnCompanies.Examples.civil_service_routes_remain_available_for_the_same_declaration' depends on axioms: [propext,
@@ -1340,3 +1361,31 @@ gllProof
 'GermanLegalLean.HGB.RegisteredMerchant.Examples.optional_registration_does_not_depend_on_an_existing_entry' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.RegisteredMerchant.RegisterFile.active' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.RegistrationByJudgment.Enforceability.covers' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.RegistrationByJudgment.EntryMatter.scope' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.RegistrationByJudgment.Examples.every_remaining_party_must_file_in_the_applicable_form' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.RegistrationByJudgment.Examples.holder_of_the_live_prohibitory_ruling_must_object_before_entry' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.RegistrationByJudgment.Examples.later_reversal_is_noted_on_request_for_the_existing_entry' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.RegistrationByJudgment.Examples.only_a_qualifying_ruling_on_the_same_matter_substitutes_for_the_missing_party' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.RegistrationByJudgment.ExistingJudgmentEntry.existedOnDecision' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.RegistrationByJudgment.ExistingJudgmentEntry.titleNoted' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.RegistrationByJudgment.JudgmentBasedApplication.substitutionAt' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.RegistrationByJudgment.JudgmentBasedApplication.suffices' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.RegistrationByJudgment.JudgmentBasedApplication.sufficesAt' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.RegistrationByJudgment.JudicialDecision.qualifiesAt' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.RegistrationByJudgment.ParticipantApplication.matches' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.RegistrationByJudgment.ProhibitionObjection.barsRegistration' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.RegistrationByJudgment.ProhibitionObjection.prohibitingTitle' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.RegistrationByJudgment.RevocationApplication.correctlyRecorded' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.RegistrationByJudgment.RevocationApplication.recordRequired' depends on axioms: [propext,
+ Quot.sound]

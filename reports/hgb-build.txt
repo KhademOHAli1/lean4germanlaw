@@ -96,3 +96,9 @@ Für alle neun inventarisierten Aussagen des § 15 sind gestützte und widerlegt
 Öffentliche Zustellung an juristische Personen
 Prüfdatum 2026-12-10. § 15a HGB. Der saubere Neuaufbau mit python3 scripts/verify_hgb.py --clean bestätigt 28 Normpakete, 110 Lean-Nachweise, 845 ausgeführte Fälle und 77 gesonderte Gegenproben. Acht erzeugte Berichte stimmen mit dem vorangegangenen Lauf bytegleich überein.
 Für alle vier inventarisierten Aussagen des § 15a sind gestützte und widerlegte Folgenbefunde dokumentiert. Die Prüfung umfasst 33 neue Fälle und drei neue Gegenproben. Die Wege nach § 132 BGB nutzen die vorhandene BGB-Formalisierung. Der Fassungsvergleich weist weiterhin keine Änderung der Einzelparagraphen aus.
+
+Abschluss des zweiten Abschnitts Handelsregister und Unternehmensregister
+
+Prüfdatum 2026-12-10. § 16 HGB. Der saubere Neuaufbau mit python3 scripts/verify_hgb.py --clean --section 010020 bestätigt die Abdeckung aller 23 Paragraphen mit Normtext in diesem Abschnitt. §§ 13b und 13c sind als weggefallene Sammelposition in der Inventur erfasst.
+Der Lauf bestätigt für das HGB insgesamt 29 Normpakete, 271 modellierte Aussagen, 114 Lean-Nachweise, 885 ausgeführte Fälle und 80 gesonderte Gegenproben. Acht erzeugte Berichte stimmen mit dem vorangegangenen Lauf bytegleich überein.
+Für alle vier Aussagen des § 16 sind gestützte und widerlegte Folgenbefunde dokumentiert. Die Prüfung umfasst 40 neue Fälle und drei neue Gegenproben. Der Fassungsvergleich weist weiterhin keine Änderung der Einzelparagraphen aus.

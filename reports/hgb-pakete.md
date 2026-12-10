@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-28 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 267 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 28 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 28 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+29 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 271 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 29 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 29 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 110 Beweisterme und 403 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 845 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 114 Beweisterme und 416 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 885 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 267 der 267 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 271 der 271 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 28 | 86 |
+| 1 · Handelsstand | 114 | 29 | 85 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -1625,3 +1625,72 @@ Für 267 der 267 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-register-wrong-application` | Ein Löschungsantrag ist bekannt. Er bezieht sich auf eine andere Registereintragung. | Der Betrieb gilt aufgrund der Eintragung seiner Firma als Handelsgewerbe · Kaufmannseigenschaft nach §§ 1–2 HGB · Der Unternehmer ist nach § 2 zur Eintragung berechtigt. § 2 begründet keine Eintragungspflicht. | 1 | 0 |
 | `hgb-register-no-application-file` | Die Eintragung ist wirksam. Ob der Unternehmer die Löschung beantragt hat, ist offen. | Der Betrieb gilt aufgrund der Eintragung seiner Firma als Handelsgewerbe · Kaufmannseigenschaft nach §§ 1–2 HGB · Der Unternehmer ist nach § 2 zur Eintragung berechtigt. § 2 begründet keine Eintragungspflicht. | 0 | 1 |
 | `hgb-register-unknown-register` | Der Gewerbebetrieb erfordert keine kaufmännische Einrichtung. Der Registerbefund ist offen. | Der Unternehmer ist nach § 2 zur Eintragung berechtigt. § 2 begründet keine Eintragungspflicht. | 0 | 3 |
+
+## Registereintragung aufgrund gerichtlicher Entscheidung nach § 16 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/registration-by-judgment.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/RegistrationByJudgmentCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 16 | 4 | 4 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Prüfung erfasst die Wirkungen einer konkreten Prozessentscheidung auf einen Handelsregistervorgang in der archivierten Normfassung.
+- Die Parteistellung, Eintragungspflicht, Reichweite des Titels, seine Vollstreckbarkeit und der Vollzug einstweiliger Verfügungen beruhen auf eigenständig nachzuweisenden Verfahrensdaten.
+- Der Standardfall des Aufhebungsvermerks verwendet einen elektronisch beglaubigten Antrag. Eine gesonderte Prüfung alternativer Verfahrensformen oder einer Amtslöschung nach § 395 FamFG ist nicht Gegenstand des Normpakets.
+- Die § 16 Abs. 2-Prüfung betrifft allein die Sperre aufgrund des titulierten Widerspruchs. Weitere Eintragungshindernisse werden im jeweiligen Verfahren eigenständig geprüft.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 12 (§ 12 Abs. 1 Satz 1 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- HRV § 18 (§ 18 Satz 1 und 2 HRV). [Archiv](../sources/originals/hdlregvfg-gii-xml-20260506180030/hdlregvfg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hdlregvfg/xml.zip)
+- ZPO § 708 (§ 708 Eingangssatz ZPO), § 709 (§ 709 Satz 1 ZPO), § 894 (§ 894 Satz 1 ZPO), § 936 (§ 936 ZPO), § 929 (§ 929 Abs. 2 und 3 ZPO). [Archiv](../sources/originals/zpo-gii-xml-20261130-215505/zpo.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/zpo/xml.zip)
+- FamFG § 395 (§ 395 Abs. 1 FamFG). [Archiv](../sources/originals/famfg-gii-xml-20261207-215506/famfg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/famfg/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- KG, Beschluss vom 21. Dezember 2021 – 22 W 84/21, Entscheidungsabdruck DNotI, 22 W 84/21, Rn. 14–15, Ersatz der Mitwirkung durch Prozessentscheidung. [Archiv](../sources/originals/kg-22-w-84-21/22_W_84-21.pdf) · [Gericht](https://www.dnoti.de/download/?cHash=1c2ac250de095297e6f6587cc6fe36f0&tx_dnotionlineplusapi_download%5Bnodeid%5D=25d62860-5b8e-4d71-b3a9-3e4e0b7796ae)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-judgment-entry-final-cooperation-judgment` | Ein rechtskräftiges Prozessurteil stellt die Mitwirkungspflicht fest. | Die Prozessentscheidung ersetzt die Mitwirkung der betroffenen Person | 0 | 0 |
+| `hgb-judgment-entry-declared-registrable-relation` | Ein rechtskräftiges Urteil stellt das konkret einzutragende Rechtsverhältnis fest. | Die Prozessentscheidung ersetzt die Mitwirkung der betroffenen Person | 0 | 0 |
+| `hgb-judgment-entry-different-relation` | Die Prozessentscheidung betrifft eine andere Registerangelegenheit. | — | 1 | 0 |
+| `hgb-judgment-entry-wrong-court-kind` | Die Aufgaben des Prozessgerichts sind für die Entscheidung nicht gegeben. | — | 1 | 0 |
+| `hgb-judgment-entry-unresolved-finality` | Die Rechtskraft ist offen und eine Vollstreckbarkeit fehlt. | — | 0 | 1 |
+| `hgb-judgment-entry-merely-issued` | Die Entscheidung ist ergangen und weder rechtskräftig noch vollstreckbar. | — | 1 | 0 |
+| `hgb-judgment-entry-costs-only` | Nur die Kostenentscheidung ist vorläufig vollstreckbar. | — | 1 | 0 |
+| `hgb-judgment-entry-security-provided` | Die für die Vollstreckbarkeit vorgeschriebene Sicherheit ist vor Eintragung geleistet. | Die Prozessentscheidung ersetzt die Mitwirkung der betroffenen Person | 0 | 0 |
+| `hgb-judgment-entry-security-absent` | Die für die Vollstreckbarkeit vorgeschriebene Sicherheit ist nicht geleistet. | — | 1 | 0 |
+| `hgb-judgment-entry-security-too-late` | Die Sicherheit wird erst nach der beabsichtigten Eintragung geleistet. | — | 1 | 0 |
+| `hgb-judgment-entry-enforceable-interim-order` | Die einschlägige einstweilige Verfügung ist vollziehbar. | Die Prozessentscheidung ersetzt die Mitwirkung der betroffenen Person | 0 | 0 |
+| `hgb-judgment-entry-unexecuted-interim-order` | Die Voraussetzungen des Vollzugs der einschlägigen einstweiligen Verfügung fehlen. | — | 1 | 0 |
+| `hgb-judgment-entry-only-one-participant` | Die Entscheidung ergeht gegen die einzige anmeldepflichtige Person. | — | 1 | 0 |
+| `hgb-judgment-entry-against-outsider` | Der Titel richtet sich gegen eine am Anmeldevorgang unbeteiligte Person. | — | 1 | 0 |
+| `hgb-judgment-entry-all-remaining-file` | Beide übrigen Beteiligten melden den Gegenstand elektronisch in öffentlich beglaubigter Form an. | Die Anmeldungen der übrigen Beteiligten genügen zur Eintragung | 0 | 0 |
+| `hgb-judgment-entry-only-one-remaining-filed` | Eine der zwei übrigen anmeldepflichtigen Personen meldet gar nicht an. | — | 1 | 0 |
+| `hgb-judgment-entry-different-filing-subject` | Die Anmeldung eines Beteiligten betrifft eine andere Registerangelegenheit. | — | 1 | 0 |
+| `hgb-judgment-entry-ordinary-signature` | Die Anmeldung hat nur eine einfache Unterschrift. | — | 1 | 0 |
+| `hgb-judgment-entry-paper-only` | Die Anmeldung eines Beteiligten geht nur in Papierform ein. | — | 1 | 0 |
+| `hgb-judgment-entry-other-conditions-missing` | Eine gesetzliche Eintragungsvoraussetzung fehlt trotz vollständiger Anmeldungen. | — | 1 | 0 |
+| `hgb-judgment-entry-applicant-requests-annotation` | Ein übriger Beteiligter weist die Aufhebung nach und beantragt den Vermerk. | Die spätere Aufhebung ist auf den Antrag im Register einzutragen · Die Aufhebung ist in der richtigen Spalte vermerkt | 0 | 0 |
+| `hgb-judgment-entry-original-defendant-requests-annotation` | Die durch den Titel ersetzte Person beantragt den Aufhebungsvermerk. | Die spätere Aufhebung ist auf den Antrag im Register einzutragen · Die Aufhebung ist in der richtigen Spalte vermerkt | 0 | 0 |
+| `hgb-judgment-entry-original-title-not-noted` | Der ursprüngliche Titelvermerk fehlt, die Eintragung beruhte auf dem Titel. | Die spätere Aufhebung ist auf den Antrag im Register einzutragen · Die Aufhebung ist in der richtigen Spalte vermerkt | 0 | 0 |
+| `hgb-judgment-entry-original-filing-defective` | Trotz eines ursprünglichen Anmeldemangels erfolgte die Eintragung nachweislich aufgrund des später aufgehobenen Titels. | Die spätere Aufhebung ist auf den Antrag im Register einzutragen · Die Aufhebung ist in der richtigen Spalte vermerkt | 0 | 0 |
+| `hgb-judgment-entry-outsider-applicant` | Eine am Anmeldevorgang unbeteiligte Person beantragt den Vermerk. | — | 2 | 0 |
+| `hgb-judgment-entry-never-entered` | Eine auf dieser Entscheidung beruhende Eintragung kam nie zustande. | — | 2 | 0 |
+| `hgb-judgment-entry-another-title-reversed` | Der Aufhebungsnachweis bezeichnet einen anderen Titel. | — | 2 | 0 |
+| `hgb-judgment-entry-request-before-reversal` | Der Antrag geht vor der Aufhebung des Titels ein. | — | 2 | 0 |
+| `hgb-judgment-entry-unknown-reversal` | Ob die ursprüngliche Entscheidung aufgehoben wurde, steht noch nicht fest. | — | 0 | 2 |
+| `hgb-judgment-entry-different-column` | Die Aufhebung ist als solche vermerkt, aber in einer anderen Registerspalte. | Die spätere Aufhebung ist auf den Antrag im Register einzutragen | 1 | 0 |
+| `hgb-judgment-entry-holder-objects-in-time` | Die Person, die das wirksame Unzulässigkeitsurteil erwirkt hat, widerspricht rechtzeitig beim Registergericht. | Die Eintragung ist aufgrund des Widerspruchs gesperrt | 0 | 0 |
+| `hgb-judgment-entry-no-objection` | Die Person, die das Unzulässigkeitsurteil erwirkt hat, widerspricht nicht. | — | 1 | 0 |
+| `hgb-judgment-entry-other-person-objects` | Eine andere Person widerspricht unter Verweis auf das Unzulässigkeitsurteil. | — | 1 | 0 |
+| `hgb-judgment-entry-different-register-court` | Der Widerspruch erreicht nur ein anderes Registergericht. | — | 1 | 0 |
+| `hgb-judgment-entry-objection-relies-on-another-title` | Der Widerspruch bezeichnet einen anderen Titel. | — | 1 | 0 |
+| `hgb-judgment-entry-objection-after-entry` | Der Widerspruch geht erst nach der beabsichtigten Eintragung ein. | — | 1 | 0 |
+| `hgb-judgment-entry-objection-withdrawn` | Der rechtzeitig erhobene Widerspruch ist vor Eintragung zurückgenommen. | — | 1 | 0 |
+| `hgb-judgment-entry-objection-unconfirmed` | Ob überhaupt ein Widerspruch einging, ist offen. | — | 0 | 1 |
+| `hgb-judgment-entry-prohibition-not-yet-enforceable` | Das Unzulässigkeitsurteil ist noch nicht rechtskräftig oder vollstreckbar. | — | 1 | 0 |
+| `hgb-judgment-entry-prohibition-already-reversed` | Das herangezogene Unzulässigkeitsurteil ist vor der Eintragung aufgehoben worden. | — | 1 | 0 |
