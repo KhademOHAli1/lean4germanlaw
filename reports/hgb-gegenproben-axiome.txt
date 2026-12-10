@@ -342,3 +342,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.common_grade_and_explicit_consent_must_coincide' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.preserving_claims_does_not_replace_prompt_notice_to_the_depositor' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.latent_damage_does_not_trigger_the_special_duties_on_receipt' depends on axioms: [propext,
+ Quot.sound]

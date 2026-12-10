@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-63 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 407 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 63 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 63 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+64 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 409 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 64 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 64 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 239 Beweisterme und 723 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1660 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 241 Beweisterme und 727 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1672 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 407 der 407 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 409 der 409 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 3 | 147 |
+| 4 · Handelsgeschäfte | 150 | 4 | 146 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -3253,6 +3253,43 @@ Für 407 der 407 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-storage-depositor-duties-consumer-fault` | Der Verbraucher unterlässt schuldhaft eine gebotene allgemeine Warnung. | Der Lagerhalter erfüllt die Verpackungs- und Kennzeichnungspflicht gegenüber dem Verbraucher · Der Lagerhalter hat den Verbraucher über seine Pflicht und die einschlägigen Verwaltungsvorschriften unterrichtet · Der Lagerhalter kann Ersatz wegen unterlassener gebotener Gefahrmitteilung verlangen · Der Verbraucher haftet wegen eines von ihm zu vertretenden Fehlers | 6 | 0 |
 | `hgb-storage-depositor-duties-consumer-no-fault` | Der Verbraucher hat die unterlassene Warnung nicht zu vertreten. | Der Lagerhalter erfüllt die Verpackungs- und Kennzeichnungspflicht gegenüber dem Verbraucher · Der Lagerhalter hat den Verbraucher über seine Pflicht und die einschlägigen Verwaltungsvorschriften unterrichtet | 8 | 0 |
 | `hgb-storage-depositor-duties-consumer-fault-open` | Die Vorwerfbarkeit der unterbliebenen Warnung ist streitig. | Der Lagerhalter erfüllt die Verpackungs- und Kennzeichnungspflicht gegenüber dem Verbraucher · Der Lagerhalter hat den Verbraucher über seine Pflicht und die einschlägigen Verwaltungsvorschriften unterrichtet | 6 | 2 |
+
+## Anspruchssicherung und Benachrichtigung bei Empfang nach § 470 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/storage-goods-receipt.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/StorageGoodsReceiptCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 470 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Erkennbarkeit und die zur Anspruchswahrung geeigneten Maßnahmen werden für die Art der zugesandten Ware und den konkreten Versand festgestellt.
+- Das Modell entscheidet über die Zweiteilung von Anspruchssicherung und Benachrichtigung. Bestehen und Umfang eines Schadensersatzanspruchs gegenüber einem Dritten bleiben gesondert zu prüfen.
+
+### Gelesene Quellen für externe Prämissen
+
+- BGB § 121 (§ 121 BGB). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+- HGB § 438 (§ 438 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 13/8445, Entwurf eines Transportrechtsreformgesetzes, S. 119. [Archiv](../sources/originals/bt-drs-13-8445/1308445.pdf) · [Bundestag](https://dserver.bundestag.de/btd/13/084/1308445.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-storage-goods-receipt-visible-damage` | Ein zugesandtes Paket weist beim Empfang erkennbare Schäden auf. Der Lagerhalter sichert Ansprüche und meldet den Zustand. | Die Empfangspflichten wurden ausgelöst · Der Lagerhalter hat die Schadensersatzansprüche des Einlagerers gesichert · Der Lagerhalter hat den Einlagerer unverzüglich benachrichtigt | 0 | 0 |
+| `hgb-storage-goods-receipt-visible-defect` | Die Ware zeigt einen äußerlich erkennbaren Sachmangel ohne Beschädigung. | Die Empfangspflichten wurden ausgelöst · Der Lagerhalter hat die Schadensersatzansprüche des Einlagerers gesichert · Der Lagerhalter hat den Einlagerer unverzüglich benachrichtigt | 0 | 0 |
+| `hgb-storage-goods-receipt-good-condition` | Die Ware zeigt bei Empfang weder Schaden noch Mangel. | — | 3 | 0 |
+| `hgb-storage-goods-receipt-hidden-damage` | Ein bereits bestehender Schaden war von außen nicht erkennbar. | — | 3 | 0 |
+| `hgb-storage-goods-receipt-visibility-disputed` | Die Erkennbarkeit der Beschädigung bei Empfang ist streitig. | — | 0 | 3 |
+| `hgb-storage-goods-receipt-not-dispatched` | Die Ware wurde dem Lagerhalter nicht zugesandt. | — | 3 | 0 |
+| `hgb-storage-goods-receipt-not-received` | Der Lagerhalter hat die zugesandte Ware noch nicht erhalten. | — | 3 | 0 |
+| `hgb-storage-goods-receipt-evidence-not-preserved` | Der Lagerhalter meldet den Zustand, sichert aber keine Beweise. | Die Empfangspflichten wurden ausgelöst · Der Lagerhalter hat den Einlagerer unverzüglich benachrichtigt | 1 | 0 |
+| `hgb-storage-goods-receipt-rights-not-preserved` | Der Lagerhalter dokumentiert den Schaden, unterlässt aber die erforderliche Rechtswahrung. | Die Empfangspflichten wurden ausgelöst · Der Lagerhalter hat den Einlagerer unverzüglich benachrichtigt | 1 | 0 |
+| `hgb-storage-goods-receipt-late-notice` | Der Lagerhalter benachrichtigt den Einlagerer erst einen Monat später. | Die Empfangspflichten wurden ausgelöst · Der Lagerhalter hat die Schadensersatzansprüche des Einlagerers gesichert | 1 | 0 |
+| `hgb-storage-goods-receipt-wrong-recipient` | Der Lagerhalter meldet den Empfangsschaden nur dem Frachtführer. | Die Empfangspflichten wurden ausgelöst · Der Lagerhalter hat die Schadensersatzansprüche des Einlagerers gesichert | 1 | 0 |
+| `hgb-storage-goods-receipt-notice-before-receipt` | Die angeführte Nachricht datiert vor dem Empfang. | Die Empfangspflichten wurden ausgelöst · Der Lagerhalter hat die Schadensersatzansprüche des Einlagerers gesichert | 1 | 0 |
 
 ## Vermischung, Bruchteilseigentum und Auslieferung nach § 469 HGB
 

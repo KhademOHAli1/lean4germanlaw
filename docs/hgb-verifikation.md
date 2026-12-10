@@ -141,6 +141,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 469 prüft ausdrückliche Zustimmung, Gleichartigkeit und Güte bei der Vermischung. Der Einlagerungsstand entscheidet über Bruchteilseigentum und die Befugnis zur anteiligen Auslieferung. [Quellenakte](../sources/hgb-packages/storage-pooling.json)
 
+§ 470 prüft die Sicherung von Ansprüchen und Beweisen sowie die unverzügliche Nachricht an den Einlagerer bei erkennbaren Empfangsschäden oder -mängeln. [Quellenakte](../sources/hgb-packages/storage-goods-receipt.json)
+
 ## Aufrufe
 
 ```bash

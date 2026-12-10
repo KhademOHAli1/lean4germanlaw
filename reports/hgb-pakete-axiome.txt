@@ -2351,6 +2351,10 @@ gllRule GermanLegalLean.HGB.StorageDepositorDuties.Review.properConsumerNotice :
 gllRule GermanLegalLean.HGB.StorageDepositorDuties.Review.properDetailedNotice : Unit
 gllRule GermanLegalLean.HGB.StorageDepositorDuties.Review.requiredConsumerNotice : Unit
 gllRule GermanLegalLean.HGB.StorageDepositorDuties.Review.requiredDetailedNotice : Unit
+gllRule GermanLegalLean.HGB.StorageGoodsReceipt.Notice.complies : Unit
+gllRule GermanLegalLean.HGB.StorageGoodsReceipt.Receipt.dutiesTriggered : Unit
+gllRule GermanLegalLean.HGB.StorageGoodsReceipt.Safeguards.complies : Unit
+gllRule GermanLegalLean.HGB.StorageGoodsReceipt.occurredAfterReceipt : Unit
 gllRule GermanLegalLean.HGB.StoragePooling.Delivery.mayDeliverWithoutAdditionalConsent : Unit
 gllRule GermanLegalLean.HGB.StoragePooling.Lot.matches : Unit
 gllRule GermanLegalLean.HGB.StoragePooling.Pool.coowner : Unit
@@ -2393,6 +2397,9 @@ gllProof
   GermanLegalLean.HGB.StorageDepositorDuties.Examples.only_listed_causal_failures_support_section_468_compensation : Unit
 gllProof
   GermanLegalLean.HGB.StorageDepositorDuties.Examples.role_determines_preparation_and_consumer_warning_duties : Unit
+gllProof
+  GermanLegalLean.HGB.StorageGoodsReceipt.Examples.rights_preservation_and_notice_are_distinct_and_cumulative : Unit
+gllProof GermanLegalLean.HGB.StorageGoodsReceipt.Examples.section_470_requires_sent_goods_apparent_at_receipt : Unit
 gllProof GermanLegalLean.HGB.StoragePooling.Examples.delivery_permission_is_limited_to_due_share_of_depositor : Unit
 gllProof GermanLegalLean.HGB.StoragePooling.Examples.homogeneous_and_fungible_lots_require_every_express_consent : Unit
 gllProof
@@ -2499,6 +2506,14 @@ gllProof
 'GermanLegalLean.HGB.StorageDepositorDuties.Review.properDetailedNotice' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.StorageDepositorDuties.Review.requiredConsumerNotice' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.StorageDepositorDuties.Review.requiredDetailedNotice' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageGoodsReceipt.Examples.rights_preservation_and_notice_are_distinct_and_cumulative' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StorageGoodsReceipt.Examples.section_470_requires_sent_goods_apparent_at_receipt' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.StorageGoodsReceipt.Notice.complies' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageGoodsReceipt.Receipt.dutiesTriggered' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageGoodsReceipt.Safeguards.complies' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.StorageGoodsReceipt.occurredAfterReceipt' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.StoragePooling.Delivery.mayDeliverWithoutAdditionalConsent' depends on axioms: [propext,
  Quot.sound]
 'GermanLegalLean.HGB.StoragePooling.Examples.delivery_permission_is_limited_to_due_share_of_depositor' depends on axioms: [propext,
