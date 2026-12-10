@@ -7,6 +7,7 @@ import GermanLegalLean.Statutes.HGB.ProcurationRegistrationCases
 import GermanLegalLean.Statutes.HGB.CommercialAuthorityCases
 import GermanLegalLean.Statutes.HGB.FieldCommercialAuthorityCases
 import GermanLegalLean.Statutes.HGB.ShopAuthorityCases
+import GermanLegalLean.Statutes.HGB.CommercialAgentSigningCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -192,5 +193,22 @@ theorem section_fifty_six_hidden_cash_limit_differs_from_visible_cashier_notice 
 #print axioms section_fifty_six_hidden_cash_limit_differs_from_visible_cashier_notice
 
 end ShopAuthority
+
+section CommercialAgentSigning
+
+open CommercialAgentSigning.Examples
+
+theorem section_fifty_seven_procuration_indicator_invalidates_proper_signing_only :
+    bothIndicators.properlySigned.established false ∧ bothIndicators.attributableDespiteSigningDefect.established ∧
+    noAuthority.attributableDespiteSigningDefect.established false := by decide
+
+theorem section_fifty_seven_ordinary_indicator_is_required_even_without_procuration_indicator :
+    plain.omitsProcurationIndicator.established ∧ plain.identifiesOrdinaryAuthority.established false ∧
+    inVollmacht.properlySigned.established := by decide
+
+#print axioms section_fifty_seven_procuration_indicator_invalidates_proper_signing_only
+#print axioms section_fifty_seven_ordinary_indicator_is_required_even_without_procuration_indicator
+
+end CommercialAgentSigning
 
 end GermanLegalLean.HGB.Verification

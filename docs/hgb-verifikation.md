@@ -127,6 +127,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 56 prüft gewöhnliche Verkäufe und Empfangnahmen im Laden oder offenen Warenlager. Die Fälle unterscheiden Tätigkeiten mit Wissen und Willen des Inhabers und Kenntnis oder Kennenmüssen einer fehlenden Vollmacht. [Quellenakte](../sources/hgb-packages/shop-authority.json) · [OLG Düsseldorf, I-1 U 239/07](../sources/originals/olg-duesseldorf-1-u-239-07/I-1-U-239-07.pdf)
 
+§ 57 prüft den erforderlichen Vollmachtszusatz und das Verbot eines Prokurazusatzes. Die Fallproben unterscheiden die Zeichnungspflicht von der Zurechnung einer konkreten Vertretererklärung. [Quellenakte](../sources/hgb-packages/commercial-agent-signing.json)
+
 ## Aufrufe
 
 ```bash

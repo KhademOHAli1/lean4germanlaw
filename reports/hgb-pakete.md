@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-57 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 383 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 57 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 57 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+58 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 385 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 58 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 58 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 218 Beweisterme und 671 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1560 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 221 Beweisterme und 675 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1569 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 383 der 383 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 385 der 385 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 57 | 56 |
+| 1 · Handelsstand | 113 | 58 | 55 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -160,6 +160,40 @@ Für 383 der 383 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-business-letters-no-threat` | Der Festsetzung ging keine wirksame Androhung voraus. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 5 | 0 |
 | `hgb-business-letters-wrong-coercive-court` | Das Zwangsgeld soll von einem anderen Gericht als dem Registergericht festgesetzt werden. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 5 | 0 |
 | `hgb-business-letters-coercion-premature` | Die Festsetzung ergeht vor Ablauf der in der Androhung bestimmten Frist. | Das Schreiben unterliegt der Angabepflicht für Geschäftsbriefe · Das einzelne Zwangsgeld hält den gesetzlichen Höchstbetrag ein | 5 | 0 |
+
+## Zeichnung und Vollmachtszusätze nach § 57 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-agent-signing.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialAgentSigningCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 57 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Auslegung des konkreten Zusatzes und die Erkennbarkeit des Vertretenen werden anhand der Erklärung und ihrer Umstände beurteilt.
+- Gesetzliche oder vereinbarte Schriftform und die gesonderte Prüfung des § 174 BGB bleiben eigene Voraussetzungen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 51 (§ 51 HGB, abweichende Zeichnung des Prokuristen), § 54 (§ 54 Abs. 1 HGB, materielle Handlungsvollmacht). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 164 (§ 164 Abs. 1 BGB, Handeln im Namen des Vertretenen auch nach den Umständen). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- LAG Hamm, Urteil vom 16. Mai 2013 – 17 Sa 310/13, 17 Sa 310/13, Rn. 149, Zeichnung als Ordnungsvorschrift für die Prokura nach § 51 HGB als Vergleich. [Archiv](../sources/originals/lag-hamm-17-sa-310-13/17-Sa-310-13.pdf) · [Gericht](https://nrwe.justiz.nrw.de/pdfdownload/downloadEntscheidung.php?entscheidung=%2Fnrwe%2Farbgs%2Fhamm%2Flag_hamm%2Fj2013%2F17_Sa_310_13_Urteil_20130516.html)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commercial-agent-signing-in-vollmacht` | Der Handlungsbevollmächtigte zeichnet mit dem zutreffenden Vertretungszusatz. | Die Zeichnung enthält keinen Prokura andeutenden Zusatz · Die Zeichnung bringt das ausgeübte Vollmachtsverhältnis zum Ausdruck · Die Zeichnung entspricht § 57 HGB | 1 | 0 |
+| `hgb-commercial-agent-signing-plain-signature` | Die Zeichnung enthält keinen Vertretungszusatz. Der Prinzipal ist aus den Umständen erkennbar. | Die Zeichnung enthält keinen Prokura andeutenden Zusatz · Die Erklärung ist dem vertretenen Inhaber trotz Zeichnungsmangels zuzurechnen | 2 | 0 |
+| `hgb-commercial-agent-signing-procuration-indicator` | Der Handlungsbevollmächtigte verwendet den Prokura andeutenden Zusatz ppa. | Die Erklärung ist dem vertretenen Inhaber trotz Zeichnungsmangels zuzurechnen | 3 | 0 |
+| `hgb-commercial-agent-signing-combined-indicators` | Der Bevollmächtigte verwendet zusätzlich zum sachlich zutreffenden Zusatz ein Prokurakürzel. | Die Zeichnung bringt das ausgeübte Vollmachtsverhältnis zum Ausdruck · Die Erklärung ist dem vertretenen Inhaber trotz Zeichnungsmangels zuzurechnen | 2 | 0 |
+| `hgb-commercial-agent-signing-indicator-open` | Ob ein ungewöhnlicher Zusatz als Prokurahinweis zu verstehen ist, bleibt offen. | Die Zeichnung bringt das ausgeübte Vollmachtsverhältnis zum Ausdruck | 0 | 3 |
+| `hgb-commercial-agent-signing-principal-open` | Ob sich der Vertretene aus den Umständen bestimmen lässt, ist ungeklärt. | Die Zeichnung enthält keinen Prokura andeutenden Zusatz | 2 | 1 |
+| `hgb-commercial-agent-signing-indicator-but-no-authority` | Die fehlerhafte Zeichnung betrifft eine Darlehensaufnahme ohne besondere Vollmacht. | — | 4 | 0 |
+| `hgb-commercial-agent-signing-different-signer` | Eine andere Person als der geprüfte Bevollmächtigte zeichnet. | — | 4 | 0 |
+| `hgb-commercial-agent-signing-oral` | Die Erklärung wurde ohne schriftliche Zeichnung abgegeben. | — | 4 | 0 |
 
 ## Umfang, Ausnahmegeschäfte und sonstige Beschränkungen nach § 54 HGB
 
