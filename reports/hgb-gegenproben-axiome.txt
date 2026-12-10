@@ -376,3 +376,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.commission_394_the_maturity_boundary_does_not_change_the_remuneration_ground' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_395_reservation_cannot_be_cured_by_custom_or_another_bill' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_395_later_endorsement_changes_result_at_actual_cutoff' depends on axioms: [propext,
+ Quot.sound]

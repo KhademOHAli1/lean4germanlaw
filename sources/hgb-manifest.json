@@ -30,7 +30,8 @@
     "GermanLegalLean/Verification/HGBCommission391Counterexamples.lean",
     "GermanLegalLean/Verification/HGBCommission392Counterexamples.lean",
     "GermanLegalLean/Verification/HGBCommission393Counterexamples.lean",
-    "GermanLegalLean/Verification/HGBCommission394Counterexamples.lean"
+    "GermanLegalLean/Verification/HGBCommission394Counterexamples.lean",
+    "GermanLegalLean/Verification/HGBCommission395Counterexamples.lean"
   ],
   "comparison": {
     "id": "hgb-gii-xml-20261209-215502",

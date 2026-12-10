@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-72 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 434 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 72 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 72 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+73 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 436 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 73 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 73 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 264 Beweisterme und 749 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1761 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 266 Beweisterme und 752 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1769 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 434 der 434 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 436 der 436 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 12 | 138 |
+| 4 · Handelsgeschäfte | 150 | 13 | 137 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -1290,6 +1290,36 @@ Für 434 der 434 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commission-394-already-performed` | Der Dritte hat vollständig erfüllt. Das Delkredere war bis zur Erfüllung übernommen. | Der Kommissionär hat für die konkrete Drittverbindlichkeit einzustehen · Der Kommissionär kann eine besondere Delkredereprovision beanspruchen | 1 | 0 |
 | `hgb-commission-394-enforceability-open` | Die Durchsetzbarkeit der behaupteten Leistung gegenüber dem Dritten bleibt offen. | Der Kommissionär hat für die konkrete Drittverbindlichkeit einzustehen · Der Kommissionär kann eine besondere Delkredereprovision beanspruchen | 0 | 1 |
 | `hgb-commission-394-no-third-party` | Der Kommissionär benennt sich selbst als Schuldner des angeblichen Drittgeschäfts. | — | 3 | 0 |
+
+## Indossament bei Wechselankauf nach § 395 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commission-395.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/Commission395Cases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 395 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Das Modell verwendet die Einordnung nach § 383 HGB. Die entsprechende Anwendung auf weitere Geschäfte oder Werkgegenstände ist Gegenstand des § 406.
+- Das Modell prüft die Anforderungen an ein vorgenommenes Indossament und leitet aus § 395 keine unbedingte Pflicht zum Indossieren jedes angekauften Wechsels ab.
+- Üblichkeit und Vorbehalt sind rechtlich ermittelte Falltatsachen. Die eigene Wirksamkeit des Indossaments, Übertragung und Haftung nach WechselG sind gesondert zu beurteilen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 383 (§ 383 Abs. 1 HGB, Wertpapierankauf in eigenem Namen für fremde Rechnung). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- WechselG Art 12 (Art. 12 Abs. 1 WechselG, unbedingtes Indossament), Art 13 (Art. 13 Abs. 1 WechselG, Form des Indossaments), Art 15 (Art. 15 Abs. 1 WechselG, Indossantenhaftung und entgegenstehender Vermerk). [Archiv](../sources/originals/gii-wg-direkt-20261209/wg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/wg/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commission-395-customary-unqualified` | Der Kommissionär indossiert den angekauften Wechsel üblich und ohne Vorbehalt. | Das Indossament des angekauften Wechsels erfolgt in üblicher Weise · Das Indossament des angekauften Wechsels ist ohne Vorbehalt | 0 | 0 |
+| `hgb-commission-395-customary-but-reserved` | Das Indossament erfolgt in üblicher Weise, enthält aber einen wirksamen Haftungsvorbehalt. | Das Indossament des angekauften Wechsels erfolgt in üblicher Weise | 1 | 0 |
+| `hgb-commission-395-unusual-unqualified` | Der Wechsel wird ohne Vorbehalt in unüblicher Weise indossiert. | Das Indossament des angekauften Wechsels ist ohne Vorbehalt | 1 | 0 |
+| `hgb-commission-395-no-endorsement` | Der Wechsel wurde gekauft. Ein Indossament ist ausgeblieben. | — | 2 | 0 |
+| `hgb-commission-395-later-endorsement` | Der vorgelegte Zeitnachweis betrifft ein Indossament nach dem Prüfzeitpunkt. | — | 2 | 0 |
+| `hgb-commission-395-reservations-disputed` | Üblichkeit und Vorbehalt bleiben im Sachverhalt ungeklärt. | — | 0 | 2 |
+| `hgb-commission-395-other-bill` | Das Indossament bezieht sich auf einen anderen Wechsel. | — | 2 | 0 |
+| `hgb-commission-395-sale-not-purchase` | Der Kommissionsauftrag betrifft den Verkauf eines Wechsels. | — | 2 | 0 |
 
 ## Beleihung und Verordnungsermächtigungen nach § 9a HGB
 

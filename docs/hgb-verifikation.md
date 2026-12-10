@@ -161,6 +161,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 394 trennt übernommenes oder ortsübliches Delkredere, Fälligkeit, Durchsetzbarkeit und besondere Vergütung. [Quellenakte](../sources/hgb-packages/commission-394.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission394Counterexamples.lean)
 
+§ 395 prüft das Indossament beim übernommenen Wechselankauf auf übliche Form und vorbehaltlose Indossierung. [Quellenakte](../sources/hgb-packages/commission-395.json) · [Lean-Gegenproben](../GermanLegalLean/Verification/HGBCommission395Counterexamples.lean)
+
 ## Aufrufe
 
 ```bash
