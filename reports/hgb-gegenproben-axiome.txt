@@ -322,3 +322,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_fifty_eight_later_approval_requires_underlying_authority' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_84_small_trade_and_independence_are_distinct' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_84_one_off_or_own_name_deal_does_not_establish_status' depends on axioms: [propext,
+ Quot.sound]

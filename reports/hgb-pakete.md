@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-59 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 386 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 59 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 59 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+60 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 391 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 60 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 60 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 224 Beweisterme und 679 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1581 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 229 Beweisterme und 684 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1592 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 386 der 386 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 391 der 391 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 59 | 54 |
+| 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -194,6 +194,32 @@ Für 386 der 386 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commercial-agent-signing-indicator-but-no-authority` | Die fehlerhafte Zeichnung betrifft eine Darlehensaufnahme ohne besondere Vollmacht. | — | 4 | 0 |
 | `hgb-commercial-agent-signing-different-signer` | Eine andere Person als der geprüfte Bevollmächtigte zeichnet. | — | 4 | 0 |
 | `hgb-commercial-agent-signing-oral` | Die Erklärung wurde ohne schriftliche Zeichnung abgegeben. | — | 4 | 0 |
+
+## Handelsvertreter und Angestellte nach § 84 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-agent-status.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialAgentStatusCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 84 | 5 | 5 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die tatsächliche Ausgestaltung der Tätigkeit, der Zeitautonomie und des Gewerbes ist nach den konkreten Umständen zu ermitteln. Die Einordnung für sozialversicherungsrechtliche oder steuerliche Zwecke wird gesondert beurteilt.
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commercial-agent-status-regular` | Ein selbständiger Gewerbetreibender vermittelt ständig Geschäfte für Werk Nord. | Die Person ist Handelsvertreter · Die Tätigkeit und Arbeitszeit können im Wesentlichen frei gestaltet werden | 3 | 0 |
+| `hgb-commercial-agent-status-closing` | Die Vertreterin schließt ständig Geschäfte im Namen des Auftraggebers ab. | Die Person ist Handelsvertreter · Die Tätigkeit und Arbeitszeit können im Wesentlichen frei gestaltet werden | 3 | 0 |
+| `hgb-commercial-agent-status-employee` | Die Arbeitszeit ist in wesentlichen Punkten fremdbestimmt. | Die ständig beauftragte Person gilt als Angestellter | 4 | 0 |
+| `hgb-commercial-agent-status-controlled-work` | Die Arbeitszeit ist frei, die Art der Tätigkeit ist wesentlich fremdbestimmt. | Die ständig beauftragte Person gilt als Angestellter | 4 | 0 |
+| `hgb-commercial-agent-status-one-off` | Die Beauftragung beschränkt sich auf einen einmaligen Vorgang. | Die Tätigkeit und Arbeitszeit können im Wesentlichen frei gestaltet werden | 4 | 0 |
+| `hgb-commercial-agent-status-own-name` | Der Gewerbetreibende schließt ausschließlich in eigenem Namen ab und vermittelt nicht. | Die Tätigkeit und Arbeitszeit können im Wesentlichen frei gestaltet werden | 4 | 0 |
+| `hgb-commercial-agent-status-no-trade` | Die konkrete Tätigkeit wird nicht als Gewerbe betrieben. | Die Tätigkeit und Arbeitszeit können im Wesentlichen frei gestaltet werden | 4 | 0 |
+| `hgb-commercial-agent-status-undetermined` | Die tatsächliche Freiheit der Arbeitszeit ist ungeklärt. | — | 2 | 3 |
+| `hgb-commercial-agent-status-subagent` | Ein selbständiger Hauptvertreter beauftragt einen Untervertreter mit der Vermittlung. | Die Person ist Handelsvertreter · Die Tätigkeit und Arbeitszeit können im Wesentlichen frei gestaltet werden · Der Unternehmer handelt hier selbst als Handelsvertreter und als Prinzipal eines Untervertreters | 2 | 0 |
+| `hgb-commercial-agent-status-small-agent` | Der Gewerbebetrieb benötigt keine kaufmännische Einrichtung. | Die Person ist Handelsvertreter · Die Tätigkeit und Arbeitszeit können im Wesentlichen frei gestaltet werden · Der Abschnitt gilt auch für das Kleingewerbe des Handelsvertreters | 2 | 0 |
+| `hgb-commercial-agent-status-small-employee` | Der geringe Betriebsumfang beseitigt die tatsächliche Weisungsgebundenheit nicht. | Die ständig beauftragte Person gilt als Angestellter | 4 | 0 |
 
 ## Zustimmung zur Übertragung einer Handlungsvollmacht nach § 58 HGB
 
