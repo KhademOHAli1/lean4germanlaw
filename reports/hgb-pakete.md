@@ -2,18 +2,18 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-60 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 389 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 60 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 60 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+61 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 392 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 61 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 61 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 229 Beweisterme und 688 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1614 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 232 Beweisterme und 691 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1628 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 389 der 389 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 392 der 392 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
 | 1 · Handelsstand | 113 | 60 | 53 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
-| 4 · Handelsgeschäfte | 150 | 0 | 150 |
+| 4 · Handelsgeschäfte | 150 | 1 | 149 |
 | 5 · Seehandel | 144 | 0 | 144 |
 
 ## Haftung und Forderungsübergang bei Geschäftserwerb nach § 25 HGB
@@ -873,6 +873,44 @@ Für 389 der 389 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-commercial-register-reference-only` | Das angebotene Verzeichnis enthält einen Hinweis auf das amtliche Handelsregister. Der Hinweis ist als Quellenverweis eingeordnet. | — | 2 | 0 |
 | `hgb-commercial-register-undistributed` | Eine nicht in den Verkehr gebrachte interne Datensammlung trägt die Bezeichnung. | — | 2 | 0 |
 | `hgb-commercial-register-other-collection-record` | Der Nachweis zum Inverkehrbringen betrifft eine andere Sammlung. | — | 1 | 1 |
+
+## Kommissionär und Anwendbarkeit der Vorschriften nach § 383 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commission-383.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/Commission383Cases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 383 | 3 | 3 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Gewerbsmäßigkeit, Auftreten nach außen und Rechnungsträgerschaft sind rechtlich ermittelte Fallangaben. Ob Kommissionsagentur oder ein anderer Vertriebsvertrag vereinbart ist, bleibt gesondert prüfbar.
+- § 406 kann den Abschnitt auf weitere Geschäftsbesorgungen erstrecken. Dieser Befund ist vom unmittelbaren Tatbestand des § 383 getrennt.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 1 (§ 1 Abs. 2 HGB, Erforderlichkeit einer kaufmännischen Einrichtung), § 2 (§ 2 HGB, Rechtsfolge der Eintragung des Kleingewerbes). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- BGH, Urteil vom 21. Juli 2016 – I ZR 229/15, I ZR 229/15, Rn. 12. [Archiv](../sources/originals/bgh-i-zr-229-15/I_ZR_229-15.pdf) · [Gericht](https://www.bundesgerichtshof.de/SharedDocs/Entscheidungen/DE/Zivilsenate/I_ZS/2015/I_ZR_229-15.pdf?__blob=publicationFile&v=1)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-commission-383-sale-in-own-name` | Ein Handelsservice verkauft gewerbsmäßig im eigenen Namen für fremde Rechnung. | Das Geschäft ist eine Kommission nach § 383 Abs. 1 | 2 | 0 |
+| `hgb-commission-383-small-unregistered` | Der gewerbsmäßige Verkauf wird von einem nicht eingetragenen Kleingewerbe übernommen. | Das Geschäft ist eine Kommission nach § 383 Abs. 1 · Der Abschnitt erfasst auch dieses nicht eingetragene Kleingewerbe · § 346 HGB gilt für das konkrete Kommissionsgeschäft kraft § 383 Abs. 2 Satz 2 | 0 | 0 |
+| `hgb-commission-383-small-registered` | Das Kleingewerbe hat seine Firma nach § 2 HGB eingetragen. | Das Geschäft ist eine Kommission nach § 383 Abs. 1 | 2 | 0 |
+| `hgb-commission-383-agency` | Die Händlerin tritt gegenüber dem Dritten im Namen der Auftraggeberin auf. | — | 3 | 0 |
+| `hgb-commission-383-own-account` | Die Händlerin kauft für eigene Rechnung. | — | 3 | 0 |
+| `hgb-commission-383-foreign-account-disputed` | Die Zuordnung der wirtschaftlichen Rechnung ist streitig. | — | 2 | 1 |
+| `hgb-commission-383-registration-unknown` | Eine Eintragung nach § 2 HGB ist ungeklärt. | Das Geschäft ist eine Kommission nach § 383 Abs. 1 | 0 | 2 |
+| `hgb-commission-383-securities-purchase` | Der Kommissionär kauft gewerbsmäßig Wertpapiere für Rechnung des Kommittenten. | Das Geschäft ist eine Kommission nach § 383 Abs. 1 · Der Abschnitt erfasst auch dieses nicht eingetragene Kleingewerbe · § 346 HGB gilt für das konkrete Kommissionsgeschäft kraft § 383 Abs. 2 Satz 2 | 0 | 0 |
+| `hgb-commission-383-occasional-private-sale` | Eine Privatperson übernimmt gelegentlich einen einzelnen Verkauf. | — | 3 | 0 |
+| `hgb-commission-383-other-transaction` | Der Vertrag betrifft eine gewerbsmäßige Dienstleistung außerhalb des Kauf- oder Verkaufsmodells. | — | 3 | 0 |
+| `hgb-commission-383-section-348-excluded` | Das nicht eingetragene Kleingewerbe beruft sich auf die besondere Verweisung für § 348. | Das Geschäft ist eine Kommission nach § 383 Abs. 1 · Der Abschnitt erfasst auch dieses nicht eingetragene Kleingewerbe | 1 | 0 |
+| `hgb-commission-383-section-349-excluded` | Die Anwendbarkeit von § 349 wird aufgrund der besonderen Verweisung geprüft. | Das Geschäft ist eine Kommission nach § 383 Abs. 1 · Der Abschnitt erfasst auch dieses nicht eingetragene Kleingewerbe | 1 | 0 |
+| `hgb-commission-383-section-350-excluded` | Die Anwendbarkeit von § 350 wird aufgrund der besonderen Verweisung geprüft. | Das Geschäft ist eine Kommission nach § 383 Abs. 1 · Der Abschnitt erfasst auch dieses nicht eingetragene Kleingewerbe | 1 | 0 |
+| `hgb-commission-383-section-373-outside` | Die besondere Verweisung wird für eine Vorschrift des Handelskaufabschnitts geprüft. | Das Geschäft ist eine Kommission nach § 383 Abs. 1 · Der Abschnitt erfasst auch dieses nicht eingetragene Kleingewerbe | 1 | 0 |
 
 ## Beleihung und Verordnungsermächtigungen nach § 9a HGB
 

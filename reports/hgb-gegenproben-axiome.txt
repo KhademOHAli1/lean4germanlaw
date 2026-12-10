@@ -328,3 +328,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_one_hundred_four_a_authority_does_not_depend_on_final_merits' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.commission383_registered_trade_does_not_invalidate_commission' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.commission383_disclosed_principal_must_still_be_distinguished_from_direct_agency' depends on axioms: [propext,
+ Quot.sound]
