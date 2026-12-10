@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-74 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 442 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 74 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 74 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+75 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 444 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 75 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 75 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 270 Beweisterme und 749 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1750 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 272 Beweisterme und 753 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1762 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 442 der 442 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 444 der 444 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 74 | 39 |
+| 1 · Handelsstand | 113 | 75 | 38 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -3016,6 +3016,43 @@ Für 442 der 442 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-local-firm-distinction-land-designation-wrong-pair` | Die Landesbestimmung erfasst nur ein anderes Paar von Orten. | Die neue Firma unterscheidet sich deutlich von allen örtlich maßgeblichen Voreintragungen | 5 | 0 |
 | `hgb-local-firm-distinction-land-designation-not-neighbours` | Der Vorlage fehlt die Voraussetzung benachbarter Orte. | Die neue Firma unterscheidet sich deutlich von allen örtlich maßgeblichen Voreintragungen | 5 | 0 |
 | `hgb-local-firm-distinction-land-designation-unresolved` | Eine mögliche Landesbestimmung für die beiden Orte ist noch ungeklärt. | — | 3 | 3 |
+
+## Arbeitsverhältnisse bei nichtkaufmännischen Diensten nach § 83 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/noncommercial-employee.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/NoncommercialEmployeeCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 83 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Bei gemischten Tätigkeiten ist ihr Gesamtcharakter eine Tatsachen- und Wertungsprämisse. Der BAG-Beschluss behandelt die tarifliche Eingruppierung und erläutert bei der Abgrenzung die kaufmännischen Dienste des § 59 HGB.
+- § 83 lässt die Vorschriften für das jeweilige Arbeitsverhältnis gelten. Die gesonderte Prüfung des § 110 GewO zeigt eine ausdrückliche Rückverweisung. Ihre Voraussetzungen und die Wirksamkeit des Einzelverbots sind voneinander zu unterscheiden.
+
+### Gelesene Quellen für externe Prämissen
+
+- BGB § 611a (§ 611a Abs. 1 BGB, Arbeitnehmerstatus). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+- GewO § 110 (§ 110 Satz 2 GewO, nachvertragliches Wettbewerbsverbot). [Archiv](../sources/originals/gewo-gii-xml-20261119-215513/gewo.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/gewo/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- BAG, Beschluss vom 21. Februar 2024 – 4 ABR 16/22, ECLI:DE:BAG:2024:210224.B.4ABR16.22.0, Rn. 31, 33, tarifliche Abgrenzung anhand des Gesamtbilds und der Verkehrssitte, Rn. 33, vorbereitende Tätigkeiten im beurteilten Warenserviceteam. [Archiv](../sources/originals/bag-4-abr-16-22/4-ABR-16-22.pdf) · [Gericht](https://www.bundesarbeitsgericht.de/wp-content/uploads/2024/09/4-ABR-16-22.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-noncommercial-employee-warehouse` | Eine Lageristin bewegt und sortiert Waren im Handelsbetrieb. | Andere als kaufmännische Dienste im Handelsgewerbe · Die arbeitsrechtlichen Vorschriften gelten nach § 83 fort | 1 | 0 |
+| `hgb-noncommercial-employee-post-employment` | Die Lageristin vereinbart eine Beschränkung ihrer Berufstätigkeit nach dem Ausscheiden. | Andere als kaufmännische Dienste im Handelsgewerbe · Die arbeitsrechtlichen Vorschriften gelten nach § 83 fort · § 110 GewO verweist für das vereinbarte Wettbewerbsverbot auf §§ 74 bis 75f HGB | 0 | 0 |
+| `hgb-noncommercial-employee-accounts` | Ein angestellter Buchhalter leistet kaufmännische Dienste und vereinbart eine Konkurrenzklausel. | § 110 GewO verweist für das vereinbarte Wettbewerbsverbot auf §§ 74 bis 75f HGB | 2 | 0 |
+| `hgb-noncommercial-employee-mixed-open` | Bei wechselnden Lager- und Verkaufsaufgaben ist der Charakter der Gesamttätigkeit ungeklärt. | § 110 GewO verweist für das vereinbarte Wettbewerbsverbot auf §§ 74 bis 75f HGB | 0 | 2 |
+| `hgb-noncommercial-employee-status-open` | Die persönliche Abhängigkeit bei der Lagertätigkeit ist ungeklärt. | Andere als kaufmännische Dienste im Handelsgewerbe | 1 | 1 |
+| `hgb-noncommercial-employee-contractor` | Ein selbständiger Auftragnehmer erledigt die Packarbeiten. | Andere als kaufmännische Dienste im Handelsgewerbe | 2 | 0 |
+| `hgb-noncommercial-employee-pay-open` | Die Anstellung steht fest, die Entgeltabrede ist offen. | Andere als kaufmännische Dienste im Handelsgewerbe · Die arbeitsrechtlichen Vorschriften gelten nach § 83 fort | 1 | 0 |
+| `hgb-noncommercial-employee-same-person` | Als Arbeitnehmer wird der Inhaber seines eigenen Einzelbetriebs angegeben. | Andere als kaufmännische Dienste im Handelsgewerbe | 2 | 0 |
+| `hgb-noncommercial-employee-other-version` | Der geprüfte Fassungsstand gilt für die frühere Tätigkeit nicht. | — | 3 | 0 |
+| `hgb-noncommercial-employee-nonmerchant` | Der Arbeitgeber betreibt kein Handelsgewerbe. Die Arbeitnehmerin hat ein nachvertragliches Wettbewerbsverbot vereinbart. | § 110 GewO verweist für das vereinbarte Wettbewerbsverbot auf §§ 74 bis 75f HGB | 2 | 0 |
+| `hgb-noncommercial-employee-outside-trade-operation` | Der Kaufmann beschäftigt die Person ausschließlich für seinen Privatbereich. | — | 3 | 0 |
+| `hgb-noncommercial-employee-gewo-outside` | Das Arbeitsrecht gilt für die Lagerarbeit, der zusätzliche Anwendungsbereich des § 110 GewO ist verneint. | Andere als kaufmännische Dienste im Handelsgewerbe · Die arbeitsrechtlichen Vorschriften gelten nach § 83 fort | 1 | 0 |
 
 ## Haftung bei Eintritt in das Geschäft eines Einzelkaufmanns nach § 28 HGB
 

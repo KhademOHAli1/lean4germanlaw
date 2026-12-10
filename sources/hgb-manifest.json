@@ -32,7 +32,8 @@
     "GermanLegalLean/Verification/HGBEmployee75dChecks.lean",
     "GermanLegalLean/Verification/HGBEmployee75fChecks.lean",
     "GermanLegalLean/Verification/HGBEmployee75gChecks.lean",
-    "GermanLegalLean/Verification/HGBEmployee82aChecks.lean"
+    "GermanLegalLean/Verification/HGBEmployee82aChecks.lean",
+    "GermanLegalLean/Verification/HGBEmployee83Checks.lean"
   ],
   "comparison": {
     "id": "hgb-gii-xml-20261209-215502",

@@ -163,6 +163,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 82a verknüpft die unentgeltliche kaufmännische Ausbildung mit dem Entgeltbezug der einzelnen Wettbewerbsregel. Die Fallproben unterscheiden ausstehende Zahlung und fehlenden Anspruch anhand der §§ 17 und 26 BBiG. [Quellenakte](../sources/hgb-packages/commercial-trainee-covenant.json)
 
+§ 83 prüft den Charakter der Dienste im Handelsgewerbe und den Bestand eines Arbeitsverhältnisses. An einer angestellten Lageristin zeigen die Fälle, wie § 110 GewO die Wettbewerbsregeln des HGB in Bezug nimmt. [BAG, 4 ABR 16/22, Rn. 31 und 33](../sources/originals/bag-4-abr-16-22/4-ABR-16-22.pdf) [Quellenakte](../sources/hgb-packages/noncommercial-employee.json)
+
 ## Aufrufe
 
 ```bash

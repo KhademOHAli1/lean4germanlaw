@@ -380,3 +380,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.employee82a_unknown_pay_does_not_authorize_form_referral' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.employee83_noncommercial_worker_can_fall_under_gewo_covenant_referral' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.employee83_employment_status_and_work_character_are_separate' depends on axioms: [propext,
+ Quot.sound]
