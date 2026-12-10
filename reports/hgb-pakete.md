@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-69 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 449 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 69 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 69 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+70 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 452 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 70 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 70 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 287 Beweisterme und 742 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1783 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 290 Beweisterme und 745 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1797 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 449 der 449 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 452 der 452 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 69 | 44 |
+| 1 · Handelsstand | 113 | 70 | 43 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -401,6 +401,39 @@ Für 449 der 449 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-agent-ordinary-expenses-unrelated` | Der Vertreter hat den Aufwand für einen anderen Unternehmer getragen. | — | 1 | 0 |
 | `hgb-agent-ordinary-expenses-unknown-custom` | Zur Branchenübung liegen noch keine ausreichenden Belege vor. | — | 0 | 1 |
 | `hgb-agent-ordinary-expenses-future-expense` | Die Aufwendung fällt erst nach dem Stichtag an. | — | 1 | 0 |
+
+## Zurückbehaltungsrechte des Handelsvertreters nach § 88a HGB
+
+[Quellenzuordnung](../sources/hgb-packages/agent-retention.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/AgentRetentionCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 88a | 3 | 3 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Eigenschaft als Vertreter bezieht sich bei der Prüfung nach Vertragsende auf das beendete Vertragsverhältnis. Die Fälle leiten das Grundrecht aus § 273 BGB ab. Andere allgemeine Rechtsgrundlagen sind mit Bezeichnung und konkretem Wirksamkeitsbefund einzubringen.
+
+### Gelesene Quellen für externe Prämissen
+
+- BGB § 273 (§ 273 Abs. 1 BGB). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-agent-retention-base` | Nach Vertragsende wird ein bereitgestelltes Muster wegen fälliger Provision zurückbehalten. § 273 BGB ist erfüllt. | Die Beschränkung erfasst die nach Vertragsende zurückzuhaltende Unterlage · Der Vertreter kann die Unterlage aufgrund des bezeichneten fälligen Gegenanspruchs zurückbehalten | 1 | 0 |
+| `hgb-agent-retention-waiver` | Ein vorab erklärter Verzicht betrifft die gesetzlichen Zurückbehaltungsrechte. | Der Vorausverzicht auf das gesetzliche Zurückbehaltungsrecht ist unwirksam · Die Beschränkung erfasst die nach Vertragsende zurückzuhaltende Unterlage · Der Vertreter kann die Unterlage aufgrund des bezeichneten fälligen Gegenanspruchs zurückbehalten | 0 | 0 |
+| `hgb-agent-retention-later` | Die Erklärung erfolgt erst nach Entstehung des konkreten Rechts. | Die Beschränkung erfasst die nach Vertragsende zurückzuhaltende Unterlage · Der Vertreter kann die Unterlage aufgrund des bezeichneten fälligen Gegenanspruchs zurückbehalten | 1 | 0 |
+| `hgb-agent-retention-contractual` | Der Verzicht betrifft nur ein vertraglich geschaffenes Recht. | Die Beschränkung erfasst die nach Vertragsende zurückzuhaltende Unterlage · Der Vertreter kann die Unterlage aufgrund des bezeichneten fälligen Gegenanspruchs zurückbehalten | 1 | 0 |
+| `hgb-agent-retention-other-claim` | Der Vertreter hat einen fälligen Schadensersatzanspruch aus demselben Verhältnis. | Die Beschränkung erfasst die nach Vertragsende zurückzuhaltende Unterlage | 2 | 0 |
+| `hgb-agent-retention-ongoing` | Der Vertretervertrag besteht weiterhin. | — | 3 | 0 |
+| `hgb-agent-retention-own-material` | Es handelt sich um eine selbst beschaffte Unterlage. | — | 3 | 0 |
+| `hgb-agent-retention-different-item` | Der Vertreter hält einen anderen Gegenstand zurück. | — | 3 | 0 |
+| `hgb-agent-retention-end-open` | Die Parteien streiten über die Vertragsbeendigung. | — | 1 | 2 |
+| `hgb-agent-retention-expense` | Der fällige Anspruch betrifft konkret entstandene ersatzfähige Aufwendungen. | Die Beschränkung erfasst die nach Vertragsende zurückzuhaltende Unterlage · Der Vertreter kann die Unterlage aufgrund des bezeichneten fälligen Gegenanspruchs zurückbehalten | 1 | 0 |
+| `hgb-agent-retention-immature` | Die Provision wird erst nach dem Stichtag fällig. | Die Beschränkung erfasst die nach Vertragsende zurückzuhaltende Unterlage | 2 | 0 |
+| `hgb-agent-retention-missing-ground` | Für diesen Sachverhalt ergibt sich aus den allgemeinen Vorschriften kein Zurückbehaltungsrecht. | Die Beschränkung erfasst die nach Vertragsende zurückzuhaltende Unterlage | 2 | 0 |
+| `hgb-agent-retention-wrong-creditor` | Die zu sichernde Forderung gehört einem Dritten. | Die Beschränkung erfasst die nach Vertragsende zurückzuhaltende Unterlage | 2 | 0 |
+| `hgb-agent-retention-due-open` | Der konkrete Fälligkeitszeitpunkt ist ungeklärt. | Die Beschränkung erfasst die nach Vertragsende zurückzuhaltende Unterlage | 1 | 1 |
 
 ## Land- und Forstwirtschaft und Nebengewerbe nach § 3 HGB
 

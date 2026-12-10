@@ -8,6 +8,7 @@ import GermanLegalLean.Statutes.HGB.AgentCommissionAccrualCases
 import GermanLegalLean.Statutes.HGB.AgentCommissionAmountCases
 import GermanLegalLean.Statutes.HGB.AgentCommissionAccountsCases
 import GermanLegalLean.Statutes.HGB.AgentOrdinaryExpensesCases
+import GermanLegalLean.Statutes.HGB.AgentRetentionCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -211,5 +212,25 @@ theorem section_87d_trade_usage_does_not_establish_a_future_expense :
 #print axioms section_87d_trade_usage_does_not_establish_a_future_expense
 
 end AgentOrdinaryExpenses
+
+end GermanLegalLean.HGB.Verification
+
+namespace GermanLegalLean.HGB.Verification
+
+section AgentRetention
+
+open AgentRetention.Examples
+
+theorem section_88a_damages_cannot_secure_documents_after_end :
+    otherClaim.baseRight.established ∧ otherClaim.retentionAfterEnd.established false := by decide
+
+#print axioms section_88a_damages_cannot_secure_documents_after_end
+
+theorem section_88a_advance_waiver_does_not_remove_existing_right :
+    waiver.advanceWaiverIneffective.established ∧ waiver.retentionAfterEnd.established := by decide
+
+#print axioms section_88a_advance_waiver_does_not_remove_existing_right
+
+end AgentRetention
 
 end GermanLegalLean.HGB.Verification

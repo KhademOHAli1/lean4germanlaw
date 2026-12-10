@@ -67,6 +67,7 @@ import GermanLegalLean.Statutes.HGB.AgentCommissionAccrualCases
 import GermanLegalLean.Statutes.HGB.AgentCommissionAmountCases
 import GermanLegalLean.Statutes.HGB.AgentCommissionAccountsCases
 import GermanLegalLean.Statutes.HGB.AgentOrdinaryExpensesCases
+import GermanLegalLean.Statutes.HGB.AgentRetentionCases
 
 namespace GermanLegalLean.HGB
 
@@ -96,6 +97,7 @@ def packages : List BGB.Package :=
    AgentCommissionAccrual.package,
    AgentCommissionAmount.package,
    AgentCommissionAccounts.package,
-   AgentOrdinaryExpenses.package]
+   AgentOrdinaryExpenses.package,
+   AgentRetention.package]
 
 end GermanLegalLean.HGB

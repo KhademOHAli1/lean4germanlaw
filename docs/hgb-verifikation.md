@@ -153,6 +153,10 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 87d verbindet die konkret entstandene Aufwendung im regelmäßigen Betrieb mit der einschlägigen Handelsübung. [Quellenakte](../sources/hgb-packages/agent-ordinary-expenses.json)
 
+§ 88 ist im gepinnten Normstand als weggefallen erfasst. [Inventur](../reports/hgb-inventar.md)
+
+§ 88a prüft die Grenzen des Vorausverzichts auf gesetzliche Rechte und die nachvertragliche Beschränkung an bereitgestellten Unterlagen. Der Standardfall ruft die bestehende Regel des § 273 BGB auf. [Quellenakte](../sources/hgb-packages/agent-retention.json)
+
 ## Aufrufe
 
 ```bash
