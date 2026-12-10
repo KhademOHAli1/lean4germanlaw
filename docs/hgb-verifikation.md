@@ -29,6 +29,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 9 prüft einzelne Abrufe zum selben Registerblatt, Zuständigkeit und Vermittlung sowie elektronische Übermittlung, Ausdrucke, Abschriften und Negativbescheinigungen. Der Zehnjahrestest verwendet den Antragszeitpunkt. Für die kalendarisch mehrdeutige Grenze am Schalttag ist ein eigener rechtlicher Befund nötig. Die Gegenproben prüfen einen Abruf des falschen Registerblatts, den Unterschied zwischen Antrags- und Entscheidungszeit, die Zuständigkeit für eine Beglaubigung und offene Registerbefunde. [Quellenakte](../sources/hgb-packages/commercial-register-access.json) · [BT-Drs. 19/30523, S. 100](../sources/originals/bt-drs-19-30523/1930523.pdf) · [BGH, II ZB 7/23, Rn. 32 und 54](https://juris.bundesgerichtshof.de/cgi-bin/rechtsprechung/document.py?Art=en&Blank=1.pdf&Datum=Aktuell&Gericht=bgh&Sort=12288&anz=1300&nr=137055&pos=4#page=25)
 
+§ 9a prüft die Voraussetzungen und Wirkungen der Beleihung, das Dienstsiegel und die getrennten Regelungswege für Datenübermittlung und Registerbetrieb. Die Gegenproben prüfen den Ablauf der Befristung, das Verhältnis von Bundesratszustimmung und Einvernehmen des Bundesministeriums der Finanzen sowie die Eignung des Beliehenen bei einer kürzeren Befristung. Die Fälle unterscheiden den regulären Mindestzeitraum von der rechtlich begründeten Ausnahme. [Quellenakte](../sources/hgb-packages/company-register-authority.json) · [BGBl. 2025 I Nr. 366](../sources/originals/bgbl-2025-i-366/regelungstext.pdf)
+
 ## Aufrufe
 
 ```bash

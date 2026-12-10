@@ -73,9 +73,23 @@ gllRule GermanLegalLean.HGB.CompanyRegister.WpHGReference.appliesToOversight : U
 gllRule GermanLegalLean.HGB.CompanyRegister.WpHGReference.bafinNotice : Unit
 gllRule GermanLegalLean.HGB.CompanyRegister.WpHGReference.monitoredInformation : Unit
 gllRule GermanLegalLean.HGB.CompanyRegister.WpHGReference.publicInformation : Unit
-gllRule GermanLegalLean.HGB.PublicTradeRestrictions.Assessment.merchantRulesRemainApplicable : Unit
-gllRule GermanLegalLean.HGB.PublicTradeRestrictions.MerchantBasis.support : Unit
-gllRule GermanLegalLean.HGB.PublicTradeRestrictions.Restriction.established : Unit
+gllRule GermanLegalLean.HGB.CompanyRegisterAuthority.Appointment.active : Unit
+gllRule GermanLegalLean.HGB.CompanyRegisterAuthority.Appointment.authority : Unit
+gllRule GermanLegalLean.HGB.CompanyRegisterAuthority.Appointment.cancellationRights : Unit
+gllRule GermanLegalLean.HGB.CompanyRegisterAuthority.Appointment.limit : Unit
+gllRule GermanLegalLean.HGB.CompanyRegisterAuthority.Appointment.officeHasAuthority : Unit
+gllRule GermanLegalLean.HGB.CompanyRegisterAuthority.Appointment.sealForCertification : Unit
+gllRule GermanLegalLean.HGB.CompanyRegisterAuthority.Appointment.sealRules : Unit
+gllRule GermanLegalLean.HGB.CompanyRegisterAuthority.Appointment.standardDuration : Unit
+gllRule GermanLegalLean.HGB.CompanyRegisterAuthority.Candidate.qualifies : Unit
+gllRule GermanLegalLean.HGB.CompanyRegisterAuthority.Ordinance.approval : Unit
+gllRule GermanLegalLean.HGB.CompanyRegisterAuthority.Ordinance.federalForm : Unit
+gllRule GermanLegalLean.HGB.CompanyRegisterAuthority.OrdinanceSubject.companyInterest : Unit
+gllRule GermanLegalLean.HGB.CompanyRegisterAuthority.OrdinanceSubject.federalMatter : Unit
+gllRule GermanLegalLean.HGB.CompanyRegisterAuthority.OrdinanceSubject.financeCondition : Unit
+gllRule GermanLegalLean.HGB.CompanyRegisterAuthority.OrdinanceSubject.otherFederalRules : Unit
+gllRule GermanLegalLean.HGB.CompanyRegisterAuthority.OrdinanceSubject.stateTransfer : Unit
+gllRule GermanLegalLean.HGB.CompanyRegisterAuthority.StateDeviation.prohibited : Unit
 gllProof GermanLegalLean.HGB.AgriculturalMerchants.Examples.agricultural_operation_excludes_the_ordinary_route : Unit
 gllProof
   GermanLegalLean.HGB.AgriculturalMerchants.Examples.agricultural_registration_and_deletion_use_the_identified_entry : Unit
@@ -118,9 +132,12 @@ gllProof GermanLegalLean.HGB.CompanyRegister.Examples.supervision_separates_moni
 gllProof GermanLegalLean.HGB.CompanyRegister.Examples.transmitting_parties_are_bound_to_the_route : Unit
 gllProof GermanLegalLean.HGB.CompanyRegister.Examples.website_access_requires_the_claimed_statutory_origin : Unit
 gllProof
-  GermanLegalLean.HGB.PublicTradeRestrictions.Examples.prohibition_and_authorisation_conditions_leave_the_merchant_routes_applicable : Unit
+  GermanLegalLean.HGB.CompanyRegisterAuthority.Examples.a_qualified_appointment_requires_form_term_and_good_cause_rights : Unit
+gllProof GermanLegalLean.HGB.CompanyRegisterAuthority.Examples.authority_and_seal_follow_the_actual_appointment : Unit
 gllProof
-  GermanLegalLean.HGB.PublicTradeRestrictions.Examples.the_public_restriction_does_not_establish_the_antecedent : Unit
+  GermanLegalLean.HGB.CompanyRegisterAuthority.Examples.federal_rule_topics_require_consideration_of_data_purpose_and_finance : Unit
+gllProof
+  GermanLegalLean.HGB.CompanyRegisterAuthority.Examples.the_state_transfer_route_requires_consent_and_excludes_deviation : Unit
 'GermanLegalLean.HGB.AgriculturalMerchants.Assessment.ancillary' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.AgriculturalMerchants.Assessment.excludesSectionOne' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.AgriculturalMerchants.Assessment.generalDeletionRulesApply' depends on axioms: [propext,
@@ -253,14 +270,36 @@ gllProof
 'GermanLegalLean.HGB.CompanyRegister.WpHGReference.bafinNotice' does not depend on any axioms
 'GermanLegalLean.HGB.CompanyRegister.WpHGReference.monitoredInformation' does not depend on any axioms
 'GermanLegalLean.HGB.CompanyRegister.WpHGReference.publicInformation' does not depend on any axioms
-'GermanLegalLean.HGB.PublicTradeRestrictions.Assessment.merchantRulesRemainApplicable' depends on axioms: [propext,
+'GermanLegalLean.HGB.CompanyRegisterAuthority.Appointment.active' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CompanyRegisterAuthority.Appointment.authority' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CompanyRegisterAuthority.Appointment.cancellationRights' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CompanyRegisterAuthority.Appointment.limit' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CompanyRegisterAuthority.Appointment.officeHasAuthority' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CompanyRegisterAuthority.Appointment.sealForCertification' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CompanyRegisterAuthority.Appointment.sealRules' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CompanyRegisterAuthority.Appointment.standardDuration' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CompanyRegisterAuthority.Candidate.qualifies' does not depend on any axioms
+'GermanLegalLean.HGB.CompanyRegisterAuthority.Examples.a_qualified_appointment_requires_form_term_and_good_cause_rights' depends on axioms: [propext,
  Quot.sound]
-'GermanLegalLean.HGB.PublicTradeRestrictions.Examples.prohibition_and_authorisation_conditions_leave_the_merchant_routes_applicable' depends on axioms: [propext,
+'GermanLegalLean.HGB.CompanyRegisterAuthority.Examples.authority_and_seal_follow_the_actual_appointment' depends on axioms: [propext,
  Quot.sound]
-'GermanLegalLean.HGB.PublicTradeRestrictions.Examples.the_public_restriction_does_not_establish_the_antecedent' depends on axioms: [propext,
+'GermanLegalLean.HGB.CompanyRegisterAuthority.Examples.federal_rule_topics_require_consideration_of_data_purpose_and_finance' depends on axioms: [propext,
  Quot.sound]
-'GermanLegalLean.HGB.PublicTradeRestrictions.MerchantBasis.support' depends on axioms: [propext, Quot.sound]
-'GermanLegalLean.HGB.PublicTradeRestrictions.Restriction.established' does not depend on any axioms
+'GermanLegalLean.HGB.CompanyRegisterAuthority.Examples.the_state_transfer_route_requires_consent_and_excludes_deviation' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.CompanyRegisterAuthority.Ordinance.approval' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CompanyRegisterAuthority.Ordinance.federalForm' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CompanyRegisterAuthority.OrdinanceSubject.companyInterest' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CompanyRegisterAuthority.OrdinanceSubject.federalMatter' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CompanyRegisterAuthority.OrdinanceSubject.financeCondition' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.CompanyRegisterAuthority.OrdinanceSubject.otherFederalRules' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.CompanyRegisterAuthority.OrdinanceSubject.stateTransfer' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CompanyRegisterAuthority.StateDeviation.prohibited' depends on axioms: [propext, Quot.sound]
+gllRule GermanLegalLean.HGB.PublicTradeRestrictions.Assessment.merchantRulesRemainApplicable : Unit
+gllRule GermanLegalLean.HGB.PublicTradeRestrictions.MerchantBasis.support : Unit
+gllRule GermanLegalLean.HGB.PublicTradeRestrictions.Restriction.established : Unit
 gllRule GermanLegalLean.HGB.RegisteredFirmReliance.Assessment.denialPrecluded : Unit
 gllRule GermanLegalLean.HGB.RegisteredFirmReliance.Reliance.matches : Unit
 gllRule GermanLegalLean.HGB.RegisteredMerchant.Assessment.commercialBusiness : Unit
@@ -271,6 +310,10 @@ gllRule GermanLegalLean.HGB.RegisteredMerchant.DeletionApplication.qualifies : U
 gllRule GermanLegalLean.HGB.RegisteredMerchant.Entry.active : Unit
 gllRule GermanLegalLean.HGB.RegisteredMerchant.RegisterFile.active : Unit
 gllProof
+  GermanLegalLean.HGB.PublicTradeRestrictions.Examples.prohibition_and_authorisation_conditions_leave_the_merchant_routes_applicable : Unit
+gllProof
+  GermanLegalLean.HGB.PublicTradeRestrictions.Examples.the_public_restriction_does_not_establish_the_antecedent : Unit
+gllProof
   GermanLegalLean.HGB.RegisteredFirmReliance.Examples.reliance_is_specific_to_the_firm_entry_and_concrete_person : Unit
 gllProof
   GermanLegalLean.HGB.RegisteredFirmReliance.Examples.the_objection_is_precluded_even_though_commercial_organisation_is_unnecessary : Unit
@@ -280,6 +323,14 @@ gllProof
   GermanLegalLean.HGB.RegisteredMerchant.Examples.only_the_active_entry_of_the_identified_firm_supports_section_two : Unit
 gllProof
   GermanLegalLean.HGB.RegisteredMerchant.Examples.optional_registration_does_not_depend_on_an_existing_entry : Unit
+'GermanLegalLean.HGB.PublicTradeRestrictions.Assessment.merchantRulesRemainApplicable' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.PublicTradeRestrictions.Examples.prohibition_and_authorisation_conditions_leave_the_merchant_routes_applicable' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.PublicTradeRestrictions.Examples.the_public_restriction_does_not_establish_the_antecedent' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.PublicTradeRestrictions.MerchantBasis.support' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.PublicTradeRestrictions.Restriction.established' does not depend on any axioms
 'GermanLegalLean.HGB.RegisteredFirmReliance.Assessment.denialPrecluded' depends on axioms: [propext, Quot.sound]
 'GermanLegalLean.HGB.RegisteredFirmReliance.Examples.reliance_is_specific_to_the_firm_entry_and_concrete_person' depends on axioms: [propext,
  Quot.sound]

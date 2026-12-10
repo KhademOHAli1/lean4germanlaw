@@ -32,3 +32,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_nine_needs_evidence_for_the_kind_of_negative_certificate' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_nine_a_federal_authority_ends_at_the_fixed_term' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_nine_a_does_not_conflate_bundesrat_consent_and_finance_agreement' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_nine_a_exception_to_duration_cannot_cure_an_unqualified_candidate' depends on axioms: [propext,
+ Quot.sound]

@@ -2,6 +2,7 @@ import GermanLegalLean.Statutes.HGB.CommercialRegister
 import GermanLegalLean.Statutes.HGB.CommercialRegisterEntry
 import GermanLegalLean.Statutes.HGB.CompanyRegisterCases
 import GermanLegalLean.Statutes.HGB.CommercialRegisterAccessCases
+import GermanLegalLean.Statutes.HGB.CompanyRegisterAuthorityCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -109,5 +110,32 @@ theorem section_nine_needs_evidence_for_the_kind_of_negative_certificate :
 #print axioms section_nine_needs_evidence_for_the_kind_of_negative_certificate
 
 end CommercialRegisterAccess
+
+section CompanyRegisterAuthority
+
+open CompanyRegisterAuthority
+open CompanyRegisterAuthority.Examples
+
+theorem section_nine_a_federal_authority_ends_at_the_fixed_term :
+    let expired := { ordinary with ordinance := { ordinary.ordinance with assessment := { review with asOf := endOfTerm } } }
+    expired.authority.established ∧ (expired.officeHasAuthority qualified.identity).established false ∧
+    (ordinary.officeHasAuthority "Unbeteiligte GmbH").established false := by decide
+
+theorem section_nine_a_does_not_conflate_bundesrat_consent_and_finance_agreement :
+    let bundesratButNoFinance := { unapprovedMarketRules with ordinance := constitutionalOrdinance }
+    let financeButNoBundesrat := { stateWithoutConsent with financeMinistryAgreement := .yes }
+    bundesratButNoFinance.otherFederalRules.established false ∧
+    financeButNoBundesrat.stateTransfer.established false ∧
+    marketRules.otherFederalRules.established := by decide
+
+theorem section_nine_a_exception_to_duration_cannot_cure_an_unqualified_candidate :
+    let invalid := { exceptionalTerm with candidate := { qualified with financialCapacity := .no } }
+    invalid.standardDuration.established ∧ invalid.authority.established false := by decide
+
+#print axioms section_nine_a_federal_authority_ends_at_the_fixed_term
+#print axioms section_nine_a_does_not_conflate_bundesrat_consent_and_finance_agreement
+#print axioms section_nine_a_exception_to_duration_cannot_cure_an_unqualified_candidate
+
+end CompanyRegisterAuthority
 
 end GermanLegalLean.HGB.Verification

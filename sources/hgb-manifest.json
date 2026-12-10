@@ -161,6 +161,51 @@
           "excerpts": [
             "eine bestimmte Eintragung nicht erfolgt ist."
           ]
+        },
+        {
+          "pdfPage": 3,
+          "pinpoint": "Art. 1 Nr. 2 EHUG, ursprünglicher § 9a HGB",
+          "usedBy": [
+            "hgb.9a.1.1.appointment-by-federal-ordinance",
+            "hgb.9a.1.2.federal-justice-authority"
+          ],
+          "excerpts": [
+            "einer juristischen Person des Privatrechts die Aufgaben nach § 8b Abs. 1",
+            "einer Justizbehörde des Bundes"
+          ]
+        },
+        {
+          "pdfPage": 3,
+          "pinpoint": "Art. 1 Nr. 2 EHUG, ursprünglicher § 9a HGB",
+          "usedBy": [
+            "hgb.9a.1.4.fixed-term",
+            "hgb.9a.1.4.five-year-standard"
+          ],
+          "excerpts": [
+            "Die Dauer der Beleihung ist zu befristen",
+            "sie soll fünf Jahre nicht unterschreiten"
+          ]
+        },
+        {
+          "pdfPage": 3,
+          "pinpoint": "Art. 1 Nr. 2 EHUG, ursprünglicher § 9a HGB",
+          "usedBy": [
+            "hgb.9a.2.1.rules-for-transfer-from-state-authorities",
+            "hgb.9a.2.2.state-law-cannot-derogate"
+          ],
+          "excerpts": [
+            "Abweichungen von den Verfahrensregelungen durch Landesrecht sind ausgeschlossen"
+          ]
+        },
+        {
+          "pdfPage": 3,
+          "pinpoint": "Art. 1 Nr. 2 EHUG, ursprünglicher § 9a HGB",
+          "usedBy": [
+            "hgb.9a.3.2.finance-ministry-agreement"
+          ],
+          "excerpts": [
+            "im Einvernehmen mit dem Bundesministerium der Finanzen zu erlassen"
+          ]
         }
       ]
     }

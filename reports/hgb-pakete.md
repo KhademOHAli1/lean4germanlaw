@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-10 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 63 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 10 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 10 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+11 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 76 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 11 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 11 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 34 Beweisterme und 87 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 156 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 38 Beweisterme und 104 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 183 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 63 der 63 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 76 der 76 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 10 | 104 |
+| 1 · Handelsstand | 114 | 11 | 103 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -201,6 +201,61 @@ Für 63 der 63 modellierten Paketaussagen enthalten die ausdrücklich zugeordnet
 | `hgb-commercial-register-reference-only` | Das angebotene Verzeichnis enthält einen Hinweis auf das amtliche Handelsregister. Der Hinweis ist als Quellenverweis eingeordnet. | — | 2 | 0 |
 | `hgb-commercial-register-undistributed` | Eine nicht in den Verkehr gebrachte interne Datensammlung trägt die Bezeichnung. | — | 2 | 0 |
 | `hgb-commercial-register-other-collection-record` | Der Nachweis zum Inverkehrbringen betrifft eine andere Sammlung. | — | 1 | 1 |
+
+## Beleihung und Verordnungsermächtigungen nach § 9a HGB
+
+[Quellenzuordnung](../sources/hgb-packages/company-register-authority.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CompanyRegisterAuthorityCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 9a | 13 | 13 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Geprüft werden Zuständigkeit, Sachbereich und Voraussetzungen der Ermächtigungen sowie Rechtsstellung und Dienstsiegel bei wirksamer Beleihung. Die eBAnzV dient als historisch belegter Bezug. Die Fallprämissen ersetzen keinen Nachweis tatsächlicher Eignung oder fehlender Kündigung.
+- Die Fünfjahresdauer ist die gesetzliche Regel. Eine kürzere Befristung verlangt eine im konkreten Fall tragfähige Rechtfertigung.
+- Die Tatbestände und Rechtsfolgen einzelner URV- und eBAnzV-Vorschriften, die Wirksamkeit einzelner Kündigungen sowie die Auswahlentscheidung werden gesondert beurteilt.
+- Das Einvernehmen des Bundesministeriums der Finanzen nach Abs. 3 Satz 2 betrifft nur Regelungen nach Abs. 3, die kapitalmarktrechtliche Daten berühren. Die Zustimmung des Bundesrates ist für Abs. 1 und 2 gesondert nachzuweisen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 8b (§ 8b Abs. 1 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- eBAnzV § 1 (§ 1 eBAnzV), § 2 (§ 2 eBAnzV), § 3 (§ 3 Abs. 1 bis 4 eBAnzV), § 5 (§ 5 eBAnzV). [Archiv](../sources/originals/ebanzv-gii-xml-20260506174638/ebanzv.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/ebanzv/xml.zip)
+- URV § 2 (§ 2 URV, Sicherheit des Betriebs), § 3 (§ 3 URV, Registrierung der Nutzer), § 3a (§ 3a URV, Identifikation der Nutzer), § 4 (§ 4 URV, Art der Datenübermittlung), § 5 (§ 5 URV, Datenübermittlung durch Landesjustizverwaltungen), § 11 (§ 11 URV, Datenübermittlung durch Verpflichtete und die BaFin), § 12 (§ 12 URV, Prüfung und Löschung von Daten), § 15 (§ 15 Abs. 1 URV, zusätzliche Auskunftsdienstleistungen), § 16 (§ 16 URV, Befugnisse der BaFin gegenüber der Registerführung). [Archiv](../sources/originals/urv-gii-xml-20241010214011/urv.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/urv/xml.zip)
+
+### Amtliche Verkündung und zeitliche Zuordnung
+
+- BGBl. 2025 I Nr. 366, Art. 1 Nr. 2 und Art. 2 der Änderungsverordnung. § 5 eBAnzV in der geänderten Fassung und Art. 2 der Änderungsverordnung. [Archiv](../sources/originals/bgbl-2025-i-366/regelungstext.pdf) · [Bundesgesetzblatt](https://www.recht.bund.de/bgbl/1/2025/366/regelungstext.pdf?__blob=publicationFile)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-register-authority-ordinary-appointment` | Die Übertragungsverordnung mit Zustimmung des Bundesrates bestellt eine qualifizierte Gesellschaft mit Befristung und Kündigungsrechten. | Die Übertragungsverordnung erfüllt die Voraussetzungen der Ermächtigung · Der Beliehene hat die Stellung einer Justizbehörde des Bundes · Der Beliehene führt für die Beglaubigung im übertragenen Aufgabenbereich ein Dienstsiegel · Die Übertragungsverordnung kann Einzelheiten zum Dienstsiegel regeln · Die Beleihung ist für einen begrenzten Zeitraum vorgesehen · Vorgesehene Dauer entspricht der Soll-Dauer oder einer tragfähig begründeten Ausnahme · Die Beleihung sieht Kündigungsrechte aus wichtigem Grund vor · Der Empfänger erfüllt die persönlichen und sachlichen Anforderungen | 0 | 0 |
+| `hgb-register-authority-no-bundesrat-consent` | Die Übertragungsverordnung ist ohne erforderliche Zustimmung des Bundesrates erlassen. | Die Beleihung ist für einen begrenzten Zeitraum vorgesehen · Vorgesehene Dauer entspricht der Soll-Dauer oder einer tragfähig begründeten Ausnahme · Die Beleihung sieht Kündigungsrechte aus wichtigem Grund vor · Der Empfänger erfüllt die persönlichen und sachlichen Anforderungen | 4 | 0 |
+| `hgb-register-authority-indefinite` | Die Beleihung ist unbefristet. | Die Übertragungsverordnung kann Einzelheiten zum Dienstsiegel regeln · Die Beleihung sieht Kündigungsrechte aus wichtigem Grund vor · Der Empfänger erfüllt die persönlichen und sachlichen Anforderungen | 5 | 0 |
+| `hgb-register-authority-short-term-no-exception` | Die Beleihung dauert drei Jahre und ein Ausnahmegrund fehlt. | Die Übertragungsverordnung kann Einzelheiten zum Dienstsiegel regeln · Die Beleihung ist für einen begrenzten Zeitraum vorgesehen · Die Beleihung sieht Kündigungsrechte aus wichtigem Grund vor · Der Empfänger erfüllt die persönlichen und sachlichen Anforderungen | 4 | 0 |
+| `hgb-register-authority-short-term-exception` | Die begründete Ausnahme für die dreijährige Beleihung ist im Beispiel belegt. | Die Übertragungsverordnung erfüllt die Voraussetzungen der Ermächtigung · Der Beliehene hat die Stellung einer Justizbehörde des Bundes · Der Beliehene führt für die Beglaubigung im übertragenen Aufgabenbereich ein Dienstsiegel · Die Übertragungsverordnung kann Einzelheiten zum Dienstsiegel regeln · Die Beleihung ist für einen begrenzten Zeitraum vorgesehen · Vorgesehene Dauer entspricht der Soll-Dauer oder einer tragfähig begründeten Ausnahme · Die Beleihung sieht Kündigungsrechte aus wichtigem Grund vor · Der Empfänger erfüllt die persönlichen und sachlichen Anforderungen | 0 | 0 |
+| `hgb-register-authority-short-term-open-exception` | Die rechtliche Tragfähigkeit des Ausnahmegrundes bleibt offen. | Die Übertragungsverordnung kann Einzelheiten zum Dienstsiegel regeln · Die Beleihung ist für einen begrenzten Zeitraum vorgesehen · Die Beleihung sieht Kündigungsrechte aus wichtigem Grund vor · Der Empfänger erfüllt die persönlichen und sachlichen Anforderungen | 0 | 4 |
+| `hgb-register-authority-no-judicial-publications` | Dem Bewerber fehlt Erfahrung mit der Veröffentlichung gerichtlicher Mitteilungen. | Die Übertragungsverordnung kann Einzelheiten zum Dienstsiegel regeln · Die Beleihung ist für einen begrenzten Zeitraum vorgesehen · Vorgesehene Dauer entspricht der Soll-Dauer oder einer tragfähig begründeten Ausnahme · Die Beleihung sieht Kündigungsrechte aus wichtigem Grund vor | 4 | 0 |
+| `hgb-register-authority-no-good-cause-termination` | Kündigungsrechte aus wichtigem Grund fehlen in der Beleihungsregelung. | Die Übertragungsverordnung kann Einzelheiten zum Dienstsiegel regeln · Die Beleihung ist für einen begrenzten Zeitraum vorgesehen · Vorgesehene Dauer entspricht der Soll-Dauer oder einer tragfähig begründeten Ausnahme · Der Empfänger erfüllt die persönlichen und sachlichen Anforderungen | 4 | 0 |
+| `hgb-register-authority-already-terminated` | Die Beleihung wurde bereits wirksam gekündigt. | Die Übertragungsverordnung erfüllt die Voraussetzungen der Ermächtigung · Die Übertragungsverordnung kann Einzelheiten zum Dienstsiegel regeln · Die Beleihung ist für einen begrenzten Zeitraum vorgesehen · Vorgesehene Dauer entspricht der Soll-Dauer oder einer tragfähig begründeten Ausnahme · Die Beleihung sieht Kündigungsrechte aus wichtigem Grund vor · Der Empfänger erfüllt die persönlichen und sachlichen Anforderungen | 2 | 0 |
+| `hgb-register-authority-no-certification-use` | Das Dienstsiegel soll außerhalb der Beglaubigung verwendet werden. | Die Übertragungsverordnung erfüllt die Voraussetzungen der Ermächtigung · Der Beliehene hat die Stellung einer Justizbehörde des Bundes · Die Übertragungsverordnung kann Einzelheiten zum Dienstsiegel regeln · Die Beleihung ist für einen begrenzten Zeitraum vorgesehen · Vorgesehene Dauer entspricht der Soll-Dauer oder einer tragfähig begründeten Ausnahme · Die Beleihung sieht Kündigungsrechte aus wichtigem Grund vor · Der Empfänger erfüllt die persönlichen und sachlichen Anforderungen | 1 | 0 |
+| `hgb-register-authority-state-transfer-consent` | Das Bundesministerium regelt das Übermittlungsformat zwischen Landesbehörden und Register nach Zustimmung des Bundesrates. | Regelung zu dieser Datenübermittlung ist von der Ermächtigung nach Absatz 2 gedeckt | 0 | 0 |
+| `hgb-register-authority-state-transfer-no-consent` | Für dasselbe Übermittlungsformat fehlt die Zustimmung des Bundesrates. | — | 1 | 0 |
+| `hgb-register-authority-same-procedure` | Ein Landesgesetz weicht von derselben bundesrechtlich geregelten Verfahrensfrage ab. | Die konkrete landesrechtliche Abweichung von der Verfahrensregel ist ausgeschlossen | 0 | 0 |
+| `hgb-register-authority-other-procedure` | Die Landesregelung betrifft eine andere Verfahrensfrage. | — | 1 | 0 |
+| `hgb-register-authority-procedure-open` | Deckungsgleichheit der Verfahrensfragen ist ungeklärt. | — | 0 | 1 |
+| `hgb-register-authority-technical-operation` | Technische Führung des Unternehmensregisters ohne kapitalmarktrechtliche Daten | Die Regelung ist von der Verordnungsermächtigung nach Absatz 3 erfasst · Die Voraussetzung des Einvernehmens ist in diesem Fall gewahrt · Schutzwürdiges Interesse gegen Zweckänderung ist angemessen berücksichtigt | 0 | 0 |
+| `hgb-register-authority-user-identification` | Technische Einzelheiten zur Identifikation der registrierten Nutzer | Die Regelung ist von der Verordnungsermächtigung nach Absatz 3 erfasst · Die Voraussetzung des Einvernehmens ist in diesem Fall gewahrt · Schutzwürdiges Interesse gegen Zweckänderung ist angemessen berücksichtigt | 0 | 0 |
+| `hgb-register-authority-other-transmission` | Übermittlungsformat für Daten außerhalb des Verhältnisses zu Landesbehörden | Die Regelung ist von der Verordnungsermächtigung nach Absatz 3 erfasst · Die Voraussetzung des Einvernehmens ist in diesem Fall gewahrt · Schutzwürdiges Interesse gegen Zweckänderung ist angemessen berücksichtigt | 0 | 0 |
+| `hgb-register-authority-data-review` | Prüfung der eingereichten Rechnungslegungsdaten | Die Regelung ist von der Verordnungsermächtigung nach Absatz 3 erfasst · Die Voraussetzung des Einvernehmens ist in diesem Fall gewahrt · Schutzwürdiges Interesse gegen Zweckänderung ist angemessen berücksichtigt | 0 | 0 |
+| `hgb-register-authority-retention` | Löschungsfrist für im Unternehmensregister gespeicherte Daten | Die Regelung ist von der Verordnungsermächtigung nach Absatz 3 erfasst · Die Voraussetzung des Einvernehmens ist in diesem Fall gewahrt · Schutzwürdiges Interesse gegen Zweckänderung ist angemessen berücksichtigt | 0 | 0 |
+| `hgb-register-authority-market-network` | BaFin-Aufsicht bei Zusammenarbeit mit einem amtlichen EU- oder EWR-Speicherungssystem | Die Regelung ist von der Verordnungsermächtigung nach Absatz 3 erfasst · Die Voraussetzung des Einvernehmens ist in diesem Fall gewahrt · Schutzwürdiges Interesse gegen Zweckänderung ist angemessen berücksichtigt | 0 | 0 |
+| `hgb-register-authority-additional-services` | Über die gesetzlichen Registeraufgaben hinausgehende Auskunftsdienstleistungen | Die Regelung ist von der Verordnungsermächtigung nach Absatz 3 erfasst · Die Voraussetzung des Einvernehmens ist in diesem Fall gewahrt · Schutzwürdiges Interesse gegen Zweckänderung ist angemessen berücksichtigt | 0 | 0 |
+| `hgb-register-authority-missing-finance-consent` | Für eine Regelung zu kapitalmarktrechtlichen Daten fehlt das erforderliche Einvernehmen. | Schutzwürdiges Interesse gegen Zweckänderung ist angemessen berücksichtigt | 2 | 0 |
+| `hgb-register-authority-finance-consent-open` | Das Einvernehmen des Bundesministeriums der Finanzen ist nicht geklärt. | Schutzwürdiges Interesse gegen Zweckänderung ist angemessen berücksichtigt | 0 | 2 |
+| `hgb-register-authority-inappropriate-secondary-use` | Die Verordnung berücksichtigt das Unternehmensinteresse gegen Zweckänderung nicht angemessen. | Die Voraussetzung des Einvernehmens ist in diesem Fall gewahrt | 2 | 0 |
+| `hgb-register-authority-unofficial-storage-provider` | Die Zusammenarbeit betrifft kein amtlich bestelltes System der EU oder des EWR. | Die Voraussetzung des Einvernehmens ist in diesem Fall gewahrt · Schutzwürdiges Interesse gegen Zweckänderung ist angemessen berücksichtigt | 1 | 0 |
+| `hgb-register-authority-transfer-with-state-authority` | Die Verordnung nach Absatz 3 umfasst eine bereits unter Absatz 2 fallende Übermittlung. | Die Voraussetzung des Einvernehmens ist in diesem Fall gewahrt · Schutzwürdiges Interesse gegen Zweckänderung ist angemessen berücksichtigt | 1 | 0 |
 
 ## Führung, Zugriff, Übermittlung und Aufsicht nach § 8b HGB
 
