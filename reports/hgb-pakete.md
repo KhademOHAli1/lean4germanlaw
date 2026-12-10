@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-73 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 477 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 73 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 73 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+74 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 482 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 74 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 74 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 305 Beweisterme und 770 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1849 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 309 Beweisterme und 775 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1860 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 477 der 477 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 482 der 482 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 73 | 40 |
+| 1 · Handelsstand | 113 | 74 | 39 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -548,6 +548,37 @@ Für 477 der 477 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-agent-retention-missing-ground` | Für diesen Sachverhalt ergibt sich aus den allgemeinen Vorschriften kein Zurückbehaltungsrecht. | Die Beschränkung erfasst die nach Vertragsende zurückzuhaltende Unterlage | 2 | 0 |
 | `hgb-agent-retention-wrong-creditor` | Die zu sichernde Forderung gehört einem Dritten. | Die Beschränkung erfasst die nach Vertragsende zurückzuhaltende Unterlage | 2 | 0 |
 | `hgb-agent-retention-due-open` | Der konkrete Fälligkeitszeitpunkt ist ungeklärt. | Die Beschränkung erfasst die nach Vertragsende zurückzuhaltende Unterlage | 1 | 1 |
+
+## Geschäfts- und Betriebsgeheimnisse nach § 90 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/agent-secrets.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialAgentSecretsCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 90 | 5 | 5 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Geheimnisqualität und die Berufsauffassung sind für die konkrete Nutzung oder Weitergabe festzustellen. Die Tatsachenbewertung berücksichtigt insbesondere eine Freigabe und die rechtmäßige unabhängige Kenntnis.
+- Rechtsfolgen nach dem GeschGehG, Unterlassung, Schadenshöhe und die Rückgabe von Unterlagen sind eigenständig zu beurteilen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 84 (§ 84 Abs. 1 Satz 1 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-agent-secrets-baseReview` | Nach Vertragsende nutzt der Vertreter anvertraute geheime Konditionen. | Die Information gehört zum geschützten Geheimnisbestand · Die konkrete Verwertung ist untersagt · Die Handlung an einem geschützten Geheimnis widerspricht der Berufsauffassung · Die Geheimnispflicht ist nach Vertragsende verletzt | 1 | 0 |
+| `hgb-agent-secrets-disclosed` | Er übermittelt die Konditionen einem Wettbewerber. | Die Information gehört zum geschützten Geheimnisbestand · Die konkrete Mitteilung ist untersagt · Die Handlung an einem geschützten Geheimnis widerspricht der Berufsauffassung · Die Geheimnispflicht ist nach Vertragsende verletzt | 1 | 0 |
+| `hgb-agent-secrets-factory` | Ein Produktionsverfahren wurde ihm erst durch seine Tätigkeit als geheim bekannt. | Die Information gehört zum geschützten Geheimnisbestand · Die konkrete Mitteilung ist untersagt · Die Handlung an einem geschützten Geheimnis widerspricht der Berufsauffassung · Die Geheimnispflicht ist nach Vertragsende verletzt | 1 | 0 |
+| `hgb-agent-secrets-independent` | Die Kenntnis stammt ausschließlich von einer unabhängigen Quelle. | — | 5 | 0 |
+| `hgb-agent-secrets-publicInfo` | Die verwendete Information ist öffentlich zugänglich. | — | 5 | 0 |
+| `hgb-agent-secrets-noLongerSecret` | Die frühere Kalkulation ist bei Verwendung bereits offengelegt. | — | 5 | 0 |
+| `hgb-agent-secrets-ordinarySkill` | Der Vertreter setzt seine allgemeine Berufserfahrung ein. | — | 5 | 0 |
+| `hgb-agent-secrets-possession` | Allein die weitere Kenntnis des Geheimnisses ist festgestellt. | Die Information gehört zum geschützten Geheimnisbestand · Die Handlung an einem geschützten Geheimnis widerspricht der Berufsauffassung | 3 | 0 |
+| `hgb-agent-secrets-permitted` | Eine autorisierte Weiterverwendung entspricht nach allen Umständen der Berufsauffassung. | Die Information gehört zum geschützten Geheimnisbestand | 4 | 0 |
+| `hgb-agent-secrets-ongoing` | Die unbefugte Verwertung erfolgt im fortbestehenden Vertragsverhältnis. | Die Information gehört zum geschützten Geheimnisbestand · Die konkrete Verwertung ist untersagt · Die Handlung an einem geschützten Geheimnis widerspricht der Berufsauffassung | 2 | 0 |
+| `hgb-agent-secrets-unresolved` | Der Widerspruch zur Berufsauffassung ist streitig. | Die Information gehört zum geschützten Geheimnisbestand | 1 | 3 |
 
 ## Land- und Forstwirtschaft und Nebengewerbe nach § 3 HGB
 

@@ -71,6 +71,7 @@ import GermanLegalLean.Statutes.HGB.AgentRetentionCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentOrdinaryNoticeCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentExtraordinaryTerminationCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentIndemnityCases
+import GermanLegalLean.Statutes.HGB.CommercialAgentSecretsCases
 
 namespace GermanLegalLean.HGB
 
@@ -104,6 +105,7 @@ def packages : List BGB.Package :=
    AgentRetention.package,
    CommercialAgentOrdinaryNotice.package,
    CommercialAgentExtraordinaryTermination.package,
-   CommercialAgentIndemnity.package]
+   CommercialAgentIndemnity.package,
+   CommercialAgentSecrets.package]
 
 end GermanLegalLean.HGB

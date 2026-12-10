@@ -163,6 +163,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 89b HGB. Der Ausgleich verbindet geworbene oder wesentlich erweiterte Geschäfte mit fortdauernden Vorteilen, Billigkeit, gesetzlichen Ausschlüssen, Jahresfrist und den branchenspezifischen Höchstbeträgen. [Quellenakte](../sources/hgb-packages/agent-indemnity.json)
 
+§ 90 HGB. Geschäfts- und Betriebsgeheimnisse, Kenntniserwerb, Verwertung und Mitteilung werden auch für zeitlich belegte Handlungen nach Vertragsende geprüft. [Quellenakte](../sources/hgb-packages/agent-secrets.json)
+
 ## Aufrufe
 
 ```bash

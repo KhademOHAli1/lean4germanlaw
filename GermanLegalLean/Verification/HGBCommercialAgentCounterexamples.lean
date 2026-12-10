@@ -12,6 +12,7 @@ import GermanLegalLean.Statutes.HGB.AgentRetentionCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentOrdinaryNoticeCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentExtraordinaryTerminationCases
 import GermanLegalLean.Statutes.HGB.CommercialAgentIndemnityCases
+import GermanLegalLean.Statutes.HGB.CommercialAgentSecretsCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -296,3 +297,21 @@ theorem premature_substitution_and_causeless_resignation :
 #print axioms premature_substitution_and_causeless_resignation
 
 end GermanLegalLean.HGB.CommercialAgentIndemnity.Counterchecks
+
+namespace GermanLegalLean.HGB.CommercialAgentSecrets.Counterchecks
+
+open Examples
+set_option maxHeartbeats 600000
+set_option maxRecDepth 8192
+
+theorem secrecy_must_persist :
+    noLongerSecret.prohibitedUse.established false ∧ noLongerSecret.postContractBreach.established false := by decide
+
+#print axioms secrecy_must_persist
+
+theorem knowledge_is_not_disclosure :
+    possession.protected.established ∧ possession.prohibitedUse.established false ∧ possession.prohibitedDisclosure.established false := by decide
+
+#print axioms knowledge_is_not_disclosure
+
+end GermanLegalLean.HGB.CommercialAgentSecrets.Counterchecks

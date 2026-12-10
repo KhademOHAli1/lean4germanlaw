@@ -375,3 +375,6 @@
  Quot.sound]
 'GermanLegalLean.HGB.CommercialAgentIndemnity.Counterchecks.premature_substitution_and_causeless_resignation' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.CommercialAgentSecrets.Counterchecks.secrecy_must_persist' depends on axioms: [propext, Quot.sound]
+'GermanLegalLean.HGB.CommercialAgentSecrets.Counterchecks.knowledge_is_not_disclosure' depends on axioms: [propext,
+ Quot.sound]
