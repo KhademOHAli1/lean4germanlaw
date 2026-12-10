@@ -35,6 +35,7 @@ import GermanLegalLean.Statutes.HGB.FirmContinuationOnAcquisition
 import GermanLegalLean.Statutes.HGB.FirmTransferWithBusiness
 import GermanLegalLean.Statutes.HGB.FirmContinuationOnPartnerChange
 import GermanLegalLean.Statutes.HGB.AcquirerLiabilityOnFirmContinuationCases
+import GermanLegalLean.Statutes.HGB.FormerHolderAfterLiabilityCases
 
 namespace GermanLegalLean.HGB
 
@@ -53,6 +54,7 @@ def packages : List BGB.Package :=
    DomesticSeatRelocation.package, CommercialRegisterCoercion.package, CommercialRegisterPublicity.package,
    PublicServiceOnCompanies.package, RegistrationByJudgment.package, CommercialFirm.package, FirmNameCriteria.package, FirmLegalForm.package,
    FirmContinuationOnNameChange.package, FirmContinuationOnAcquisition.package, FirmTransferWithBusiness.package,
-   FirmContinuationOnPartnerChange.package, AcquirerLiabilityOnFirmContinuation.package]
+   FirmContinuationOnPartnerChange.package, AcquirerLiabilityOnFirmContinuation.package,
+   FormerHolderAfterLiability.package]
 
 end GermanLegalLean.HGB

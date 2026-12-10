@@ -6,6 +6,7 @@ import GermanLegalLean.Statutes.HGB.FirmContinuationOnAcquisition
 import GermanLegalLean.Statutes.HGB.FirmTransferWithBusiness
 import GermanLegalLean.Statutes.HGB.FirmContinuationOnPartnerChange
 import GermanLegalLean.Statutes.HGB.AcquirerLiabilityOnFirmContinuationCases
+import GermanLegalLean.Statutes.HGB.FormerHolderAfterLiabilityCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -168,5 +169,25 @@ theorem section_twenty_five_incomplete_insolvency_evidence_is_distinct_from_the_
 #print axioms section_twenty_five_incomplete_insolvency_evidence_is_distinct_from_the_opened_estate
 
 end AcquirerLiabilityOnFirmContinuation
+
+section FormerHolderAfterLiability
+
+open FormerHolderAfterLiability
+open FormerHolderAfterLiability.Examples
+
+theorem section_twenty_six_a_final_title_does_not_cure_late_maturity :
+    ordinary.liabilityPreserved.established ∧ lateMaturity.limitReleases.established := by decide
+
+theorem section_twenty_six_an_absent_registration_leaves_the_time_limit_unstarted :
+    noRegister.starts.established false ∧ noRegister.limitReleases.established false ∧ noSteps.limitReleases.established := by decide
+
+theorem section_twenty_six_a_withdrawn_enforcement_application_does_not_preserve_liability :
+    application.liabilityPreserved.established ∧ withdrawnApplication.limitReleases.established := by decide
+
+#print axioms section_twenty_six_a_final_title_does_not_cure_late_maturity
+#print axioms section_twenty_six_an_absent_registration_leaves_the_time_limit_unstarted
+#print axioms section_twenty_six_a_withdrawn_enforcement_application_does_not_preserve_liability
+
+end FormerHolderAfterLiability
 
 end GermanLegalLean.HGB.Verification

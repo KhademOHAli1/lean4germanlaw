@@ -202,3 +202,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_twenty_five_incomplete_insolvency_evidence_is_distinct_from_the_opened_estate' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_twenty_six_a_final_title_does_not_cure_late_maturity' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_twenty_six_an_absent_registration_leaves_the_time_limit_unstarted' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_twenty_six_a_withdrawn_enforcement_application_does_not_preserve_liability' depends on axioms: [propext,
+ Quot.sound]

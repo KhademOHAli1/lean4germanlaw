@@ -85,6 +85,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 25 prüft die Haftung des Erwerbers für betriebliche Altverbindlichkeiten und die Forderungsfiktion gegenüber dem Schuldner. Die Fälle unterscheiden tatsächliche Firmenfortführung, werbende Bezeichnung und Erwerb aus einer eröffneten Insolvenz einschließlich Eigenverwaltung. Eine abweichende Vereinbarung wirkt bei zeitnaher Eintragung und Bekanntmachung oder rechtzeitiger Einzelmitteilung. Ohne Firmenfortführung werden ein besonderer Verpflichtungsgrund und eine handelsübliche Kundmachung durch den Erwerber geprüft. [Quellenakte](../sources/hgb-packages/acquirer-liability-on-firm-continuation.json) · [BGH, II ZR 457/18](../sources/originals/bgh-ii-zr-457-18/II_ZR_457-18.pdf) · [OLG Hamm, 27 W 9/14](https://nrwe.justiz.nrw.de/olgs/hamm/j2014/27_W_9_14_Beschluss_20140227.html)
 
+§ 26 prüft Fälligkeit und wirksame Titulierung oder Vollstreckung innerhalb der Fünfjahresfrist für den früheren Inhaber. Je nach Grundlage der Erwerberhaftung beginnt die Frist nach Eintragung beim Gericht der Hauptniederlassung oder nach handelsüblicher Kundmachung. Die Fälle erfassen den Verwaltungsakt für öffentliche Forderungen, das schriftliche Anerkenntnis, die Hemmung durch Rechtsverfolgung oder höhere Gewalt, die Ablaufhemmung und die Folgen einer aufgehobenen Vollstreckung. [Quellenakte](../sources/hgb-packages/former-holder-after-liability.json) · [BGBl. I 2001 S. 3138](../sources/originals/bgbl-2001-i-61-s3138/bgbl101s3138.pdf) · [BT-Drs. 14/6040, S. 280](../sources/originals/bt-drs-14-6040/1406040.pdf)
+
 ## Aufrufe
 
 ```bash

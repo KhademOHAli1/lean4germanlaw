@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-37 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 295 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 37 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 37 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+38 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 301 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 38 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 38 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 138 Beweisterme und 483 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1065 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 145 Beweisterme und 508 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1106 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 295 der 295 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 301 der 301 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 37 | 77 |
+| 1 · Handelsstand | 114 | 38 | 76 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -1899,6 +1899,73 @@ Für 295 der 295 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-stock-branch-general-partner` | Für die KGaA handelt der vertretungsbefugte persönlich haftende Gesellschafter. | Der zuständige persönlich haftende Gesellschafter kann entsprechend anmelden | 0 | 0 |
 | `hgb-stock-branch-partnership-specific-rule` | Die besondere KGaA-Regelung schließt die geprüfte Anmeldung aus. | — | 1 | 0 |
 | `hgb-stock-branch-partnership-rule-for-gmbh` | Der Antrag betrifft eine GmbH. | — | 1 | 0 |
+
+## Nachhaftung des früheren Geschäftsinhabers nach § 26 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/former-holder-after-liability.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/FormerHolderAfterLiabilityCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 26 | 6 | 6 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die Prüfung erfasst die zeitliche Nachhaftung für dieselbe Altverbindlichkeit. Ein eigenständiges Erlöschen, eine Einrede oder das Weiterbestehen einer anderen Haftungsgrundlage werden gesondert beurteilt.
+- Das Modell verwendet die belegte wirksame Eintragung oder Bekanntgabe. Es unterscheidet den fehlenden Fristbeginn und einen ungeklärten Sachverhalt.
+- Die Berechnung verwendet Kalendertagsgrenzen und die BGB-Regeln für belegte Hemmungszeiträume und Mindestfristen. Die Eignung von Verfahrenshandlungen, zeitliche Normalisierung und rechtliche Verfahrensfristfragen werden anhand des konkreten Falls geprüft. Bei unvollständiger Fristgeschichte bleibt der Ablauf offen.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 25 (§ 25 Abs. 1 Satz 1 und Abs. 3 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- BGB § 187 (§ 187 Abs. 1 BGB, Ereignisfrist), § 188 (§ 188 Abs. 2 und 3 BGB, Kalenderablauf), § 197 (§ 197 Abs. 1 Nr. 3 bis 5 BGB, Titulierung), § 204 (§ 204 Abs. 1 bis 3 BGB, Rechtsverfolgung), § 206 (§ 206 BGB, höhere Gewalt), § 210 (§ 210 Abs. 1 und 2 BGB, fehlende Vertretung), § 211 (§ 211 BGB, Nachlass), § 212 (§ 212 Abs. 2 und 3 BGB, weggefallene Vollstreckung). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+
+### Gesetzgebungsmaterial zur Auslegung
+
+- BT-Drs. 14/6040, Entwurf eines Gesetzes zur Modernisierung des Schuldrechts, S. 280. [Archiv](../sources/originals/bt-drs-14-6040/1406040.pdf) · [Bundestag](https://dserver.bundestag.de/btd/14/060/1406040.pdf)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-former-holder-final-title-and-due` | Für die während der Frist fällige Schuld liegt ein rechtskräftiger Titel gegen den Vorinhaber vor. | Die Voraussetzungen für die Nachhaftung über die Frist hinaus liegen vor | 0 | 0 |
+| `hgb-former-holder-last-second` | Die Forderung wird am letzten Tag fällig und rechtzeitig tituliert. | Die Voraussetzungen für die Nachhaftung über die Frist hinaus liegen vor | 0 | 0 |
+| `hgb-former-holder-later-maturity` | Die Forderung wird erst nach Fristablauf fällig. | — | 1 | 0 |
+| `hgb-former-holder-later-title` | Das Gericht stellt den Anspruch erst nach Fristablauf ohne Hemmung fest. | — | 1 | 0 |
+| `hgb-former-holder-collection-not-pursued` | Für die fällige Schuld liegen keinerlei fristwahrende Maßnahmen vor. | — | 1 | 0 |
+| `hgb-former-holder-against-acquirer` | Nur gegen den Erwerber liegt ein Titel vor. | — | 1 | 0 |
+| `hgb-former-holder-different-claim` | Die Maßnahme betrifft eine andere Forderung. | — | 1 | 0 |
+| `hgb-former-holder-enforceable-settlement` | Der fristgerechte Vergleich ist vollstreckbar. | Die Voraussetzungen für die Nachhaftung über die Frist hinaus liegen vor | 0 | 0 |
+| `hgb-former-holder-enforceable-instrument` | Die Forderung ist rechtzeitig in vollstreckbarer Urkunde festgestellt. | Die Voraussetzungen für die Nachhaftung über die Frist hinaus liegen vor | 0 | 0 |
+| `hgb-former-holder-enforceable-insolvency-determination` | Die Feststellung im Insolvenzverfahren hat die Forderung rechtzeitig vollstreckbar gemacht. | Die Voraussetzungen für die Nachhaftung über die Frist hinaus liegen vor | 0 | 0 |
+| `hgb-former-holder-nonreversed-enforcement-application` | Ein rechtzeitiger, nicht zurückgenommener Vollstreckungsantrag liegt vor. | Die Voraussetzungen für die Nachhaftung über die Frist hinaus liegen vor | 0 | 0 |
+| `hgb-former-holder-nonreversed-enforcement-act` | Eine rechtzeitige Vollstreckungshandlung liegt vor und ist wirksam geblieben. | Die Voraussetzungen für die Nachhaftung über die Frist hinaus liegen vor | 0 | 0 |
+| `hgb-former-holder-new-holder-main-register` | Der Erwerber ist für die Firma beim Registergericht der Hauptniederlassung eingetragen. | Die Eintragung setzt die Nachhaftungsfrist in Lauf | 0 | 0 |
+| `hgb-former-holder-no-registration` | Der Erwerber wurde dort noch nicht eingetragen. | — | 1 | 0 |
+| `hgb-former-holder-branch-court` | Nur ein anderes Registergericht hat die Eintragung vorgenommen. | — | 1 | 0 |
+| `hgb-former-holder-different-holder` | Der Eintrag betrifft einen anderen Erwerber. | — | 1 | 0 |
+| `hgb-former-holder-announcement-by-buyer` | Der Erwerber gibt die Schuldübernahme bei geänderter Firma handelsüblich bekannt. | Die öffentliche Kundmachung durch den Erwerber setzt die Frist in Lauf | 0 | 0 |
+| `hgb-former-holder-announcement-by-seller` | Nur der Veräußerer gibt eine Schuldübernahme bekannt. | — | 1 | 0 |
+| `hgb-former-holder-noncustomary-announcement` | Die Bekanntgabe erfolgt außerhalb der handelsüblichen Form. | — | 1 | 0 |
+| `hgb-former-holder-public-law-act` | Die Behörde erlässt rechtzeitig einen Verwaltungsakt über die öffentliche Verbindlichkeit des Vorinhabers. | Ein rechtzeitiger Verwaltungsakt erhält die öffentlich-rechtliche Forderung | 0 | 0 |
+| `hgb-former-holder-private-claim-not-enough` | Die Forderung ist privatrechtlich. | — | 1 | 0 |
+| `hgb-former-holder-administrative-act-against-new-holder` | Der Verwaltungsakt richtet sich nur gegen den neuen Inhaber. | — | 1 | 0 |
+| `hgb-former-holder-administrative-act-after-expiry` | Der Verwaltungsakt wird erst nach Ablauf der Frist erlassen. | — | 1 | 0 |
+| `hgb-former-holder-recognized-in-writing` | Der frühere Inhaber erkennt die fällige Forderung rechtzeitig schriftlich an. | Rechtzeitige Fälligkeit und schriftliches Anerkenntnis erhalten die Haftung | 0 | 0 |
+| `hgb-former-holder-recognized-orally` | Das Anerkenntnis hat keine Schriftform. | — | 1 | 0 |
+| `hgb-former-holder-recognition-late` | Das schriftliche Anerkenntnis liegt erst nach Fristablauf vor. | — | 1 | 0 |
+| `hgb-former-holder-different-claim-acknowledged` | Der Wortlaut des Anerkenntnisses betrifft eine andere Forderung. | — | 1 | 0 |
+| `hgb-former-holder-recognition-with-late-maturity` | Das schriftliche Anerkenntnis liegt vor, doch die Forderung wird verspätet fällig. | — | 1 | 0 |
+| `hgb-former-holder-litigation-suspension` | Ein rechtzeitig eingeleitetes Verfahren gegen den früheren Inhaber hemmt den Fristlauf. | Die nach § 26 Abs. 1 Satz 3 HGB angepasste Frist läuft später ab | 0 | 0 |
+| `hgb-former-holder-litigation-against-buyer` | Ein allein gegen den Erwerber betriebenes Verfahren hemmt diese Frist nicht. | — | 1 | 0 |
+| `hgb-former-holder-force-majeure-final-six-months` | Höhere Gewalt verhindert die Rechtsverfolgung im maßgeblichen letzten Sechsmonatszeitraum. | Die nach § 26 Abs. 1 Satz 3 HGB angepasste Frist läuft später ab | 0 | 0 |
+| `hgb-former-holder-force-majeure-too-early` | Das Hindernis endet vor den letzten sechs Monaten. | — | 1 | 0 |
+| `hgb-former-holder-capacity-minimum` | Die beschränkt geschäftsfähige Person erhält erst kurz vor Fristablauf eine Vertretung. | Die nach § 26 Abs. 1 Satz 3 HGB angepasste Frist läuft später ab | 0 | 0 |
+| `hgb-former-holder-procedural-capacity` | Für die Forderung besteht Prozessfähigkeit, sodass die Ablaufhemmung nicht greift. | — | 1 | 0 |
+| `hgb-former-holder-estate-minimum` | Die Annahme der Erbschaft setzt eine gesonderte Mindestdauer vor dem Ablauf. | Die nach § 26 Abs. 1 Satz 3 HGB angepasste Frist läuft später ab | 0 | 0 |
+| `hgb-former-holder-suspension-history-open` | Die Hemmungsgeschichte ist noch nicht ausreichend festgestellt. | — | 0 | 1 |
+| `hgb-former-holder-valid-enforcement` | Eine rechtzeitige Vollstreckungshandlung bleibt wirksam. | Die Vollstreckungsmaßnahme wirkt weiter gegen den früheren Inhaber | 0 | 0 |
+| `hgb-former-holder-denied-enforcement-application` | Dem Vollstreckungsantrag wurde nicht stattgegeben. | — | 1 | 0 |
+| `hgb-former-holder-withdrawn-enforcement-application` | Der Antrag wurde vor der Vollstreckung zurückgenommen. | — | 1 | 0 |
+| `hgb-former-holder-quashed-enforcement-act` | Eine Vollstreckungsmaßnahme wurde wegen fehlender Voraussetzungen aufgehoben. | — | 1 | 0 |
+| `hgb-former-holder-enforcement-cancellation-open` | Die mögliche Aufhebung der Vollstreckung ist nicht abschließend geklärt. | — | 0 | 1 |
 
 ## Öffentliche Zustellung an juristische Personen nach § 15a HGB
 
