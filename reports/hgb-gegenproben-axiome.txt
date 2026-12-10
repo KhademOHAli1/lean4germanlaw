@@ -349,3 +349,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.AgentCommissionAmountCountercheck.renewing_lease_uses_each_supported_block_once' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.AgentCommissionAccountsCountercheck.leap_month_and_independent_promptness' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.AgentCommissionAccountsCountercheck.extract_request_and_inspector_choice_are_distinct' depends on axioms: [propext,
+ Quot.sound]

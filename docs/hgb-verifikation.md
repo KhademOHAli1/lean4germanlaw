@@ -149,6 +149,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 87b berechnet den Provisionssatz, die Entgeltgrundlage und das Entgelt jedes Nutzungsabschnitts. Bei unbestimmter Laufzeit wird die Fortsetzung für jeden weiteren Kündigungsabschnitt geprüft. [Quellenakte](../sources/hgb-packages/agent-commission-amount.json)
 
+§ 87c prüft den Abrechnungsturnus und beide Zeitgrenzen, den Buchauszug je Geschäft, die Mitteilung wesentlicher Umstände und die Einsicht in erforderliche Unterlagen. Eigene Regeln bilden die Wahl des Einsichtswegs und den Schutz vor vertraglichen Einschränkungen ab. [Quellenakte](../sources/hgb-packages/agent-commission-accounts.json)
+
 ## Aufrufe
 
 ```bash

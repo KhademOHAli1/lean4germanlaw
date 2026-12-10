@@ -6,6 +6,7 @@ import GermanLegalLean.Statutes.HGB.AgentDelCredereCases
 import GermanLegalLean.Statutes.HGB.AgentCommissionEntitlementCases
 import GermanLegalLean.Statutes.HGB.AgentCommissionAccrualCases
 import GermanLegalLean.Statutes.HGB.AgentCommissionAmountCases
+import GermanLegalLean.Statutes.HGB.AgentCommissionAccountsCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -167,3 +168,27 @@ theorem renewing_lease_uses_each_supported_block_once :
 #print axioms renewing_lease_uses_each_supported_block_once
 
 end GermanLegalLean.HGB.AgentCommissionAmountCountercheck
+
+namespace GermanLegalLean.HGB.AgentCommissionAccountsCountercheck
+open GermanLegalLean.HGB.AgentCommissionAccounts
+open GermanLegalLean.HGB.AgentCommissionAccounts.Examples
+
+set_option maxRecDepth 8192
+set_option maxHeartbeats 800000
+
+theorem leap_month_and_independent_promptness :
+    ordinary.outerDeadline = some date("2028-02-29") ∧
+    lastDay.timelyStatement.established ∧ delayed.timelyStatement.established false ∧
+    late.timelyStatement.established false ∧
+    AgentCommissionAccrual.monthEnd date("2027-12-31") 1 = date("2028-01-31") := by decide
+
+theorem extract_request_and_inspector_choice_are_distinct :
+    refusedStatement.extractMustInclude.established ∧ refusedStatement.inspectionRight.established false ∧
+    choiceOpen.inspectionRight.established ∧
+    !(choiceOpen.permittedInspector.established || choiceOpen.permittedInspector.established false) ∧
+    bookExpert.permittedInspector.established ∧ principalDesignated.permittedInspector.established false := by decide
+
+#print axioms leap_month_and_independent_promptness
+#print axioms extract_request_and_inspector_choice_are_distinct
+
+end GermanLegalLean.HGB.AgentCommissionAccountsCountercheck
