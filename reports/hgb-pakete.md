@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-69 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 429 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 69 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 69 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+70 der 663 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 433 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 70 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 70 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 258 Beweisterme und 727 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1696 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 261 Beweisterme und 733 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 1703 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 429 der 429 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 433 der 433 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 113 | 69 | 44 |
+| 1 · Handelsstand | 113 | 70 | 43 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 74 | 0 | 74 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -1417,6 +1417,33 @@ Für 429 der 429 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-employee-competition-helper` | Die Hilfstätigkeit hat keinen Wettbewerbsbezug. | — | 3 | 0 |
 | `hgb-employee-competition-consent` | Der Prinzipal hat vorab wirksam eingewilligt. | — | 3 | 0 |
 | `hgb-employee-competition-knowledge-disputed` | Kenntnis des Prinzipals bei der Einstellung ist streitig. | — | 1 | 2 |
+
+## Vertragsstrafe beim Wettbewerbsverbot nach § 75c HGB
+
+[Quellenzuordnung](../sources/hgb-packages/employee-covenant-penalty.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/EmployeeCovenantPenaltyCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 75c | 4 | 4 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Die arbeitsrechtliche Wirksamkeit des Verbots und der Strafabrede bleibt Eingangsprämisse. Die nicht mehr allgemein einschlägige Bindung ohne Entschädigungszusage nach Absatz 2 wird ausschließlich konditional geprüft. Die BGB-Akte führt die Chronologie des bezeichneten Vertragsstrafenfalls.
+
+### Gelesene Quellen für externe Prämissen
+
+- BGB § 339 (§ 339 Satz 2 BGB), § 340 (§ 340 Abs. 1 und 2 BGB), § 343 (§ 343 Abs. 1 BGB). [Archiv](../sources/originals/bgb-gii-xml-20261202-215508/bgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/bgb/xml.zip)
+- HGB § 74 (§ 74 Abs. 2 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-employee-covenant-penalty-ordinary` | Der Gehilfe verstößt gegen die gesicherte Unterlassung. Der Prinzipal verlangt die Strafe und weist weiteren Schaden nach. | Die verwirkte Strafe kann anstelle der Erfüllung verlangt werden · Die Voraussetzungen der gerichtlichen Herabsetzung liegen vor | 2 | 0 |
+| `hgb-employee-covenant-penalty-no-election` | Die Strafe ist verwirkt, der Prinzipal hat sie noch nicht verlangt. | Die verwirkte Strafe kann anstelle der Erfüllung verlangt werden · Die Voraussetzungen der gerichtlichen Herabsetzung liegen vor | 2 | 0 |
+| `hgb-employee-covenant-penalty-no-violation` | Die vollständig geprüfte Vorgangsliste weist keine Zuwiderhandlung aus. | — | 4 | 0 |
+| `hgb-employee-covenant-penalty-paid` | Die Strafe ist vor der gerichtlichen Entscheidung vollständig entrichtet. | Die verwirkte Strafe kann anstelle der Erfüllung verlangt werden | 3 | 0 |
+| `hgb-employee-covenant-penalty-special` | Eine eigenständig nachgewiesene entschädigungsunabhängige Bindung wird bedingt geprüft. | Die verwirkte Strafe kann anstelle der Erfüllung verlangt werden · Die Voraussetzungen der gerichtlichen Herabsetzung liegen vor · Beim entschädigungsunabhängig verbindlichen Verbot ist allein die verwirkte Strafe forderbar · Erfüllung und weiterer Schadensersatz sind nach Absatz 2 ausgeschlossen | 0 | 0 |
+| `hgb-employee-covenant-penalty-basis-open` | Die behauptete Sondergrundlage ist ungeklärt. | Die verwirkte Strafe kann anstelle der Erfüllung verlangt werden · Die Voraussetzungen der gerichtlichen Herabsetzung liegen vor | 0 | 2 |
+| `hgb-employee-covenant-penalty-wrong-duty` | Das Versprechen sichert eine andere Pflicht. | — | 4 | 0 |
 
 ## Verzicht auf das Wettbewerbsverbot nach § 75a HGB
 

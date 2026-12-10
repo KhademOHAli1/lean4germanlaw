@@ -360,3 +360,7 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.employee_75a_leap_year_and_anniversary_have_distinct_end_results' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.employee_75c_paid_penalty_and_unrelated_duty_block_reduction' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.employee_75c_special_exclusion_without_election' depends on axioms: [propext,
+ Quot.sound]

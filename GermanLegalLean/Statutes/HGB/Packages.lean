@@ -67,6 +67,7 @@ import GermanLegalLean.Statutes.HGB.EmployeeNoncompeteLimitsCases
 import GermanLegalLean.Statutes.HGB.EmployeeCompensationBasisCases
 import GermanLegalLean.Statutes.HGB.EmployeeCompensationOffsetCases
 import GermanLegalLean.Statutes.HGB.EmployeeCovenantWaiverCases
+import GermanLegalLean.Statutes.HGB.EmployeeCovenantPenaltyCases
 
 namespace GermanLegalLean.HGB
 
@@ -96,6 +97,7 @@ def packages : List BGB.Package :=
    EmployeeNoncompeteLimits.package,
    EmployeeCompensationBasis.package,
    EmployeeCompensationOffset.package,
-   EmployeeCovenantWaiver.package]
+   EmployeeCovenantWaiver.package,
+   EmployeeCovenantPenalty.package]
 
 end GermanLegalLean.HGB

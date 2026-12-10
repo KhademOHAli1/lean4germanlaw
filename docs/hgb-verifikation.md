@@ -153,6 +153,8 @@ Die Gegenproben ändern jeweils den Registerbefund, den Zeitpunkt oder eine rech
 
 § 75a verknüpft den schriftlichen Verzicht des Prinzipals mit dem Zugang vor Dienstende. Für die Entschädigung prüft das Modell das vollständige Kalenderjahr einschließlich des Fristendes bei Zugang am Schalttag. [Quellenakte](../sources/hgb-packages/employee-covenant-waiver.json)
 
+§ 75c bindet die Vertragsstrafe für eine verletzte Wettbewerbsunterlassung an die BGB-Regeln zu Verwirkung, Wahl, Mindestschaden, Mehrschaden und gerichtlicher Herabsetzung. Absatz 2 schließt Erfüllung und Mehrschaden bereits kraft einer gesondert belegten entschädigungsunabhängigen Bindung aus. Ein fehlendes Entschädigungsversprechen allein trägt diese Ausnahme nicht. [Quellenakte](../sources/hgb-packages/employee-covenant-penalty.json)
+
 ## Aufrufe
 
 ```bash
