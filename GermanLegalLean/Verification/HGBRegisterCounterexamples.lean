@@ -17,6 +17,7 @@ import GermanLegalLean.Statutes.HGB.ForeignCapitalCompanyBranchCases
 import GermanLegalLean.Statutes.HGB.ForeignStockCompanyBranchCases
 import GermanLegalLean.Statutes.HGB.ForeignLimitedCompanyBranchCases
 import GermanLegalLean.Statutes.HGB.DomesticSeatRelocationCases
+import GermanLegalLean.Statutes.HGB.CommercialRegisterCoercionCases
 
 namespace GermanLegalLean.HGB.Verification
 
@@ -599,5 +600,33 @@ theorem section_thirteen_h_notice_must_match_the_actual_entry_and_reach_the_old_
 #print axioms section_thirteen_h_notice_must_match_the_actual_entry_and_reach_the_old_register_first
 
 end DomesticSeatRelocation
+
+section CommercialRegisterCoercion
+
+open CommercialRegisterCoercion
+open CommercialRegisterCoercion.Examples
+
+theorem section_fourteen_warning_must_address_the_same_person_and_filing_duty_as_the_order :
+    let wrongDuty := { enforcement with orderedAgainstDuty := "Andere Registeranmeldung" }
+    let substitutedDebtor := { enforcement with addressedPerson := "Zweiter Geschäftsführer" }
+    enforcement.complies.established ∧ wrongDuty.complies.established false ∧
+    substitutedDebtor.complies.established false := by decide
+
+theorem section_fourteen_objection_at_deadline_requires_the_objection_route :
+    let withoutReductionGrounds := { reduced with circumstancesJustifyReduction := .no }
+    (unresolvedObjection.objection.timelyAgainst warning).established ∧
+    unresolvedObjection.withoutTimelyObjection.established false ∧
+    reduced.afterRejectedObjection.established ∧ withoutReductionGrounds.complies.established false := by decide
+
+theorem section_fourteen_the_ceiling_applies_to_each_order_independently :
+    enforcement.complies.established ∧ repeatOrder.complies.established ∧
+    secondEnforcement.complies.established ∧ secondTooMuch.complies.established false ∧
+    enforcement.imposedCents + secondEnforcement.imposedCents > maximumCents := by decide
+
+#print axioms section_fourteen_warning_must_address_the_same_person_and_filing_duty_as_the_order
+#print axioms section_fourteen_objection_at_deadline_requires_the_objection_route
+#print axioms section_fourteen_the_ceiling_applies_to_each_order_independently
+
+end CommercialRegisterCoercion
 
 end GermanLegalLean.HGB.Verification

@@ -318,6 +318,17 @@
             "§ 13g wird wie folgt geändert",
             "Die Absätze 5 bis 7 werden die Absätze 4 bis 6"
           ]
+        },
+        {
+          "pdfPage": 4,
+          "pinpoint": "Art. 1 Nr. 8 EHUG, § 14 Satz 1 HGB, BGBl. I 2006 S. 2556",
+          "usedBy": [
+            "hgb.14.1.register-court-enforces-outstanding-duty"
+          ],
+          "excerpts": [
+            "In § 14 Satz 1 wird nach dem Wort",
+            "durch das Wort „Dokumenten“ ersetzt"
+          ]
         }
       ]
     },
@@ -933,6 +944,41 @@
           ],
           "excerpts": [
             "1. Januar 2024 in Kraft"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "bgbl-2008-i-61-s2586",
+      "url": "https://media.offenegesetze.de/bgbl1/2008/bgbl1_2008_61.pdf",
+      "citation": "BGBl. I 2008 S. 2586, Gesetz zur Reform des Verfahrens in Familiensachen und in den Angelegenheiten der freiwilligen Gerichtsbarkeit",
+      "path": "sources/originals/bgbl-2008-i-61-s2586/hgb-famfg-2008-bgbl.pdf",
+      "retrievedAt": "2026-12-10T11:51:19+00:00",
+      "sha256": "bac28720793b1e0d4a274f0ed9f4161983f263b09f451ae2dd24550b500a2b97",
+      "extraction": "pdftotext -raw",
+      "textPath": "sources/extracts/bgbl-2008-i-61-s2586.txt",
+      "textSha256": "3608f2b4458e8ee146dab74d4bbf3b0ef90fd3777b28d89db44fb68412ff5934",
+      "locations": [
+        {
+          "pdfPage": 69,
+          "pinpoint": "Art. 1 FGG-RG, §§ 388–390 FamFG, BGBl. I 2008 S. 2654",
+          "usedBy": [
+            "hgb.14.1.register-court-enforces-outstanding-duty",
+            "hgb.14.2.individual-coercive-payment-limit"
+          ],
+          "excerpts": [
+            "innerhalb einer bestimmten Frist seiner gesetzlichen Verpflichtung",
+            "das angedrohte Zwangsgeld durch Beschluss festzusetzen"
+          ]
+        },
+        {
+          "pdfPage": 159,
+          "pinpoint": "Art. 112 Abs. 1 FGG-RG, Inkrafttreten, BGBl. I 2008 S. 2744",
+          "usedBy": [
+            "hgb.14.1.register-court-enforces-outstanding-duty"
+          ],
+          "excerpts": [
+            "1. September 2009 in Kraft"
           ]
         }
       ]

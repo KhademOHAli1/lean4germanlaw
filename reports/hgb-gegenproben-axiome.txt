@@ -132,3 +132,9 @@
  Quot.sound]
 'GermanLegalLean.HGB.Verification.section_thirteen_h_notice_must_match_the_actual_entry_and_reach_the_old_register_first' depends on axioms: [propext,
  Quot.sound]
+'GermanLegalLean.HGB.Verification.section_fourteen_warning_must_address_the_same_person_and_filing_duty_as_the_order' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_fourteen_objection_at_deadline_requires_the_objection_route' depends on axioms: [propext,
+ Quot.sound]
+'GermanLegalLean.HGB.Verification.section_fourteen_the_ceiling_applies_to_each_order_independently' depends on axioms: [propext,
+ Quot.sound]

@@ -23,6 +23,7 @@ import GermanLegalLean.Statutes.HGB.ForeignCapitalCompanyBranchCases
 import GermanLegalLean.Statutes.HGB.ForeignStockCompanyBranchCases
 import GermanLegalLean.Statutes.HGB.ForeignLimitedCompanyBranchCases
 import GermanLegalLean.Statutes.HGB.DomesticSeatRelocationCases
+import GermanLegalLean.Statutes.HGB.CommercialRegisterCoercionCases
 
 namespace GermanLegalLean.HGB
 
@@ -38,6 +39,6 @@ def packages : List BGB.Package :=
    CommercialRegisterTranslation.package, CommercialRegisterFiling.package,
    DomesticBranchRegistration.package, EuropeanBranchRegistration.package,
    ForeignCompanyBranchRegistration.package, ForeignCapitalCompanyBranch.package, ForeignStockCompanyBranch.package, ForeignLimitedCompanyBranch.package,
-   DomesticSeatRelocation.package]
+   DomesticSeatRelocation.package, CommercialRegisterCoercion.package]
 
 end GermanLegalLean.HGB

@@ -27,7 +27,7 @@ HISTORICAL_GAZETTE_PDF = (
     r"(?:https://www\.bundesgerichtshof\.de/SharedDocs/Downloads/DE/Bibliothek/"
     r"Gesetzesmaterialien/[a-zA-Z0-9_/-]+/bgbl[0-9a-z]+\.pdf"
     r"(?:\?__blob=publicationFile(?:&v=[0-9]+)?)?"
-    r"|https://media\.offenegesetze\.de/bgbl1/(?:2014/bgbl1_2014_63|2017/bgbl1_2017_49|2021/bgbl1_2021_52|2022/bgbl1_2022_26|2008/bgbl1_2008_48|1993/bgbl1_1993_39)\.pdf"
+    r"|https://media\.offenegesetze\.de/bgbl1/(?:2014/bgbl1_2014_63|2017/bgbl1_2017_49|2021/bgbl1_2021_52|2022/bgbl1_2022_26|2008/bgbl1_2008_48|2008/bgbl1_2008_61|1993/bgbl1_1993_39)\.pdf"
     r"|https://www\.bmjv\.de/SharedDocs/Downloads/DE/Gesetzgebung/BGBl/Bgbl_MoPeG\.pdf"
     r"\?__blob=publicationFile&v=3)"
 )
@@ -38,7 +38,8 @@ COURT_DECISION_PDF = (
     r"[A-Z0-9_]+/[0-9]{4}/[A-Z0-9_-]+\.pdf\?__blob=publicationFile(?:&v=[0-9]+)?"
     r"|https://www\.dnoti\.de/download/\?cHash=[0-9a-f]{32}"
     r"&tx_dnotionlineplusapi_download%5Bnodeid%5D=[0-9a-f-]{36}"
-    r"&tx_dnotionlineplusapi_download%5Bpreview%5D=1)"
+    r"&tx_dnotionlineplusapi_download%5Bpreview%5D=1"
+    r"|https://www\.gesetze-bayern\.de/Content/Pdf/Y-300-Z-BECKRS-B-[0-9]{4}-N-[0-9]+\?all=False)"
 )
 
 

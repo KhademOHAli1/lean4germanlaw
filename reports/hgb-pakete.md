@@ -2,15 +2,15 @@
 
 Die Quellenprüfung bindet jede Paketaussage an `hgb-gii-xml-20261204-215503` und an ihren Textausschnitt. Absatz und Listennummer stammen aus dem XML. Satznummern bezeichnen die fachlich zugeordneten Sätze des Wortlauts. [Quellenmanifest](../sources/hgb-manifest.json) · [Maschinenlesbarer Bericht](hgb-pakete.json) · [Vollständige Fallbelege als JSON-Archiv](hgb-pakete-faelle.json.gz)
 
-25 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 252 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 25 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 25 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
+26 der 665 Paragraphen mit Quellentext haben mindestens eine verknüpfte ausführbare Regel. Die Normpakete enthalten 254 modellierte Aussagen. Der Prämissenstatus ist 0 Aussagen zugeordnet. Offen sind 0. Für 26 Paragraphen ist das Aussageninventar fachlich als vollständig ausgewiesen. Davon sind bei 26 Paragraphen alle inventarisierten Aussagen im jeweils angegebenen Umfang modelliert. Die Zähler beziehen sich auf das Aussageninventar. Offene Sachverhaltsmerkmale stehen bei den einzelnen Fällen. Der JSON-Bericht weist die Regelbindung jedes Paragraphen mit Quellentext unter `paragraphCoverage` einzeln aus.
 
-Lean prüfte 98 Beweisterme und 359 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 739 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
+Lean prüfte 101 Beweisterme und 372 Regelbezeichner. Der Bericht bestätigt die Quellenrückverweise aus 771 ausgeführten Fällen. Die JSON-Verknüpfungen zu auditierten Theoremen beziehen sich auf die dem Fall zugeordneten Aussagen. Den Beweisumfang bestimmt der jeweilige Satz in Lean.
 
-Für 252 der 252 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
+Für 254 der 254 modellierten Paketaussagen enthalten die ausdrücklich zugeordneten Fälle sowohl einen gestützten als auch einen widerlegten Folgenbefund mit direktem Bezug auf dieselbe Aussage. Der JSON-Bericht nennt diese Fall-IDs und offene Befunde je Aussage in `caseEvidenceByStatus`. Die Übersicht macht sichtbar, wo ein dokumentierter widerlegender Fallbefund fehlt.
 
 | Buch | Paragraphen mit Quellentext | Mit Regelbindung | Ohne Regelbindung |
 |---|---:|---:|---:|
-| 1 · Handelsstand | 114 | 25 | 89 |
+| 1 · Handelsstand | 114 | 26 | 88 |
 | 2 · Handelsgesellschaften und stille Gesellschaft | 75 | 0 | 75 |
 | 3 · Handelsbücher | 182 | 0 | 182 |
 | 4 · Handelsgeschäfte | 150 | 0 | 150 |
@@ -148,6 +148,66 @@ Für 252 der 252 modellierten Paketaussagen enthalten die ausdrücklich zugeordn
 | `hgb-register-access-copy-of-deposit` | Die dauerhaft hinterlegte Unterlage wird auf Antrag durch Übermittlung einer Kopie zugänglich gemacht. | Einsicht in die dauerhaft hinterlegten Daten erfolgt auf Antrag durch Übermittlung einer Kopie | 0 | 0 |
 | `hgb-register-access-no-deposit-request` | Eine Kopie der hinterlegten Unterlage soll ohne Antrag übermittelt werden. | — | 1 | 0 |
 | `hgb-register-access-deposit-without-copy` | Ein Antrag liegt vor, vorgesehen ist eine Einsicht ohne Übermittlung einer Kopie. | — | 1 | 0 |
+
+## Zwangsgeld zur Durchsetzung von Registerpflichten nach § 14 HGB
+
+[Quellenzuordnung](../sources/hgb-packages/commercial-register-coercion.json) · [Lean-Modul](../GermanLegalLean/Statutes/HGB/CommercialRegisterCoercionCases.lean)
+
+| Fundstelle | Modelliert | Mit gestütztem und widerlegtem Fallbefund | Prämisse | Offen | Aussageninventar |
+|---|---:|---:|---:|---:|---|
+| § 14 | 2 | 2 | 0 | 0 | als vollständig ausgewiesen |
+
+### Modellgrenzen
+
+- Geprüft wird die aktuelle Fassung des § 14 HGB mit den verfahrensrechtlichen Voraussetzungen des FamFG seit seinem Inkrafttreten am 1. September 2009.
+- Die gesetzliche Anmeldung oder Dokumenteneinreichung, die persönlich verpflichtete Person, die formgerechte Erfüllung und eine wirksam bestimmte Frist werden konkret festgestellt. Das Modell berechnet keine vom Gericht zu bestimmende Frist.
+- Die Festsetzung, die begründete Herabsetzung oder das Absehen nach Einspruchsverwerfung und die erneute Aufforderung sind abgebildet. Rechtsmittel und Beitreibung bereits festgesetzter Zwangsgelder richten sich nach den gesonderten Verfahrensvorschriften.
+- Die Offenlegung von Jahresabschlussunterlagen und das Ordnungsgeldverfahren des § 335 HGB bilden eine eigene gesetzliche Verfahrensart.
+
+### Gelesene Quellen für externe Prämissen
+
+- HGB § 12 (§ 12 Abs. 1 und 2 HGB), § 29 (§ 29 HGB), § 335 (§ 335 Abs. 1 HGB). [Archiv](../sources/originals/hgb-gii-xml-20261204-215503/hgb.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/hgb/xml.zip)
+- GmbHG § 39 (§ 39 Abs. 1 und 2 GmbHG), § 54 (§ 54 Abs. 1 Satz 2 GmbHG), § 78 (§ 78 GmbHG). [Archiv](../sources/originals/gmbhg-gii-xml-20261202215516/gmbhg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/gmbhg/xml.zip)
+- FamFG § 388 (§ 388 Abs. 1 FamFG), § 389 (§ 389 Abs. 1 bis 3 FamFG), § 390 (§ 390 Abs. 1, 3 bis 5 FamFG). [Archiv](../sources/originals/famfg-gii-xml-20261207-215506/famfg.zip) · [Gesetze im Internet](https://www.gesetze-im-internet.de/famfg/xml.zip)
+
+### Veröffentlichte Rechtsprechung
+
+- OLG München, Beschluss vom 11. September 2023 – 31 Wx 59/23 e, BeckRS 2023, 46418, OLG München, Beschluss vom 11. September 2023 – 31 Wx 59/23 e, BeckRS 2023, 46418, Leitsatz und Sachverhalt, Form und Frist zur Anmeldung eines Geschäftsführerwechsels, Gründe, Voraussetzungen der Festsetzung nach § 389 FamFG und § 14 HGB. [Archiv](../sources/originals/olg-muenchen-31-wx-59-23/hgb-olg-muenchen-31-wx-59-23.pdf) · [Gericht](https://www.gesetze-bayern.de/Content/Pdf/Y-300-Z-BECKRS-B-2023-N-46418?all=False)
+
+| Ausgeführter Fall | Sachverhalt | Gestützte Ergebnisse | Widerlegt | Offen |
+|---|---|---|---:|---:|
+| `hgb-register-coercion-valid-fine` | Das Gericht setzt nach Fristablauf den angedrohten Betrag von 5.000 Euro fest. | Die Festsetzung hält die Anforderungen des Registerzwangs ein · Der einzelne festgesetzte Betrag liegt innerhalb der gesetzlichen Höchstgrenze | 0 | 0 |
+| `hgb-register-coercion-required-document` | Das Registergericht setzt ein Zwangsgeld für die weiterhin fehlende Pflichtunterlage fest. | Die Festsetzung hält die Anforderungen des Registerzwangs ein · Der einzelne festgesetzte Betrag liegt innerhalb der gesetzlichen Höchstgrenze | 0 | 0 |
+| `hgb-register-coercion-accounts-disclosure` | Der Vorgang betrifft ausschließlich die Offenlegung von Jahresabschlüssen zum Unternehmensregister. | Der einzelne angedrohte Betrag liegt innerhalb der gesetzlichen Höchstgrenze | 1 | 0 |
+| `hgb-register-coercion-incorrect-debtor` | Die Androhung richtet sich an die Gesellschaft, obwohl der Geschäftsführer anmeldepflichtig ist. | Der einzelne angedrohte Betrag liegt innerhalb der gesetzlichen Höchstgrenze | 1 | 0 |
+| `hgb-register-coercion-no-deadline` | Eine bestimmte wirksame Frist ist nicht nachgewiesen. | Der einzelne angedrohte Betrag liegt innerhalb der gesetzlichen Höchstgrenze | 1 | 0 |
+| `hgb-register-coercion-no-opportunity` | Die Verfügung eröffnet keine Einspruchsmöglichkeit. | Der einzelne angedrohte Betrag liegt innerhalb der gesetzlichen Höchstgrenze | 1 | 0 |
+| `hgb-register-coercion-no-credible-facts` | Das Gericht hat keine glaubhafte Kenntnis der erforderlichen Tatsachen. | Der einzelne angedrohte Betrag liegt innerhalb der gesetzlichen Höchstgrenze | 1 | 0 |
+| `hgb-register-coercion-warning-over-cap` | Das Gericht droht ein Zwangsgeld von 5.000,01 Euro an. | — | 2 | 0 |
+| `hgb-register-coercion-wrong-court` | Ein unzuständiges Gericht setzt das Zwangsgeld fest. | Der einzelne festgesetzte Betrag liegt innerhalb der gesetzlichen Höchstgrenze | 1 | 0 |
+| `hgb-register-coercion-other-warning` | Der Beschluss stützt sich auf die Androhung in einem anderen Vorgang. | Der einzelne festgesetzte Betrag liegt innerhalb der gesetzlichen Höchstgrenze | 1 | 0 |
+| `hgb-register-coercion-before-expiry` | Der Beschluss ergeht am letzten Moment der noch laufenden Frist. | Der einzelne festgesetzte Betrag liegt innerhalb der gesetzlichen Höchstgrenze | 1 | 0 |
+| `hgb-register-coercion-on-time-filing` | Die formgerechte Anmeldung geht innerhalb der Frist ein. | Der einzelne festgesetzte Betrag liegt innerhalb der gesetzlichen Höchstgrenze | 1 | 0 |
+| `hgb-register-coercion-cured-before-imposition` | Die Pflicht wird nach Fristablauf und vor der Festsetzung erfüllt. | Der einzelne festgesetzte Betrag liegt innerhalb der gesetzlichen Höchstgrenze | 1 | 0 |
+| `hgb-register-coercion-wrong-form` | Die Anmeldung ist eingegangen, erfüllt aber die erforderliche Form nicht. | Die Festsetzung hält die Anforderungen des Registerzwangs ein · Der einzelne festgesetzte Betrag liegt innerhalb der gesetzlichen Höchstgrenze | 0 | 0 |
+| `hgb-register-coercion-form-open` | Die Formgerechtheit der Anmeldung ist noch ungeklärt. | Der einzelne festgesetzte Betrag liegt innerhalb der gesetzlichen Höchstgrenze | 0 | 1 |
+| `hgb-register-coercion-different-transaction` | Die Eingabe betrifft eine andere Registerangelegenheit. | Die Festsetzung hält die Anforderungen des Registerzwangs ein · Der einzelne festgesetzte Betrag liegt innerhalb der gesetzlichen Höchstgrenze | 0 | 0 |
+| `hgb-register-coercion-person-no-longer-bound` | Die persönliche Anmeldepflicht ist vor dem Beschluss entfallen. | Der einzelne festgesetzte Betrag liegt innerhalb der gesetzlichen Höchstgrenze | 1 | 0 |
+| `hgb-register-coercion-timely-objection-unresolved` | Der Beteiligte erhebt fristgerecht Einspruch. Das Gericht hat darüber noch nicht entschieden. | Der einzelne festgesetzte Betrag liegt innerhalb der gesetzlichen Höchstgrenze | 0 | 1 |
+| `hgb-register-coercion-objection-upheld` | Das Gericht erachtet den Einspruch für begründet. | Der einzelne festgesetzte Betrag liegt innerhalb der gesetzlichen Höchstgrenze | 1 | 0 |
+| `hgb-register-coercion-late-objection` | Der Einspruch geht nach Ablauf der Frist ein. | Die Festsetzung hält die Anforderungen des Registerzwangs ein · Der einzelne festgesetzte Betrag liegt innerhalb der gesetzlichen Höchstgrenze | 0 | 0 |
+| `hgb-register-coercion-unrelated-objection` | Der fristgerechte Einspruch bezieht sich auf ein anderes Verfahren. | Die Festsetzung hält die Anforderungen des Registerzwangs ein · Der einzelne festgesetzte Betrag liegt innerhalb der gesetzlichen Höchstgrenze | 0 | 0 |
+| `hgb-register-coercion-reduced-after-rejection` | Das Gericht verwirft den Einspruch und setzt begründet 700 Euro fest. | Die Festsetzung hält die Anforderungen des Registerzwangs ein · Der einzelne festgesetzte Betrag liegt innerhalb der gesetzlichen Höchstgrenze | 0 | 0 |
+| `hgb-register-coercion-unjustified-reduction` | Nach Verwerfung sind geringere 700 Euro ohne rechtfertigende Umstände angesetzt. | Der einzelne festgesetzte Betrag liegt innerhalb der gesetzlichen Höchstgrenze | 1 | 0 |
+| `hgb-register-coercion-reduction-without-objection` | Ohne fristgerechten Einspruch setzt das Gericht weniger als angedroht fest. | Der einzelne festgesetzte Betrag liegt innerhalb der gesetzlichen Höchstgrenze | 1 | 0 |
+| `hgb-register-coercion-waiver-after-rejection` | Das Gericht verwirft den Einspruch und sieht aufgrund besonderer Umstände von der Festsetzung ab. | Das Absehen ist nach Verwerfung des Einspruchs gerechtfertigt | 0 | 0 |
+| `hgb-register-coercion-fine-over-cap` | Die Festsetzung setzt den Betrag auf 5.000,01 Euro. | — | 2 | 0 |
+| `hgb-register-coercion-renewed-warning` | Die erneute Aufforderung setzt eine eigene Frist und droht höchstens 5.000 Euro an. | Die erneute Androhung ist ordnungsgemäß | 0 | 0 |
+| `hgb-register-coercion-reused-warning` | Die zweite Festsetzung stützt sich ohne erneute Androhung auf den bisherigen Vorgang. | — | 1 | 0 |
+| `hgb-register-coercion-new-period-after-rejection` | Die erneute Frist beginnt mit Rechtskraft der Einspruchsverwerfung. | Die erneute Androhung ist ordnungsgemäß | 0 | 0 |
+| `hgb-register-coercion-wrong-new-period` | Die erneute Frist beginnt entgegen der Regelung schon vor der Rechtskraft der Verwerfung. | — | 1 | 0 |
+| `hgb-register-coercion-second-within-cap` | Nach erneuter Androhung werden zum zweiten Mal 5.000 Euro festgesetzt. | Die Festsetzung hält die Anforderungen des Registerzwangs ein · Der einzelne festgesetzte Betrag liegt innerhalb der gesetzlichen Höchstgrenze | 0 | 0 |
+| `hgb-register-coercion-second-over-cap` | Die erneute Festsetzung beträgt im Einzelfall 6.000 Euro. | — | 2 | 0 |
 
 ## Wirksamkeit und Verordnungsermächtigung nach § 8a HGB
 
